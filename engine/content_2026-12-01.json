@@ -1,0 +1,195 @@
+{
+ "reels": [
+  {
+   "id": "d1_reel1_too_young",
+   "caption": "Waiting to get covered doesn't save you money. It usually costs more. 👀\n\nYour age and health are two of the biggest things that set the price of life insurance. The younger and healthier you are, the better your options tend to be.\n\nSave this for later and send it to a friend who says \"I'll deal with it later.\"\n\nWant to understand your options? DM us \"PLAN\" 📩\n\n— Ardalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneymyths #lifeinsurance #financialliteracy #atlanta #atlantabusiness #personalfinance #moneytips #financialfreedom #duluthga #alpharetta",
+   "scenes": [
+    {
+     "tag": "MONEY MYTH #1",
+     "tag_color": "red",
+     "text": "\"I'm too young for life insurance.\"",
+     "hl": [
+      "young"
+     ],
+     "size": 104,
+     "dur": 3.2
+    },
+    {
+     "tag": "REALITY CHECK",
+     "tag_color": "green",
+     "text": "Younger and healthier usually means LOWER cost.",
+     "hl": [
+      "LOWER"
+     ],
+     "dur": 3.8
+    },
+    {
+     "text": "Waiting doesn't save money. It often costs MORE.",
+     "hl": [
+      "MORE."
+     ],
+     "sub": "Age and health are what set the price.",
+     "dur": 3.8
+    },
+    {
+     "tag": "YOUR MOVE",
+     "tag_color": "orange",
+     "text": "Learn your options while they're cheapest.",
+     "hl": [
+      "cheapest."
+     ],
+     "cta": "DM us \"PLAN\"",
+     "dur": 4.2,
+     "logo": true
+    }
+   ],
+   "topic": "life-insurance-myth",
+   "hook_style": "myth"
+  },
+  {
+   "id": "d1_reel2_rule_of_72",
+   "caption": "The Rule of 72 is the simplest money math you'll ever learn. 🧮\n\nDivide 72 by your interest rate to estimate how many years it takes money to double.\n✅ Saving at 6% → about 12 years\n🚨 Unpaid card debt at 24% → about 3 years\n\nSame rule. Very different outcomes. Which side is it working on for you?\n\nFollow for a new money lesson every day.\n\n— Ardalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#ruleof72 #compoundinterest #financialliteracy #moneytips #debtfree #personalfinance #atlanta #wealthbuilding #financialeducation",
+   "scenes": [
+    {
+     "tag": "60-SECOND MONEY HACK",
+     "tag_color": "gold",
+     "big": "72",
+     "text": "The rule that tells you when money DOUBLES",
+     "hl": [
+      "DOUBLES"
+     ],
+     "size": 84,
+     "dur": 3.4
+    },
+    {
+     "text": "72 ÷ interest rate = years to double",
+     "hl": [
+      "years",
+      "double"
+     ],
+     "size": 100,
+     "dur": 3.6
+    },
+    {
+     "tag": "SAVING AT 6%",
+     "tag_color": "green",
+     "big": "12",
+     "text": "years for your money to double",
+     "size": 80,
+     "dur": 3.3
+    },
+    {
+     "tag": "CARD DEBT AT 24%",
+     "tag_color": "red",
+     "big": "3",
+     "text": "years for unpaid debt to double",
+     "hl": [
+      "debt"
+     ],
+     "size": 80,
+     "dur": 3.5
+    },
+    {
+     "tag": "TAKEAWAY",
+     "tag_color": "orange",
+     "text": "Make the rule work FOR you, not against you.",
+     "hl": [
+      "FOR"
+     ],
+     "cta": "Follow for more",
+     "dur": 4,
+     "logo": true
+    }
+   ],
+   "topic": "rule-of-72",
+   "hook_style": "hack"
+  },
+  {
+   "id": "d1_reel3_emergency_fund",
+   "caption": "Your credit card is NOT an emergency fund. 💳❌\n\nWhen an emergency goes on a card, it turns into debt with interest. A common guideline is to keep 3 to 6 months of expenses saved.\n\nDon't let that number scare you. Your first $500 is the hardest. Start there.\n\nTag someone who needs this reminder 👇\n\n— Ardalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#emergencyfund #moneymyths #savingmoney #budgeting #financialliteracy #personalfinance #atlanta #moneytips",
+   "scenes": [
+    {
+     "tag": "MONEY MYTH #2",
+     "tag_color": "red",
+     "text": "\"My credit card IS my emergency fund.\"",
+     "hl": [
+      "IS"
+     ],
+     "size": 100,
+     "dur": 3.3
+    },
+    {
+     "tag": "REALITY CHECK",
+     "tag_color": "green",
+     "text": "An emergency on a card becomes debt WITH interest.",
+     "hl": [
+      "WITH",
+      "interest."
+     ],
+     "dur": 3.8
+    },
+    {
+     "tag": "COMMON GUIDELINE",
+     "tag_color": "blue",
+     "big": "3-6",
+     "text": "months of expenses saved",
+     "size": 80,
+     "dur": 3.5
+    },
+    {
+     "tag": "START SMALL",
+     "tag_color": "orange",
+     "text": "Your first $500 is the hardest. Start there.",
+     "hl": [
+      "$500"
+     ],
+     "cta": "Save this post",
+     "dur": 4.2,
+     "logo": true
+    }
+   ],
+   "topic": "emergency-fund",
+   "hook_style": "myth"
+  }
+ ],
+ "stories": [
+  {
+   "id": "d1_story1_question",
+   "tag": "BE HONEST",
+   "tag_color": "gold",
+   "text": "Could you cover 3 months of bills if your paycheck stopped?",
+   "hl": [
+    "3",
+    "months"
+   ],
+   "size": 88,
+   "sub": "Reply YES or NOT YET. No judgment.",
+   "cta": "Reply to this story"
+  },
+  {
+   "id": "d1_story2_tip",
+   "tag": "60-SECOND TIP",
+   "tag_color": "green",
+   "big": "1st",
+   "text": "Pay yourself first.",
+   "hl": [
+    "yourself"
+   ],
+   "size": 100,
+   "sub": "Set an automatic transfer to savings on payday, before you spend a dollar."
+  },
+  {
+   "id": "d1_story3_cta",
+   "tag": "FREE · NO PRESSURE",
+   "tag_color": "orange",
+   "text": "Want a free money check-up?",
+   "hl": [
+    "free"
+   ],
+   "size": 92,
+   "sub": "Atlanta-area families. Just education.",
+   "cta": "DM us \"PLAN\"",
+   "logo": true
+  }
+ ]
+}
