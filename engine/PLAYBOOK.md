@@ -1,7 +1,9 @@
 # Daily Instagram routine — @phoenix_financial_partners
 
+NO DASHES (Ardalan, Nov 30): never use "—", "–" or a spaced " - " in captions, on-screen text, Stories or DMs. Use commas, periods or line breaks. Hyphens inside words/numbers are fine ("10-minute", "3-6").
+
 Customer side only (never recruiting). Educate first; never pitch specific products, rates, returns, "tax-free", or guarantees. Every Reel caption: hook line, one plain-language lesson, ONE call to action, then
-"— Ardalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA" and "Educational only. Not financial advice.", then 8–10 hashtags (mix national + #atlanta #duluthga #alpharetta #roswellga #cummingga).
+"Ardalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA" and "Educational only. Not financial advice.", then 8–10 hashtags (mix national + #atlanta #duluthga #alpharetta #roswellga #cummingga).
 Every slide/story carries the logo header and "Educational only. Not financial advice." (renderer does this).
 
 ## Schedule (America/New_York)
