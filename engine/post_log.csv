@@ -1,1 +1,7 @@
 date,slot,type,id,topic,hook_style,hook,ghl_post_id,media_url
+2026-12-01,08:00,reel,d1_reel1_too_young,life-insurance-myth,myth,"I'm too young for life insurance",6b0e3068aefb7f28aefdf867,media/2026-12-01/d1_reel1_too_young.mp4
+2026-12-01,12:30,reel,d1_reel2_rule_of_72,rule-of-72,number-hack,"The rule that tells you when money DOUBLES",6b0e307e6f47c196580c65fa,media/2026-12-01/d1_reel2_rule_of_72.mp4
+2026-12-01,19:00,reel,d1_reel3_emergency_fund,emergency-fund,myth,"My credit card IS my emergency fund",6b0e307ef8f0854ff57c29e4,media/2026-12-01/d1_reel3_emergency_fund.mp4
+2026-12-01,09:00,story,d1_story1_question,emergency-fund,question,"Could you cover 3 months of bills?",6b0e307f740f44142c463f54,media/2026-12-01/d1_story1_question.jpg
+2026-12-01,14:00,story,d1_story2_tip,saving,tip,"Pay yourself first",6b0e307f9355530b7605c020,media/2026-12-01/d1_story2_tip.jpg
+2026-12-01,20:00,story,d1_story3_cta,check-up-offer,cta,"Want a free money check-up?",6b0e3080f8f0854ff57c2bc0,media/2026-12-01/d1_story3_cta.jpg
