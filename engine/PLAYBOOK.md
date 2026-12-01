@@ -32,3 +32,16 @@ Daily: pull Instagram stats (GoHighLevel get-statistics + post insights) for the
 
 ## Facts
 Only state well-established, general facts. No specific prices, rates, or product claims. If unsure, leave it out.
+
+## Sales psychology for content (Ardalan's "master-sales-leader" skill, Nov 30)
+Load the master-sales-leader (and master-advertiser) skills if listed. Apply honestly — no fake urgency, fake social proof, or guarantees.
+- CURIOSITY GAP hooks: open a loop the viewer must close ("Most people get this wrong about life insurance…", "The 3 words that cost families thousands"). Payoff in the same Reel.
+- PAIN → GAP → HOPE: name a real worry in plain words (SPIN "implication": "If your paycheck stopped tomorrow, how long would your family be OK?"), then show the simple fix.
+- TALK TO ONE PERSON: "you", not "people". Use their words ("I'll deal with it later", "I'm too young").
+- MICRO-COMMITMENTS: Stories ask for tiny yeses first (reply YES/NOT YET, reply with a number, "which one are you: A or B?") before the evening "DM us PLAN" ask. Small yes → bigger yes.
+- RECIPROCITY: every post gives one genuinely useful thing for free before any ask.
+- ONE CTA, rotate by goal: Save (value), Share/Tag (reach), Comment keyword (engagement), DM "PLAN" (leads), Follow for part 2 (open loop across days — then actually post part 2 the next day).
+- AUTHORITY + LIKING, honestly: local (Duluth / Atlanta), licensed team, Ardalan's story (IT + finance, building something for his family) — occasionally, never bragging, never income.
+- SOCIAL PROOF only if true and approved (real numbers, real testimonials with permission). Never invent.
+- LOSS FRAMING sparingly and truthfully ("waiting usually costs more" is fine; scare tactics are not).
+- Weekly: one "objection-buster" Reel answering a real objection ("I can't afford it", "I'll think about it", "I need to ask my spouse") with empathy first ("Totally fair…"), then the simple truth.
