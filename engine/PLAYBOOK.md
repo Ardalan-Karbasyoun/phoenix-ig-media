@@ -7,6 +7,13 @@ Every slide/story carries the logo header and "Educational only. Not financial a
 ## Schedule (America/New_York)
 Reels 08:00, 12:30, 19:00 · Stories 09:00, 14:00, 20:00 (Stories: no caption, text lives on the image; no stickers).
 
+## Keep every day looking different (Ardalan's rule)
+- Rotate the color theme daily in this order: midnight → ivory → onyx → emerald → burgundy → repeat (set "theme" in the content JSON). Day 1 (2026-12-01) = midnight, so 2026-12-02 = ivory, etc. Check post_log.csv / last content file for the previous theme.
+- Never reuse a hook headline, and don't repeat a topic within 5 days or a tag label ("MONEY MYTH", "REALITY CHECK"…) more than once in the same day.
+- Vary Reel structure: number reveal, myth→truth, step list (3 steps), question→answer, "what if" scenario. Vary scene count (3–6) and length (12–22s).
+- Vary CTAs: DM "PLAN", Save this, Share with someone who…, Comment a keyword, Follow for part 2.
+- Series ideas to build habit: "Money Myth Monday", "Rule of Thumb Tuesday", "What-If Wednesday", "Tip Thursday", "Family Friday", weekend "Quick quiz".
+
 ## Topic pool (rotate, don't repeat a topic within 5 days)
 Life insurance myths (too young, work coverage is enough, too expensive), what happens to your family if…, emergency fund, debt payoff (snowball vs avalanche), Rule of 72, compound interest / starting early, budgeting (50/30/20), credit score basics, retirement catch-up for 40+, new parents money checklist, final expense planning for seniors (education only), small-business owner money tips, holiday spending traps (seasonal), inflation & cash, beneficiaries / paperwork check.
 

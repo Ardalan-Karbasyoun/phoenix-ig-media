@@ -9,6 +9,21 @@ W, H, FPS = 1080, 1920, 30
 NAVY, NAVY2 = (7, 16, 34), (18, 36, 72)
 ORANGE, GOLD, WHITE, MUTED = (224, 165, 48), (247, 201, 92), (255, 255, 255), (178, 192, 218)
 INK = (9, 20, 42)
+GLOWS = [(95, 62, 8), (18, 44, 110), (70, 48, 6)]
+TEXTURE = "lines"
+THEMES = {
+  "midnight": dict(bg1=(7,16,34), bg2=(18,36,72), text=(255,255,255), muted=(178,192,218), accent=(224,165,48), gold=(247,201,92), ink=(9,20,42), glows=[(95,62,8),(18,44,110),(70,48,6)], texture="lines"),
+  "ivory":    dict(bg1=(250,246,236), bg2=(236,226,204), text=(14,28,56), muted=(88,98,120), accent=(14,28,56), gold=(186,132,24), ink=(247,206,110), glows=[(0,0,0),(0,0,0),(0,0,0)], texture="dots"),
+  "onyx":     dict(bg1=(6,6,8), bg2=(26,22,16), text=(255,255,255), muted=(190,180,160), accent=(224,165,48), gold=(240,196,90), ink=(10,10,12), glows=[(90,60,10),(30,24,10),(60,40,6)], texture="none"),
+  "emerald":  dict(bg1=(4,32,30), bg2=(10,66,58), text=(255,255,255), muted=(170,210,198), accent=(224,170,56), gold=(247,205,100), ink=(4,32,30), glows=[(80,60,10),(0,70,60),(50,40,6)], texture="lines"),
+  "burgundy": dict(bg1=(40,8,18), bg2=(86,18,36), text=(255,255,255), muted=(220,180,186), accent=(226,170,60), gold=(248,206,106), ink=(40,8,18), glows=[(100,60,10),(90,10,30),(60,40,6)], texture="dots"),
+}
+def set_theme(name):
+    global NAVY, NAVY2, WHITE, MUTED, ORANGE, GOLD, INK, GLOWS, TEXTURE
+    t = THEMES[name]
+    NAVY, NAVY2, WHITE, MUTED, ORANGE, GOLD, INK = t["bg1"], t["bg2"], t["text"], t["muted"], t["accent"], t["gold"], t["ink"]
+    GLOWS, TEXTURE = t["glows"], t["texture"]
+    TAGS["orange"] = TAGS["gold"] = ORANGE
 TAGS = {"red": (235, 64, 74), "green": (38, 196, 128), "orange": (224, 165, 48), "gold": (224, 165, 48), "blue": (66, 135, 245)}
 FD = "/usr/share/fonts/truetype/google-fonts/"
 _fc = {}
@@ -35,15 +50,21 @@ def make_bg():
         t = y / bh
         d.line([(0, y), (bw, y)], fill=tuple(int(NAVY[i] + (NAVY2[i] - NAVY[i]) * t) for i in range(3)))
     glow = Image.new("RGB", (bw, bh), (0, 0, 0)); g = ImageDraw.Draw(glow)
-    for (cx, cy, r, col) in [(bw - 80, bh - 260, 600, (95, 62, 8)), (80, 380, 420, (18, 44, 110)), (bw - 200, 500, 240, (70, 48, 6))]:
+    for (cx, cy, r), col in zip([(bw - 80, bh - 260, 600), (80, 380, 420), (bw - 200, 500, 240)], GLOWS):
         g.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col)
     glow = glow.filter(ImageFilter.GaussianBlur(160))
     from PIL import ImageChops
     img = ImageChops.add(img, glow)
     # subtle diagonal lines texture
     tex = Image.new("RGBA", (bw, bh), (0, 0, 0, 0)); td = ImageDraw.Draw(tex)
-    for x in range(-bh, bw, 46):
-        td.line([(x, 0), (x + bh, bh)], fill=(255, 255, 255, 7), width=2)
+    tc = (255, 255, 255, 7) if sum(NAVY) < 300 else (14, 28, 56, 10)
+    if TEXTURE == "lines":
+        for x in range(-bh, bw, 46):
+            td.line([(x, 0), (x + bh, bh)], fill=tc, width=2)
+    elif TEXTURE == "dots":
+        for yy in range(0, bh, 40):
+            for xx in range((yy // 40 % 2) * 20, bw, 40):
+                td.ellipse([xx - 2, yy - 2, xx + 2, yy + 2], fill=(tc[0], tc[1], tc[2], tc[3] * 2))
     img = img.convert("RGBA"); img.alpha_composite(tex)
     return img
 
@@ -110,7 +131,7 @@ def draw_scene(scene, t, base):
         w_ = int((tw + 70) * min(1, max(0, p)))
         if w_ > 20:
             d.rounded_rectangle([95, y, 95 + w_, y + 82], radius=41, fill=col)
-            if p > 0.8: d.text((130, y + 41), scene["tag"], font=tf, fill=INK if scene.get("tag_color", "orange") in ("orange", "gold") else WHITE, anchor="lm")
+            if p > 0.8: d.text((130, y + 41), scene["tag"], font=tf, fill=INK if scene.get("tag_color", "orange") in ("orange", "gold") else (255, 255, 255), anchor="lm")
         y += 110
     if scene.get("big"):
         p = ease_back((T - 0.15) / 0.45)
@@ -197,11 +218,11 @@ def render_reel(reel, path, bg):
         x0 = 95; segw = (W - 190 - (len(scenes) - 1) * 12) / len(scenes)
         for i in range(len(scenes)):
             fill = 1 if i < si else (st / durs[si] if i == si else 0)
-            d.rounded_rectangle([x0, 70, x0 + segw, 78], radius=4, fill=(255, 255, 255, 60))
+            d.rounded_rectangle([x0, 70, x0 + segw, 78], radius=4, fill=WHITE + (60,))
             if fill > 0: d.rounded_rectangle([x0, 70, x0 + segw * fill, 78], radius=4, fill=ORANGE)
             x0 += segw + 12
         if rem < 0.18 and si < len(scenes) - 1:
-            dark = Image.new("RGBA", (W, H), (7, 16, 34, int(255 * (1 - rem / 0.18) * 0.85))); img.alpha_composite(dark)
+            dark = Image.new("RGBA", (W, H), NAVY + (int(255 * (1 - rem / 0.18) * 0.85))); img.alpha_composite(dark)
         pr.stdin.write(img.convert("RGB").tobytes())
     pr.stdin.close(); pr.wait()
 
@@ -219,6 +240,7 @@ if __name__ == "__main__":
         HEADER_LOGO = LOGO.copy(); HEADER_LOGO.thumbnail((140, 130), Image.LANCZOS)
         FULL_LOGO = Image.open(os.path.join(os.path.dirname(sys.argv[3]) or ".", "logo_full.png")).convert("RGBA")
     os.makedirs(out, exist_ok=True)
+    set_theme(data.get("theme", "midnight"))
     bg = make_bg()
     only = os.environ.get("ONLY")
     for r in data.get("reels", []):
