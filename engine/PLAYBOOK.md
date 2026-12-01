@@ -8,7 +8,13 @@ Every slide/story carries the logo header and "Educational only. Not financial a
 Reels 08:00, 12:30, 19:00 · Stories 09:00, 14:00, 20:00 (Stories: no caption, text lives on the image; no stickers).
 
 ## Keep every day looking different (Ardalan's rule)
-- Rotate the color theme daily in this order: midnight → ivory → onyx → emerald → burgundy → repeat (set "theme" in the content JSON). Day 1 (2026-12-01) = midnight, so 2026-12-02 = ivory, etc. Check post_log.csv / last content file for the previous theme.
+- Each TOPIC CATEGORY has its own fixed background theme (Ardalan's rule — the page should read like series). Set "category" on every reel/story; the renderer picks the theme:
+  - protection (life insurance, family what-ifs, final expense, beneficiaries) → burgundy
+  - saving (emergency fund, budgeting, pay yourself first) → emerald
+  - debt (debt payoff, credit cards, credit score) → onyx (black/gold)
+  - growth (rule of 72, compound interest, retirement, investing basics) → midnight (navy)
+  - general (free check-up CTA, quizzes, seasonal tips) → ivory
+- Day-to-day variety comes from mixing categories: the 3 Reels each day must be 3 DIFFERENT categories, and rotate which categories appear so consecutive days don't share the same set.
 - Never reuse a hook headline, and don't repeat a topic within 5 days or a tag label ("MONEY MYTH", "REALITY CHECK"…) more than once in the same day.
 - Vary Reel structure: number reveal, myth→truth, step list (3 steps), question→answer, "what if" scenario. Vary scene count (3–6) and length (12–22s).
 - Vary CTAs: DM "PLAN", Save this, Share with someone who…, Comment a keyword, Follow for part 2.

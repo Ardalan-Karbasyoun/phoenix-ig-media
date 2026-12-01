@@ -44,7 +44,8 @@
     }
    ],
    "topic": "life-insurance-myth",
-   "hook_style": "myth"
+   "hook_style": "myth",
+   "category": "protection"
   },
   {
    "id": "d1_reel2_rule_of_72",
@@ -102,7 +103,8 @@
     }
    ],
    "topic": "rule-of-72",
-   "hook_style": "hack"
+   "hook_style": "hack",
+   "category": "growth"
   },
   {
    "id": "d1_reel3_emergency_fund",
@@ -149,7 +151,8 @@
     }
    ],
    "topic": "emergency-fund",
-   "hook_style": "myth"
+   "hook_style": "myth",
+   "category": "saving"
   }
  ],
  "stories": [
@@ -164,7 +167,8 @@
    ],
    "size": 88,
    "sub": "Reply YES or NOT YET. No judgment.",
-   "cta": "Reply to this story"
+   "cta": "Reply to this story",
+   "category": "saving"
   },
   {
    "id": "d1_story2_tip",
@@ -176,7 +180,8 @@
     "yourself"
    ],
    "size": 100,
-   "sub": "Set an automatic transfer to savings on payday, before you spend a dollar."
+   "sub": "Set an automatic transfer to savings on payday, before you spend a dollar.",
+   "category": "saving"
   },
   {
    "id": "d1_story3_cta",
@@ -189,8 +194,8 @@
    "size": 92,
    "sub": "Atlanta-area families. Just education.",
    "cta": "DM us \"PLAN\"",
-   "logo": true
+   "logo": true,
+   "category": "general"
   }
- ],
- "theme": "midnight"
+ ]
 }

@@ -222,7 +222,7 @@ def render_reel(reel, path, bg):
             if fill > 0: d.rounded_rectangle([x0, 70, x0 + segw * fill, 78], radius=4, fill=ORANGE)
             x0 += segw + 12
         if rem < 0.18 and si < len(scenes) - 1:
-            dark = Image.new("RGBA", (W, H), NAVY + (int(255 * (1 - rem / 0.18) * 0.85))); img.alpha_composite(dark)
+            dark = Image.new("RGBA", (W, H), NAVY + (int(255 * (1 - rem / 0.18) * 0.85),)); img.alpha_composite(dark)
         pr.stdin.write(img.convert("RGB").tobytes())
     pr.stdin.close(); pr.wait()
 
@@ -240,12 +240,23 @@ if __name__ == "__main__":
         HEADER_LOGO = LOGO.copy(); HEADER_LOGO.thumbnail((140, 130), Image.LANCZOS)
         FULL_LOGO = Image.open(os.path.join(os.path.dirname(sys.argv[3]) or ".", "logo_full.png")).convert("RGBA")
     os.makedirs(out, exist_ok=True)
-    set_theme(data.get("theme", "midnight"))
-    bg = make_bg()
+    TOPIC_THEME = {
+        "protection": "burgundy",   # life insurance, family what-ifs, final expense, beneficiaries
+        "saving": "emerald",        # emergency fund, budgeting, pay yourself first
+        "debt": "onyx",             # debt payoff, credit cards, credit score
+        "growth": "midnight",       # rule of 72, compound interest, retirement, investing basics
+        "general": "ivory",         # free check-up CTA, quick quizzes, seasonal/general tips
+    }
+    _bgs = {}
+    def bg_for(item):
+        th = item.get("theme") or TOPIC_THEME.get(item.get("category", "general"), "ivory")
+        set_theme(th)
+        if th not in _bgs: _bgs[th] = make_bg()
+        return _bgs[th]
     only = os.environ.get("ONLY")
     for r in data.get("reels", []):
         if only and only not in r["id"]: continue
-        render_reel(r, os.path.join(out, r["id"] + ".mp4"), bg)
+        render_reel(r, os.path.join(out, r["id"] + ".mp4"), bg_for(r))
     for s in data.get("stories", []):
         if only and only not in s["id"]: continue
-        render_story(s, os.path.join(out, s["id"] + ".jpg"), bg)
+        render_story(s, os.path.join(out, s["id"] + ".jpg"), bg_for(s))
