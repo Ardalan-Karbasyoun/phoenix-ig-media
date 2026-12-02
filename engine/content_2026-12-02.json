@@ -1,0 +1,220 @@
+{
+ "reels": [
+  {
+   "id": "d2_reel1_card_mistakes",
+   "category": "debt",
+   "topic": "credit-card-mistakes",
+   "hook_style": "mistake",
+   "caption": "3 credit card mistakes that keep good people stuck in debt 💳\n\n1️⃣ Paying only the minimum. A big part of it can go to interest, so the balance barely moves.\n2️⃣ Maxing out your cards. Using a large share of your limit can pull your credit score down.\n3️⃣ No payoff plan. Pick one card, pay it down hard, then roll that payment into the next one.\n\nSave this and pick ONE to fix this month 📌\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#debtfree #creditcarddebt #creditscore #moneytips #financialliteracy #personalfinance #atlanta #duluthga #roswellga",
+   "scenes": [
+    {
+     "tag": "STOP DOING THIS",
+     "tag_color": "red",
+     "text": "3 credit card mistakes that keep you stuck",
+     "hl": [
+      "stuck"
+     ],
+     "size": 100,
+     "dur": 3.2
+    },
+    {
+     "tag": "MISTAKE 1",
+     "tag_color": "orange",
+     "text": "Paying only the minimum",
+     "hl": [
+      "minimum"
+     ],
+     "sub": "A big part can go to interest, so the balance barely moves.",
+     "dur": 3.8
+    },
+    {
+     "tag": "MISTAKE 2",
+     "tag_color": "orange",
+     "text": "Maxing out your cards",
+     "hl": [
+      "Maxing"
+     ],
+     "sub": "Using a big share of your limit can pull your credit score down.",
+     "dur": 3.8
+    },
+    {
+     "tag": "MISTAKE 3",
+     "tag_color": "orange",
+     "text": "No plan to pay it off",
+     "hl": [
+      "plan"
+     ],
+     "sub": "Pick one card, attack it, then roll that payment to the next.",
+     "dur": 3.8
+    },
+    {
+     "tag": "YOUR MOVE",
+     "tag_color": "green",
+     "text": "Fix just one this month.",
+     "hl": [
+      "one"
+     ],
+     "cta": "Save this post",
+     "dur": 4,
+     "logo": true
+    }
+   ]
+  },
+  {
+   "id": "d2_reel2_401k_plan",
+   "category": "growth",
+   "topic": "401k is one leg of retirement",
+   "hook_style": "myth-buster",
+   "caption": "Your 401k was never meant to carry your whole retirement 🚨\n\nRetirement used to stand on three legs:\n🏛️ Social Security\n💼 A pension\n📈 Personal savings like a 401k\n\nFewer people have a pension today, so the 401k is carrying a load it was never built to carry alone. The real question isn't whether you're saving. It's whether what you have adds up to the income you'll actually need.\n\nDM us \"PLAN\" for a free 10-minute retirement check-up 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#retirementplanning #401k #atlanta #retirement #financialliteracy #moneytips #personalfinance #duluthga #alpharetta",
+   "scenes": [
+    {
+     "tag": "RETIREMENT",
+     "tag_color": "red",
+     "text": "Your 401k was NEVER meant to be your whole plan",
+     "hl": [
+      "NEVER"
+     ],
+     "size": 100,
+     "dur": 3
+    },
+    {
+     "tag": "THE OLD WAY",
+     "tag_color": "blue",
+     "big": "3",
+     "text": "legs held up retirement",
+     "size": 88,
+     "sub": "Social Security · Pension · Personal savings",
+     "dur": 3.5
+    },
+    {
+     "tag": "TODAY",
+     "tag_color": "orange",
+     "text": "Most people only have one leg left",
+     "hl": [
+      "one",
+      "leg"
+     ],
+     "sub": "Fewer workers have a pension today",
+     "dur": 3.5
+    },
+    {
+     "tag": "THE REAL QUESTION",
+     "tag_color": "gold",
+     "text": "Will your savings cover the income you'll need?",
+     "hl": [
+      "income"
+     ],
+     "dur": 3.5
+    },
+    {
+     "text": "DM us PLAN for a free 10-minute retirement check-up",
+     "hl": [
+      "PLAN"
+     ],
+     "size": 92,
+     "dur": 4,
+     "logo": true
+    }
+   ]
+  },
+  {
+   "id": "d2_reel3_family_protect",
+   "category": "protection",
+   "topic": "is your family covered",
+   "hook_style": "hard question",
+   "caption": "If you were gone tomorrow, would your family be OK? 🛡️\n\nMost families never sit down and ask the hard question. Coverage through work often isn't enough on its own. Think about:\n🏠 Mortgage or rent\n🎓 Kids' education\n💵 Years of income to replace\n📋 Final expenses\n\nDM us \"PROTECT\" for a free 10-minute family protection check-up 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#lifeinsurance #familyfirst #atlanta #familyprotection #financialliteracy #personalfinance #moneytips #roswellga #cummingga",
+   "scenes": [
+    {
+     "tag": "HARD QUESTION",
+     "tag_color": "red",
+     "text": "If you didn't come home tomorrow, who pays the mortgage?",
+     "hl": [
+      "mortgage?"
+     ],
+     "size": 92,
+     "dur": 3.5
+    },
+    {
+     "tag": "REALITY CHECK",
+     "tag_color": "orange",
+     "text": "Coverage through work is often just 1 to 2 years of salary",
+     "hl": [
+      "1",
+      "to",
+      "2",
+      "years"
+     ],
+     "size": 90,
+     "dur": 3.5
+    },
+    {
+     "tag": "THINK ABOUT",
+     "tag_color": "blue",
+     "text": "Mortgage. Kids' school. Years of income. Final costs.",
+     "dur": 4
+    },
+    {
+     "tag": "KNOW YOUR NUMBER",
+     "tag_color": "gold",
+     "text": "Not a sales pitch. Just know your number.",
+     "hl": [
+      "your",
+      "number."
+     ],
+     "dur": 3
+    },
+    {
+     "text": "DM us PROTECT for a free 10-minute family protection check-up",
+     "hl": [
+      "PROTECT"
+     ],
+     "size": 88,
+     "dur": 4,
+     "logo": true
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "d2_story1_question",
+   "category": "growth",
+   "tag": "QUICK POLL",
+   "tag_color": "gold",
+   "text": "Retirement: do you have a real plan or are you winging it?",
+   "hl": [
+    "plan",
+    "winging"
+   ],
+   "size": 84,
+   "sub": "Reply A for a plan, B for winging it. No judgment.",
+   "cta": "Reply to this story"
+  },
+  {
+   "id": "d2_story2_tip",
+   "category": "protection",
+   "tag": "2-MINUTE TIP",
+   "tag_color": "green",
+   "text": "Check your beneficiaries once a year.",
+   "hl": [
+    "beneficiaries"
+   ],
+   "size": 88,
+   "sub": "Married, new baby, divorced? Make sure the right people are listed on your accounts and policies."
+  },
+  {
+   "id": "d2_story3_cta",
+   "category": "general",
+   "tag": "FREE CHECK-UP",
+   "tag_color": "orange",
+   "text": "Not sure where you stand?",
+   "hl": [
+    "stand?"
+   ],
+   "size": 92,
+   "sub": "Let's look together. A free 10-minute money check-up.",
+   "cta": "DM us \"PLAN\"",
+   "logo": true
+  }
+ ]
+}
