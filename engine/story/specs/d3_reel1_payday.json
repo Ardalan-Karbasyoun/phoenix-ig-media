@@ -1,0 +1,28 @@
+{
+  "id": "d3_reel1_payday_story",
+  "category": "saving",
+  "topic": "budgeting-50-30-20",
+  "hook_style": "story-relatable",
+  "caption": "Payday Friday. Broke by Wednesday? 😩\n\nLily got paid and her money just... disappeared. Her friend Maya uses one simple rule: 50% for needs, 30% for wants, 20% for savings. Give every dollar a job before you spend it.\n\nSave this for your next payday 📌\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#budgeting #503020rule #moneytips #savingmoney #personalfinance #financialliteracy #atlanta #duluthga #alpharetta",
+  "scenes": [
+    {"type": "hook", "who": "LILY", "text": "Payday Friday. Broke by Wednesday?", "hl": ["Wednesday?"], "tag": "SOUND FAMILIAR?",
+     "lines": [{"spk": "N", "say": "Payday on Friday. Broke by Wednesday. Sound familiar?"}]},
+    {"type": "paycheck", "who": "LILY", "label": "PAYCHECK  $3,000",
+     "lines": [{"spk": "N", "say": "Meet Lily. She just got paid three thousand dollars.", "show": "Meet Lily. She just got paid $3,000."}]},
+    {"type": "drain", "who": "LILY", "amount": 3000, "bg": "bad",
+     "items": [{"label": "Rent", "amount": 1400}, {"label": "Eating out", "amount": 500}, {"label": "Shopping", "amount": 450}, {"label": "Apps", "amount": 150}, {"label": "???", "amount": 500}],
+     "lines": [{"spk": "N", "say": "Rent. Eating out. Shopping. Apps. And stuff she can't even remember."},
+               {"spk": "LILY", "say": "Wait... where did it all go?"}]},
+    {"type": "jars", "who": "MAYA", "label": "THE 50 30 20 RULE",
+     "jars": [{"label": "NEEDS", "amount": "$1,500", "color": "blue", "fill": 0.9}, {"label": "WANTS", "amount": "$900", "color": "orange", "fill": 0.6}, {"label": "SAVE", "amount": "$600", "color": "green", "fill": 0.45}],
+     "lines": [{"spk": "N", "say": "Her friend Maya uses three numbers."},
+               {"spk": "N", "say": "Fifty percent for needs. Thirty for wants. Twenty for savings.", "show": "50% for needs. 30% for wants. 20% for savings."}]},
+    {"type": "talk", "who": ["LILY", "MAYA"], "mood": "happy",
+     "lines": [{"spk": "MAYA", "say": "Give every dollar a job before you spend it."},
+               {"spk": "LILY", "say": "Okay. I can do that."}]},
+    {"type": "moral", "who": ["LILY", "MAYA"],
+     "moral": [{"text": "Give every dollar"}, {"text": "a job.", "hl": true}],
+     "cta_top": "Save this for your next payday", "cta": "SAVE THIS",
+     "lines": [{"spk": "N", "say": "Give every dollar a job."}, {"spk": "N", "say": "Save this for your next payday."}]}
+  ]
+}

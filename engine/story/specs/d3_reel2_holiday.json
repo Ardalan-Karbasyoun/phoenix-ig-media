@@ -1,0 +1,31 @@
+{
+  "id": "d3_reel2_holiday_story",
+  "category": "general",
+  "topic": "holiday-spending-traps",
+  "hook_style": "story-before-after",
+  "caption": "Christmas in December. Bills in January. 🎁➡️💳\n\nJay shopped with no number in mind. Maya picked her holiday number first and stopped there. Same holidays, very different January.\n\nThe fix is simple: decide your total before you buy the first gift.\n\nSend this to someone who goes all out every Christmas 😅\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#holidayspending #christmasbudget #moneytips #budgeting #debtfree #personalfinance #atlanta #roswellga #cummingga",
+  "scenes": [
+    {"type": "hook", "who": "JAY", "mood": "shock", "text": "Christmas in December. Bills in January.", "hl": ["Bills in January."], "tag": "HOLIDAY TRAP",
+     "lines": [{"spk": "N", "say": "Christmas in December. Bills in January."}]},
+    {"type": "items", "who": "JAY", "items": ["gift", "bag", "tv", "food", "gift"],
+     "lines": [{"spk": "N", "say": "Jay shops with no number in mind. Gifts for everyone. A new TV. Dinners out."},
+               {"spk": "JAY", "say": "It's the holidays!"}]},
+    {"type": "skip", "text": "Then January comes...",
+     "lines": [{"spk": "N", "say": "Then January comes."}]},
+    {"type": "shock", "who": "JAY", "what": "bill", "label": "CARD BILL  $2,400", "debt": 2400, "bg": "bad",
+     "lines": [{"spk": "N", "say": "The card bill. Twenty four hundred dollars.", "show": "The card bill. $2,400."},
+               {"spk": "JAY", "say": "Oh no..."},
+               {"spk": "N", "say": "And if he only pays the minimum, interest keeps it growing."}]},
+    {"type": "talk", "who": "MAYA", "mood": "happy", "item": "gift", "label": "HOLIDAY BUDGET  $600", "label_color": "green",
+     "lines": [{"spk": "MAYA", "say": "I pick my holiday number first."},
+               {"spk": "MAYA", "say": "Six hundred dollars. And I stop there.", "show": "$600. And I stop there."}]},
+    {"type": "versus", "who": ["JAY", "MAYA"],
+     "left": {"title": "Jay in January", "value": "$2,400 owed", "color": "red", "mood": "sad"},
+     "right": {"title": "Maya in January", "value": "$0 owed", "color": "green", "mood": "happy"},
+     "lines": [{"spk": "N", "say": "Same holidays."}, {"spk": "N", "say": "Very different January."}]},
+    {"type": "moral", "who": ["JAY", "MAYA"],
+     "moral": [{"text": "Pick your number"}, {"text": "before you shop.", "hl": true}],
+     "cta_top": "Know someone who overspends at Christmas?", "cta": "SEND THIS TO THEM",
+     "lines": [{"spk": "N", "say": "Pick your number before you shop."}, {"spk": "N", "say": "Send this to someone who needs it."}]}
+  ]
+}

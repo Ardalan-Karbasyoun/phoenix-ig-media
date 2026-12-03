@@ -1,0 +1,437 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: P; src: url("file:///usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: PM; src: url("file:///usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf"); }
+html,body{margin:0;background:#000} canvas{display:block}
+</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<img id="logo" src="logo.png" style="display:none">
+<script src="timeline.js"></script>
+<script>
+/* Phoenix story Reel engine. Spec + audio timing arrive in window.TL (see build.py). */
+const W = 1080, H = 1920, GROUND = 1400;
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+const LOGO = document.getElementById('logo');
+const GOLD = '#F6C84C', INK = '#1E1420', CREAM = '#FFF8F0', GREEN = '#2FB36B', RED = '#E5484D', BLUE = '#3B82F6', ORANGE = '#F28A3D', PURPLE = '#8B5CF6';
+const COLORS = { gold: GOLD, green: GREEN, red: RED, blue: BLUE, orange: ORANGE, purple: PURPLE, ink: INK };
+const col = k => COLORS[k] || k || GOLD;
+
+// ---------- helpers ----------
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const eo = t => 1 - Math.pow(1 - clamp(t), 3);
+const eio = t => { t = clamp(t); return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+const back = t => { t = clamp(t); const s = 1.7; t -= 1; return t * t * ((s + 1) * t + s) + 1; };
+const prog = (t, a, d) => clamp((t - a) / d);
+function rr(x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
+function circle(x, y, r, fill) { ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = fill; ctx.fill(); }
+function text(s, x, y, size, color, font = 'P', align = 'center') {
+  ctx.font = `700 ${size}px ${font}`; ctx.fillStyle = color; ctx.textAlign = align; ctx.textBaseline = 'middle'; ctx.fillText(s, x, y);
+}
+function tw(s, size) { ctx.font = `700 ${size}px P`; return ctx.measureText(s).width; }
+function wrap(s, maxw, size) {
+  ctx.font = `700 ${size}px P`; const words = String(s).split(' '); const lines = []; let cur = '';
+  for (const w of words) { const t = cur ? cur + ' ' + w : w; if (ctx.measureText(t).width > maxw && cur) { lines.push(cur); cur = w; } else cur = t; }
+  if (cur) lines.push(cur); return lines;
+}
+function pop(sc, x, y, fn) { if (sc <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(sc, sc); fn(); ctx.restore(); }
+function fitText(s, x, y, size, color, maxw) { while (tw(s, size) > maxw && size > 24) size -= 2; text(s, x, y, size, color); }
+
+// ---------- characters ----------
+const CAST = {
+  JAY:    { skin: '#C98B5E', hair: '#2A1A12', hairStyle: 'short', shirt: BLUE, pants: '#2C3E66' },
+  MAYA:   { skin: '#8D5A3B', hair: '#1A0F0A', hairStyle: 'bun', shirt: ORANGE, pants: '#3A2A4A' },
+  ROSE:   { skin: '#E8B796', hair: '#D9D9D9', hairStyle: 'bun', shirt: '#C2344F', pants: '#4A3A40', glasses: true, older: true },
+  MARCUS: { skin: '#5C3A24', hair: '#111', hairStyle: 'buzz', shirt: '#2FB36B', pants: '#2B2B35', beard: true },
+  LILY:   { skin: '#F1C7A5', hair: '#7A4A22', hairStyle: 'long', shirt: PURPLE, pants: '#2F3550' },
+  SAM:    { skin: '#D7A07A', hair: '#3B2A1A', hairStyle: 'short', shirt: '#14B8A6', pants: '#334155', glasses: true },
+};
+function person(x, y, s, o) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s * (o.facing || 1), s);
+  const wp = o.walk || 0, sw = Math.sin(wp) * 0.45;
+  const bob = o.walk ? Math.abs(Math.sin(wp)) * -10 : 0;
+  ctx.translate(0, bob);
+  ctx.save(); ctx.translate(0, -bob); ctx.beginPath(); ctx.ellipse(0, 4, 110, 18, 0, 0, Math.PI * 2); ctx.fillStyle = 'rgba(0,0,0,.18)'; ctx.fill(); ctx.restore();
+  ctx.lineCap = 'round'; ctx.lineWidth = 34; ctx.strokeStyle = o.pants;
+  for (const [dx, a] of [[-26, sw], [26, -sw]]) {
+    ctx.beginPath(); ctx.moveTo(dx, -170); ctx.lineTo(dx + Math.sin(a) * 150, -170 + Math.cos(a) * 165); ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(dx + Math.sin(a) * 150 + 12, -170 + Math.cos(a) * 165 + 6, 30, 15, 0, 0, Math.PI * 2); ctx.fillStyle = INK; ctx.fill();
+  }
+  const arm = (side, ang) => {
+    const sx = side * 64, sy = -320;
+    const a = ang + (o.walk ? -side * sw * .8 : 0);
+    const ex = sx + side * Math.sin(a) * 150, ey = sy + Math.cos(a) * 150;
+    ctx.lineWidth = 30; ctx.strokeStyle = o.shirt; ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(ex, ey); ctx.stroke();
+    circle(ex, ey, 20, o.skin);
+  };
+  arm(-1, o.armL ?? .15); arm(1, o.armR ?? .15);
+  rr(-74, -350, 148, 200, 46); ctx.fillStyle = o.shirt; ctx.fill();
+  rr(-74, -190, 148, 40, 14); ctx.fillStyle = o.pants; ctx.fill();
+  rr(-18, -380, 36, 40, 10); ctx.fillStyle = o.skin; ctx.fill();
+  const hy = -470, hs = o.hairStyle;
+  if (hs === 'bun') circle(0, hy - 110, 46, o.hair);
+  if (hs === 'long') { rr(-112, hy - 40, 224, 190, 60); ctx.fillStyle = o.hair; ctx.fill(); }
+  circle(0, hy, 104, o.skin);
+  circle(-102, hy + 6, 22, o.skin); circle(102, hy + 6, 22, o.skin);
+  ctx.fillStyle = o.hair; ctx.beginPath();
+  if (hs === 'bun' || hs === 'long') { ctx.arc(0, hy - 6, 108, Math.PI * 1.02, Math.PI * 1.98); ctx.quadraticCurveTo(70, hy - 60, 0, hy - 70); ctx.quadraticCurveTo(-60, hy - 60, -106, hy + 10); ctx.fill(); }
+  else if (hs === 'buzz') { ctx.arc(0, hy - 4, 106, Math.PI * 1.08, Math.PI * 1.92); ctx.quadraticCurveTo(0, hy - 76, -98, hy - 30); ctx.fill(); }
+  else { ctx.arc(0, hy - 10, 106, Math.PI * 1.05, Math.PI * 1.95); ctx.quadraticCurveTo(40, hy - 70, -20, hy - 58); ctx.quadraticCurveTo(-70, hy - 55, -100, hy - 5); ctx.fill(); }
+  if (o.beard) { ctx.beginPath(); ctx.arc(0, hy + 20, 100, Math.PI * .08, Math.PI * .92); ctx.quadraticCurveTo(0, hy + 70, 92, hy + 50); ctx.fillStyle = o.hair; ctx.fill(); }
+  const mood = o.mood || 'happy';
+  const eyeY = hy + 4;
+  for (const ex of [-38, 38]) {
+    if (o.blink) { ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.beginPath(); ctx.moveTo(ex - 14, eyeY); ctx.lineTo(ex + 14, eyeY); ctx.stroke(); }
+    else if (mood === 'shock') { circle(ex, eyeY, 22, '#fff'); circle(ex, eyeY, 10, INK); }
+    else if (mood === 'sad') { circle(ex, eyeY + 4, 13, INK); }
+    else { circle(ex, eyeY, 15, INK); circle(ex + 5, eyeY - 5, 5, '#fff'); }
+  }
+  if (o.glasses) { ctx.lineWidth = 6; ctx.strokeStyle = INK; for (const ex of [-38, 38]) { ctx.beginPath(); ctx.arc(ex, eyeY, 30, 0, Math.PI * 2); ctx.stroke(); } ctx.beginPath(); ctx.moveTo(-8, eyeY); ctx.lineTo(8, eyeY); ctx.stroke(); }
+  ctx.lineWidth = 9; ctx.strokeStyle = o.older ? '#bbb' : o.hair;
+  const bt = { shock: -24, smug: 6, calm: 0, happy: -4, talk: -2, sad: -10, think: -6 }[mood] ?? 0;
+  for (const side of [-1, 1]) {
+    ctx.beginPath();
+    const tilt = mood === 'smug' ? side * 6 : (mood === 'shock' ? -side * 4 : (mood === 'sad' ? -side * 8 : 0));
+    ctx.moveTo(side * 22, eyeY - 38 + bt + tilt); ctx.lineTo(side * 56, eyeY - 38 + bt - tilt); ctx.stroke();
+  }
+  ctx.globalAlpha = .25; circle(-60, hy + 40, 18, '#ff6b6b'); circle(60, hy + 40, 18, '#ff6b6b'); ctx.globalAlpha = 1;
+  if (o.older) { ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(0,0,0,.25)'; ctx.beginPath(); ctx.moveTo(-70, hy + 20); ctx.quadraticCurveTo(-62, hy + 30, -66, hy + 40); ctx.stroke(); ctx.beginPath(); ctx.moveTo(70, hy + 20); ctx.quadraticCurveTo(62, hy + 30, 66, hy + 40); ctx.stroke(); }
+  const my = hy + 54;
+  ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.fillStyle = '#7a1f2b';
+  if ((o.talk || 0) > 0.05) { ctx.beginPath(); ctx.ellipse(0, my, 30, 6 + 22 * o.talk, 0, 0, Math.PI * 2); ctx.fill(); }
+  else if (mood === 'shock') { ctx.beginPath(); ctx.ellipse(0, my + 6, 20, 28, 0, 0, Math.PI * 2); ctx.fill(); }
+  else if (mood === 'smug') { ctx.beginPath(); ctx.moveTo(-26, my); ctx.quadraticCurveTo(6, my + 18, 34, my - 10); ctx.stroke(); }
+  else if (mood === 'sad') { ctx.beginPath(); ctx.arc(0, my + 26, 30, Math.PI * 1.2, Math.PI * 1.8); ctx.stroke(); }
+  else if (mood === 'think') { ctx.beginPath(); ctx.moveTo(-20, my + 4); ctx.lineTo(20, my); ctx.stroke(); }
+  else { ctx.beginPath(); ctx.arc(0, my - 12, 34, Math.PI * .15, Math.PI * .85); ctx.stroke(); }
+  if (o.sweat) { ctx.fillStyle = '#7cc8ff'; ctx.beginPath(); const sx = 92, sy = hy - 40 + o.sweat * 30; ctx.moveTo(sx, sy - 26); ctx.quadraticCurveTo(sx + 18, sy, sx, sy + 12); ctx.quadraticCurveTo(sx - 18, sy, sx, sy - 26); ctx.fill(); }
+  if (mood === 'think') { for (const [dx, dy, r] of [[125, -585, 10], [150, -608, 14], [180, -636, 19]]) circle(dx, dy, r, 'rgba(255,255,255,.85)'); }
+  ctx.restore();
+}
+
+// ---------- props ----------
+function bill(x, y, r, s = 1) { ctx.save(); ctx.translate(x, y); ctx.rotate(r); ctx.scale(s, s); rr(-70, -36, 140, 72, 10); ctx.fillStyle = '#5BC27A'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = '#2E8A4C'; ctx.stroke(); circle(0, 0, 22, '#2E8A4C'); text('$', 0, 2, 32, '#CFF5D9'); ctx.restore(); }
+function coin(x, y, s = 1) { pop(s, x, y, () => { circle(0, 0, 34, '#E9B730'); circle(0, 0, 26, GOLD); text('$', 0, 2, 34, '#B8860B'); }); }
+const ITEM = {
+  phone: () => { rr(-46, -86, 92, 172, 18); ctx.fillStyle = '#222'; ctx.fill(); rr(-38, -74, 76, 140, 10); ctx.fillStyle = '#7DD3FC'; ctx.fill(); text('NEW', 0, 0, 22, INK); },
+  bag: () => { ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.beginPath(); ctx.arc(0, -60, 28, Math.PI, 0); ctx.stroke(); rr(-62, -60, 124, 130, 14); ctx.fillStyle = RED; ctx.fill(); text('SALE', 0, 6, 26, '#fff'); },
+  gift: () => { rr(-66, -50, 132, 110, 10); ctx.fillStyle = RED; ctx.fill(); ctx.fillStyle = GOLD; ctx.fillRect(-10, -50, 20, 110); ctx.fillRect(-66, -4, 132, 18); circle(-18, -60, 18, GOLD); circle(18, -60, 18, GOLD); },
+  food: () => { ctx.beginPath(); ctx.ellipse(0, 20, 90, 22, 0, 0, Math.PI * 2); ctx.fillStyle = '#eee'; ctx.fill(); ctx.beginPath(); ctx.arc(0, 10, 62, Math.PI, 0); ctx.fillStyle = '#E8A33B'; ctx.fill(); circle(-20, -20, 9, '#C0392B'); circle(18, -14, 9, '#27AE60'); },
+  coffee: () => { rr(-40, -60, 80, 110, 14); ctx.fillStyle = '#fff'; ctx.fill(); rr(-40, -20, 80, 40, 0); ctx.fillStyle = '#8B5A2B'; ctx.fill(); rr(-46, -72, 92, 18, 8); ctx.fillStyle = '#5a3a1a'; ctx.fill(); },
+  tv: () => { rr(-90, -60, 180, 110, 10); ctx.fillStyle = '#222'; ctx.fill(); rr(-80, -50, 160, 90, 6); ctx.fillStyle = '#60A5FA'; ctx.fill(); ctx.fillStyle = '#222'; ctx.fillRect(-10, 50, 20, 20); ctx.fillRect(-40, 66, 80, 8); },
+  card: () => { ctx.rotate(-.2); rr(-90, -56, 180, 112, 14); ctx.fillStyle = '#6D28D9'; ctx.fill(); ctx.fillStyle = GOLD; rr(-66, -26, 36, 28, 6); ctx.fill(); text('CREDIT', 22, 30, 24, '#E9D5FF'); },
+  car: () => { ctx.scale(.45, .45); carShape(BLUE); ctx.translate(0, 0); },
+  house: () => { ctx.beginPath(); ctx.moveTo(-90, -10); ctx.lineTo(0, -90); ctx.lineTo(90, -10); ctx.fillStyle = RED; ctx.fill(); rr(-70, -10, 140, 90, 6); ctx.fillStyle = CREAM; ctx.fill(); rr(-18, 30, 36, 50, 4); ctx.fillStyle = '#8B5A2B'; ctx.fill(); },
+  bill: () => { rr(-70, -90, 140, 180, 10); ctx.fillStyle = '#fff'; ctx.fill(); for (let i = 0; i < 4; i++) { ctx.fillStyle = '#ccc'; ctx.fillRect(-50, -60 + i * 30, 100, 10); } text('DUE', 0, 60, 30, RED); },
+  piggy: () => { ctx.beginPath(); ctx.ellipse(0, 0, 80, 60, 0, 0, Math.PI * 2); ctx.fillStyle = '#F9A8D4'; ctx.fill(); circle(70, -10, 22, '#F9A8D4'); circle(40, -20, 6, INK); ctx.fillStyle = INK; ctx.fillRect(-20, -62, 40, 8); },
+  calendar: () => { rr(-80, -80, 160, 160, 14); ctx.fillStyle = '#fff'; ctx.fill(); rr(-80, -80, 160, 44, 14); ctx.fillStyle = RED; ctx.fill(); text('JAN', 0, 10, 54, INK); },
+  shield: () => { ctx.beginPath(); ctx.moveTo(0, -90); ctx.lineTo(80, -60); ctx.quadraticCurveTo(80, 50, 0, 90); ctx.quadraticCurveTo(-80, 50, -80, -60); ctx.closePath(); ctx.fillStyle = GREEN; ctx.fill(); ctx.lineWidth = 14; ctx.strokeStyle = '#fff'; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-30, 0); ctx.lineTo(-6, 26); ctx.lineTo(36, -24); ctx.stroke(); },
+  chart: () => { rr(-90, -80, 180, 160, 14); ctx.fillStyle = '#fff'; ctx.fill(); const hs = [30, 50, 80, 120]; hs.forEach((h, i) => { ctx.fillStyle = GREEN; ctx.fillRect(-70 + i * 38, 64 - h, 26, h); }); },
+};
+function item(kind, x, y, s) { if (ITEM[kind]) pop(s, x, y, ITEM[kind]); }
+function carShape(c1) {
+  rr(-190, -110, 380, 90, 30); ctx.fillStyle = c1; ctx.fill();
+  ctx.beginPath(); ctx.moveTo(-110, -110); ctx.lineTo(-60, -180); ctx.lineTo(80, -180); ctx.lineTo(130, -110); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = '#BFE6FF'; ctx.beginPath(); ctx.moveTo(-92, -112); ctx.lineTo(-54, -166); ctx.lineTo(4, -166); ctx.lineTo(4, -112); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(18, -112); ctx.lineTo(18, -166); ctx.lineTo(74, -166); ctx.lineTo(110, -112); ctx.fill();
+  for (const wx of [-110, 110]) { circle(wx, -20, 44, '#222'); circle(wx, -20, 18, '#999'); }
+  circle(178, -78, 12, '#FFE58F');
+}
+function car(x, y, s, c1, broken, t) { pop(s, x, y, () => { if (broken) ctx.translate(Math.sin(t * 60) * 3, 0); carShape(c1); }); }
+function smoke(x, y, t) { for (let i = 0; i < 6; i++) { const p = ((t * .9 + i / 6) % 1); ctx.globalAlpha = (1 - p) * .7; circle(x + Math.sin(p * 6 + i) * 30, y - p * 260, 30 + p * 50, '#9AA0A6'); } ctx.globalAlpha = 1; }
+function jar(x, y, fill, s = 1, label = 'SAVINGS', c1 = GOLD) {
+  pop(s, x, y, () => {
+    rr(-90, -220, 180, 220, 36); ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.fill();
+    ctx.save(); rr(-90, -220, 180, 220, 36); ctx.clip();
+    const fh = 220 * clamp(fill); ctx.fillStyle = c1; ctx.fillRect(-90, -fh, 180, fh);
+    ctx.restore();
+    ctx.lineWidth = 6; ctx.strokeStyle = 'rgba(255,255,255,.8)'; rr(-90, -220, 180, 220, 36); ctx.stroke();
+    rr(-70, -250, 140, 36, 10); ctx.fillStyle = '#B0763A'; ctx.fill();
+    rr(-78, -150, 156, 54, 10); ctx.fillStyle = CREAM; ctx.fill(); fitText(label, 0, -122, 26, INK, 140);
+  });
+}
+function tag(x, y, s, label, c1) {
+  pop(s, x, y, () => {
+    const size = 46; let w = tw(label, size) + 80; const ww = Math.min(w, 960);
+    rr(-ww / 2, -50, ww, 100, 50); ctx.fillStyle = col(c1); ctx.fill();
+    fitText(label, 0, 2, size, '#fff', ww - 60);
+  });
+}
+function meter(x, y, w, label, val, c1, amount) {
+  text(label, x, y - 46, 38, CREAM, 'P', 'left');
+  rr(x, y, w, 46, 23); ctx.fillStyle = 'rgba(255,255,255,.18)'; ctx.fill();
+  if (val > 0.001) { rr(x, y, Math.max(46, w * clamp(val)), 46, 23); ctx.fillStyle = col(c1); ctx.fill(); }
+  text(amount, x + w, y - 46, 40, col(c1), 'P', 'right');
+}
+function check(x, y, s) { pop(s, x, y, () => { circle(0, 0, 70, GREEN); ctx.lineWidth = 18; ctx.strokeStyle = '#fff'; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-30, 2); ctx.lineTo(-8, 26); ctx.lineTo(34, -24); ctx.stroke(); }); }
+function cross(x, y, s) { pop(s, x, y, () => { circle(0, 0, 70, RED); ctx.lineWidth = 18; ctx.strokeStyle = '#fff'; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-26, -26); ctx.lineTo(26, 26); ctx.moveTo(26, -26); ctx.lineTo(-26, 26); ctx.stroke(); }); }
+function stars(cx, cy, t) { for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2 + t; const r = 230 + Math.sin(t * 4 + i) * 20; ctx.globalAlpha = .8; circle(cx + Math.cos(a) * r, cy + Math.sin(a) * r * .6, 10, GOLD); } ctx.globalAlpha = 1; }
+function moneyAmount(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+
+// ---------- backgrounds ----------
+const THEME = {
+  protection: [['#5A1428', '#2A0812'], ['#7A2E5A', '#3A1230'], ['#3B2A6B', '#1C1438']],
+  saving:     [['#145A3C', '#0B2E20'], ['#1F6B5C', '#0C3530'], ['#7A4A12', '#3A2208']],
+  debt:       [['#2A2418', '#0E0C08'], ['#5C1B1B', '#2A0C0C'], ['#3A3020', '#141008']],
+  growth:     [['#1F3B79', '#0E1C40'], ['#1F4E79', '#0E2540'], ['#2E2A6B', '#14123A']],
+  general:    [['#6B4E2A', '#2E2010'], ['#3B2A6B', '#1C1438'], ['#1F6B5C', '#0C3530']],
+};
+const MOODBG = { bad: ['#5C1B1B', '#2A0C0C'], good: ['#145A3C', '#0B2E20'], night: ['#1C1438', '#0B0818'], end: ['#2A1030', '#120814'] };
+function bgFor(sc, si) {
+  if (sc.bg && MOODBG[sc.bg]) return MOODBG[sc.bg];
+  if (Array.isArray(sc.bg)) return sc.bg;
+  const th = THEME[TL.spec.category] || THEME.general; return th[si % th.length];
+}
+function scene_bg(top, bot, t, city = true) {
+  const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, top); g.addColorStop(1, bot); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  if (city) {
+    ctx.fillStyle = 'rgba(255,255,255,.07)';
+    for (const [bx, bh] of [[40, 260], [190, 380], [330, 300], [470, 440], [640, 320], [790, 400], [930, 280]]) { const x = bx - (t * 8) % 40; rr(x, GROUND - bh, 130, bh, 10); ctx.fill(); }
+  }
+  ctx.fillStyle = 'rgba(0,0,0,.22)'; ctx.fillRect(0, GROUND, W, H - GROUND);
+  ctx.fillStyle = 'rgba(255,255,255,.12)'; ctx.fillRect(0, GROUND, W, 6);
+}
+
+// ---------- timing / audio ----------
+let NOW = 0;
+const SC = TL.scenes;
+function segsOf(si) { return TL.segs.filter(g => g.scene === si); }
+function L(si, k) { const s = SC[si].lines; return k < s.length ? s[k] : (s.length ? s[s.length - 1] + 1 : 0); } // local start of k-th line
+function LE(si, k) { const g = segsOf(si)[k]; return g ? g.end - SC[si].start : SC[si].end - SC[si].start; }
+function talk(spk) {
+  const sg = TL.segs.find(g => g.spk === spk && NOW >= g.start && NOW < g.end);
+  return sg ? clamp((TL.env[Math.floor(NOW * 30)] || 0) * 1.3) : 0;
+}
+const blinkAt = t => (t % 3.1) < .12;
+
+// ---------- subtitles + brand ----------
+function subtitle(t) {
+  const segs = TL.segs; let sg = null;
+  for (let i = 0; i < segs.length; i++) { const g = segs[i], nx = segs[i + 1]; if (t >= g.start - .05 && t < Math.min(g.end + .6, nx ? nx.start - .05 : 1e9)) { sg = g; break; } }
+  if (!sg || SC[sg.scene].nosub) return;
+  const p = back(prog(t, sg.start - .05, .3));
+  const isN = sg.spk === 'N';
+  const cc = isN ? null : (CAST[sg.spk] || {}).shirt || BLUE;
+  const lines = wrap(sg.show, 860, 58);
+  const h = lines.length * 72 + 58 + (isN ? 0 : 28);
+  pop(p, W / 2, 330, () => {
+    rr(-480, -h / 2, 960, h, 40); ctx.fillStyle = isN ? 'rgba(20,10,20,.8)' : '#fff'; ctx.fill();
+    if (!isN) { const nm = sg.spk; const w = tw(nm, 34) + 60; rr(-w / 2, -h / 2 - 30, w, 60, 30); ctx.fillStyle = cc; ctx.fill(); text(nm, 0, -h / 2 + 2, 34, '#fff'); }
+    lines.forEach((l, i) => text(l, 0, -h / 2 + 62 + (isN ? 0 : 24) + i * 72, 58, isN ? CREAM : INK));
+  });
+}
+function brand() {
+  ctx.globalAlpha = .92;
+  if (LOGO && LOGO.complete && LOGO.naturalWidth) { const h = 70, w = h * LOGO.naturalWidth / LOGO.naturalHeight; ctx.drawImage(LOGO, W / 2 - 250 - w / 2, 1634 - h / 2, w, h); }
+  text('PHOENIX FINANCIAL PARTNERS', W / 2 + 40, 1614, 30, CREAM);
+  text('@phoenix_financial_partners', W / 2 + 40, 1656, 27, GOLD, 'PM');
+  ctx.globalAlpha = 1;
+}
+
+// ---------- scene templates ----------
+// Every scene: {type, bg?, lines:[{spk, say, show}], ...}. Characters by cast name: "who".
+const P = (who, extra) => ({ ...(CAST[who] || CAST.JAY), ...extra });
+function speaker(who, base, t) { const tk = talk(who); return { talk: tk, mood: tk ? 'talk' : base, blink: blinkAt(t + who.length) }; }
+
+const T = {
+  // Big hook text on screen from frame 0, character reacting.
+  hook(sc, si, lt, t) {
+    const lines = wrap(sc.text, 900, 84);
+    lines.forEach((l, i) => {
+      const hl = (sc.hl || []).some(w => l.includes(w));
+      const y = 560 + i * 104;
+      if (hl) { const w = tw(l, 84) + 40; rr(W / 2 - w / 2, y - 52, w, 104, 20); ctx.fillStyle = GOLD; ctx.fill(); text(l, W / 2, y + 2, 84, INK); }
+      else text(l, W / 2, y, 84, CREAM);
+    });
+    if (sc.tag) tag(W / 2, 420, 1, sc.tag, sc.tag_color || 'red');
+    const who = sc.who || 'JAY';
+    const wob = Math.sin(lt * 18) * .04 * Math.exp(-lt * 2);
+    person(W / 2, GROUND, .9 + wob, { ...P(who), ...speaker(who, sc.mood || 'shock', t), armL: 2.4, armR: 2.4, sweat: sc.mood === 'shock' || !sc.mood ? (lt * 2) % 1 : 0 });
+  },
+  // Character walks in and waves.
+  intro(sc, si, lt, t) {
+    const who = sc.who || 'JAY';
+    const x = lerp(-200, sc.x || 540, eo(lt / 1.4));
+    const walking = lt < 1.4;
+    person(x, GROUND, .95, { ...P(who), ...speaker(who, sc.mood || 'happy', t), walk: walking ? lt * 9 : 0, armR: lt > 1.5 ? 2.6 + Math.sin(lt * 10) * .35 : .15 });
+    if (sc.label) tag(W / 2, 760, back(prog(lt, 1.2, .4)), sc.label, sc.label_color || 'blue');
+    if (sc.item) item(sc.item, 840, 1180, back(prog(lt, 1.6, .4)));
+  },
+  // One or two characters talk; optional item and tag.
+  talk(sc, si, lt, t) {
+    const whos = sc.who ? [].concat(sc.who) : ['JAY'];
+    const xs = whos.length === 1 ? [540] : [330, 760];
+    whos.forEach((w, i) => { const sp = speaker(w, sc.mood || 'smug', t); person(xs[i], GROUND, whos.length === 1 ? .95 : .85, { ...P(w), ...sp, facing: whos.length > 1 && i === 1 ? -1 : 1, armR: sp.talk ? 1.3 + Math.sin(lt * 3) * .15 : .2 }); });
+    if (sc.item) item(sc.item, whos.length === 1 ? 850 : 540, 1150, back(prog(lt, .6, .4)));
+    if (sc.label) tag(W / 2, 760, back(prog(lt, L(si, Math.min(1, sc.lines.length - 1)), .4)), sc.label, sc.label_color || 'gold');
+  },
+  // Paycheck / raise: bills rain, char jumps.
+  paycheck(sc, si, lt, t) {
+    const who = sc.who || 'JAY';
+    for (let i = 0; i < 14; i++) { const p = (lt * .7 + i * .13) % 1; bill(80 + (i * 173) % 920, -100 + p * 1500, Math.sin(lt * 3 + i) * .6, .9); }
+    const jump = Math.abs(Math.sin(lt * 5)) * 70;
+    person(540, GROUND - jump, .95, { ...P(who), ...speaker(who, 'happy', t), armL: 2.7, armR: 2.7 });
+    if (sc.label) tag(540, 1490, back(prog(lt, .6, .4)), sc.label, 'green');
+  },
+  // Money flies away to expense labels; balance drains.
+  drain(sc, si, lt, t) {
+    const who = sc.who || 'JAY';
+    const items = sc.items || [];
+    const start = sc.amount || 1000;
+    const span = Math.max(1.5, LE(si, sc.lines.length - 1) - .6);
+    const n = items.length;
+    let left = start;
+    items.forEach((it, i) => {
+      const t0 = .4 + span * i / n; const p = prog(lt, t0, .7);
+      if (lt > t0) {
+        const x = i % 2 ? 860 : 220, y = 720 + Math.floor(i / 2) * 170;
+        tag(x, y, back(prog(lt, t0, .35)), it.label + (it.amount ? '  ' + moneyAmount(it.amount) : ''), it.color || 'red');
+        if (p < 1) bill(lerp(540, x, eio(p)), lerp(1000, y, eio(p)), p * 4, .8 * (1 - p * .4));
+        left -= it.amount || start / n;
+      }
+    });
+    const moodNow = lt > .4 + span ? 'shock' : 'calm';
+    person(540, GROUND, .9, { ...P(who), ...speaker(who, moodNow, t), armL: moodNow === 'shock' ? 2.4 : .3, armR: moodNow === 'shock' ? 2.4 : .3 });
+    meter(140, 1490, 800, sc.meter || 'Left in the bank', Math.max(0, left) / start, left <= 0 ? 'red' : 'green', moneyAmount(Math.max(0, left)));
+  },
+  // Items pop around character; optional meter stays empty and shakes.
+  items(sc, si, lt, t) {
+    const who = sc.who || 'JAY';
+    person(540, GROUND, .95, { ...P(who), ...speaker(who, sc.mood || 'happy', t), armL: .5, armR: .5 });
+    const spots = [[210, 860], [870, 900], [220, 1160], [880, 1200], [540, 700]];
+    const span = Math.max(1, LE(si, 0) - .3);
+    (sc.items || []).forEach((k, i) => item(k, spots[i % 5][0], spots[i % 5][1], back(prog(lt, .3 + span * i / Math.max(1, sc.items.length), .4))));
+    if (sc.meter) { const sh = lt > L(si, sc.lines.length - 1) ? Math.sin(lt * 40) * 6 * Math.exp(-(lt - L(si, sc.lines.length - 1)) * 1.5) : 0; ctx.save(); ctx.translate(sh, 0); meter(140, 1490, 800, sc.meter, sc.meter_value || 0, sc.meter_color || 'green', sc.meter_text || '$0'); ctx.restore(); }
+  },
+  // Surprise bill or broken car; optional card swipe to debt.
+  shock(sc, si, lt, t) {
+    const who = sc.who || 'JAY';
+    const isCar = sc.what === 'car';
+    if (isCar) { car(330, GROUND, 1, BLUE, true, lt); smoke(470, 1260, lt); }
+    else item(sc.what || 'bill', 300, 1150, back(prog(lt, .2, .4)) * 1.4);
+    person(800, GROUND, .85, { ...P(who), ...speaker(who, 'shock', t), armL: 2.4, armR: 2.4, sweat: (lt * 2) % 1, facing: -1 });
+    if (sc.label) tag(540, 700, back(prog(lt, .6, .4)), sc.label, 'red');
+    if (sc.debt) {
+      const k = Math.max(0, sc.lines.length - 1); const t0 = L(si, k);
+      if (lt > t0) { const p = eio(prog(lt, t0, .8)); pop(1, lerp(1200, 330, p), 900, ITEM.card); if (lt > t0 + .7) text('*swipe*', 330, 1000, 40, CREAM); }
+      const d = eo(prog(lt, t0 + .8, 1.2));
+      meter(140, 1490, 800, sc.debt_label || 'Credit card debt', d, 'red', moneyAmount(sc.debt * d));
+    }
+  },
+  // Character saves into one jar; meter counts up.
+  save(sc, si, lt, t) {
+    const who = sc.who || 'MAYA';
+    const x = lerp(-200, 380, eo(lt / 1.2));
+    const t0 = .8, span = Math.max(2, LE(si, sc.lines.length - 1) - t0);
+    const fill = clamp((lt - t0) / span);
+    for (let i = 0; i < 8; i++) { const cs = t0 + i * span / 8; if (lt > cs && lt < cs + .45) coin(760, lerp(860, 1120, eio((lt - cs) / .45)), 1); }
+    jar(760, GROUND, fill, 1, sc.jar || 'SAVINGS');
+    person(x, GROUND, .95, { ...P(who), ...speaker(who, 'calm', t), walk: lt < 1.2 ? lt * 9 : 0, armR: lt > t0 ? 1.2 + Math.sin(lt * 8) * .15 : .15 });
+    if (sc.label) tag(540, 760, back(prog(lt, t0, .4)), sc.label, sc.label_color || 'orange');
+    meter(140, 1490, 800, sc.meter || 'Savings', fill, 'green', moneyAmount((sc.amount || 1000) * fill));
+  },
+  // Up to 3 jars filling with labels + amounts (budget split).
+  jars(sc, si, lt, t) {
+    const who = sc.who || 'MAYA';
+    const js = sc.jars || [];
+    const xs = js.length === 3 ? [200, 540, 880] : [330, 750];
+    const span = Math.max(1.5, LE(si, sc.lines.length - 1) - .3);
+    js.forEach((j, i) => {
+      const t0 = .3 + span * i / js.length, f = eo(prog(lt, t0, .9));
+      jar(xs[i], 1150, f * (j.fill ?? .8), .8, j.label, col(j.color || 'gold'));
+      pop(back(prog(lt, t0 + .3, .35)), xs[i], 1210, () => { text(j.amount || '', 0, 0, 52, CREAM); });
+    });
+    person(540, GROUND + 40, .55, { ...P(who), ...speaker(who, 'happy', t), armL: 2.5, armR: 2.5 });
+    if (sc.label) tag(540, 700, back(prog(lt, .2, .4)), sc.label, sc.label_color || 'gold');
+  },
+  // Emergency handled calmly: jar drains, check + tag.
+  relief(sc, si, lt, t) {
+    const who = sc.who || 'MAYA';
+    const k = Math.max(0, sc.lines.length - 1), fixed = L(si, k);
+    if (sc.what === 'car') { car(300, GROUND, .9, ORANGE, lt < fixed, lt); if (lt < fixed) smoke(430, 1270, lt); }
+    else item(sc.what || 'bill', 300, 1150, 1.2);
+    jar(560, GROUND, lerp(1, sc.left ?? .3, eo(prog(lt, fixed - .2, .8))), .75);
+    const sp = speaker(who, lt > fixed ? 'happy' : 'calm', t);
+    person(820, GROUND, .9, { ...P(who), ...sp, armR: lt > fixed ? 2.9 : .3, facing: -1 });
+    check(540, 560, back(prog(lt, fixed, .4)));
+    if (sc.label) tag(540, 720, back(prog(lt, fixed + .3, .4)), sc.label, 'green');
+  },
+  // Two characters side by side with result cards.
+  versus(sc, si, lt, t) {
+    const [a, b] = sc.who || ['JAY', 'MAYA'];
+    const ra = sc.left || {}, rb = sc.right || {};
+    const ta = L(si, 0) + .3, tb = L(si, Math.min(1, sc.lines.length - 1)) + .3;
+    person(300, GROUND, .8, { ...P(a), ...speaker(a, ra.mood || 'sad', t) });
+    person(780, GROUND, .8, { ...P(b), ...speaker(b, rb.mood || 'happy', t), armR: 2.6 });
+    pop(back(prog(lt, ta, .4)), 300, 760, () => { rr(-200, -90, 400, 180, 30); ctx.fillStyle = col(ra.color || 'red'); ctx.fill(); fitText(ra.title || a, 0, -40, 34, '#fff', 360); fitText(ra.value || '', 0, 26, 62, '#fff', 360); });
+    pop(back(prog(lt, tb, .4)), 780, 760, () => { rr(-200, -90, 400, 180, 30); ctx.fillStyle = col(rb.color || 'green'); ctx.fill(); fitText(rb.title || b, 0, -40, 34, '#fff', 360); fitText(rb.value || '', 0, 26, 62, '#fff', 360); });
+    text('VS', 540, 900, 64, GOLD);
+  },
+  // Debt bars knocked out one by one (snowball/avalanche).
+  knockout(sc, si, lt, t) {
+    const who = sc.who || 'JAY';
+    const ds = sc.debts || [];
+    const order = sc.order || ds.map((_, i) => i);
+    const span = Math.max(1.5, LE(si, sc.lines.length - 1) - .4);
+    ds.forEach((d, i) => {
+      const y = 700 + i * 140; const rank = order.indexOf(i); const tk = .5 + span * rank / ds.length;
+      const gone = prog(lt, tk, .5);
+      ctx.globalAlpha = 1 - gone * .65;
+      rr(140, y - 50, 800, 100, 24); ctx.fillStyle = 'rgba(255,255,255,.14)'; ctx.fill();
+      text(d.label, 180, y, 40, CREAM, 'P', 'left'); text(d.amount, 900, y, 40, d.color ? col(d.color) : GOLD, 'P', 'right');
+      ctx.globalAlpha = 1;
+      if (gone > 0) { ctx.lineWidth = 10; ctx.strokeStyle = GREEN; ctx.beginPath(); ctx.moveTo(160, y); ctx.lineTo(160 + 760 * eo(gone), y); ctx.stroke(); }
+      if (lt > tk) pop(back(prog(lt, tk, .3)) * .5, 980, y, () => check(0, 0, 1));
+    });
+    person(540, GROUND, .7, { ...P(who), ...speaker(who, 'happy', t), armR: 2.5 + Math.sin(lt * 8) * .2 });
+    if (sc.label) tag(540, 560, back(prog(lt, .2, .4)), sc.label, sc.label_color || 'gold');
+  },
+  // Big number counting up with character pointing.
+  number(sc, si, lt, t) {
+    const who = sc.who || 'SAM';
+    const t0 = L(si, 0) + .3, d = Math.max(1, LE(si, sc.lines.length - 1) - t0);
+    const v = lerp(sc.from || 0, sc.to || 1000, eo(prog(lt, t0, d)));
+    pop(back(prog(lt, .1, .4)), 540, 760, () => { text((sc.prefix ?? '$') + Math.round(v).toLocaleString('en-US') + (sc.suffix || ''), 0, 0, 150, GOLD); if (sc.caption) text(sc.caption, 0, 110, 44, CREAM); });
+    if (sc.item) item(sc.item, 840, 1180, back(prog(lt, .4, .4)));
+    person(330, GROUND, .9, { ...P(who), ...speaker(who, 'happy', t), armR: 2.2 });
+  },
+  // Time skip card.
+  skip(sc, si, lt, t) {
+    pop(back(prog(lt, 0, .5)), 540, 860, () => { item('calendar', 0, -60, 1.4); text(sc.text || 'One year later...', 0, 160, 72, CREAM); });
+  },
+  // Moral + CTA end card (no subtitles).
+  moral(sc, si, lt, t) {
+    stars(540, 1180, lt);
+    const ms = sc.moral || [];
+    ms.forEach((m, i) => {
+      const p = back(prog(lt, L(si, 0) + i * 1.1, .4));
+      pop(p, W / 2, 380 + i * 100, () => {
+        if (m.hl) { const w = tw(m.text, 64) + 40; rr(-w / 2, -50, w, 100, 18); ctx.fillStyle = GOLD; ctx.fill(); text(m.text, 0, 3, 64, INK); }
+        else fitText(m.text, 0, 0, 64, CREAM, 980);
+      });
+    });
+    const cast = sc.who || ['JAY', 'MAYA'];
+    cast.forEach((w, i) => person(cast.length === 1 ? 540 : 340 + i * 400, GROUND, .7, { ...P(w), ...speaker(w, 'happy', t), armR: 2.6 + Math.sin(lt * 8 + i) * .3 }));
+    const ct = L(si, Math.min(1, sc.lines.length - 1));
+    if (sc.cta_top) pop(back(prog(lt, ct, .45)), W / 2, 760, () => fitText(sc.cta_top, 0, 0, 50, CREAM, 960));
+    const pulse = 1 + (lt > ct + .9 ? Math.sin(lt * 5) * .04 : 0);
+    pop(back(prog(lt, ct + .4, .45)) * pulse, W / 2, 900, () => { const w = Math.min(980, tw(sc.cta, 64) + 100); rr(-w / 2, -80, w, 160, 40); ctx.fillStyle = GOLD; ctx.fill(); fitText(sc.cta, 0, 4, 64, INK, w - 60); });
+  },
+};
+
+function draw(t) {
+  NOW = t;
+  ctx.clearRect(0, 0, W, H);
+  let si = SC.findIndex(s => t >= s.start && t < s.end); if (si < 0) si = SC.length - 1;
+  const sc = TL.spec.scenes[si], lt = t - SC[si].start;
+  const [top, bot] = bgFor(sc, si);
+  scene_bg(top, bot, t, sc.type !== 'moral' && sc.type !== 'skip');
+  (T[sc.type] || T.talk)(sc, si, lt, t);
+  subtitle(t);
+  brand();
+  ctx.fillStyle = 'rgba(255,255,255,.2)'; ctx.fillRect(0, 0, W, 10); ctx.fillStyle = GOLD; ctx.fillRect(0, 0, W * t / TL.dur, 10);
+  const f = 1 - clamp(lt / .25); if (f > 0 && si > 0) { ctx.fillStyle = `rgba(255,248,240,${f * .6})`; ctx.fillRect(0, 0, W, H); }
+}
+window.draw = draw;
+</script></body></html>

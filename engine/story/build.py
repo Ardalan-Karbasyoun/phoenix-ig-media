@@ -1,0 +1,128 @@
+"""Phoenix story Reel builder.
+python3 build.py spec.json out.mp4 [--logo logo.png] [--preview 1.0,5.0,...]
+Needs: kokoro-onnx + soundfile (pip), model files (downloaded to ~/.kokoro on first run), playwright + google-chrome, ffmpeg.
+"""
+import json, os, sys, shutil, subprocess, base64, tempfile, argparse, urllib.request
+import numpy as np, soundfile as sf
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+MODEL_DIR = os.path.expanduser("~/.kokoro")
+MODEL_URL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+VOICES = {"N": ("am_michael", 1.02), "JAY": ("am_puck", 1.05), "MAYA": ("af_heart", 1.0), "ROSE": ("af_nicole", 0.95),
+          "MARCUS": ("am_onyx", 1.0), "LILY": ("af_bella", 1.03), "SAM": ("am_eric", 1.02)}
+MIN = {"hook": 2.6, "intro": 2.6, "talk": 2.4, "paycheck": 3.0, "drain": 4.5, "items": 3.5, "shock": 4.0, "save": 4.5, "jars": 4.5,
+       "relief": 3.5, "versus": 4.0, "knockout": 4.5, "number": 3.5, "skip": 1.6, "moral": 5.5}
+NOSUB = {"hook", "moral", "skip"}
+SR, FPS = 24000, 30
+GAP, LEAD, TAIL = 0.28, 0.25, 0.45
+
+def kokoro():
+    from kokoro_onnx import Kokoro
+    os.makedirs(MODEL_DIR, exist_ok=True)
+    for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
+        p = os.path.join(MODEL_DIR, f)
+        if not os.path.exists(p) or os.path.getsize(p) < 1_000_000:
+            print("downloading", f); urllib.request.urlretrieve(MODEL_URL + f, p)
+    return Kokoro(os.path.join(MODEL_DIR, "kokoro-v1.0.onnx"), os.path.join(MODEL_DIR, "voices-v1.0.bin"))
+
+def music(dur):
+    n = int(dur * SR); tt = np.arange(n) / SR
+    bpm = 92; beat = 60 / bpm; bar = beat * 4
+    chords = [[261.63, 329.63, 392.0], [196.0, 246.94, 293.66], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63]]
+    out = np.zeros(n, dtype=np.float32)
+    for bi in range(int(dur / bar) + 1):
+        ch = chords[bi % 4]; s = int(bi * bar * SR); e = min(n, int((bi + 1) * bar * SR))
+        if s >= n: break
+        x = tt[s:e] - bi * bar; envp = np.minimum(1, x / 0.4) * np.exp(-x * 0.35)
+        for f in ch: out[s:e] += (0.6 * np.sin(2 * np.pi * f * x) + 0.25 * np.sin(4 * np.pi * f * x)) * envp * 0.08
+        out[s:e] += np.sin(np.pi * ch[0] * x) * envp * 0.10
+    rng = np.random.default_rng(1)
+    for bi in range(int(dur / beat) + 1):
+        s = int(bi * beat * SR)
+        if s >= n: break
+        L = min(int(0.25 * SR), n - s); x = np.arange(L) / SR
+        if bi % 2 == 0: out[s:s + L] += np.sin(2 * np.pi * (55 + 90 * np.exp(-x * 30)) * x) * np.exp(-x * 14) * 0.35
+        hs = s + int(beat / 2 * SR); HL = min(int(0.05 * SR), n - hs)
+        if HL > 0: out[hs:hs + HL] += rng.normal(0, 1, HL) * np.exp(-np.arange(HL) / SR * 90) * 0.05
+    return out * np.minimum(1, np.minimum(tt / 1.0, (dur - tt) / 1.5))
+
+def build_audio(spec, k):
+    voice, scenes, segs, t = [], [], [], 0.0
+    for si, sc in enumerate(spec["scenes"]):
+        s0 = t; cur = s0 + (0.12 if si == 0 else LEAD); local = []
+        for ln in sc.get("lines", []):
+            v, sp = VOICES.get(ln["spk"], VOICES["N"])
+            a, _ = k.create(ln["say"], voice=v, speed=sp, lang="en-us")
+            nz = np.where(np.abs(a) > 0.008)[0]
+            if len(nz): a = a[max(0, nz[0] - 400): nz[-1] + 1600]
+            a = a.astype(np.float32); d = len(a) / SR
+            segs.append({"spk": ln["spk"], "show": ln.get("show", ln["say"]), "start": round(cur, 3), "end": round(cur + d, 3), "scene": si})
+            local.append(round(cur - s0, 3)); voice.append((cur, a)); cur += d + GAP
+        end = max(s0 + sc.get("min", MIN.get(sc["type"], 3.0)), cur - GAP + TAIL)
+        scenes.append({"start": round(s0, 3), "end": round(end, 3), "lines": local, "nosub": sc.get("nosub", sc["type"] in NOSUB)})
+        t = end
+    total = t
+    wav = np.zeros(int(total * SR) + SR, dtype=np.float32)
+    for st, a in voice: i = int(st * SR); wav[i:i + len(a)] += a
+    wav = wav[:int(total * SR)]
+    hop = SR // FPS
+    env = np.array([np.sqrt(np.mean(wav[i:i + hop] ** 2)) if i < len(wav) else 0 for i in range(0, len(wav), hop)])
+    ref = np.percentile(env[env > 0.002], 90) if np.any(env > 0.002) else 1
+    env = np.clip(env / (ref + 1e-6), 0, 1)
+    mix = wav + music(total) * 0.35
+    mix = mix / max(1e-6, np.max(np.abs(mix))) * 0.95
+    return mix, {"spec": spec, "scenes": scenes, "segs": segs, "env": [round(float(e), 3) for e in env], "dur": round(total, 3)}
+
+def render(work, out_mp4, dur, preview=None):
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path=shutil.which("google-chrome") or "/usr/bin/google-chrome", args=["--no-sandbox", "--allow-file-access-from-files"])
+        pg = b.new_page(viewport={"width": 1080, "height": 1920})
+        errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
+        pg.goto("file://" + os.path.join(work, "engine.html"))
+        pg.evaluate("document.fonts.load('700 40px P')"); pg.evaluate("document.fonts.load('40px PM')")
+        pg.wait_for_timeout(800)
+        if errs: raise SystemExit("page error: " + "; ".join(errs))
+        if preview:
+            outs = []
+            for t in preview:
+                pg.evaluate(f"draw({min(t, dur - 0.05)})")
+                f = out_mp4.replace(".mp4", f"_t{t:05.1f}.png"); pg.locator("canvas").screenshot(path=f); outs.append(f)
+            b.close(); return outs
+        tmp = os.path.join(work, "silent.mp4")
+        ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
+                               "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+        for i in range(int(dur * FPS)):
+            data = pg.evaluate(f"(draw({i / FPS}), document.getElementById('c').toDataURL('image/jpeg', 0.92))")
+            ff.stdin.write(base64.b64decode(data.split(",", 1)[1]))
+        ff.stdin.close()
+        if ff.wait() != 0: raise SystemExit("ffmpeg failed")
+        if errs: raise SystemExit("page error: " + "; ".join(errs))
+        b.close()
+    return tmp
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("spec"); ap.add_argument("out"); ap.add_argument("--logo"); ap.add_argument("--preview")
+    a = ap.parse_args()
+    spec = json.load(open(a.spec))
+    work = tempfile.mkdtemp(prefix="story_")
+    shutil.copy(os.path.join(HERE, "engine.html"), work)
+    if a.logo: shutil.copy(a.logo, os.path.join(work, "logo.png"))
+    mix, tl = build_audio(spec, kokoro())
+    open(os.path.join(work, "timeline.js"), "w").write("window.TL = " + json.dumps(tl) + ";")
+    wav = os.path.join(work, "audio.wav"); sf.write(wav, mix, SR)
+    if a.preview:
+        ts = [round((x["start"] + x["end"]) / 2 + .6, 2) for x in tl["scenes"]] if a.preview == "auto" else [float(x) for x in a.preview.split(",")]
+        if a.preview == "auto": ts = [0.0] + ts
+        for f in render(work, a.out, tl["dur"], ts): print(f)
+        return
+    silent = render(work, a.out, tl["dur"])
+    tmp_out = a.out.replace(".mp4", ".tmp.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                    "-shortest", "-movflags", "+faststart", tmp_out], check=True)
+    os.replace(tmp_out, a.out)
+    print(json.dumps({"out": a.out, "seconds": tl["dur"], "scenes": [[s["start"], s["end"]] for s in tl["scenes"]]}))
+
+if __name__ == "__main__":
+    main()
