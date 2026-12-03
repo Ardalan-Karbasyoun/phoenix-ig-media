@@ -1,5 +1,7 @@
 # Talking cartoon story Reels (Ardalan, Dec 2, 2026)
 
+ALSO READ engine/story/GROWTH.md (growth rules from the biggest finance accounts) and engine/story/RESEARCH.md before writing specs.
+
 Ardalan's call: Reels are short cartoon STORIES with characters who actually talk (voice + lip sync + subtitles), not floating words. Customer side only. Same compliance and NO DASHES rules as PLAYBOOK.md.
 
 ## Build one Reel

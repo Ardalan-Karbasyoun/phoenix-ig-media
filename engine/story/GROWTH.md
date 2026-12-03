@@ -1,0 +1,27 @@
+# Growth playbook: what the big finance accounts do (Ardalan, Dec 2, 2026)
+
+Ardalan wants the account to grow FAST, like the biggest creators in the niche. The nightly task follows this file together with README.md.
+
+## What we saw (Instagram, Dec 2, 2026)
+- @personalfinanceclub: 697K followers, 2,185 posts. Bio promise is one line: daily money tips. Posts every day for years.
+- @morgan.on.money: 254K followers with only 218 posts. Very specific audience in the bio (who it's for + city), free guide for a comment keyword, one link.
+- @dallinholt_: 37K followers from only 43 posts. Practical "do this with your paycheck" Reels, keyword freebie ("Comment HYSA"). Big comment counts came from people arguing about the example income.
+- @boringincome: 52K followers, 682 posts. Bio says "Posting 684 times before 2027" (public volume goal) and offers a free list of ideas.
+- Our page right now: 22 followers, 489 posts, vague bio ("mission is financial education...").
+- Faceless case study (Creator Strategies, 0 to 15K in 30 days): primed the algorithm by liking/saving 10 to 20 niche posts an hour for 2 to 3 days before posting; aimed for 2 to 3 posts a day; kept Reels 10 to 50 seconds; AI narration; tracked 3 numbers: 75%+ of viewers past 3 seconds, 50%+ average watch time, about 1 new follower per 100 views; used Trial Reels after 1,000 followers; archived early posts that didn't match the new style.
+
+## Rules the nightly task applies
+1. FIRST 3 SECONDS: the hook scene must say the viewer's pain in their words AND show motion from frame 0. Keep the whole Reel 25 to 45 s. Cut any scene that doesn't move the story.
+2. REALISTIC MONEY: examples use $2,500 to $4,000 a month take-home pay. Never rich-person examples.
+3. FREEBIE KEYWORD CTA at least once a day: "DM us [WORD] for the free [thing]". Free things that exist now: free 10-minute money check-up (PLAN). When Ardalan approves free PDFs (budget sheet, debt payoff tracker), add them.
+4. SERIES: build recurring series people come back for: "Jay's Money Mistakes" (Jay messes up, Maya fixes it), "Maya's Boring Habits", "Snowball or Avalanche? (this or that)", "Part 1 / Part 2" cliffhangers (only when part 2 is actually scheduled next day).
+5. COMMENT BAIT THAT IS HONEST: end 1 Reel a day with a question people want to answer ("Which one are you, Jay or Maya?").
+6. SHARES: 1 Reel a day built to be sent to a friend ("Send this to the friend who...").
+7. MEASURE (from Meta Business Suite when Chrome is available): per Reel views, % past 3 seconds (or average watch time / length), follows per 100 views, shares, saves, DMs. Make more of what beats these targets; drop formats that miss 2 times in a row.
+8. WEEKLY CREATOR STUDY (Monday 9:13 PM run): visit 3 to 5 big or fast-growing finance accounts on Browser 1 (read only), look at their last 10 posts, note which got far more views than usual and why, log it in RESEARCH.md, and pick 1 new idea to test that week. Never copy their scripts, characters or wording.
+9. NEVER: buy followers, follow/unfollow tricks, engagement pods, fake comments, fake testimonials, income claims, products/rates/guarantees.
+
+## Needs Ardalan's OK (account changes, not done automatically)
+- Bio and name field rewrite (proposed Dec 2).
+- Archiving old off-style posts.
+- Algorithm priming (liking/saving niche posts from the page) and Trial Reels.
