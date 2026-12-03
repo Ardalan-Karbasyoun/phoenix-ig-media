@@ -21,7 +21,7 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
 8. WEEKLY CREATOR STUDY (Monday 9:13 PM run): visit 3 to 5 big or fast-growing finance accounts on Browser 1 (read only), look at their last 10 posts, note which got far more views than usual and why, log it in RESEARCH.md, and pick 1 new idea to test that week. Never copy their scripts, characters or wording.
 9. NEVER: buy followers, follow/unfollow tricks, engagement pods, fake comments, fake testimonials, income claims, products/rates/guarantees.
 
-## Needs Ardalan's OK (account changes, not done automatically)
-- Bio and name field rewrite (proposed Dec 2).
-- Archiving old off-style posts.
-- Algorithm priming (liking/saving niche posts from the page) and Trial Reels.
+## Approved by Ardalan (Dec 2, 2026, 11:36 PM)
+- Profile set: Name "Atlanta Money Tips | Phoenix Financial Partners"; bio "Money stories for Atlanta families / Budget · Debt · Savings · Protection / Money lessons in 60 seconds / DM PLAN for a free 10-min money check-up". Ask him before changing it again.
+- Hide old off-style posts (before Dec 1, 2026) from the profile grid, 20 per hourly run (Instagram web has no Archive button; "Remove from profile grid" is reversible). Never delete.
+- Algorithm training Dec 3 to 5: like and save 10 to 15 finance posts per hourly run. No comments, follows or DMs.
