@@ -1,0 +1,191 @@
+{
+ "reels": [
+  {
+   "id": "d3_reel1_50_30_20",
+   "category": "saving",
+   "topic": "budgeting-50-30-20",
+   "hook_style": "number-hack",
+   "caption": "The simplest budget you'll ever use 💰\n\nIt's called the 50/30/20 rule, and it's a common starting point:\n🏠 50% of take-home pay for needs like rent, food and bills\n🎉 30% for wants\n🐷 20% for saving and paying down debt\n\nIt's not perfect for everyone, and that's fine. Use it to see where your money is going, then adjust.\n\nSave this and try it on your next paycheck 📌\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#budgeting #503020rule #savingmoney #moneytips #financialliteracy #personalfinance #atlanta #alpharetta #cummingga",
+   "scenes": [
+    {
+     "tag": "TIP THURSDAY",
+     "tag_color": "green",
+     "text": "Budgeting feels hard? Try 3 numbers.",
+     "hl": ["3", "numbers."],
+     "size": 100,
+     "dur": 3
+    },
+    {
+     "tag": "NEEDS",
+     "tag_color": "blue",
+     "big": "50%",
+     "text": "rent, food, bills",
+     "size": 88,
+     "dur": 3
+    },
+    {
+     "tag": "WANTS",
+     "tag_color": "orange",
+     "big": "30%",
+     "text": "fun, eating out, extras",
+     "size": 88,
+     "dur": 3
+    },
+    {
+     "tag": "YOUR FUTURE",
+     "tag_color": "gold",
+     "big": "20%",
+     "text": "saving and paying off debt",
+     "size": 88,
+     "sub": "Percent of your take-home pay",
+     "dur": 3.5
+    },
+    {
+     "text": "Try it on your next paycheck.",
+     "hl": ["next", "paycheck."],
+     "size": 92,
+     "cta": "Save this post",
+     "dur": 4,
+     "logo": true
+    }
+   ]
+  },
+  {
+   "id": "d3_reel2_holiday_traps",
+   "category": "general",
+   "topic": "holiday-spending-traps",
+   "hook_style": "list",
+   "caption": "December is when a lot of budgets quietly break 🎄\n\n4 holiday spending traps to watch for:\n🛍️ Shopping with no number in mind\n💳 Buy now, pay later piling up into January\n🏷️ \"It's on sale\" for things you didn't need\n🎁 Forgetting the extras like travel, food and wrapping\n\nThe fix is simple: pick your total before you shop, write it down, and stick to it.\n\nShare this with the friend who always says \"it's only $20\" 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#holidaybudget #moneytips #budgeting #christmasshopping #financialliteracy #personalfinance #atlanta #duluthga #roswellga",
+   "scenes": [
+    {
+     "tag": "HOLIDAY ALERT",
+     "tag_color": "red",
+     "text": "4 holiday traps that wreck your January",
+     "hl": ["January"],
+     "size": 100,
+     "dur": 3
+    },
+    {
+     "tag": "TRAP 1",
+     "tag_color": "orange",
+     "text": "Shopping with no number in mind",
+     "hl": ["no", "number"],
+     "dur": 2.8
+    },
+    {
+     "tag": "TRAP 2",
+     "tag_color": "orange",
+     "text": "Buy now, pay later piling up",
+     "hl": ["piling"],
+     "sub": "Small payments add up fast in January",
+     "dur": 3
+    },
+    {
+     "tag": "TRAP 3",
+     "tag_color": "orange",
+     "text": "\"It's on sale\" for stuff you didn't need",
+     "hl": ["didn't", "need"],
+     "dur": 2.8
+    },
+    {
+     "tag": "TRAP 4",
+     "tag_color": "orange",
+     "text": "Forgetting travel, food and wrapping",
+     "hl": ["Forgetting"],
+     "dur": 2.8
+    },
+    {
+     "tag": "THE FIX",
+     "tag_color": "green",
+     "text": "Pick your total before you shop.",
+     "hl": ["total"],
+     "cta": "Share with a friend",
+     "dur": 4,
+     "logo": true
+    }
+   ]
+  },
+  {
+   "id": "d3_reel3_snowball_avalanche",
+   "category": "debt",
+   "topic": "debt-snowball-vs-avalanche",
+   "hook_style": "this-or-that",
+   "caption": "Paying off debt: smallest balance first, or highest interest first? 🤔\n\n❄️ Snowball: pay off the smallest balance first. Quick wins keep you motivated.\n🏔️ Avalanche: pay off the highest interest rate first. You usually pay less interest overall.\n\nBoth work. The best plan is the one you'll actually stick with.\n\nComment SNOW or AVALANCHE and tell us which one you'd pick 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#debtfree #debtpayoff #debtsnowball #moneytips #financialliteracy #personalfinance #atlanta #alpharetta #duluthga",
+   "scenes": [
+    {
+     "tag": "THIS OR THAT?",
+     "tag_color": "gold",
+     "text": "Smallest debt first, or highest interest first?",
+     "hl": ["Smallest", "highest"],
+     "size": 96,
+     "dur": 3.5
+    },
+    {
+     "tag": "SNOWBALL",
+     "tag_color": "blue",
+     "text": "Smallest balance first",
+     "hl": ["Smallest"],
+     "sub": "Quick wins keep you going",
+     "dur": 3.5
+    },
+    {
+     "tag": "AVALANCHE",
+     "tag_color": "red",
+     "text": "Highest interest first",
+     "hl": ["Highest"],
+     "sub": "Usually less interest paid overall",
+     "dur": 3.5
+    },
+    {
+     "tag": "THE TRUTH",
+     "tag_color": "green",
+     "text": "The best plan is the one you stick with.",
+     "hl": ["stick"],
+     "dur": 3.2
+    },
+    {
+     "text": "Comment SNOW or AVALANCHE. Which are you?",
+     "hl": ["SNOW", "AVALANCHE."],
+     "size": 88,
+     "dur": 4,
+     "logo": true
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "d3_story1_question",
+   "category": "saving",
+   "tag": "BE HONEST",
+   "tag_color": "gold",
+   "text": "Do you know where your money went last month?",
+   "hl": ["where", "went"],
+   "size": 84,
+   "sub": "Reply YES or NOT YET. No judgment either way.",
+   "cta": "Reply to this story"
+  },
+  {
+   "id": "d3_story2_tip",
+   "category": "debt",
+   "tag": "CREDIT TIP",
+   "tag_color": "green",
+   "text": "Paying on time matters most.",
+   "hl": ["on", "time"],
+   "size": 88,
+   "sub": "Payment history is one of the biggest parts of your credit score. Autopay the minimum so you never miss one."
+  },
+  {
+   "id": "d3_story3_cta",
+   "category": "general",
+   "tag": "BEFORE 2027",
+   "tag_color": "orange",
+   "text": "Start the new year with a plan.",
+   "hl": ["plan."],
+   "size": 92,
+   "sub": "Let's look at your money together in a free 10-minute check-up.",
+   "cta": "DM us \"PLAN\"",
+   "logo": true
+  }
+ ]
+}
