@@ -13,7 +13,7 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
 ## Rules the nightly task applies
 1. FIRST 3 SECONDS: the hook scene must say the viewer's pain in their words AND show motion from frame 0. Keep the whole Reel 25 to 45 s. Cut any scene that doesn't move the story.
 2. REALISTIC MONEY: examples use $2,500 to $4,000 a month take-home pay. Never rich-person examples.
-3. FREEBIE KEYWORD CTA at least once a day: "DM us [WORD] for the free [thing]". Free things that exist now: free 10-minute money check-up (PLAN). When Ardalan approves free PDFs (budget sheet, debt payoff tracker), add them.
+3. FREE OFFER CTA at least once a day (Ardalan, Dec 2): the free thing is a FREE FINANCIAL CHECK-UP WITH A LICENSED PROFESSIONAL. On Instagram: "DM us PLAN for a free financial check-up with a licensed professional". On the Facebook cross-post caption: "Comment PLAN ..." (Facebook page DMs are not answered automatically; comments are). No PDFs or other freebies unless Ardalan adds them.
 4. SERIES: build recurring series people come back for: "Jay's Money Mistakes" (Jay messes up, Maya fixes it), "Maya's Boring Habits", "Snowball or Avalanche? (this or that)", "Part 1 / Part 2" cliffhangers (only when part 2 is actually scheduled next day).
 5. COMMENT BAIT THAT IS HONEST: end 1 Reel a day with a question people want to answer ("Which one are you, Jay or Maya?").
 6. SHARES: 1 Reel a day built to be sent to a friend ("Send this to the friend who...").
@@ -22,6 +22,9 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
 9. NEVER: buy followers, follow/unfollow tricks, engagement pods, fake comments, fake testimonials, income claims, products/rates/guarantees.
 
 ## Approved by Ardalan (Dec 2, 2026, 11:36 PM)
+- Every Reel is also posted to the Phoenix Financial Partners Facebook page (same video, same time).
+- Reply to every comment on our posts within the hour.
+- Every Monday, pin the 3 best performing Reels to the top of the Instagram profile.
 - Profile set: Name "Atlanta Money Tips | Phoenix Financial Partners"; bio "Money stories for Atlanta families / Budget · Debt · Savings · Protection / Money lessons in 60 seconds / DM PLAN for a free 10-min money check-up". Ask him before changing it again.
 - Hide old off-style posts (before Dec 1, 2026) from the profile grid, 20 per hourly run (Instagram web has no Archive button; "Remove from profile grid" is reversible). Never delete.
 - Algorithm training Dec 3 to 5: like and save 10 to 15 finance posts per hourly run. No comments, follows or DMs.
