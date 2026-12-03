@@ -3,7 +3,7 @@
   "category": "debt",
   "topic": "debt-snowball-vs-avalanche",
   "hook_style": "this-or-that-story",
-  "caption": "Smallest debt first, or highest interest first? 🤔\n\nThe snowball: pay off the smallest balance first. Quick wins keep you motivated.\nThe avalanche: pay off the highest interest first. It usually costs less over time.\n\nBoth work. The best plan is the one you'll actually stick to.\n\nWant help picking yours? DM us \"PLAN\" for a free 10-minute payoff plan 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#debtfree #debtsnowball #debtavalanche #creditcarddebt #moneytips #personalfinance #atlanta #duluthga #johnscreek",
+  "caption": "Smallest debt first, or highest interest first? 🤔\n\nThe snowball: pay off the smallest balance first. Quick wins keep you motivated.\nThe avalanche: pay off the highest interest first. It usually costs less over time.\n\nBoth work. The best plan is the one you'll actually stick to.\n\nWant help picking yours? DM us \"PLAN\" for a money check-up with a licensed financial professional 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#debtfree #debtsnowball #debtavalanche #creditcarddebt #moneytips #personalfinance #atlanta #duluthga #johnscreek",
   "scenes": [
     {"type": "hook", "who": "MARCUS", "mood": "think", "text": "Smallest debt first, or highest interest first?", "hl": ["highest interest first?"], "tag": "THIS OR THAT",
      "lines": [{"spk": "N", "say": "Paying off debt. Smallest first, or highest interest first?"}]},
@@ -22,6 +22,6 @@
     {"type": "moral", "who": ["MARCUS", "MAYA"],
      "moral": [{"text": "The best plan is"}, {"text": "the one you stick to.", "hl": true}],
      "cta_top": "Want help picking yours?", "cta": "DM us PLAN",
-     "lines": [{"spk": "N", "say": "The best plan is the one you stick to."}, {"spk": "N", "say": "Want help picking yours? D M us PLAN for a free ten minute payoff plan.", "show": "DM us PLAN for a free 10-minute payoff plan."}]}
+     "lines": [{"spk": "N", "say": "The best plan is the one you stick to."}, {"spk": "N", "say": "Want help picking yours? D M us PLAN for a free ten minute payoff plan.", "show": "DM us PLAN for a money check-up with a licensed financial professional."}]}
   ]
 }
