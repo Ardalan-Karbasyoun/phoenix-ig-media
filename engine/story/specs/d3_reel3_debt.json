@@ -1,27 +1,161 @@
 {
-  "id": "d3_reel3_snowball_story",
-  "category": "debt",
-  "topic": "debt-snowball-vs-avalanche",
-  "hook_style": "this-or-that-story",
-  "caption": "Smallest debt first, or highest interest first? 🤔\n\nThe snowball: pay off the smallest balance first. Quick wins keep you motivated.\nThe avalanche: pay off the highest interest first. It usually costs less over time.\n\nBoth work. The best plan is the one you'll actually stick to.\n\nWant help picking yours? DM us \"PLAN\" for a money check-up with a licensed financial professional 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#debtfree #debtsnowball #debtavalanche #creditcarddebt #moneytips #personalfinance #atlanta #duluthga #johnscreek",
-  "scenes": [
-    {"type": "hook", "who": "MARCUS", "mood": "think", "text": "Smallest debt first, or highest interest first?", "hl": ["highest interest first?"], "tag": "THIS OR THAT",
-     "lines": [{"spk": "N", "say": "Paying off debt. Smallest first, or highest interest first?"}]},
-    {"type": "intro", "who": "MARCUS", "mood": "think", "label": "3 DEBTS", "label_color": "red", "item": "card",
-     "lines": [{"spk": "N", "say": "Meet Marcus. He has three debts."}, {"spk": "MARCUS", "say": "Where do I even start?"}]},
-    {"type": "knockout", "who": "MARCUS", "label": "SNOWBALL: SMALLEST FIRST", "label_color": "blue", "order": [0, 1, 2],
-     "debts": [{"label": "Store card", "amount": "$600"}, {"label": "Credit card", "amount": "$2,500"}, {"label": "Car loan", "amount": "$4,000"}],
-     "lines": [{"spk": "N", "say": "Option one, the snowball. Pay off the smallest balance first."},
-               {"spk": "N", "say": "Quick wins keep you going."}]},
-    {"type": "knockout", "who": "MAYA", "label": "AVALANCHE: HIGHEST RATE FIRST", "label_color": "orange", "order": [1, 0, 2],
-     "debts": [{"label": "Store card", "amount": "$600"}, {"label": "Credit card (top rate)", "amount": "$2,500", "color": "red"}, {"label": "Car loan", "amount": "$4,000"}],
-     "lines": [{"spk": "N", "say": "Option two, the avalanche. Pay off the highest interest rate first."},
-               {"spk": "N", "say": "It usually costs less over time."}]},
-    {"type": "talk", "who": ["MARCUS", "MAYA"], "mood": "happy",
-     "lines": [{"spk": "MAYA", "say": "Honestly? Both work."}, {"spk": "MARCUS", "say": "So I just have to pick one and stick with it."}]},
-    {"type": "moral", "who": ["MARCUS", "MAYA"],
-     "moral": [{"text": "The best plan is"}, {"text": "the one you stick to.", "hl": true}],
-     "cta_top": "Want help picking yours?", "cta": "DM us PLAN",
-     "lines": [{"spk": "N", "say": "The best plan is the one you stick to."}, {"spk": "N", "say": "Want help picking yours? D M us PLAN for a free ten minute payoff plan.", "show": "DM us PLAN for a money check-up with a licensed financial professional."}]}
-  ]
+ "id": "d3_reel3_snowball_story",
+ "category": "debt",
+ "topic": "debt-snowball-vs-avalanche",
+ "hook_style": "this-or-that-story",
+ "caption": "Smallest debt first, or highest interest first? \ud83e\udd14\n\nThe snowball: pay off the smallest balance first. Quick wins keep you motivated.\nThe avalanche: pay off the highest interest first. It usually costs less over time.\n\nBoth work. The best plan is the one you'll actually stick to.\n\nWant help picking yours? DM us \"PLAN\" for a money check-up with a licensed financial professional \ud83d\udc47\n\nArdalan Karbasyoun, Phoenix Financial Partners \u00b7 Atlanta, GA\nEducational only. Not financial advice.\n\n#debtfree #debtsnowball #debtavalanche #creditcarddebt #moneytips #personalfinance #atlanta #duluthga #johnscreek",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MARCUS",
+   "mood": "think",
+   "text": "Smallest debt first, or highest interest first?",
+   "hl": [
+    "highest interest first?"
+   ],
+   "tag": "THIS OR THAT",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Paying off debt. Smallest first, or highest interest first?"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "who": "MARCUS",
+   "mood": "think",
+   "label": "3 DEBTS",
+   "label_color": "red",
+   "item": "card",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Meet Marcus. He has three debts."
+    },
+    {
+     "spk": "MARCUS",
+     "say": "Where do I even start?"
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "who": "MARCUS",
+   "label": "SNOWBALL: SMALLEST FIRST",
+   "label_color": "blue",
+   "order": [
+    0,
+    1,
+    2
+   ],
+   "debts": [
+    {
+     "label": "Store card",
+     "amount": "$600"
+    },
+    {
+     "label": "Credit card",
+     "amount": "$2,500"
+    },
+    {
+     "label": "Car loan",
+     "amount": "$4,000"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Option one, the snowball. Pay off the smallest balance first."
+    },
+    {
+     "spk": "N",
+     "say": "Quick wins keep you going."
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "who": "MAYA",
+   "label": "AVALANCHE: HIGHEST RATE FIRST",
+   "label_color": "orange",
+   "order": [
+    1,
+    0,
+    2
+   ],
+   "debts": [
+    {
+     "label": "Store card",
+     "amount": "$600"
+    },
+    {
+     "label": "Credit card (top rate)",
+     "amount": "$2,500",
+     "color": "red"
+    },
+    {
+     "label": "Car loan",
+     "amount": "$4,000"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Option two, the avalanche. Pay off the highest interest rate first."
+    },
+    {
+     "spk": "N",
+     "say": "It usually costs less over time."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "MARCUS",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Honestly? Both work."
+    },
+    {
+     "spk": "MARCUS",
+     "say": "So I just have to pick one and stick with it."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "MARCUS",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "The best plan is"
+    },
+    {
+     "text": "the one you stick to.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Want help picking yours?",
+   "cta": "DM us PLAN",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "The best plan is the one you stick to."
+    },
+    {
+     "spk": "N",
+     "say": "Want help picking yours? D M us PLAN for a money check-up with a licensed financial professional.",
+     "show": "DM us PLAN for a money check-up with a licensed financial professional."
+    }
+   ]
+  }
+ ]
 }
