@@ -1,0 +1,46 @@
+{
+ "stories": [
+  {
+   "id": "d4_story1_question",
+   "category": "growth",
+   "tag": "QUICK QUESTION",
+   "tag_color": "gold",
+   "text": "At what age did you start saving?",
+   "hl": [
+    "start",
+    "saving?"
+   ],
+   "size": 88,
+   "sub": "Reply with the age. Or NOT YET. Both are fine.",
+   "cta": "Reply to this story"
+  },
+  {
+   "id": "d4_story2_tip",
+   "category": "protection",
+   "tag": "FAMILY TIP",
+   "tag_color": "green",
+   "text": "Make one \"just in case\" folder.",
+   "hl": [
+    "\"just",
+    "case\""
+   ],
+   "size": 84,
+   "sub": "Accounts, policies, where passwords live and your wishes, all in one place your family can find."
+  },
+  {
+   "id": "d4_story3_cta",
+   "category": "general",
+   "tag": "NO PRESSURE",
+   "tag_color": "orange",
+   "text": "A second look at your money?",
+   "hl": [
+    "second",
+    "look"
+   ],
+   "size": 84,
+   "sub": "A calm money check-up with a licensed financial professional.",
+   "cta": "DM us \"PLAN\"",
+   "logo": true
+  }
+ ]
+}

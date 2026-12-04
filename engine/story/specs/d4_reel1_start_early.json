@@ -1,0 +1,153 @@
+{
+ "id": "d4_reel1_start_early_story",
+ "category": "growth",
+ "topic": "starting-early-time-in-market",
+ "hook_style": "number-reveal",
+ "music": {
+  "mood": "hype",
+  "seed": 41
+ },
+ "caption": "Same $200 a month. 10 years apart. ⏳\n\nJay keeps saying he'll start saving \"next year.\" Maya started at 25. By the time Jay starts at 35, Maya has already put away $24,000 more, and that's before any growth. Time is the one thing you can't buy back later.\n\nSend this to the friend who keeps saying \"I'll start next year\" 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #savingmoney #compoundinterest #personalfinance #financialliteracy #investingforbeginners #atlanta #duluthga #johnscreek #alpharetta",
+ "caption_fb": "Same $200 a month. 10 years apart. ⏳\n\nJay keeps saying he'll start saving \"next year.\" Maya started at 25. By the time Jay starts at 35, Maya has already put away $24,000 more, and that's before any growth. Time is the one thing you can't buy back later.\n\nShare this with the friend who keeps saying \"I'll start next year\" 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #savingmoney #compoundinterest #personalfinance #financialliteracy #atlanta #duluthga #johnscreek",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "think",
+   "text": "\"I'll start saving next year.\"",
+   "hl": [
+    "next",
+    "year.\""
+   ],
+   "tag": "SAID EVERY YEAR",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "I'll start saving next year. Said every single year."
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "who": "JAY",
+   "label": "AGE 25",
+   "label_color": "blue",
+   "item": "phone",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Meet Jay. He's twenty five, and he's got time.",
+     "show": "Meet Jay. He's 25, and he's got time."
+    },
+    {
+     "spk": "JAY",
+     "say": "Saving can wait. I'm young."
+    }
+   ]
+  },
+  {
+   "type": "save",
+   "who": "MAYA",
+   "jar": "SAVINGS",
+   "label": "$200 A MONTH",
+   "label_color": "green",
+   "meter": "Maya's savings",
+   "amount": 24000,
+   "lines": [
+    {
+     "spk": "N",
+     "say": "His friend Maya is twenty five too. She puts away two hundred dollars a month.",
+     "show": "Maya is 25 too. She puts away $200 a month."
+    },
+    {
+     "spk": "MAYA",
+     "say": "It's automatic. I don't even think about it."
+    }
+   ]
+  },
+  {
+   "type": "skip",
+   "text": "10 years later...",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Ten years later."
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "left": {
+    "title": "JAY STARTS AT 35",
+    "value": "$0 so far",
+    "color": "red",
+    "mood": "shock"
+   },
+   "right": {
+    "title": "MAYA AT 35",
+    "value": "$24,000 in",
+    "color": "green",
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay finally starts. Maya is already ten years in."
+    },
+    {
+     "spk": "JAY",
+     "say": "Wait, she's that far ahead already?"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "SAM",
+   "from": 0,
+   "to": 24000,
+   "item": "calendar",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Same two hundred a month. Ten extra years. That's twenty four thousand dollars more put away, before any growth even counts.",
+     "show": "Same $200 a month. 10 extra years. $24,000 more put away, before any growth."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "The best time to start"
+    },
+    {
+     "text": "was yesterday.",
+     "hl": true
+    },
+    {
+     "text": "Next best: today."
+    }
+   ],
+   "cta_top": "Know someone waiting for next year?",
+   "cta": "SEND THIS TO THEM",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "The best time to start was yesterday. The next best time is today."
+    },
+    {
+     "spk": "N",
+     "say": "Send this to the friend who keeps saying next year."
+    }
+   ]
+  }
+ ]
+}

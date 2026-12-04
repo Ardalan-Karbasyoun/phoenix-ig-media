@@ -19,3 +19,8 @@ Takeaways for our story Reels:
 4. First line must be relatable in the viewer's own words; the Reels with the most comments put a real pain point in the hook.
 
 Used in: Dec 3 Reels already set (payday/50 30 20, holiday, snowball). Apply from Dec 4 on.
+
+## 2026-12-03 (for Dec 4 posts; built from chat, no browser pass tonight)
+- Trending audio this week (from public weekly trend roundups, Instagram's own Trending list not checked tonight): "Love Me" by JMSN (rising late Nov), holiday classics as December starts. Ardalan can swap one in from the Instagram app; GoHighLevel can't attach Instagram library audio.
+- Music fix (Ardalan: music sounded bland): added 3 upbeat moods to engine/music.py (hype 122 bpm, bounce 104 bpm, lift 100 bpm). Specs now take "music": {"mood", "seed"}; build.py mixes it under the voices and ducks it while someone talks. All music is original and synthesized in code (no samples, no licensing needed). Rotate moods so no two Reels on the same day share one.
+- Dec 4 tests: share Reel (start early, Jay vs Maya), comment Reel ending with a question (Jay's Money Mistakes: subscriptions), offer Reel (Rose, planning ahead for the family).

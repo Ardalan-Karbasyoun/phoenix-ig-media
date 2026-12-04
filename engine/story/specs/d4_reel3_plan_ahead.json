@@ -1,0 +1,124 @@
+{
+ "id": "d4_reel3_plan_ahead_story",
+ "category": "protection",
+ "topic": "final-expense-planning",
+ "hook_style": "question-story",
+ "music": {
+  "mood": "lift",
+  "seed": 58
+ },
+ "caption": "Would your family know what you wanted? 💛\n\nWhen Rose's sister passed, nobody knew her wishes, and her kids were left sorting out the bills while they grieved. So Rose wrote hers down and made a plan for the costs ahead of time. Planning ahead is one of the kindest things you can do for the people you love.\n\nWant to talk it through? DM us \"PLAN\" for a money check-up with a licensed financial professional.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#familyfirst #planahead #moneytips #financialplanning #financialliteracy #personalfinance #atlanta #duluthga #roswellga #cummingga",
+ "caption_fb": "Would your family know what you wanted? 💛\n\nWhen Rose's sister passed, nobody knew her wishes, and her kids were left sorting out the bills while they grieved. So Rose wrote hers down and made a plan for the costs ahead of time. Planning ahead is one of the kindest things you can do for the people you love.\n\nWant to talk it through? Comment PLAN for a money check-up with a licensed financial professional.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#familyfirst #planahead #moneytips #financialplanning #personalfinance #atlanta #duluthga #roswellga",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "ROSE",
+   "mood": "think",
+   "text": "Would your family know what you wanted?",
+   "hl": [
+    "know",
+    "wanted?"
+   ],
+   "tag": "A HARD QUESTION",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "If something happened tomorrow, would your family know what you wanted?"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "who": "ROSE",
+   "label": "MEET ROSE",
+   "label_color": "orange",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Meet Rose. Last year, her sister passed away."
+    },
+    {
+     "spk": "ROSE",
+     "say": "Nobody knew what she wanted. Not one thing."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MARCUS",
+   "items": [
+    "bill",
+    "calendar",
+    "phone"
+   ],
+   "bg": "night",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Her kids were left guessing, making calls, and sorting out the bills, while they were grieving."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "ROSE",
+    "JAY"
+   ],
+   "mood": "think",
+   "item": "shield",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "So I wrote my wishes down, and I made a plan for the costs."
+    },
+    {
+     "spk": "JAY",
+     "say": "Grandma, that's actually really thoughtful."
+    }
+   ]
+  },
+  {
+   "type": "relief",
+   "who": "ROSE",
+   "what": "bill",
+   "left": 0.8,
+   "label": "FAMILY CAN JUST BE FAMILY",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "When the time comes, my family can just be family."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "ROSE",
+    "JAY"
+   ],
+   "moral": [
+    {
+     "text": "A plan is a gift"
+    },
+    {
+     "text": "to the people you love.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Want to talk it through?",
+   "cta": "DM us PLAN",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "A plan is a gift to the people you love."
+    },
+    {
+     "spk": "N",
+     "say": "Want to talk it through? D M us PLAN for a money check-up with a licensed financial professional.",
+     "show": "DM us PLAN for a money check-up with a licensed financial professional."
+    }
+   ]
+  }
+ ]
+}

@@ -86,6 +86,10 @@ MOODS = {
     "rise":   dict(bpm=96,  prog=[("C", "maj"), ("G", "maj"), ("A", "min7"), ("F", "maj7")], drums="half", arp="8th", pad=0.5, keys=0.6, bass=0.5),
     "warm":   dict(bpm=74,  prog=[("F", "maj7"), ("C", "maj"), ("D", "min7"), ("A#", "maj")], drums="soft", arp="piano", pad=0.55, keys=0.75, bass=0.4),
     "bright": dict(bpm=104, prog=[("D", "maj"), ("A", "maj"), ("B", "min"), ("G", "maj")], drums="half", arp="8th", pad=0.4, keys=0.55, bass=0.5),
+    # Dec 3, 2026: upbeat moods for story Reels (Ardalan: music sounded bland). Pop/house energy like trending finance Reels.
+    "hype":   dict(bpm=122, prog=[("C#", "min"), ("A", "maj"), ("E", "maj"), ("B", "maj")], drums="four", arp="16th", pad=0.3, keys=0.5, bass=0.7),
+    "bounce": dict(bpm=104, prog=[("G", "maj"), ("D", "maj"), ("E", "min7"), ("C", "maj7")], drums="four", arp="8th", pad=0.35, keys=0.6, bass=0.65),
+    "lift":   dict(bpm=100, prog=[("F", "maj"), ("C", "maj"), ("D", "min7"), ("A#", "maj7")], drums="half", arp="16th", pad=0.45, keys=0.55, bass=0.6),
 }
 
 def compose(mood, total, seed=7):

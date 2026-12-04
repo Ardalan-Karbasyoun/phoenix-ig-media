@@ -46,6 +46,22 @@ def music(dur):
         if HL > 0: out[hs:hs + HL] += rng.normal(0, 1, HL) * np.exp(-np.arange(HL) / SR * 90) * 0.05
     return out * np.minimum(1, np.minimum(tt / 1.0, (dur - tt) / 1.5))
 
+def music_bed(spec, total, env):
+    """Spec "music": {"mood": hype|bounce|lift|drive|rise|bright|warm, "seed": n} uses engine/music.py (original, royalty free).
+    Music sits under the voices (ducks while someone talks, comes up between lines). No "music" key = old built-in loop."""
+    m = spec.get("music")
+    n = int(total * SR)
+    if not m: return music(total)[:n] * 0.35
+    sys.path.insert(0, os.path.dirname(HERE)); import music as M
+    st = M.compose(m.get("mood", "bounce"), total, m.get("seed", 7))
+    mono = st.mean(1); src_t = np.arange(len(mono)) / M.SR
+    bed = np.interp(np.arange(n) / SR, src_t, mono).astype(np.float32)
+    bed /= np.max(np.abs(bed)) + 1e-9
+    talk = np.repeat(np.array(env) > 0.08, SR // FPS)[:n].astype(np.float32)
+    if len(talk) < n: talk = np.pad(talk, (0, n - len(talk)))
+    k = np.ones(int(0.25 * SR)) / int(0.25 * SR); talk = np.clip(np.convolve(talk, k, "same") * 1.5, 0, 1)
+    return bed * (0.42 - 0.24 * talk)
+
 def build_audio(spec, k):
     voice, scenes, segs, t = [], [], [], 0.0
     for si, sc in enumerate(spec["scenes"]):
@@ -69,7 +85,7 @@ def build_audio(spec, k):
     env = np.array([np.sqrt(np.mean(wav[i:i + hop] ** 2)) if i < len(wav) else 0 for i in range(0, len(wav), hop)])
     ref = np.percentile(env[env > 0.002], 90) if np.any(env > 0.002) else 1
     env = np.clip(env / (ref + 1e-6), 0, 1)
-    mix = wav + music(total) * 0.35
+    mix = wav + music_bed(spec, total, env)
     mix = mix / max(1e-6, np.max(np.abs(mix))) * 0.95
     return mix, {"spec": spec, "scenes": scenes, "segs": segs, "env": [round(float(e), 3) for e in env], "dur": round(total, 3)}
 

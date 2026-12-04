@@ -1,0 +1,166 @@
+{
+ "id": "d4_reel2_subscriptions_story",
+ "category": "saving",
+ "topic": "subscription-leaks",
+ "hook_style": "mistake-series",
+ "music": {
+  "mood": "bounce",
+  "seed": 23
+ },
+ "caption": "Jay's Money Mistakes: \"It's only $12 a month.\" 📺\n\nJay has 3 streaming apps, music, a gym he hasn't been to since summer, and an app he forgot he signed up for. Small charges, about $91 a month. That's over $1,000 a year.\n\nMaya's fix: once a month, scroll your bank statement and cancel anything you didn't use.\n\nHow many subscriptions do you pay for right now? Drop the number in the comments 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#budgeting #savingmoney #moneytips #subscriptions #personalfinance #financialliteracy #frugalliving #atlanta #lawrencevillega #duluthga",
+ "caption_fb": "Jay's Money Mistakes: \"It's only $12 a month.\" 📺\n\nJay has 3 streaming apps, music, a gym he hasn't been to since summer, and an app he forgot he signed up for. Small charges, about $91 a month. That's over $1,000 a year.\n\nMaya's fix: once a month, scroll your bank statement and cancel anything you didn't use.\n\nHow many subscriptions do you pay for right now? Drop the number in the comments 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#budgeting #savingmoney #moneytips #subscriptions #personalfinance #atlanta #lawrencevillega #duluthga",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "shock",
+   "text": "\"It's only $12 a month.\"",
+   "hl": [
+    "only",
+    "$12"
+   ],
+   "tag": "JAY'S MONEY MISTAKES",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "It's only twelve dollars a month. Famous last words."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "items": [
+    "tv",
+    "phone",
+    "coffee",
+    "card"
+   ],
+   "meter": "Monthly subscriptions",
+   "meter_value": 0.75,
+   "meter_text": "$91",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay has three streaming apps. Music. A meal app. And a gym he hasn't seen since summer."
+    },
+    {
+     "spk": "JAY",
+     "say": "They're all cheap though."
+    }
+   ]
+  },
+  {
+   "type": "drain",
+   "who": "JAY",
+   "amount": 3200,
+   "bg": "bad",
+   "items": [
+    {
+     "label": "Streaming",
+     "amount": 45
+    },
+    {
+     "label": "Music",
+     "amount": 11
+    },
+    {
+     "label": "Gym",
+     "amount": 30
+    },
+    {
+     "label": "Old app",
+     "amount": 5
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Add it up. About ninety one dollars, every month, on autopilot.",
+     "show": "Add it up. About $91 every month, on autopilot."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "MAYA",
+   "from": 0,
+   "to": 1092,
+   "item": "bill",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Jay, that's over a thousand dollars a year.",
+     "show": "Jay, that's over $1,000 a year."
+    },
+    {
+     "spk": "JAY",
+     "say": "Wait. For real?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Once a month, scroll your statement. If you didn't use it, cancel it."
+    },
+    {
+     "spk": "JAY",
+     "say": "Okay, the gym is going first."
+    }
+   ]
+  },
+  {
+   "type": "save",
+   "who": "JAY",
+   "jar": "SAVINGS",
+   "label": "CANCELLED 3",
+   "label_color": "green",
+   "meter": "Back in Jay's pocket",
+   "amount": 46,
+   "lines": [
+    {
+     "spk": "N",
+     "say": "He cancels three he never used. Forty six dollars a month, back in his pocket.",
+     "show": "He cancels 3 he never used. $46 a month, back in his pocket."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Small charges"
+    },
+    {
+     "text": "add up fast.",
+     "hl": true
+    }
+   ],
+   "cta_top": "How many subscriptions do you pay for?",
+   "cta": "COMMENT THE NUMBER",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Small charges add up fast."
+    },
+    {
+     "spk": "N",
+     "say": "How many subscriptions do you pay for? Comment the number."
+    }
+   ]
+  }
+ ]
+}
