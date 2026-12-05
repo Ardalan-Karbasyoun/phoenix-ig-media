@@ -1,0 +1,135 @@
+{
+ "id": "d5_reel2_money_date_story",
+ "category": "general",
+ "topic": "weekly-money-check",
+ "hook_style": "habit-series",
+ "music": {
+  "mood": "warm",
+  "seed": 47
+ },
+ "caption": "Maya's Boring Habits: the 15-minute money check ☕\n\nEvery Sunday, Maya grabs a coffee and spends 15 minutes on her money: what came in, what went out, and what's coming up this week. No apps to learn, no stress. Just a quick look so nothing surprises her.\n\nWant help setting up a simple plan? DM us \"PLAN\" for a money check-up with a licensed financial professional.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneyhabits #budgeting #moneytips #personalfinance #financialplanning #financialliteracy #atlanta #duluthga #johnscreek #roswellga",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MAYA",
+   "mood": "happy",
+   "text": "15 minutes a week. That's it.",
+   "hl": [
+    "15",
+    "minutes"
+   ],
+   "tag": "MAYA'S BORING HABITS",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Fifteen minutes a week. That's Maya's whole money secret."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "JAY",
+   "mood": "sad",
+   "item": "bill",
+   "label": "SURPRISE BILL",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Why does every bill feel like a surprise?"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "who": "MAYA",
+   "label": "SUNDAY MONEY CHECK",
+   "label_color": "green",
+   "item": "coffee",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Every Sunday I grab a coffee and check three things."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "chart",
+    "bill",
+    "calendar"
+   ],
+   "meter": "Money check",
+   "meter_value": 1.0,
+   "meter_text": "15 min",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "What came in. What went out. And what's coming up this week."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "phone",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "That's it? No fancy app?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Just my bank app and a coffee. Boring works."
+    }
+   ]
+  },
+  {
+   "type": "relief",
+   "who": "MAYA",
+   "what": "bill",
+   "left": 0.7,
+   "label": "NO SURPRISES",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "When a bill shows up, Maya already saw it coming."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "A quick look"
+    },
+    {
+     "text": "beats a big surprise.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Want help with a simple plan?",
+   "cta": "DM US \"PLAN\"",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "A quick look beats a big surprise."
+    },
+    {
+     "spk": "N",
+     "say": "Want help with a simple plan? D M us PLAN for a money check-up with a licensed financial professional."
+    }
+   ]
+  }
+ ],
+ "caption_fb": "Maya's Boring Habits: the 15-minute money check ☕\n\nEvery Sunday, Maya grabs a coffee and spends 15 minutes on her money: what came in, what went out, and what's coming up this week. No apps to learn, no stress. Just a quick look so nothing surprises her.\n\nWant help setting up a simple plan? Comment PLAN for a money check-up with a licensed financial professional.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneyhabits #budgeting #moneytips #personalfinance #financialplanning #atlanta #duluthga #johnscreek"
+}

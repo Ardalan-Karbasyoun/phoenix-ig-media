@@ -1,0 +1,164 @@
+{
+ "id": "d5_reel1_minimum_story",
+ "category": "debt",
+ "topic": "minimum-payment-trap",
+ "hook_style": "mistake-series",
+ "music": {
+  "mood": "bounce",
+  "seed": 31
+ },
+ "caption": "Jay's Money Mistakes: \"I always pay the minimum.\" 💳\n\nJay owes $2,000 on his card and pays the minimum every month. It feels responsible, but most of that payment goes to interest, so the balance barely moves and it can take years to clear.\n\nMaya's fix: pay a set amount above the minimum every month, even $50 more makes a real difference.\n\nSend this to the friend who thinks the minimum is enough 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#debtfree #creditcarddebt #moneytips #personalfinance #financialliteracy #budgeting #atlanta #duluthga #suwanee #alpharetta",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "happy",
+   "text": "\"I always pay the minimum.\"",
+   "hl": [
+    "minimum."
+   ],
+   "tag": "JAY'S MONEY MISTAKES",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "I always pay the minimum. Sounds responsible, right?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "JAY",
+   "mood": "happy",
+   "item": "card",
+   "label": "CARD BALANCE  $2,000",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay owes two thousand dollars on his card.",
+     "show": "Jay owes $2,000 on his card."
+    },
+    {
+     "spk": "JAY",
+     "say": "No stress. I never miss a payment."
+    }
+   ]
+  },
+  {
+   "type": "drain",
+   "who": "JAY",
+   "amount": 60,
+   "bg": "bad",
+   "items": [
+    {
+     "label": "Interest",
+     "amount": 35
+    },
+    {
+     "label": "Balance",
+     "amount": 25
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "But most of his minimum payment goes to interest. Only a little touches the balance.",
+     "show": "Most of his minimum goes to interest. Only a little touches the balance."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "MAYA",
+   "from": 0,
+   "to": 5,
+   "suffix": "+ years",
+   "item": "calendar",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Jay, paying just the minimum can take five years or more to clear a card like that.",
+     "show": "Jay, paying just the minimum can take 5+ years to clear a card like that."
+    },
+    {
+     "spk": "JAY",
+     "say": "Years? For two grand?"
+    }
+   ],
+   "prefix": ""
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Pick a set amount above the minimum. Same amount, every month."
+    },
+    {
+     "spk": "JAY",
+     "say": "Even fifty dollars more?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Even fifty more makes a real difference.",
+     "show": "Even $50 more makes a real difference."
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "who": "JAY",
+   "debts": [
+    {
+     "label": "Card",
+     "amount": 2000,
+     "color": "red"
+    }
+   ],
+   "order": [
+    0
+   ],
+   "label": "PAID OFF FASTER",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "More of his money hits the balance. The debt finally starts to shrink."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "The minimum"
+    },
+    {
+     "text": "keeps you stuck.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know someone who only pays the minimum?",
+   "cta": "SEND THIS TO THEM",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "The minimum keeps you stuck."
+    },
+    {
+     "spk": "N",
+     "say": "Send this to the friend who only pays the minimum."
+    }
+   ]
+  }
+ ],
+ "caption_fb": "Jay's Money Mistakes: \"I always pay the minimum.\" 💳\n\nJay owes $2,000 on his card and pays the minimum every month. It feels responsible, but most of that payment goes to interest, so the balance barely moves and it can take years to clear.\n\nMaya's fix: pay a set amount above the minimum every month, even $50 more makes a real difference.\n\nSend this to the friend who thinks the minimum is enough 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#debtfree #creditcarddebt #moneytips #personalfinance #atlanta #duluthga #suwanee"
+}

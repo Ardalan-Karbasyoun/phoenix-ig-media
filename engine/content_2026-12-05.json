@@ -1,0 +1,16 @@
+{
+ "stories": [
+  {
+   "id": "d5_story3_cta",
+   "category": "general",
+   "tag": "NO PRESSURE",
+   "tag_color": "orange",
+   "text": "Want a clear plan for 2027?",
+   "hl": ["clear", "plan"],
+   "size": 84,
+   "sub": "A calm money check-up with a licensed financial professional.",
+   "cta": "DM us \"PLAN\"",
+   "logo": true
+  }
+ ]
+}

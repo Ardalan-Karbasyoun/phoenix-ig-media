@@ -1,0 +1,141 @@
+{
+ "id": "d5_reel3_sneaky_bills_story",
+ "category": "saving",
+ "topic": "irregular-bills-sinking-fund",
+ "hook_style": "question-story",
+ "music": {
+  "mood": "drive",
+  "seed": 58
+ },
+ "caption": "The bill you forgot was coming 🚗\n\nCar registration. The yearly subscription. Holiday gifts. They're not surprises, they just don't show up every month. Lily used to scramble every time. Now she adds up those once-a-year bills, divides by 12, and sets that amount aside each month in a separate savings account.\n\nWhich bill always sneaks up on you? Tell us in the comments 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#savingmoney #sinkingfunds #budgeting #moneytips #personalfinance #financialliteracy #atlanta #lawrencevillega #duluthga #cummingga",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "LILY",
+   "mood": "shock",
+   "text": "\"Wait, that's due THIS month?\"",
+   "hl": [
+    "THIS",
+    "month?\""
+   ],
+   "tag": "SOUND FAMILIAR?",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Wait. That's due this month?"
+    }
+   ]
+  },
+  {
+   "type": "shock",
+   "who": "LILY",
+   "what": "car",
+   "label": "CAR REGISTRATION  $300",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Car registration. Three hundred dollars. Every year, Lily forgets it's coming.",
+     "show": "Car registration. $300. Every year, Lily forgets it's coming."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "LILY",
+   "items": [
+    "car",
+    "gift",
+    "phone",
+    "house"
+   ],
+   "meter": "Once a year bills",
+   "meter_value": 0.8,
+   "meter_text": "$1,800",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Add the gifts, a yearly subscription, and the home bills. About eighteen hundred dollars a year.",
+     "show": "Add gifts, a yearly subscription and home bills. About $1,800 a year."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "LILY",
+    "SAM"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "They're not surprises, Lily. They just don't come every month."
+    },
+    {
+     "spk": "SAM",
+     "say": "Divide by twelve. That's a hundred fifty a month.",
+     "show": "$1,800 divided by 12 = $150 a month."
+    }
+   ]
+  },
+  {
+   "type": "save",
+   "who": "LILY",
+   "jar": "BILLS FUND",
+   "label": "$150 A MONTH",
+   "label_color": "green",
+   "meter": "Set aside each month",
+   "amount": 150,
+   "lines": [
+    {
+     "spk": "N",
+     "say": "So Lily moves a hundred fifty dollars into a separate savings account every month.",
+     "show": "So Lily moves $150 into a separate savings account every month."
+    }
+   ]
+  },
+  {
+   "type": "relief",
+   "who": "LILY",
+   "what": "car",
+   "left": 0.6,
+   "label": "ALREADY COVERED",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "Registration's due? Already covered."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "LILY",
+    "SAM"
+   ],
+   "moral": [
+    {
+     "text": "Plan for the bills"
+    },
+    {
+     "text": "you know are coming.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Which bill always sneaks up on you?",
+   "cta": "TELL US IN THE COMMENTS",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Plan for the bills you know are coming."
+    },
+    {
+     "spk": "N",
+     "say": "Which bill always sneaks up on you? Tell us in the comments."
+    }
+   ]
+  }
+ ],
+ "caption_fb": "The bill you forgot was coming 🚗\n\nCar registration. The yearly subscription. Holiday gifts. They're not surprises, they just don't show up every month. Lily used to scramble every time. Now she adds up those once-a-year bills, divides by 12, and sets that amount aside each month in a separate savings account.\n\nWhich bill always sneaks up on you? Tell us in the comments 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#savingmoney #sinkingfunds #budgeting #moneytips #personalfinance #atlanta #lawrencevillega #duluthga"
+}
