@@ -1,0 +1,44 @@
+{
+ "stories": [
+  {
+   "id": "d6_story1_question",
+   "category": "growth",
+   "tag": "QUICK QUESTION",
+   "tag_color": "gold",
+   "text": "Does your job match your 401(k)?",
+   "hl": [
+    "match"
+   ],
+   "size": 84,
+   "sub": "Reply YES, NO or NOT SURE. No wrong answers.",
+   "cta": "Reply to this story"
+  },
+  {
+   "id": "d6_story2_tip",
+   "category": "saving",
+   "tag": "MONEY TIP",
+   "tag_color": "green",
+   "text": "Wait 24 hours before any unplanned buy.",
+   "hl": [
+    "24",
+    "hours"
+   ],
+   "size": 80,
+   "sub": "If you still want it tomorrow, then decide. December deals can wait a day."
+  },
+  {
+   "id": "d6_story3_cta",
+   "category": "general",
+   "tag": "NO PRESSURE",
+   "tag_color": "orange",
+   "text": "Ready for a surprise bill?",
+   "hl": [
+    "ready"
+   ],
+   "size": 80,
+   "sub": "A calm money check-up with a licensed financial professional.",
+   "cta": "DM us \"PLAN\"",
+   "logo": true
+  }
+ ]
+}

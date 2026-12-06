@@ -1,0 +1,134 @@
+{
+ "id": "d6_reel2_cant_work_story",
+ "category": "protection",
+ "topic": "income-if-you-cant-work",
+ "hook_style": "what-if-story",
+ "music": {
+  "mood": "warm",
+  "seed": 71
+ },
+ "caption": "What if you couldn't work for a month? 🩹\n\nSam hurt his back and was off work for three weeks. Rent, the car payment and groceries didn't stop. Because he'd planned ahead, Sam had a cushion set aside and knew what coverage his job offered, so a hard month didn't turn into a money crisis.\n\nWant to see how ready you'd be? DM us \"PLAN\" for a money check-up with a licensed financial professional.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#emergencyfund #financialplanning #moneytips #personalfinance #planahead #financialliteracy #atlanta #duluthga #lawrencevillega #roswellga",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "SAM",
+   "mood": "shock",
+   "text": "What if your paycheck stopped next week?",
+   "hl": [
+    "paycheck",
+    "stopped"
+   ],
+   "tag": "WHAT IF?",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "What if your paycheck stopped next week?"
+    }
+   ]
+  },
+  {
+   "type": "shock",
+   "who": "SAM",
+   "what": "house",
+   "label": "OUT OF WORK 3 WEEKS",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Sam hurt his back. Three weeks off work."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "SAM",
+   "items": [
+    "house",
+    "car",
+    "bill"
+   ],
+   "meter": "Bills still due",
+   "meter_value": 0.9,
+   "meter_text": "Every month",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "But rent, the car payment and groceries didn't stop."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "SAM",
+    "ROSE"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "Sam, did you have anything set aside?"
+    },
+    {
+     "spk": "SAM",
+     "say": "I did. And I'd checked what coverage my job had, before I needed it."
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "who": "SAM",
+   "label": "PLANNED AHEAD",
+   "label_color": "green",
+   "item": "calendar",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "His cushion covered the gap. A hard month, not a money crisis."
+    }
+   ]
+  },
+  {
+   "type": "relief",
+   "who": "SAM",
+   "what": "bill",
+   "left": 0.7,
+   "label": "BILLS COVERED",
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "I just focused on getting better."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "SAM",
+    "ROSE"
+   ],
+   "moral": [
+    {
+     "text": "Plan for the month"
+    },
+    {
+     "text": "you hope never comes.",
+     "hl": true
+    }
+   ],
+   "cta_top": "How ready would you be?",
+   "cta": "DM US \"PLAN\"",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Plan for the month you hope never comes."
+    },
+    {
+     "spk": "N",
+     "say": "Want to see how ready you'd be? D M us PLAN for a money check-up with a licensed financial professional."
+    }
+   ]
+  }
+ ],
+ "caption_fb": "What if you couldn't work for a month? 🩹\n\nSam hurt his back and was off work for three weeks. Rent, the car payment and groceries didn't stop. Because he'd planned ahead, Sam had a cushion set aside and knew what coverage his job offered, so a hard month didn't turn into a money crisis.\n\nWant to see how ready you'd be? Comment PLAN for a money check-up with a licensed financial professional.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#emergencyfund #financialplanning #moneytips #personalfinance #planahead #atlanta #duluthga #lawrencevillega"
+}

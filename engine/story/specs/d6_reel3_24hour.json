@@ -1,0 +1,135 @@
+{
+ "id": "d6_reel3_24hour_story",
+ "category": "saving",
+ "topic": "24-hour-rule-impulse-buys",
+ "hook_style": "habit-series",
+ "music": {
+  "mood": "drive",
+  "seed": 82
+ },
+ "caption": "Maya's Boring Habits: the 24-hour rule 🛒\n\nWhen Maya wants something she didn't plan for, she puts it in the cart and waits a day. Half the time, she doesn't want it anymore. In December, with all the holiday deals, that one rule saves her real money.\n\nWhat's the last thing you bought that you didn't need? Tell us in the comments 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#savingmoney #budgeting #moneyhabits #holidayshopping #moneytips #personalfinance #atlanta #duluthga #suwanee #cummingga",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MAYA",
+   "mood": "happy",
+   "text": "Wait 24 hours. Then decide.",
+   "hl": [
+    "24",
+    "hours."
+   ],
+   "tag": "MAYA'S BORING HABITS",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Wait twenty four hours. Then decide."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "JAY",
+   "mood": "happy",
+   "item": "phone",
+   "label": "FLASH SALE",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "It's on sale! I have to buy it right now!"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "who": "MAYA",
+   "label": "THE 24-HOUR RULE",
+   "label_color": "green",
+   "item": "phone",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "When I want something I didn't plan for, I put it in the cart and wait a day."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "gift",
+    "phone",
+    "coffee"
+   ],
+   "meter": "Still want it?",
+   "meter_value": 0.5,
+   "meter_text": "About half",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Half the time, the next day, I don't even want it anymore."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "But the deals are everywhere in December."
+    },
+    {
+     "spk": "MAYA",
+     "say": "That's exactly when it saves me the most."
+    }
+   ]
+  },
+  {
+   "type": "relief",
+   "who": "JAY",
+   "what": "phone",
+   "left": 0.7,
+   "label": "CART CLOSED",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay waits a day. The cart stays closed. The money stays his."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "If you still want it tomorrow,"
+    },
+    {
+     "text": "then decide.",
+     "hl": true
+    }
+   ],
+   "cta_top": "What's the last thing you didn't need?",
+   "cta": "TELL US IN THE COMMENTS",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "If you still want it tomorrow, then decide."
+    },
+    {
+     "spk": "N",
+     "say": "What's the last thing you bought that you didn't need? Tell us in the comments."
+    }
+   ]
+  }
+ ],
+ "caption_fb": "Maya's Boring Habits: the 24-hour rule 🛒\n\nWhen Maya wants something she didn't plan for, she puts it in the cart and waits a day. Half the time, she doesn't want it anymore. In December, with all the holiday deals, that one rule saves her real money.\n\nWhat's the last thing you bought that you didn't need? Tell us in the comments 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#savingmoney #budgeting #moneyhabits #moneytips #personalfinance #atlanta #duluthga #suwanee"
+}

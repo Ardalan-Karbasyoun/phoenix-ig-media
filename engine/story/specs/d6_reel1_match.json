@@ -1,0 +1,142 @@
+{
+ "id": "d6_reel1_match_story",
+ "category": "growth",
+ "topic": "employer-401k-match",
+ "hook_style": "mistake-series",
+ "music": {
+  "mood": "bounce",
+  "seed": 63
+ },
+ "caption": "Jay's Money Mistakes: skipping the 401(k) match 🎁\n\nJay's job matches what he puts in his 401(k), up to a set amount. Jay puts in nothing, so he gets nothing. Maya puts in just enough to get the full match, and her employer adds the same amount on top.\n\nIf your job offers a match, check that you're getting all of it.\n\nSend this to the friend who never signed up 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#401k #retirementplanning #moneytips #personalfinance #financialliteracy #investingforbeginners #atlanta #duluthga #alpharetta #johnscreek",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "happy",
+   "text": "\"I'll sign up for the 401(k) later.\"",
+   "hl": [
+    "later.\""
+   ],
+   "tag": "JAY'S MONEY MISTAKES",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "I'll sign up for the 401 k later. Famous last words."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "phone",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Jay, your job matches what you put in, up to three percent.",
+     "show": "Jay, your job matches what you put in, up to 3%."
+    },
+    {
+     "spk": "JAY",
+     "say": "Matches? Like, they add money?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "chart",
+    "calendar",
+    "phone"
+   ],
+   "meter": "Maya's match",
+   "meter_value": 1.0,
+   "meter_text": "Full match",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Maya puts in three percent. Her employer adds three percent more. Every single paycheck.",
+     "show": "Maya puts in 3%. Her employer adds 3% more. Every paycheck."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "JAY",
+   "mood": "sad",
+   "item": "chart",
+   "label": "JAY'S MATCH: $0",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay puts in nothing. So the match he gets is nothing too."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "phone",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "So I've been skipping free money?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Pretty much. Check your benefits portal today."
+    }
+   ]
+  },
+  {
+   "type": "relief",
+   "who": "JAY",
+   "what": "chart",
+   "left": 0.6,
+   "label": "MATCH UNLOCKED",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay signs up for the full match. Same paycheck habits, more going toward his future."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Get the full match"
+    },
+    {
+     "text": "if your job offers one.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know someone who never signed up?",
+   "cta": "SEND THIS TO THEM",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "If your job offers a match, get all of it."
+    },
+    {
+     "spk": "N",
+     "say": "Send this to the friend who never signed up."
+    }
+   ]
+  }
+ ],
+ "caption_fb": "Jay's Money Mistakes: skipping the 401(k) match 🎁\n\nJay's job matches what he puts in his 401(k), up to a set amount. Jay puts in nothing, so he gets nothing. Maya puts in just enough to get the full match, and her employer adds the same amount on top.\n\nIf your job offers a match, check that you're getting all of it.\n\nSend this to the friend who never signed up 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#401k #retirementplanning #moneytips #personalfinance #investingforbeginners #atlanta #duluthga #alpharetta"
+}
