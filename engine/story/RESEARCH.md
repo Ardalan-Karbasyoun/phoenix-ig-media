@@ -2,6 +2,14 @@
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
+## 2026-12-06 (Meta Business Suite insights, read in Chrome)
+- New cartoon story Reels, Dec 1 to Dec 6: about 1,470 Instagram views across 19 Reels. Instagram account views were 84, 94, 102, 370, 372 a day on Dec 1 to Dec 5.
+- Best: Jay's "I always pay the minimum" 356 views (reach 122, avg play 9 s), Jay's "It's only $12 a month" 210, "Same $200 a month" 123 (10 interactions, the most likes, shares and saves).
+- Worst: Reels that opened on insurance or a dry lesson: "If you were gone tomorrow" 6, "Waiting to get covered" 8, the 401k retirement Reel 10, Rule of 72 17.
+- Follows from Reels: 0 so far (23 Instagram followers).
+- Older run on this account (about Dec 11, 2025 to mid April 2026, talking head and quote Reels, 2 to 3 a day): most Instagram Reels got 25 to 160 views, best 158. Facebook copies of the quote Reels did better, best 493.
+- Result: added GROWTH.md rules 10 to 12 (confession hook, story first and sell last, follow ask) for new Reels from Dec 7 on.
+
 ## 2026-12-02 (first pass, search "money tips")
 Seen (approx. likes / comments):
 - Budget split by % of take-home pay, example used a $6,000/month income: 4.6K likes, 16K comments. Most top comments mocked the income as unrealistic ("people barely make $3,500"). Lesson: use REALISTIC Atlanta incomes ($2,500 to $4,000 a month take-home) or people tune out. Controversy drives comments, but we want agreement, not ridicule.

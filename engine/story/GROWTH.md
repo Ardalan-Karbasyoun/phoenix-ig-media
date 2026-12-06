@@ -20,6 +20,10 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
 7. MEASURE (from Meta Business Suite when Chrome is available): per Reel views, % past 3 seconds (or average watch time / length), follows per 100 views, shares, saves, DMs. Make more of what beats these targets; drop formats that miss 2 times in a row.
 8. WEEKLY CREATOR STUDY (Monday 9:13 PM run): visit 3 to 5 big or fast-growing finance accounts on Browser 1 (read only), look at their last 10 posts, note which got far more views than usual and why, log it in RESEARCH.md, and pick 1 new idea to test that week. Never copy their scripts, characters or wording.
 9. NEVER: buy followers, follow/unfollow tricks, engagement pods, fake comments, fake testimonials, income claims, products/rates/guarantees.
+10. CONFESSION HOOK (Ardalan, Dec 6, 2026): the first scene opens with the character's own money mistake as a confession in their own words, e.g. Jay saying "I always pay the minimum." Never open with a lesson or a pitch.
+11. STORY FIRST, SELL LAST (Ardalan, Dec 6, 2026): never open on insurance, coverage or "protect your family". Tell the story first, and put the single CTA (DM us PLAN on Instagram, Comment PLAN on Facebook) only in the last scene.
+12. FOLLOW ASK (Ardalan, Dec 6, 2026): every Reel's last line also asks for the follow, worded for its series, e.g. "Follow for the next one of Jay's mistakes" or "Follow for Maya's next boring habit."
+Rules 10 to 12 apply to new Reels only. Leave Reels that are already scheduled as they are. Crossposting to Facebook and the pace of 3 Reels a day stay the same.
 
 ## Approved by Ardalan (Dec 2, 2026, 11:36 PM)
 - Every Reel is also posted to the Phoenix Financial Partners Facebook page (same video, same time).
