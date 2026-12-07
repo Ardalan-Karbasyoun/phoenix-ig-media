@@ -23,7 +23,10 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
 10. CONFESSION HOOK (Ardalan, Dec 6, 2026): the first scene opens with the character's own money mistake as a confession in their own words, e.g. Jay saying "I always pay the minimum." Never open with a lesson or a pitch.
 11. STORY FIRST, SELL LAST (Ardalan, Dec 6, 2026): never open on insurance, coverage or "protect your family". Tell the story first, and put the single CTA (DM us PLAN on Instagram, Comment PLAN on Facebook) only in the last scene.
 12. FOLLOW ASK (Ardalan, Dec 6, 2026): every Reel's last line also asks for the follow, worded for its series, e.g. "Follow for the next one of Jay's mistakes" or "Follow for Maya's next boring habit."
-Rules 10 to 12 apply to new Reels only. Leave Reels that are already scheduled as they are. Crossposting to Facebook and the pace of 3 Reels a day stay the same.
+13. JAY DAILY (weekly coach, Dec 6, 2026): 2 of the top 3 Reels this week were Jay's Money Mistakes confessions (356 and 210 views vs 6 to 17 for lesson or insurance openers). Make one of each day's 3 Reels a Jay's Money Mistakes episode.
+14. SEND-WORTHY COMPARISON (weekly coach, Dec 6, 2026): "Same $200 a month" got the most likes, shares and saves of the week, and shares (6) beat comments (0). Every other day, one Reel shows the same money in two side by side choices with the end numbers on screen, and its last line says who to send it to ("Send this to the friend who...").
+15. ONE WORD COMMENT PICK (weekly coach, Dec 6, 2026): open questions got 0 comments on 29 posts. For the daily question Reel (rule 5), make the answer one word shown on screen in the last scene, e.g. "Comment JAY or MAYA". On that Reel only, this replaces the PLAN line; the other Reels still carry the daily offer (rule 3).
+Rules 10 to 15 apply to new Reels only. Leave Reels that are already scheduled as they are. Crossposting to Facebook and the pace of 3 Reels a day stay the same.
 
 ## Approved by Ardalan (Dec 2, 2026, 11:36 PM)
 - Every Reel is also posted to the Phoenix Financial Partners Facebook page (same video, same time).

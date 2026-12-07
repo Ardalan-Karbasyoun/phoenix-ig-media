@@ -2,6 +2,13 @@
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
+## Weekly coach 2026-12-06 (week Nov 30 to Dec 6)
+Numbers (GoHighLevel statistics, last 7 days, IG + FB): 29 posts, 2,415 impressions (up about 395% on the week before), reach 1,675, 31 likes, 6 shares (all Instagram), 0 comments, followers +1 (Facebook) and 0 (Instagram). Facebook copies got more impressions (1,497) than Instagram (918). Real Instagram DMs from Reels: 0 (only Ardalan's test account).
+- WON: confession hooks from Jay's Money Mistakes ("I always pay the minimum" 356 views, "It's only $12 a month" 210). "Same $200 a month" (two choices, same money, numbers on screen) had fewer views (123) but the most likes, shares and saves.
+- LOST: openers about insurance, coverage or retirement accounts (6 to 17 views). Open questions at the end got 0 comments all week. "DM us PLAN" got 0 DMs from 14 Instagram Reels.
+- WHY (psychology): a confession is a curiosity gap plus "that's me" recognition, so people stay past 3 seconds. Side by side numbers are useful enough to save and send, and Instagram leans on sends per reach, watch time and likes per reach to push Reels to new people. An open question asks for effort; a one word pick (like the Facebook SALARY or LEFTOVER poll that booked a call this week) is easy to answer.
+- Result: added GROWTH.md rules 13 to 15 (Jay daily, send-worthy money comparison, one word comment pick).
+
 ## 2026-12-06 (Meta Business Suite insights, read in Chrome)
 - New cartoon story Reels, Dec 1 to Dec 6: about 1,470 Instagram views across 19 Reels. Instagram account views were 84, 94, 102, 370, 372 a day on Dec 1 to Dec 5.
 - Best: Jay's "I always pay the minimum" 356 views (reach 122, avg play 9 s), Jay's "It's only $12 a month" 210, "Same $200 a month" 123 (10 interactions, the most likes, shares and saves).
