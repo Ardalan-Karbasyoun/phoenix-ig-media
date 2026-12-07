@@ -42,3 +42,11 @@ date,slot,type,id,topic,hook_style,hook,ghl_post_id,media_url,category,perf
 2026-12-06,09:00,story,d6_story1_question,401k-match-question,question,Does your job match your 401(k)?,6b14c39d0a47ac81749118f6,media/2026-12-06/d6_story1_question.jpg,growth,scheduled
 2026-12-06,14:00,story,d6_story2_tip,24-hour-rule-tip,tip,Wait 24 hours before any unplanned buy.,6b14c39eaa3fcd8280e1368e,media/2026-12-06/d6_story2_tip.jpg,saving,scheduled
 2026-12-06,20:00,story,d6_story3_cta,check-up-offer,cta,Ready for a surprise bill?,6b14c39f921be2222cb8bbd9,media/2026-12-06/d6_story3_cta.jpg,general,scheduled
+2026-12-07,08:00,reel,(none),,,,,,,"missed (nightly build could not push to GitHub Dec 6)"
+2026-12-07,12:30,reel,d7_reel1_split_gifts_story,pay-later-holiday-gifts,mistake-series,"""I split every gift into 4 payments.""",6b16c98cbc738b6cda816852,media/2026-12-07/d7_reel1_split_gifts_story.mp4,debt,scheduled (built from chat Dec 7 10 AM)
+2026-12-07,12:30,reel-fb,d7_reel1_split_gifts_story,pay-later-holiday-gifts,mistake-series,"""I split every gift into 4 payments.""",6b16c98dbe87c3cdd6569cd6,media/2026-12-07/d7_reel1_split_gifts_story.mp4,debt,scheduled
+2026-12-07,19:00,reel,d7_reel2_pay_first_story,set-aside-first-vs-leftovers,same-money-two-choices,"Same $3,000 paycheck. Two different years.",6b16c98d44c2a9fe60e149f2,media/2026-12-07/d7_reel2_pay_first_story.mp4,general,scheduled (built from chat Dec 7 10 AM)
+2026-12-07,19:00,reel-fb,d7_reel2_pay_first_story,set-aside-first-vs-leftovers,same-money-two-choices,"Same $3,000 paycheck. Two different years.",6b16c98e875ac5cd4d04e594,media/2026-12-07/d7_reel2_pay_first_story.mp4,general,scheduled
+2026-12-07,09:00,story,(none),,,,,,,"missed (nightly build could not push to GitHub Dec 6)"
+2026-12-07,14:00,story,d7_story2_tip,list-whats-due-tip,tip,Before you split a payment list what's due next month.,6b16c98eec2766e921479ffd,media/2026-12-07/d7_story2_tip.jpg,debt,scheduled
+2026-12-07,20:00,story,d7_story3_cta,check-up-offer,cta,Not sure where your paycheck goes?,6b16c98f18e9bb113bcdb17d,media/2026-12-07/d7_story3_cta.jpg,general,scheduled
