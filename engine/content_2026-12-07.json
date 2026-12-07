@@ -1,0 +1,26 @@
+{
+ "stories": [
+  {
+   "id": "d7_story2_tip",
+   "category": "debt",
+   "tag": "MONEY TIP",
+   "tag_color": "green",
+   "text": "Before you split a payment, list what's due next month.",
+   "hl": ["due", "next", "month."],
+   "size": 72,
+   "sub": "Small payments add up when they all land in January."
+  },
+  {
+   "id": "d7_story3_cta",
+   "category": "general",
+   "tag": "NO PRESSURE",
+   "tag_color": "orange",
+   "text": "Not sure where your paycheck goes?",
+   "hl": ["paycheck"],
+   "size": 78,
+   "sub": "A calm money check-up with a licensed financial professional.",
+   "cta": "DM us \"PLAN\"",
+   "logo": true
+  }
+ ]
+}

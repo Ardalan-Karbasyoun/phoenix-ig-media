@@ -1,0 +1,159 @@
+{
+ "id": "d7_reel2_pay_first_story",
+ "category": "general",
+ "topic": "set-aside-first-vs-leftovers",
+ "hook_style": "same-money-two-choices",
+ "music": {
+  "mood": "lift",
+  "seed": 58
+ },
+ "caption": "Same $3,000 paycheck. Two different years. 💡\n\nJay spends first and sets aside whatever is left. Most months, nothing is left. Maya moves $150 aside the day she gets paid, then lives on the rest.\n\nA year later: Jay has $0 set aside. Maya has $1,800.\n\nSame paycheck. The only difference is the order.\n\nSend this to the friend who always says \"I'll save what's left.\" 👇\nAre you a JAY or a MAYA? Comment one word.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#payyourselffirst #moneyhabits #budgeting #moneytips #personalfinance #financialliteracy #atlanta #duluthga #roswellga #cummingga\n#ArdalanKarbasyoun",
+ "caption_fb": "Same $3,000 paycheck. Two different years. 💡\n\nJay spends first and sets aside whatever is left. Most months, nothing is left. Maya moves $150 aside the day she gets paid, then lives on the rest.\n\nA year later: Jay has $0 set aside. Maya has $1,800.\n\nSame paycheck. The only difference is the order.\n\nSend this to the friend who always says \"I'll save what's left.\" 👇\nAre you a JAY or a MAYA? Comment one word.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#payyourselffirst #moneyhabits #budgeting #moneytips #personalfinance #atlanta #duluthga #roswellga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "text": "Same $3,000 paycheck. Two different years.",
+   "hl": [
+    "Same",
+    "different"
+   ],
+   "tag": "SAME MONEY, TWO CHOICES",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Same three thousand dollar paycheck. Two very different years."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "JAY",
+   "mood": "happy",
+   "item": "phone",
+   "label": "PAYCHECK  $3,000",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I spend first, and I'll save whatever's left."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "bg": "bad",
+   "items": [
+    "bill",
+    "food",
+    "bag"
+   ],
+   "meter": "Left over",
+   "meter_value": 0.02,
+   "meter_text": "$0",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Most months, there's nothing left."
+    },
+    {
+     "spk": "JAY",
+     "say": "Next month for sure."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "MAYA",
+   "from": 0,
+   "to": 1800,
+   "prefix": "$",
+   "suffix": "",
+   "item": "calendar",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "I move one hundred fifty dollars aside the day I get paid. Then I live on the rest.",
+     "show": "I move $150 aside the day I get paid. Then I live on the rest."
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "left": {
+    "title": "JAY, 1 YEAR LATER",
+    "value": "$0 set aside",
+    "color": "red",
+    "mood": "shock"
+   },
+   "right": {
+    "title": "MAYA, 1 YEAR LATER",
+    "value": "$1,800 set aside",
+    "color": "green",
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "spk": "N",
+     "say": "One year later. Jay has zero. Maya has eighteen hundred dollars.",
+     "show": "1 year later. Jay: $0. Maya: $1,800."
+    },
+    {
+     "spk": "JAY",
+     "say": "Wait, we make the same money!"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Same paycheck. I just changed the order."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Set it aside first."
+    },
+    {
+     "text": "Spend the rest.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know someone who saves what's left?",
+   "cta": "SEND THIS TO THEM",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Set it aside first. Spend the rest."
+    },
+    {
+     "spk": "N",
+     "say": "Send this to the friend who always says, I'll save what's left. And follow for more Jay and Maya."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "d7_reel1_split_gifts_story",
+ "category": "debt",
+ "topic": "pay-later-holiday-gifts",
+ "hook_style": "mistake-series",
+ "music": {
+  "mood": "hype",
+  "seed": 47
+ },
+ "caption": "Jay's Money Mistakes: \"I split every gift into 4 payments.\" 🎁\n\nEach one looked small, $25 here, $40 there. Then January came and six of them were due at the same time, right next to rent.\n\nMaya's habit: before she splits anything, she writes down what's already due next month. If it doesn't fit the list, it waits.\n\nWant help seeing where your money goes each month? DM us \"PLAN\" for a money check-up with a licensed financial professional.\n\nFollow for the next one of Jay's mistakes.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#holidayshopping #buynowpaylater #moneytips #personalfinance #budgeting #moneyhabits #atlanta #duluthga #lawrencevillega #johnscreek\n#ArdalanKarbasyoun",
+ "caption_fb": "Jay's Money Mistakes: \"I split every gift into 4 payments.\" 🎁\n\nEach one looked small, $25 here, $40 there. Then January came and six of them were due at the same time, right next to rent.\n\nMaya's habit: before she splits anything, she writes down what's already due next month. If it doesn't fit the list, it waits.\n\nWant help seeing where your money goes each month? Comment PLAN for a money check-up with a licensed financial professional.\n\nFollow for the next one of Jay's mistakes.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#holidayshopping #buynowpaylater #moneytips #personalfinance #budgeting #atlanta #duluthga #lawrencevillega\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "happy",
+   "text": "\"I split every gift into 4 payments.\"",
+   "hl": [
+    "4",
+    "payments.\""
+   ],
+   "tag": "JAY'S MONEY MISTAKES",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I split every gift into four payments. What could go wrong?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "items": [
+    "gift",
+    "phone",
+    "bag"
+   ],
+   "meter": "Each payment",
+   "meter_value": 0.25,
+   "meter_text": "Looks small",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Twenty five dollars here. Forty dollars there. Each one looks tiny.",
+     "show": "$25 here. $40 there. Each one looks tiny."
+    },
+    {
+     "spk": "JAY",
+     "say": "It's basically free!"
+    }
+   ]
+  },
+  {
+   "type": "skip",
+   "text": "Then January comes...",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Then January comes."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "bg": "bad",
+   "items": [
+    "bill",
+    "calendar",
+    "card"
+   ],
+   "meter": "Left after January bills",
+   "meter_value": 0.15,
+   "meter_text": "Tight month",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Six of those payments land in the same month, right next to rent.",
+     "show": "6 of those payments land in the same month, right next to rent."
+    },
+    {
+     "spk": "JAY",
+     "say": "Wait, those were all due now?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "MAYA'S HABIT",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Before I split anything, I write down what's already due next month."
+    },
+    {
+     "spk": "MAYA",
+     "say": "If it doesn't fit the list, it waits."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "MAYA",
+   "mood": "happy",
+   "item": "calendar",
+   "label": "NO JANUARY SURPRISE",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Same gifts. No surprise in January."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Small payments"
+    },
+    {
+     "text": "still add up.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Want to see where your money goes?",
+   "cta": "DM US \"PLAN\"",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Small payments still add up."
+    },
+    {
+     "spk": "N",
+     "say": "D M us PLAN for a money check-up with a licensed financial professional. And follow for the next one of Jay's mistakes."
+    }
+   ]
+  }
+ ]
+}
