@@ -1,0 +1,125 @@
+{
+ "id": "d8_reel3_money_map_story",
+ "category": "protection",
+ "topic": "couples-shared-money-list",
+ "hook_style": "confession-story",
+ "music": {
+  "mood": "warm",
+  "seed": 83
+ },
+ "caption": "Rose's confession: \"I never knew where any of our accounts were.\" 🗂️\n\nHer husband handled all the bills for 30 years. Then he was away for two weeks, a bill came due, and Rose didn't know the login or who to call.\n\nThe fix is simple: once a year, sit down together and make one list. What you have, where it is, and who to call. Both of you keep a copy.\n\nKnow a couple where one person handles all the money? Send this to them.\n\nFollow for more of Rose's stories.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytalk #couplesandmoney #familyfinances #moneytips #personalfinance #planningahead #atlanta #duluthga #lawrencevillega #cummingga\n#ArdalanKarbasyoun",
+ "caption_fb": "Rose's confession: \"I never knew where any of our accounts were.\" 🗂️\n\nHer husband handled all the bills for 30 years. Then he was away for two weeks, a bill came due, and Rose didn't know the login or who to call.\n\nThe fix is simple: once a year, sit down together and make one list. What you have, where it is, and who to call. Both of you keep a copy.\n\nKnow a couple where one person handles all the money? Share this with them.\n\nFollow for more of Rose's stories.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytalk #couplesandmoney #familyfinances #moneytips #personalfinance #atlanta #duluthga #cummingga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "ROSE",
+   "mood": "sad",
+   "text": "\"I never knew where any of our accounts were.\"",
+   "hl": [
+    "never",
+    "knew"
+   ],
+   "tag": "ROSE'S STORY",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "I never knew where any of our accounts were."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "ROSE",
+   "mood": "calm",
+   "item": "house",
+   "label": "30 YEARS",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "My husband handled all the bills for thirty years. I never had to think about it.",
+     "show": "My husband handled all the bills for 30 years. I never had to think about it."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "ROSE",
+   "bg": "bad",
+   "items": [
+    "phone",
+    "bill",
+    "calendar"
+   ],
+   "meter": "What Rose knew",
+   "meter_value": 0.1,
+   "meter_text": "Almost nothing",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Then he was away for two weeks. A bill came due, and Rose didn't know the login or who to call."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "ROSE",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "ONE LIST",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Once a year, sit down together and make one list."
+    },
+    {
+     "spk": "MAYA",
+     "say": "What you have, where it is, and who to call."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "ROSE",
+   "mood": "happy",
+   "item": "shield",
+   "label": "BOTH OF YOU KNOW",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "Now we both keep a copy. I wish we'd done it years ago."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "ROSE",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "If one person knows everything,"
+    },
+    {
+     "text": "make it two.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know a couple like this?",
+   "cta": "SEND THIS TO THEM",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "If one person knows everything, make it two."
+    },
+    {
+     "spk": "N",
+     "say": "Send this to a couple where one person handles all the money. And follow for more of Rose's stories."
+    }
+   ]
+  }
+ ]
+}

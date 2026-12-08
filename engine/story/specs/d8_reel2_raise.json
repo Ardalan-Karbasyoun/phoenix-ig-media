@@ -1,0 +1,138 @@
+{
+ "id": "d8_reel2_raise_story",
+ "category": "growth",
+ "topic": "raise-lifestyle-creep",
+ "hook_style": "this-or-that-story",
+ "music": {
+  "mood": "bounce",
+  "seed": 82
+ },
+ "caption": "Same raise. Two different choices. 📈\n\nJay got a $300 a month raise and upgraded his phone and his car payment the same week. A year later, nothing changed except his bills.\n\nMaya got the same raise, kept living the same, and moved half of it aside every month. A year later she has $1,800 she didn't have before.\n\nWhich one are you? Comment JAY or MAYA 👇\n\nFollow for Maya's next boring habit.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#raise #lifestylecreep #moneyhabits #moneytips #personalfinance #budgeting #atlanta #duluthga #johnscreek #roswellga\n#ArdalanKarbasyoun",
+ "caption_fb": "Same raise. Two different choices. 📈\n\nJay got a $300 a month raise and upgraded his phone and his car payment the same week. A year later, nothing changed except his bills.\n\nMaya got the same raise, kept living the same, and moved half of it aside every month. A year later she has $1,800 she didn't have before.\n\nWhich one are you? Comment JAY or MAYA 👇\n\nFollow for Maya's next boring habit.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#raise #lifestylecreep #moneyhabits #moneytips #personalfinance #atlanta #duluthga #roswellga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "text": "\"I got a raise!\" Now what?",
+   "hl": [
+    "raise!\""
+   ],
+   "tag": "JAY OR MAYA?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I got a raise!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Me too. Now what?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "items": [
+    "phone",
+    "car",
+    "bag"
+   ],
+   "meter": "New monthly bills",
+   "meter_value": 0.9,
+   "meter_text": "All of it",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay gets three hundred more a month, and upgrades his phone and his car that same week.",
+     "show": "Jay gets $300 more a month, and upgrades his phone and his car that same week."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "MAYA",
+   "mood": "think",
+   "item": "calendar",
+   "label": "HALF THE RAISE",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "I keep living the same. Half the raise moves aside every month.",
+     "show": "I keep living the same. Half the raise moves aside every month."
+    }
+   ]
+  },
+  {
+   "type": "skip",
+   "text": "One year later...",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "One year later."
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "left": {
+    "title": "JAY",
+    "value": "Bigger bills",
+    "color": "red",
+    "mood": "sad"
+   },
+   "right": {
+    "title": "MAYA",
+    "value": "$1,800 aside",
+    "color": "green",
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Same raise. I just have bigger bills."
+    },
+    {
+     "spk": "MAYA",
+     "say": "I have eighteen hundred dollars I didn't have before.",
+     "show": "I have $1,800 I didn't have before."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "A raise only helps"
+    },
+    {
+     "text": "if some of it stays.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Which one are you?",
+   "cta": "COMMENT JAY OR MAYA",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "A raise only helps if some of it stays."
+    },
+    {
+     "spk": "N",
+     "say": "Which one are you? Comment Jay or Maya. And follow for Maya's next boring habit."
+    }
+   ]
+  }
+ ]
+}

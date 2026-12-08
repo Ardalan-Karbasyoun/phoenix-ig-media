@@ -1,0 +1,152 @@
+{
+ "id": "d8_reel1_cushion_story",
+ "category": "saving",
+ "topic": "starter-cushion-vs-card",
+ "hook_style": "mistake-series",
+ "music": {
+  "mood": "hype",
+  "seed": 81
+ },
+ "caption": "Jay's Money Mistakes: \"I don't need a cushion. I have a credit card.\" 🚗\n\nThen the car needed a $900 repair. It went on the card, and the card took months to clear.\n\nMaya's habit: $25 every payday into a separate cushion, before anything else. Small, boring, and it adds up to about $650 in six months.\n\nWant help finding room for a cushion? DM us \"PLAN\" for a money check-up with a licensed financial professional.\n\nFollow for the next one of Jay's mistakes.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#emergencyfund #moneytips #personalfinance #budgeting #moneyhabits #financialliteracy #atlanta #duluthga #suwaneega #alpharettaga\n#ArdalanKarbasyoun",
+ "caption_fb": "Jay's Money Mistakes: \"I don't need a cushion. I have a credit card.\" 🚗\n\nThen the car needed a $900 repair. It went on the card, and the card took months to clear.\n\nMaya's habit: $25 every payday into a separate cushion, before anything else. Small, boring, and it adds up to about $650 in six months.\n\nWant help finding room for a cushion? Comment PLAN for a money check-up with a licensed financial professional.\n\nFollow for the next one of Jay's mistakes.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#emergencyfund #moneytips #personalfinance #budgeting #moneyhabits #atlanta #duluthga #suwaneega\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "happy",
+   "text": "\"I don't need a cushion. I have a credit card.\"",
+   "hl": [
+    "credit",
+    "card.\""
+   ],
+   "tag": "JAY'S MONEY MISTAKES",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I don't need a cushion. I have a credit card."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "JAY",
+   "mood": "happy",
+   "item": "car",
+   "label": "LIFE IS GOOD",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay spends every paycheck. Nothing set aside."
+    },
+    {
+     "spk": "JAY",
+     "say": "If something comes up, I'll just swipe."
+    }
+   ]
+  },
+  {
+   "type": "shock",
+   "who": "JAY",
+   "what": "car",
+   "label": "REPAIR  $900",
+   "debt": 900,
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Then the car breaks down. Nine hundred dollars.",
+     "show": "Then the car breaks down. $900."
+    },
+    {
+     "spk": "JAY",
+     "say": "Okay. On the card it goes."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "bg": "bad",
+   "items": [
+    "card",
+    "calendar",
+    "bill"
+   ],
+   "meter": "Card cleared",
+   "meter_value": 0.2,
+   "meter_text": "Months to go",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "And that one repair follows him for months.",
+     "show": "And that one repair follows him for months."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "MAYA'S HABIT",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Every payday, twenty five dollars goes into a separate cushion first.",
+     "show": "Every payday, $25 goes into a separate cushion first."
+    },
+    {
+     "spk": "JAY",
+     "say": "Twenty five? That's it?"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "MAYA",
+   "from": 0,
+   "to": 650,
+   "prefix": "$",
+   "suffix": "",
+   "item": "calendar",
+   "label": "IN 6 MONTHS",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "That's about six hundred fifty dollars in six months. Boring, but it's there when the car isn't.",
+     "show": "About $650 in 6 months. Boring, but it's there."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Start small."
+    },
+    {
+     "text": "Start this payday.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Want help finding room for it?",
+   "cta": "DM US \"PLAN\"",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Start small. Start this payday."
+    },
+    {
+     "spk": "N",
+     "say": "D M us PLAN for a money check-up with a licensed financial professional. And follow for the next one of Jay's mistakes."
+    }
+   ]
+  }
+ ]
+}

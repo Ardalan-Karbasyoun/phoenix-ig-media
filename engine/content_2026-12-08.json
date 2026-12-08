@@ -1,0 +1,44 @@
+{
+ "stories": [
+  {
+   "id": "d8_story1_question",
+   "category": "saving",
+   "tag": "QUICK POLL",
+   "tag_color": "orange",
+   "text": "If the car broke down tomorrow, what would you use?",
+   "hl": [
+    "car",
+    "tomorrow,"
+   ],
+   "size": 70,
+   "sub": "Card or cushion? No judgment, just curious."
+  },
+  {
+   "id": "d8_story2_tip",
+   "category": "growth",
+   "tag": "MONEY TIP",
+   "tag_color": "green",
+   "text": "Next raise? Move half of it aside before you get used to it.",
+   "hl": [
+    "half"
+   ],
+   "size": 70,
+   "sub": "You can't miss money you never started spending."
+  },
+  {
+   "id": "d8_story3_cta",
+   "category": "general",
+   "tag": "NO PRESSURE",
+   "tag_color": "orange",
+   "text": "Want a second set of eyes on your money?",
+   "hl": [
+    "second",
+    "eyes"
+   ],
+   "size": 76,
+   "sub": "A calm money check-up with a licensed financial professional.",
+   "cta": "DM us \"PLAN\"",
+   "logo": true
+  }
+ ]
+}
