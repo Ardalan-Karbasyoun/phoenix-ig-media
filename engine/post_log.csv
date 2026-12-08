@@ -50,3 +50,12 @@ date,slot,type,id,topic,hook_style,hook,ghl_post_id,media_url,category,perf
 2026-12-07,09:00,story,(none),,,,,,,"missed (nightly build could not push to GitHub Dec 6)"
 2026-12-07,14:00,story,d7_story2_tip,list-whats-due-tip,tip,Before you split a payment list what's due next month.,6b16c98eec2766e921479ffd,media/2026-12-07/d7_story2_tip.jpg,debt,scheduled
 2026-12-07,20:00,story,d7_story3_cta,check-up-offer,cta,Not sure where your paycheck goes?,6b16c98f18e9bb113bcdb17d,media/2026-12-07/d7_story3_cta.jpg,general,scheduled
+2026-12-08,08:00,reel,d8_reel1_cushion_story,starter-cushion-vs-card,mistake-series,"""I don't need a cushion. I have a credit card.""",6b175f1553b60b8f6583e908,media/2026-12-08/d8_reel1_cushion_story.mp4,saving,scheduled (built from chat Dec 7 8:35 PM; nightly build did not run)
+2026-12-08,08:00,reel-fb,d8_reel1_cushion_story,starter-cushion-vs-card,mistake-series,"""I don't need a cushion. I have a credit card.""",6b175f15253d52580301c908,media/2026-12-08/d8_reel1_cushion_story.mp4,saving,scheduled
+2026-12-08,12:30,reel,d8_reel2_raise_story,raise-lifestyle-creep,this-or-that-story,"""I got a raise!"" Now what?",6b175f15f9a6a145a0ac184c,media/2026-12-08/d8_reel2_raise_story.mp4,growth,scheduled (built from chat Dec 7 8:35 PM)
+2026-12-08,12:30,reel-fb,d8_reel2_raise_story,raise-lifestyle-creep,this-or-that-story,"""I got a raise!"" Now what?",6b175f16c97ad9d1c81d28a6,media/2026-12-08/d8_reel2_raise_story.mp4,growth,scheduled
+2026-12-08,19:00,reel,d8_reel3_money_map_story,couples-shared-money-list,confession-story,"""I never knew where any of our accounts were.""",6b175f1603adeac43c5514b7,media/2026-12-08/d8_reel3_money_map_story.mp4,protection,scheduled (built from chat Dec 7 8:35 PM)
+2026-12-08,19:00,reel-fb,d8_reel3_money_map_story,couples-shared-money-list,confession-story,"""I never knew where any of our accounts were.""",6b175f16be87c3cdd625480d,media/2026-12-08/d8_reel3_money_map_story.mp4,protection,scheduled
+2026-12-08,09:00,story,d8_story1_question,car-breaks-poll,question,"If the car broke down tomorrow, what would you use?",6b175f1771bbd4a738de68f0,media/2026-12-08/d8_story1_question.jpg,saving,scheduled
+2026-12-08,14:00,story,d8_story2_tip,half-the-raise-tip,tip,Next raise? Move half of it aside before you get used to it.,6b175f1879b8140f1e0f362f,media/2026-12-08/d8_story2_tip.jpg,growth,scheduled
+2026-12-08,20:00,story,d8_story3_cta,check-up-offer,cta,Want a second set of eyes on your money?,6b175f18253d52580301cdfd,media/2026-12-08/d8_story3_cta.jpg,general,scheduled
