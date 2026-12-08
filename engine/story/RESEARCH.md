@@ -2,6 +2,13 @@
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
+## 2026-12-07 (nightly run, cloud; Chrome research notes not written yet)
+- The "Reel research notes (do not delete)" event does not exist yet (Chrome chores task set up tonight, first run Dec 8 2:23 PM), so this is a short WebSearch fallback. Dec 8 Reels were already built from chat at 8:35 PM, so the nightly run did not build a second set.
+- AUDIO: trending Reels sounds this week (Metricool, week of Dec 2, 2026) lean seasonal and upbeat ("Christmas Vibes", "Last Christmas", "Callaita"). We never use copyrighted songs; our own beds in engine/music.py (hype, bounce, lift) match the bright upbeat vibe.
+- HOOKS (finance Reel hook guide, 2026): mistake hooks and specific number hooks hold viewers best; show the numbers after the hook, not in the opening frame. Matches our Jay confession results.
+- CREATOR STUDY (WebSearch fallback, Monday): budget creators grow with "payday breakdown" series, splitting one realistic paycheck into a few labeled buckets on camera; candid "messy month" posts build trust. IDEA TO TEST this week: a payday split Reel (Maya splits a $1,600 paycheck into BILLS, LIFE, FUTURE ME jars; jars scene, no money rain or coin scenes per WFG imagery rule). Use it on Dec 9 or Dec 10.
+- PINS: no PINS line yet (Chrome task has not run). Nothing copied.
+
 ## Weekly coach 2026-12-06 (week Nov 30 to Dec 6)
 Numbers (GoHighLevel statistics, last 7 days, IG + FB): 29 posts, 2,415 impressions (up about 395% on the week before), reach 1,675, 31 likes, 6 shares (all Instagram), 0 comments, followers +1 (Facebook) and 0 (Instagram). Facebook copies got more impressions (1,497) than Instagram (918). Real Instagram DMs from Reels: 0 (only Ardalan's test account).
 - WON: confession hooks from Jay's Money Mistakes ("I always pay the minimum" 356 views, "It's only $12 a month" 210). "Same $200 a month" (two choices, same money, numbers on screen) had fewer views (123) but the most likes, shares and saves.
