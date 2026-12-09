@@ -1,0 +1,45 @@
+{
+ "stories": [
+  {
+   "id": "d9_story1_question",
+   "category": "debt",
+   "tag": "QUICK POLL",
+   "tag_color": "orange",
+   "text": "Could you name your next bill's due date without checking?",
+   "hl": [
+    "due",
+    "date"
+   ],
+   "size": 70,
+   "sub": "Reply YES or NOPE. No judgment."
+  },
+  {
+   "id": "d9_story2_tip",
+   "category": "saving",
+   "tag": "MONEY TIP",
+   "tag_color": "green",
+   "text": "Payday tip: split it 3 ways before you spend. Bills, life, future you.",
+   "hl": [
+    "3",
+    "ways"
+   ],
+   "size": 66,
+   "sub": "Even $25 for future you is a start."
+  },
+  {
+   "id": "d9_story3_cta",
+   "category": "general",
+   "tag": "NO PRESSURE",
+   "tag_color": "orange",
+   "text": "Want a simple plan for your next payday?",
+   "hl": [
+    "simple",
+    "plan"
+   ],
+   "size": 76,
+   "sub": "A calm money check-up with a licensed financial professional.",
+   "cta": "DM us \"PLAN\"",
+   "logo": true
+  }
+ ]
+}

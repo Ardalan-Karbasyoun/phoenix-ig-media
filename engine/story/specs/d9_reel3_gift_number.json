@@ -1,0 +1,162 @@
+{
+ "id": "d9_reel3_gift_number_story",
+ "category": "general",
+ "topic": "gift-number-before-shopping",
+ "hook_style": "this-or-that-pick",
+ "music": {
+  "mood": "bounce",
+  "seed": 93
+ },
+ "caption": "Gift shopping: pick a number first, or wing it? 🎁\n\nMarcus wings it and checks the total in January: $1,100. Lily picks one number before she shops, $600, and gives every name a price.\n\nSame list. One January is a lot calmer.\n\nWhich one are you? Comment LILY or MARCUS. 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#holidaybudget #giftshopping #moneytips #budgeting #personalfinance #moneyhabits #atlanta #alpharettaga #roswellga #cummingga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MARCUS",
+   "mood": "happy",
+   "text": "Gift shopping: pick a number first, or wing it?",
+   "hl": [
+    "number",
+    "wing"
+   ],
+   "tag": "THIS OR THAT",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Gift shopping. Do you pick a number first, or wing it?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "MARCUS",
+   "mood": "happy",
+   "item": "gift",
+   "label": "MARCUS: WING IT",
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "I just grab what feels right. I'll look at the total in January."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MARCUS",
+   "bg": "bad",
+   "items": [
+    "gift",
+    "bag",
+    "card"
+   ],
+   "meter": "Gift total",
+   "meter_value": 0.9,
+   "meter_text": "$1,100",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Ten gifts later, the total is eleven hundred dollars.",
+     "show": "Ten gifts later, the total is $1,100."
+    },
+    {
+     "spk": "MARCUS",
+     "say": "Wait. How?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "LILY",
+   "mood": "think",
+   "item": "calendar",
+   "label": "LILY: NUMBER FIRST",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "I pick one number before I shop. Six hundred dollars.",
+     "show": "I pick one number before I shop. $600."
+    },
+    {
+     "spk": "LILY",
+     "say": "Then every name on my list gets a price."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "LILY",
+   "bg": "good",
+   "items": [
+    "gift",
+    "calendar"
+   ],
+   "meter": "Gift total",
+   "meter_value": 0.55,
+   "meter_text": "$600",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Same people. Same holiday. And January looks a lot calmer."
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "who": [
+    "MARCUS",
+    "LILY"
+   ],
+   "left": {
+    "title": "MARCUS",
+    "value": "$1,100",
+    "color": "red",
+    "mood": "sad"
+   },
+   "right": {
+    "title": "LILY",
+    "value": "$600",
+    "color": "green",
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "Same list. Five hundred dollars more.",
+     "show": "Same list. $500 more."
+    },
+    {
+     "spk": "LILY",
+     "say": "Same list. No January surprise."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "LILY",
+    "MARCUS"
+   ],
+   "moral": [
+    {
+     "text": "Pick the number"
+    },
+    {
+     "text": "before the cart.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Which one are you?",
+   "cta": "COMMENT LILY OR MARCUS",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Pick the number before the cart."
+    },
+    {
+     "spk": "N",
+     "say": "Which one are you? Comment LILY or MARCUS. And follow for the next this or that."
+    }
+   ]
+  }
+ ],
+ "caption_fb": "Gift shopping: pick a number first, or wing it? 🎁\n\nMarcus wings it and checks the total in January: $1,100. Lily picks one number before she shops, $600, and gives every name a price.\n\nSame list. One January is a lot calmer.\n\nWhich one are you? Comment LILY or MARCUS. 👇\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#holidaybudget #giftshopping #moneytips #budgeting #personalfinance #moneyhabits #atlanta #alpharettaga #roswellga #cummingga\n#ArdalanKarbasyoun"
+}

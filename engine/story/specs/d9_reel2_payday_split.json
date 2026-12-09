@@ -1,0 +1,176 @@
+{
+ "id": "d9_reel2_payday_split_story",
+ "category": "saving",
+ "topic": "payday-three-jar-split",
+ "hook_style": "payday-breakdown",
+ "music": {
+  "mood": "lift",
+  "seed": 92
+ },
+ "caption": "Maya's Boring Habits: her paycheck gets split 3 ways before she spends a cent. 📝\n\nJay gets paid $1,600 and it just disappears. Maya splits hers first: $900 BILLS, $500 LIFE, $200 FUTURE ME.\n\n$200 every payday is about $5,200 in a year. Boring, but it adds up.\n\nSend this to the friend whose paycheck disappears. 👇\n\nFollow for Maya's next boring habit.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneyhabits #budgeting #budgetingtips #paydayroutine #moneytips #personalfinance #atlanta #duluthga #suwaneega #norcrossga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "shock",
+   "text": "\"Payday comes. Payday goes. Where did it go?\"",
+   "hl": [
+    "Where",
+    "go?\""
+   ],
+   "tag": "MAYA'S BORING HABITS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Payday comes. Payday goes. Where did it go?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "JAY",
+   "mood": "happy",
+   "item": "phone",
+   "label": "PAYDAY  $1,600",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay gets paid sixteen hundred dollars every two weeks.",
+     "show": "Jay gets paid $1,600 every two weeks."
+    },
+    {
+     "spk": "JAY",
+     "say": "And it just kind of disappears."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "MAYA'S HABIT",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Before I spend anything, I split it into three jars."
+    },
+    {
+     "spk": "JAY",
+     "say": "Jars? Like actual jars?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three separate spots. Same idea."
+    }
+   ]
+  },
+  {
+   "type": "jars",
+   "who": "MAYA",
+   "label": "PAYDAY  $1,600",
+   "jars": [
+    {
+     "label": "BILLS",
+     "amount": "$900",
+     "color": "blue",
+     "fill": 0.9
+    },
+    {
+     "label": "LIFE",
+     "amount": "$500",
+     "color": "orange",
+     "fill": 0.6
+    },
+    {
+     "label": "FUTURE ME",
+     "amount": "$200",
+     "color": "green",
+     "fill": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Bills first. Nine hundred.",
+     "show": "Bills first. $900."
+    },
+    {
+     "spk": "N",
+     "say": "Life gets five hundred. Groceries, gas, fun.",
+     "show": "Life gets $500. Groceries, gas, fun."
+    },
+    {
+     "spk": "N",
+     "say": "And two hundred for future me.",
+     "show": "And $200 for future me."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "MAYA",
+   "from": 0,
+   "to": 5200,
+   "prefix": "$",
+   "suffix": "",
+   "item": "calendar",
+   "label": "IN ONE YEAR",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Two hundred every payday is about fifty two hundred dollars in a year.",
+     "show": "$200 every payday is about $5,200 in a year."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "label": "JAY'S TURN",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Okay. It's boring. But I want that."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Split it first."
+    },
+    {
+     "text": "Spend it second.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Send this to the friend whose paycheck disappears",
+   "cta": "SEND THIS",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Split it first. Spend it second."
+    },
+    {
+     "spk": "N",
+     "say": "Send this to the friend whose paycheck disappears. And follow for Maya's next boring habit."
+    }
+   ]
+  }
+ ],
+ "caption_fb": "Maya's Boring Habits: her paycheck gets split 3 ways before she spends a cent. 📝\n\nJay gets paid $1,600 and it just disappears. Maya splits hers first: $900 BILLS, $500 LIFE, $200 FUTURE ME.\n\n$200 every payday is about $5,200 in a year. Boring, but it adds up.\n\nSend this to the friend whose paycheck disappears. 👇\n\nFollow for Maya's next boring habit.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneyhabits #budgeting #budgetingtips #paydayroutine #moneytips #personalfinance #atlanta #duluthga #suwaneega #norcrossga\n#ArdalanKarbasyoun"
+}

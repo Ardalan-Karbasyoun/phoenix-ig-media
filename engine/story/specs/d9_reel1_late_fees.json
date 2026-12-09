@@ -1,0 +1,151 @@
+{
+ "id": "d9_reel1_late_fees_story",
+ "category": "debt",
+ "topic": "late-fees-due-dates",
+ "hook_style": "mistake-series",
+ "music": {
+  "mood": "drive",
+  "seed": 91
+ },
+ "caption": "Jay's Money Mistakes: \"I paid a late fee three months in a row.\" 📅\n\nThe money was there. He just forgot the due date. $30 here, $30 there, and $90 went to nothing.\n\nMaya's habit: every due date on one list, with a reminder three days before.\n\nWant help getting your bills in order? DM us \"PLAN\" for a money check-up with a licensed financial professional.\n\nFollow for the next one of Jay's mistakes.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #budgeting #moneyhabits #billpay #financialliteracy #atlanta #duluthga #lawrencevillega #johnscreekga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "sad",
+   "text": "\"I paid a late fee three months in a row.\"",
+   "hl": [
+    "late",
+    "fee"
+   ],
+   "tag": "JAY'S MONEY MISTAKES",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I paid a late fee three months in a row."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "JAY",
+   "mood": "happy",
+   "item": "phone",
+   "label": "THE MONEY WAS THERE",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Here's the thing. Jay had the money."
+    },
+    {
+     "spk": "JAY",
+     "say": "I just forgot the due date. Again."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "bg": "bad",
+   "items": [
+    "bill",
+    "calendar",
+    "card"
+   ],
+   "meter": "Late fees",
+   "meter_value": 0.6,
+   "meter_text": "$90",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Thirty dollars here. Thirty dollars there. Ninety dollars for nothing.",
+     "show": "$30 here. $30 there. $90 for nothing."
+    },
+    {
+     "spk": "JAY",
+     "say": "Ouch."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "MAYA'S HABIT",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Every due date goes on one list, with a reminder three days before."
+    },
+    {
+     "spk": "JAY",
+     "say": "That's it? A reminder?"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "left": {
+    "title": "JAY",
+    "value": "$90 in late fees",
+    "color": "red",
+    "mood": "sad"
+   },
+   "right": {
+    "title": "MAYA",
+    "value": "$0 in late fees",
+    "color": "green",
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Same bills. I paid ninety dollars extra.",
+     "show": "Same bills. I paid $90 extra."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Same bills. I paid zero extra.",
+     "show": "Same bills. I paid $0 extra."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Late fees buy"
+    },
+    {
+     "text": "you nothing.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Want help getting your bills in order?",
+   "cta": "DM US \"PLAN\"",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Late fees buy you nothing."
+    },
+    {
+     "spk": "N",
+     "say": "D M us PLAN for a money check-up with a licensed financial professional. And follow for the next one of Jay's mistakes."
+    }
+   ]
+  }
+ ],
+ "caption_fb": "Jay's Money Mistakes: \"I paid a late fee three months in a row.\" 📅\n\nThe money was there. He just forgot the due date. $30 here, $30 there, and $90 went to nothing.\n\nMaya's habit: every due date on one list, with a reminder three days before.\n\nWant help getting your bills in order? Comment PLAN for a money check-up with a licensed financial professional.\n\nFollow for the next one of Jay's mistakes.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #budgeting #moneyhabits #billpay #financialliteracy #atlanta #duluthga #lawrencevillega #johnscreekga\n#ArdalanKarbasyoun"
+}

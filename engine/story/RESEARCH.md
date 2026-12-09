@@ -2,6 +2,13 @@
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
+## 2026-12-08 (nightly run, cloud; for Dec 9 posts)
+- The Chrome chores task could not reach Chrome on Dec 8 (both runs), so no RESEARCH, AUDIO or INSIGHTS in "Reel research notes". Nothing newer than 2 days, so a short WebSearch fallback.
+- AUDIO: weekly trend roundups (Metricool, week of Dec 2, 2026) still lean seasonal and upbeat. We use only our own synthesized beds from engine/music.py (no licensing needed); Dec 9 rotates drive, lift and bounce so no two Reels share one.
+- IDEAS USED: (1) Jay confession again (our best format): late fees from forgotten due dates, with a same bills side by side ($90 vs $0). (2) The payday split test from the Dec 7 creator study: Maya splits a $1,600 paycheck into BILLS, LIFE, FUTURE ME jars, built to be sent to a friend. (3) Seasonal this or that with guests Lily and Marcus, gift number first vs wing it, ending on a one word pick (Comment LILY or MARCUS).
+- Engine: jars scene now draws the character behind the jars so the middle amount stays readable.
+- No statistics used on screen, so no sources needed.
+
 ## 2026-12-07 (nightly run, cloud; Chrome research notes not written yet)
 - The "Reel research notes (do not delete)" event does not exist yet (Chrome chores task set up tonight, first run Dec 8 2:23 PM), so this is a short WebSearch fallback. Dec 8 Reels were already built from chat at 8:35 PM, so the nightly run did not build a second set.
 - AUDIO: trending Reels sounds this week (Metricool, week of Dec 2, 2026) lean seasonal and upbeat ("Christmas Vibes", "Last Christmas", "Callaita"). We never use copyrighted songs; our own beds in engine/music.py (hype, bounce, lift) match the bright upbeat vibe.
