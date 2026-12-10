@@ -2,6 +2,14 @@
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
+## 2026-12-09 (nightly run, cloud; for Dec 10 posts)
+- Source: the Chrome chores task's Dec 9 7:23 PM entry in "Reel research notes" (RESEARCH, AUDIO, INSIGHTS).
+- What the big accounts did this week, in our words: the top finance Reels open with one plain question or one surprising number, stay on one everyday thing (a store membership, a paycheck, a trip that cost more than planned), run 40 to 80 s, and end on a simple question or one comment keyword. Holiday spending and year end money moves are the hot topics.
+- AUDIO: top finance Reels this week ride on voiceover, not a trending song. Vibe: friendly, medium tempo, low under the voice. We keep our own synthesized beds from engine/music.py (no licensing needed); Dec 10 rotates hype, bright and rise so no two Reels share one.
+- INSIGHTS (likes only, views not available): Jay's mistake confessions and the "what if" story lead with 3 likes each; still 0 comments on every Reel. Not enough data to score past 3 s or watch time yet.
+- IDEAS USED: (1) Jay's Money Mistakes "I'll start saving next year", same paycheck side by side ($50 x 26 paydays = $1,300 vs $0), built to send to a friend. (2) "Is it worth it?" test: Sam does the break even math on a $65 a year store membership (13 trips), Sam twice a month $55 ahead vs Jay every other month $35 behind, one word pick "Comment WORTH or SKIP". (3) Lily's confession (new parents): the plan kept moving to next month, Grandma Rose says start with one hour, calm DM PLAN offer at the end.
+- All numbers are simple arithmetic from the story; no statistics, so no sources needed.
+
 ## 2026-12-08 (nightly run, cloud; for Dec 9 posts)
 - The Chrome chores task could not reach Chrome on Dec 8 (both runs), so no RESEARCH, AUDIO or INSIGHTS in "Reel research notes". Nothing newer than 2 days, so a short WebSearch fallback.
 - AUDIO: weekly trend roundups (Metricool, week of Dec 2, 2026) still lean seasonal and upbeat. We use only our own synthesized beds from engine/music.py (no licensing needed); Dec 9 rotates drive, lift and bounce so no two Reels share one.

@@ -1,0 +1,144 @@
+{
+ "id": "d10_reel3_baby_plan_story",
+ "category": "protection",
+ "topic": "new-parents-first-money-hour",
+ "hook_style": "confession-story",
+ "music": {
+  "mood": "rise",
+  "seed": 103
+ },
+ "caption": "Lily's confession: \"We said we'd make a plan after the baby came. She's two now.\" 🍼\n\nDiapers, daycare, no sleep. The plan kept moving to next month.\n\nGrandma Rose's advice: one hour on a Sunday. Write down what comes in, what goes out, and who to call if something comes up. Not a perfect plan, a first one.\n\nLater turns into years. Want help with that first hour? DM us \"PLAN\" for a money check-up with a licensed financial professional.\n\nFollow for more of Lily's story.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#newparents #familymoney #moneytips #personalfinance #parentlife #moneyhabits #atlanta #duluthga #buford #cummingga\n#ArdalanKarbasyoun",
+ "caption_fb": "Lily's confession: \"We said we'd make a plan after the baby came. She's two now.\" 🍼\n\nDiapers, daycare, no sleep. The plan kept moving to next month.\n\nGrandma Rose's advice: one hour on a Sunday. Write down what comes in, what goes out, and who to call if something comes up. Not a perfect plan, a first one.\n\nLater turns into years. Want help with that first hour? Comment PLAN for a money check-up with a licensed financial professional.\n\nFollow for more of Lily's story.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#newparents #familymoney #moneytips #personalfinance #parentlife #moneyhabits #atlanta #duluthga #buford #cummingga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "LILY",
+   "mood": "sad",
+   "text": "\"She's two. We still have no plan.\"",
+   "hl": [
+    "no",
+    "plan.\""
+   ],
+   "tag": "LILY'S CONFESSION",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "We said we'd make a money plan after the baby came. She's two now."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "LILY",
+   "mood": "think",
+   "item": "calendar",
+   "label": "LIFE GOT BUSY",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Diapers, daycare, no sleep. The plan kept moving to next month."
+    },
+    {
+     "spk": "LILY",
+     "say": "There was never a good time."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "LILY",
+   "bg": "bad",
+   "items": [
+    "bill",
+    "calendar",
+    "car",
+    "phone"
+   ],
+   "meter": "Plan written down",
+   "meter_value": 0.08,
+   "meter_text": "Not yet",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Daycare, the car payment, the phone bill. And nothing written down."
+    },
+    {
+     "spk": "LILY",
+     "say": "We were just winging it."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "LILY",
+    "ROSE"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "label": "GRANDMA ROSE'S ADVICE",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "Start with one hour on a Sunday. Not a perfect plan. A first plan."
+    },
+    {
+     "spk": "LILY",
+     "say": "One hour? We can do that."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "LILY",
+   "bg": "good",
+   "items": [
+    "calendar",
+    "phone",
+    "house"
+   ],
+   "meter": "Plan written down",
+   "meter_value": 0.75,
+   "meter_text": "Started",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "What comes in. What goes out. Who to call if something comes up.",
+     "show": "What comes in. What goes out. Who to call."
+    },
+    {
+     "spk": "LILY",
+     "say": "The hardest part was just starting."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "LILY",
+    "ROSE"
+   ],
+   "moral": [
+    {
+     "text": "Later turns into years."
+    },
+    {
+     "text": "Start with one hour.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Want help with that first hour?",
+   "cta": "DM US \"PLAN\"",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Later turns into years. Start with one hour."
+    },
+    {
+     "spk": "N",
+     "say": "D M us PLAN for a money check-up with a licensed financial professional. And follow for more of Lily's story."
+    }
+   ]
+  }
+ ]
+}

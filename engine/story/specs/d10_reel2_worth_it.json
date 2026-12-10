@@ -1,0 +1,142 @@
+{
+ "id": "d10_reel2_worth_it_story",
+ "category": "general",
+ "topic": "store-membership-break-even",
+ "hook_style": "is-it-worth-it",
+ "music": {
+  "mood": "bright",
+  "seed": 102
+ },
+ "caption": "Is it worth it? A $65 a year store membership. 🛒\n\nSam saves about $5 a trip. $65 divided by $5 is 13 trips a year just to break even.\n\nSam shops twice a month: about $55 ahead. Jay goes every other month: about $35 behind. A deal is only a deal if you use it.\n\nWould you buy it? Comment WORTH or SKIP. 👇\n\nFollow for the next \"is it worth it.\"\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#isitworthit #holidayshopping #moneytips #budgeting #smartshopping #personalfinance #atlanta #johnscreekga #lawrencevillega #alpharettaga\n#ArdalanKarbasyoun",
+ "caption_fb": "Is it worth it? A $65 a year store membership. 🛒\n\nSam saves about $5 a trip. $65 divided by $5 is 13 trips a year just to break even.\n\nSam shops twice a month: about $55 ahead. Jay goes every other month: about $35 behind. A deal is only a deal if you use it.\n\nWould you buy it? Comment WORTH or SKIP. 👇\n\nFollow for the next \"is it worth it.\"\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#isitworthit #holidayshopping #moneytips #budgeting #smartshopping #personalfinance #atlanta #johnscreekga #lawrencevillega #alpharettaga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "SAM",
+   "mood": "think",
+   "text": "\"$65 membership. Worth it?\"",
+   "hl": [
+    "Worth",
+    "it?\""
+   ],
+   "tag": "IS IT WORTH IT?",
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "The cashier says this sixty five dollar membership pays for itself. Does it?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "SAM",
+   "mood": "think",
+   "item": "card",
+   "label": "THE PITCH",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Sixty five dollars a year. It saves Sam about five dollars a trip.",
+     "show": "$65 a year. Saves about $5 a trip."
+    },
+    {
+     "spk": "SAM",
+     "say": "So how many trips do I need?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "SAM",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "DO THE MATH",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Sixty five divided by five. Thirteen trips a year just to break even.",
+     "show": "$65 ÷ $5 = 13 trips to break even."
+    },
+    {
+     "spk": "SAM",
+     "say": "Thirteen trips. Hmm."
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "who": [
+    "SAM",
+    "JAY"
+   ],
+   "left": {
+    "title": "SAM: 2 TRIPS A MONTH",
+    "value": "$55 ahead",
+    "color": "green",
+    "mood": "happy"
+   },
+   "right": {
+    "title": "JAY: 6 TRIPS A YEAR",
+    "value": "$35 behind",
+    "color": "red",
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Sam goes twice a month. Twenty four trips, and he's fifty five dollars ahead.",
+     "show": "Sam, 24 trips a year: $55 ahead."
+    },
+    {
+     "spk": "N",
+     "say": "Jay bought the same card and goes every other month. Thirty five dollars behind.",
+     "show": "Jay, 6 trips a year: $35 behind."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "SAM",
+   "mood": "happy",
+   "item": "calendar",
+   "label": "THE REAL QUESTION",
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "So it's not about the deal. It's about how often I actually go."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "SAM",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "A deal is only a deal"
+    },
+    {
+     "text": "if you use it.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Would you buy it?",
+   "cta": "COMMENT WORTH OR SKIP",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "A deal is only a deal if you use it."
+    },
+    {
+     "spk": "N",
+     "say": "Would you buy it? Comment WORTH or SKIP. And follow for the next is it worth it."
+    }
+   ]
+  }
+ ]
+}

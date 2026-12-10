@@ -1,0 +1,146 @@
+{
+ "id": "d10_reel1_next_year_story",
+ "category": "growth",
+ "topic": "start-small-now-vs-next-year",
+ "hook_style": "mistake-series",
+ "music": {
+  "mood": "hype",
+  "seed": 101
+ },
+ "caption": "Jay's Money Mistakes: \"I'll start saving next year.\" He's said it three years in a row. 🗓️\n\nJay takes home about $3,000 a month and is waiting until he makes more. Maya started with $50 a payday.\n\n$50 x 26 paydays is $1,300 in one year. Same paycheck, Jay still has $0.\n\nSmall now beats big someday. Send this to the friend who keeps saying \"next year.\" 👇\n\nFollow for the next one of Jay's mistakes.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #savingmoney #moneyhabits #startsmall #financialliteracy #atlanta #duluthga #norcrossga #suwaneega\n#ArdalanKarbasyoun",
+ "caption_fb": "Jay's Money Mistakes: \"I'll start saving next year.\" He's said it three years in a row. 🗓️\n\nJay takes home about $3,000 a month and is waiting until he makes more. Maya started with $50 a payday.\n\n$50 x 26 paydays is $1,300 in one year. Same paycheck, Jay still has $0.\n\nSmall now beats big someday. Send this to the friend who keeps saying \"next year.\" 👇\n\nFollow for the next one of Jay's mistakes.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #savingmoney #moneyhabits #startsmall #financialliteracy #atlanta #duluthga #norcrossga #suwaneega\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "sad",
+   "text": "\"I'll start saving next year.\"",
+   "hl": [
+    "next",
+    "year."
+   ],
+   "tag": "JAY'S MONEY MISTAKES",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I'll start saving next year. I've said that three years in a row."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "JAY",
+   "mood": "think",
+   "item": "calendar",
+   "label": "WAITING FOR MORE",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay takes home about three thousand a month. He's waiting until he makes more.",
+     "show": "Jay takes home about $3,000 a month."
+    },
+    {
+     "spk": "JAY",
+     "say": "Fifty bucks won't change anything anyway."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "label": "MAYA STARTED SMALL",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "I started with fifty dollars a payday. That's it.",
+     "show": "I started with $50 a payday. That's it."
+    },
+    {
+     "spk": "JAY",
+     "say": "Fifty? That's nothing."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "MAYA",
+   "from": 0,
+   "to": 1300,
+   "prefix": "$",
+   "suffix": "",
+   "item": "calendar",
+   "label": "ONE YEAR LATER",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Fifty dollars, twenty six paydays. Thirteen hundred dollars in one year.",
+     "show": "$50 x 26 paydays = $1,300 in one year."
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "left": {
+    "title": "JAY",
+    "value": "$0",
+    "color": "red",
+    "mood": "sad"
+   },
+   "right": {
+    "title": "MAYA",
+    "value": "$1,300",
+    "color": "green",
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Same paycheck. I still have zero.",
+     "show": "Same paycheck. I still have $0."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Same paycheck. I have thirteen hundred.",
+     "show": "Same paycheck. I have $1,300."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Small now beats"
+    },
+    {
+     "text": "big someday.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know someone waiting for next year?",
+   "cta": "SEND THIS TO THEM",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Small now beats big someday."
+    },
+    {
+     "spk": "N",
+     "say": "Send this to the friend who keeps saying next year. And follow for the next one of Jay's mistakes."
+    }
+   ]
+  }
+ ]
+}

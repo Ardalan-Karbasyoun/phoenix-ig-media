@@ -1,0 +1,45 @@
+{
+ "stories": [
+  {
+   "id": "d10_story1_question",
+   "category": "growth",
+   "tag": "QUICK POLL",
+   "tag_color": "orange",
+   "text": "Ever said \"I'll start saving next year\"?",
+   "hl": [
+    "next",
+    "year"
+   ],
+   "size": 72,
+   "sub": "Reply YES or GUILTY. No judgment."
+  },
+  {
+   "id": "d10_story2_tip",
+   "category": "general",
+   "tag": "MONEY TIP",
+   "tag_color": "green",
+   "text": "Before you buy a membership, divide the price by what you save per trip.",
+   "hl": [
+    "per",
+    "trip."
+   ],
+   "size": 62,
+   "sub": "That's how many trips it takes to break even."
+  },
+  {
+   "id": "d10_story3_cta",
+   "category": "protection",
+   "tag": "WHEN YOU'RE READY",
+   "tag_color": "orange",
+   "text": "Want a calm first step for your family's money?",
+   "hl": [
+    "first",
+    "step"
+   ],
+   "size": 62,
+   "sub": "A money check-up with a licensed financial professional.",
+   "cta": "DM us \"PLAN\"",
+   "logo": true
+  }
+ ]
+}
