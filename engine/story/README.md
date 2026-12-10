@@ -1,5 +1,7 @@
 # Talking cartoon story Reels (Ardalan, Dec 2, 2026)
 
+CINEMATIC LOOK (Ardalan approved Dec 9, 2026, "this looks a lot better, apply this to the build"): engine.html now renders every Reel in a 2.5D cinematic style: camera punch-in at each cut and slow push through the scene, parallax background with soft depth of field, lit city windows and a receding stage floor, warm key light, light rays, bokeh, vignette, film grain and drop shadows. It is the default; nothing to switch on. Money imagery was removed from the engine (WFG): bill() is now a paycheck envelope and coin() a plain gold token, no $ signs. Output is encoded at CRF 23 to stay well under 50 MB (about 20 to 27 MB). Do not go back to the flat look.
+
 ALSO READ engine/story/GROWTH.md (growth rules from the biggest finance accounts) and engine/story/RESEARCH.md before writing specs.
 
 Ardalan's call: Reels are short cartoon STORIES with characters who actually talk (voice + lip sync + subtitles), not floating words. Customer side only. Same compliance and NO DASHES rules as PLAYBOOK.md.

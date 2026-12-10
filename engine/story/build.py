@@ -107,7 +107,7 @@ def render(work, out_mp4, dur, preview=None):
             b.close(); return outs
         tmp = os.path.join(work, "silent.mp4")
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
-                               "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+                               "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
         for i in range(int(dur * FPS)):
             data = pg.evaluate(f"(draw({i / FPS}), document.getElementById('c').toDataURL('image/jpeg', 0.92))")
             ff.stdin.write(base64.b64decode(data.split(",", 1)[1]))
@@ -119,11 +119,11 @@ def render(work, out_mp4, dur, preview=None):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("spec"); ap.add_argument("out"); ap.add_argument("--logo"); ap.add_argument("--preview")
+    ap.add_argument("spec"); ap.add_argument("out"); ap.add_argument("--logo"); ap.add_argument("--preview"); ap.add_argument("--cine", action="store_true")  # cinematic look is the default since Dec 9, 2026; flag kept for old commands
     a = ap.parse_args()
     spec = json.load(open(a.spec))
     work = tempfile.mkdtemp(prefix="story_")
-    shutil.copy(os.path.join(HERE, "engine.html"), work)
+    shutil.copy(os.path.join(HERE, "engine.html"), os.path.join(work, "engine.html"))
     if a.logo: shutil.copy(a.logo, os.path.join(work, "logo.png"))
     mix, tl = build_audio(spec, kokoro())
     open(os.path.join(work, "timeline.js"), "w").write("window.TL = " + json.dumps(tl) + ";")

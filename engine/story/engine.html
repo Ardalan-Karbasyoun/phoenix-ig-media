@@ -11,7 +11,13 @@ html,body{margin:0;background:#000} canvas{display:block}
 <script>
 /* Phoenix story Reel engine. Spec + audio timing arrive in window.TL (see build.py). */
 const W = 1080, H = 1920, GROUND = 1400;
-const c = document.getElementById('c'), ctx = c.getContext('2d');
+const c = document.getElementById('c'); let ctx = c.getContext('2d'); const MAIN = ctx;
+const mk = (w, h) => { const k = document.createElement('canvas'); k.width = w; k.height = h; return k; };
+const FG = mk(W, H), FGX = FG.getContext('2d'), BGS = mk(W / 3, H / 3), BGSX = BGS.getContext('2d'), BGF = mk(W, H), BGFX = BGF.getContext('2d');
+// film grain tiles
+const GRAIN = [0,1,2,3].map(i => { const k = mk(360, 640), x = k.getContext('2d'), d = x.createImageData(360, 640); let s = 1234 + i * 777; for (let j = 0; j < d.data.length; j += 4) { s = (s * 16807) % 2147483647; const v = s % 255; d.data[j] = d.data[j+1] = d.data[j+2] = v; d.data[j+3] = 255; } x.putImageData(d, 0, 0); return k; });
+const RND = (n) => { const a = []; let s = 99; for (let i = 0; i < n; i++) { s = (s * 16807) % 2147483647; a.push(s / 2147483647); } return a; };
+const BOK = RND(120);
 const LOGO = document.getElementById('logo');
 const GOLD = '#F6C84C', INK = '#1E1420', CREAM = '#FFF8F0', GREEN = '#2FB36B', RED = '#E5484D', BLUE = '#3B82F6', ORANGE = '#F28A3D', PURPLE = '#8B5CF6';
 const COLORS = { gold: GOLD, green: GREEN, red: RED, blue: BLUE, orange: ORANGE, purple: PURPLE, ink: INK };
@@ -111,8 +117,8 @@ function person(x, y, s, o) {
 }
 
 // ---------- props ----------
-function bill(x, y, r, s = 1) { ctx.save(); ctx.translate(x, y); ctx.rotate(r); ctx.scale(s, s); rr(-70, -36, 140, 72, 10); ctx.fillStyle = '#5BC27A'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = '#2E8A4C'; ctx.stroke(); circle(0, 0, 22, '#2E8A4C'); text('$', 0, 2, 32, '#CFF5D9'); ctx.restore(); }
-function coin(x, y, s = 1) { pop(s, x, y, () => { circle(0, 0, 34, '#E9B730'); circle(0, 0, 26, GOLD); text('$', 0, 2, 34, '#B8860B'); }); }
+function bill(x, y, r, s = 1) { /* WFG: no money imagery. Paycheck envelope instead of a dollar bill. */ ctx.save(); ctx.translate(x, y); ctx.rotate(r); ctx.scale(s, s); rr(-70, -44, 140, 88, 10); ctx.fillStyle = '#FFF8F0'; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = '#D9C8B4'; ctx.stroke(); ctx.beginPath(); ctx.moveTo(-70, -40); ctx.lineTo(0, 8); ctx.lineTo(70, -40); ctx.strokeStyle = '#CBB89F'; ctx.stroke(); circle(0, 8, 14, GOLD); ctx.restore(); }
+function coin(x, y, s = 1) { /* WFG: no money imagery. Plain gold token, no $ sign. */ pop(s, x, y, () => { circle(0, 0, 34, '#E9B730'); circle(0, 0, 26, GOLD); circle(-8, -8, 7, 'rgba(255,255,255,.6)'); }); }
 const ITEM = {
   phone: () => { rr(-46, -86, 92, 172, 18); ctx.fillStyle = '#222'; ctx.fill(); rr(-38, -74, 76, 140, 10); ctx.fillStyle = '#7DD3FC'; ctx.fill(); text('NEW', 0, 0, 22, INK); },
   bag: () => { ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.beginPath(); ctx.arc(0, -60, 28, Math.PI, 0); ctx.stroke(); rr(-62, -60, 124, 130, 14); ctx.fillStyle = RED; ctx.fill(); text('SALE', 0, 6, 26, '#fff'); },
@@ -182,6 +188,31 @@ function bgFor(sc, si) {
   if (sc.bg && MOODBG[sc.bg]) return MOODBG[sc.bg];
   if (Array.isArray(sc.bg)) return sc.bg;
   const th = THEME[TL.spec.category] || THEME.general; return th[si % th.length];
+}
+function scene_bg_cine(top, bot, t, city, camx) {
+  // far layer, drawn small then scaled up = soft depth of field
+  const X = BGSX, w = W / 3, h = H / 3;
+  const g = X.createLinearGradient(0, 0, 0, h); g.addColorStop(0, top); g.addColorStop(1, bot); X.fillStyle = g; X.fillRect(0, 0, w, h);
+  const glow = X.createRadialGradient(w * .7, h * .28, 0, w * .7, h * .28, w * .9); glow.addColorStop(0, 'rgba(255,214,150,.35)'); glow.addColorStop(1, 'rgba(255,214,150,0)'); X.fillStyle = glow; X.fillRect(0, 0, w, h);
+  if (city) {
+    const gy = GROUND / 3;
+    for (const [layer, a, sp, hs] of [[0, .10, 3, .8], [1, .18, 6, 1]]) {
+      for (let i = 0; i < 9; i++) {
+        const bw = 38 + (i * 13 % 20), bh = (70 + (i * 37 % 90)) * hs, bx = ((i * 47 + layer * 23 - t * sp - camx * (layer ? .15 : .08)) % (w + 60) + w + 60) % (w + 60) - 50;
+        X.fillStyle = `rgba(255,255,255,${a})`; X.beginPath(); X.roundRect(bx, gy - bh, bw, bh, 3); X.fill();
+        if (layer) { X.fillStyle = 'rgba(255,220,140,.55)'; for (let wy = gy - bh + 8; wy < gy - 10; wy += 14) for (let wx = bx + 6; wx < bx + bw - 6; wx += 11) if (((wx * 7 + wy * 13) | 0) % 5 < 2) X.fillRect(wx, wy, 4, 5); }
+      }
+    }
+  }
+  // floor with perspective lines (3D stage)
+  const gy = GROUND / 3; X.fillStyle = 'rgba(0,0,0,.28)'; X.fillRect(0, gy, w, h - gy);
+  X.strokeStyle = 'rgba(255,255,255,.07)'; X.lineWidth = 1;
+  for (let i = -8; i <= 8; i++) { X.beginPath(); X.moveTo(w / 2 + i * 4, gy); X.lineTo(w / 2 + i * 60, h); X.stroke(); }
+  for (let k = 1; k < 7; k++) { const yy = gy + (h - gy) * Math.pow(k / 7, 2); X.beginPath(); X.moveTo(0, yy); X.lineTo(w, yy); X.stroke(); }
+  // background bokeh
+  for (let i = 0; i < 18; i++) { const bx = (BOK[i] * w + t * (2 + BOK[i + 40] * 4)) % w, by = BOK[i + 20] * h * .7, r = 3 + BOK[i + 60] * 7; X.fillStyle = `rgba(255,230,170,${.08 + BOK[i + 80] * .12})`; X.beginPath(); X.arc(bx, by, r, 0, 7); X.fill(); }
+  MAIN.imageSmoothingQuality = 'high';
+  return BGS;
 }
 function scene_bg(top, bot, t, city = true) {
   const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, top); g.addColorStop(1, bot); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
@@ -423,12 +454,34 @@ const T = {
 
 function draw(t) {
   NOW = t;
-  ctx.clearRect(0, 0, W, H);
+  ctx = MAIN; ctx.clearRect(0, 0, W, H);
   let si = SC.findIndex(s => t >= s.start && t < s.end); if (si < 0) si = SC.length - 1;
-  const sc = TL.spec.scenes[si], lt = t - SC[si].start;
+  const sc = TL.spec.scenes[si], lt = t - SC[si].start, sd = SC[si].end - SC[si].start;
   const [top, bot] = bgFor(sc, si);
-  scene_bg(top, bot, t, sc.type !== 'moral' && sc.type !== 'skip');
+  // camera: punch-in at the cut, slow push through the scene, gentle drift
+  const punch = .05 * (1 - eo(lt / .6)), push = .07 * eio(lt / sd), dir = si % 2 ? 1 : -1;
+  const zoom = 1 + push + punch, camx = dir * 40 * eio(lt / sd) + Math.sin(t * .7) * 6, camy = Math.sin(t * .5) * 5;
+  const FX = W / 2, FY = 1150;
+  // background layer: less camera movement (parallax) + soft focus
+  const bg = scene_bg_cine(top, bot, t, sc.type !== 'moral' && sc.type !== 'skip', camx);
+  ctx.save(); const bz = 1 + (zoom - 1) * .35 + .04; ctx.translate(FX - camx * .35, FY - camy * .35); ctx.scale(bz, bz); ctx.translate(-FX, -FY);
+  ctx.imageSmoothingEnabled = true; ctx.drawImage(bg, 0, 0, W, H); ctx.restore();
+  // foreground layer (characters, props, big text) with full camera
+  FGX.clearRect(0, 0, W, H); ctx = FGX;
   (T[sc.type] || T.talk)(sc, si, lt, t);
+  ctx = MAIN;
+  ctx.save(); ctx.translate(FX - camx, FY - camy); ctx.scale(zoom, zoom); ctx.translate(-FX, -FY);
+  ctx.shadowColor = 'rgba(0,0,0,.35)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 18; ctx.drawImage(FG, 0, 0); ctx.restore();
+  ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+  // light: warm key from upper right, light rays, near bokeh, vignette, grain
+  ctx.save(); ctx.globalCompositeOperation = 'soft-light';
+  const key = ctx.createRadialGradient(W * .78, H * .18, 50, W * .78, H * .18, H * .9); key.addColorStop(0, 'rgba(255,200,120,.7)'); key.addColorStop(1, 'rgba(40,20,60,.5)'); ctx.fillStyle = key; ctx.fillRect(0, 0, W, H); ctx.restore();
+  ctx.save(); ctx.globalCompositeOperation = 'screen';
+  for (let i = 0; i < 3; i++) { const a = .05 + .03 * Math.sin(t * .8 + i * 2); ctx.fillStyle = `rgba(255,220,160,${a})`; ctx.beginPath(); const x0 = W * (.55 + i * .14); ctx.moveTo(x0, -20); ctx.lineTo(x0 + 70, -20); ctx.lineTo(x0 - 420 + i * 60, H * .75); ctx.lineTo(x0 - 600 + i * 60, H * .75); ctx.closePath(); ctx.fill(); }
+  for (let i = 0; i < 7; i++) { const bx = (BOK[i + 90] * W + t * (25 + BOK[i + 100] * 30)) % (W + 200) - 100, by = H * (.25 + BOK[i + 110] * .6) + Math.sin(t + i) * 20, r = 22 + BOK[i + 5] * 40; const gr = ctx.createRadialGradient(bx, by, 0, bx, by, r); gr.addColorStop(0, 'rgba(255,225,170,.16)'); gr.addColorStop(1, 'rgba(255,225,170,0)'); ctx.fillStyle = gr; ctx.fillRect(bx - r, by - r, r * 2, r * 2); }
+  ctx.restore();
+  const vg = ctx.createRadialGradient(W / 2, H * .55, H * .32, W / 2, H * .55, H * .78); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.55)'); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+  ctx.save(); ctx.globalAlpha = .07; ctx.globalCompositeOperation = 'overlay'; ctx.drawImage(GRAIN[Math.floor(t * 24) % 4], 0, 0, W, H); ctx.restore();
   subtitle(t);
   brand();
   ctx.fillStyle = 'rgba(255,255,255,.2)'; ctx.fillRect(0, 0, W, 10); ctx.fillStyle = GOLD; ctx.fillRect(0, 0, W * t / TL.dur, 10);
