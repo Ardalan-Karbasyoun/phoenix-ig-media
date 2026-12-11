@@ -47,3 +47,12 @@ Load the master-sales-leader (and master-advertiser) skills if listed. Apply hon
 - SOCIAL PROOF only if true and approved (real numbers, real testimonials with permission). Never invent.
 - LOSS FRAMING sparingly and truthfully ("waiting usually costs more" is fine; scare tactics are not).
 - Weekly: one "objection-buster" Reel answering a real objection ("I can't afford it", "I'll think about it", "I need to ask my spouse") with empathy first ("Totally fair…"), then the simple truth.
+
+## Dec 9, 2026 upgrades (Ardalan approved; these win over older lines above)
+- CTA: the offer Reel's spoken and on-screen CTA is "Comment PLAN and I'll message you" (never "DM us PLAN" as the main ask). Every caption also asks for the follow.
+- NUMBER HOOK: the hook (first scene, on screen from frame 0) and the caption's first line carry one specific, realistic number. Story numbers only, or a statistic with a source dated within 2 years.
+- CAPTION ORDER: hook line with the number, 3 to 5 numbered steps, one honest trust line ("No product talk, just the habit."), "Save this for later.", CTA (Instagram: "Comment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN."; Facebook: "Comment PLAN and follow the page, and I'll message you."), the two compliance lines, 8 to 10 hashtags incl. Atlanta ones, "#ArdalanKarbasyoun" alone on the last line.
+- 20:00 Story may say "Comment PLAN on today's Reel".
+- RESEARCH 3x RULE: a creator Reel counts as a proven idea only if its views are 3x or more that creator's usual (median of their last 10 to 12 Reels).
+- SECOND CHECK before rendering: a separate reviewer (fresh subagent if available) checks facts, WFG banned words and rules, the number hook and the caption order; fix failing lines (max 2 rounds), cut what still fails; log "Second check [date]: N fixed, M cut" in RESEARCH.md.
+- 3-DAY REVIEW: each Reel that published 3 days ago gets HIT (views 1.5x the page's 14 day median Reel views, or meets GROWTH.md targets: 3 new hooks into NEXT HOOKS at the top of RESEARCH.md) or MISS (one LESSON line). Verdict goes in that Reel's perf in post_log.csv. Specs use NEXT HOOKS first and never repeat a LESSON's flaw.

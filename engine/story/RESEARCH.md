@@ -1,6 +1,25 @@
 # Niche research log (finance Reels on Instagram)
 
+## NEXT HOOKS (use oldest first, delete each once used; keep 15 or fewer)
+- 2026-12-10, from HIT d7_reel1_split_gifts_story (Jay confession, holiday pay later, 343 views vs 14 day median 129): "I had 7 little payment plans going and couldn't name 3 of them." (use after Dec 12, topic rule)
+- 2026-12-10, from HIT d7_reel1_split_gifts_story: "I spent $600 on gifts and told myself January me would handle it."
+  (third hook "I opened a store card to save $15." used Dec 11 in d11_reel1, deleted)
+
+## LESSONS (newest 20)
+- 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
+
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-10 (nightly run, cloud; for Dec 11 posts)
+- Source: the Chrome chores task's Dec 10 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x outlier rule, AUDIO, INSIGHTS from Instagram Reel insights pages).
+- Outliers this week (3.8x to 7.7x the creator's usual): each reacts to one fresh headline or one surprising number, then gives 2 to 4 plain numbered steps, ends on one question or one comment keyword. We skip the rate headline idea (it leans on words WFG bans, like savings account, mortgage and loans, and would need a dated source).
+- INSIGHTS: watch time is 0:02 to 0:03 on almost every Reel, 90%+ of viewers are non followers, most views come from Facebook. Jay's Money Mistakes (364, 343, 228, 222, 215) and Maya's paycheck split (307) lead. 0 comments, 0 follows. So the number has to be on screen in second 1.
+- 3-DAY REVIEW (Reels published Dec 7; page median of last 14 days about 129 views, HIT at 194+): d7_reel1 split gifts 343 views = HIT (3 hooks to NEXT HOOKS); d7_reel2 pay first 143 views, 0:02 = MISS (LESSON above). No Reel meets the GROWTH.md 3 second or watch time targets yet.
+- AUDIO: the outliers use original voiceover, no trending song. We keep our own synthesized beds from engine/music.py (no licensing needed); Dec 11 rotates drive, bright and rise.
+- IDEAS USED: (1) NEXT HOOK from the Dec 7 hit: Jay's store card "to save $15", built to send to a friend. (2) The "so what do I actually do?" outlier format: "20 days left in 2026. Do these 3 first", three numbered steps, ends "Comment 1, 2 or 3" (new idea test). (3) Marcus's confession, "I filled out that form in 2015", beneficiary names check, calm offer CTA "Comment PLAN and I'll message you".
+- First night with the Dec 9 GROWTH UPGRADES: number in every hook, numbered steps, trust line, "Save this for later.", comment PLAN plus follow CTA.
+- All numbers are simple story arithmetic (10% of $150, $25 x 26, 2015 to 2026, days left in the year); no statistics, so no sources needed.
+- Second check 2026-12-10 (fresh reviewer subagent): 3 lines fixed (reel 3 on-screen CTA now says "Comment PLAN and I'll message you", reel 2 trust line, reel 1 subtitle tense), 0 cut.
 
 ## 2026-12-09 (nightly run, cloud; for Dec 10 posts)
 - Source: the Chrome chores task's Dec 9 7:23 PM entry in "Reel research notes" (RESEARCH, AUDIO, INSIGHTS).

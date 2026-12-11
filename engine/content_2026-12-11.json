@@ -1,0 +1,44 @@
+{
+ "stories": [
+  {
+   "id": "d11_story1_question",
+   "category": "debt",
+   "tag": "QUICK POLL",
+   "tag_color": "orange",
+   "text": "Ever opened a store card just to save 10%?",
+   "hl": [
+    "store",
+    "card"
+   ],
+   "size": 66,
+   "sub": "Reply YES or NEVER. No judgment."
+  },
+  {
+   "id": "d11_story2_tip",
+   "category": "saving",
+   "tag": "MONEY TIP",
+   "tag_color": "green",
+   "text": "20 days left in the year. List every bill due in January today.",
+   "hl": [
+    "January"
+   ],
+   "size": 62,
+   "sub": "Yearly ones too. Boring on purpose."
+  },
+  {
+   "id": "d11_story3_cta",
+   "category": "protection",
+   "tag": "WHEN YOU'RE READY",
+   "tag_color": "orange",
+   "text": "When did you last check who's named on your accounts?",
+   "hl": [
+    "who's",
+    "named"
+   ],
+   "size": 60,
+   "sub": "A money check-up with a licensed financial professional.",
+   "cta": "Comment PLAN on today's Reel",
+   "logo": true
+  }
+ ]
+}

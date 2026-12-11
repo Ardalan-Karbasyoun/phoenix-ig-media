@@ -1,0 +1,155 @@
+{
+ "id": "d11_reel2_twenty_days_story",
+ "category": "saving",
+ "topic": "year-end-three-step-reset",
+ "hook_style": "countdown-steps",
+ "music": {
+  "mood": "bright",
+  "seed": 112
+ },
+ "caption": "20 days left in 2026. Maya does these 3 boring money things before January.\n\n1. Write down every bill due in January, yearly ones too.\n2. Pick one amount to set aside every payday next year. Even $25 adds up to $650 over 26 paydays.\n3. Open your bank app, find one charge you forgot about, and cancel it.\n\nWhich one are you doing first? Comment 1, 2 or 3.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #newyearnewme #moneyhabits #budgeting #savingmoney #atlanta #duluthga #suwaneega #peachtreecorners\n#ArdalanKarbasyoun",
+ "caption_fb": "20 days left in 2026. Maya does these 3 boring money things before January.\n\n1. Write down every bill due in January, yearly ones too.\n2. Pick one amount to set aside every payday next year. Even $25 adds up to $650 over 26 paydays.\n3. Open your bank app, find one charge you forgot about, and cancel it.\n\nWhich one are you doing first? Comment 1, 2 or 3.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #newyearnewme #moneyhabits #budgeting #savingmoney #atlanta #duluthga #suwaneega #peachtreecorners\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MAYA",
+   "mood": "think",
+   "text": "20 days left in 2026. Do these 3 first.",
+   "hl": [
+    "20",
+    "days",
+    "3"
+   ],
+   "tag": "MAYA'S BORING HABITS",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Twenty days left in the year. Here are three boring things I do before January."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "label": "\"I'LL DO IT IN JANUARY\"",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I'll deal with money stuff in January."
+    },
+    {
+     "spk": "MAYA",
+     "say": "I used to say that too. Then January showed up with all its bills."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "bill",
+    "phone"
+   ],
+   "label": "STEP 1",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Write down every bill due in January, even the yearly ones.",
+     "show": "1. List every bill due in January."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "MAYA",
+   "from": 0,
+   "to": 650,
+   "prefix": "$",
+   "suffix": "",
+   "item": "calendar",
+   "label": "STEP 2",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Two. Pick one amount to set aside every payday. Twenty five dollars, twenty six paydays, is six hundred fifty.",
+     "show": "2. $25 x 26 paydays = $650."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "items": [
+    "phone",
+    "tv",
+    "coffee"
+   ],
+   "label": "STEP 3",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Three. Open your bank app, find one charge you forgot about, and cancel it.",
+     "show": "3. Find one charge you forgot. Cancel it."
+    },
+    {
+     "spk": "JAY",
+     "say": "Wait, I'm still paying for that streaming thing?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "label": "ONE EVENING",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "That's it? That's like one evening."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Boring. That's the point."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "20 days."
+    },
+    {
+     "text": "3 boring steps.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Which one are you doing first?",
+   "cta": "COMMENT 1, 2 OR 3",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Twenty days. Three boring steps."
+    },
+    {
+     "spk": "N",
+     "say": "Which one are you doing first? Comment one, two or three. And follow for Maya's next boring habit."
+    }
+   ]
+  }
+ ]
+}

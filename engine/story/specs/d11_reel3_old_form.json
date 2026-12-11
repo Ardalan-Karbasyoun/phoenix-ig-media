@@ -1,0 +1,141 @@
+{
+ "id": "d11_reel3_old_form_story",
+ "category": "protection",
+ "topic": "beneficiary-form-check",
+ "hook_style": "years-later-confession",
+ "music": {
+  "mood": "rise",
+  "seed": 113
+ },
+ "caption": "Marcus picked who gets his accounts in 2015. 11 years, a wife and a son later, the form still said his brother.\n\n1. List every account and work benefit that asks who it goes to.\n2. Check each name against your life today.\n3. Tell one person in your family where that list is.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment PLAN and follow for more, and I'll message you about a money check-up with a licensed financial professional. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#familymoney #moneytips #personalfinance #moneyhabits #financialliteracy #newparents #atlanta #duluthga #alpharettaga #roswellga\n#ArdalanKarbasyoun",
+ "caption_fb": "Marcus picked who gets his accounts in 2015. 11 years, a wife and a son later, the form still said his brother.\n\n1. List every account and work benefit that asks who it goes to.\n2. Check each name against your life today.\n3. Tell one person in your family where that list is.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment PLAN and follow the page, and I'll message you about a money check-up with a licensed financial professional.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#familymoney #moneytips #personalfinance #moneyhabits #financialliteracy #newparents #atlanta #duluthga #alpharettaga #roswellga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MARCUS",
+   "mood": "shock",
+   "text": "\"I filled out that form in 2015. Then I got married.\"",
+   "hl": [
+    "2015."
+   ],
+   "tag": "MARCUS'S CONFESSION",
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "I filled out that form in twenty fifteen. Then I got married."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "MARCUS",
+   "mood": "think",
+   "item": "calendar",
+   "label": "BACK IN 2015",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "In twenty fifteen, Marcus named who gets his accounts if something happens.",
+     "show": "In 2015, Marcus named who gets his accounts."
+    },
+    {
+     "spk": "MARCUS",
+     "say": "I put my brother. Never looked again."
+    }
+   ]
+  },
+  {
+   "type": "skip",
+   "text": "11 years later...",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Eleven years later, he has a wife and a little boy."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "MARCUS",
+    "ROSE"
+   ],
+   "mood": "think",
+   "item": "house",
+   "label": "ROSE ASKS",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "When did you last check those names?"
+    },
+    {
+     "spk": "MARCUS",
+     "say": "Never. My wife isn't even on it."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "ROSE",
+   "items": [
+    "phone",
+    "house",
+    "calendar"
+   ],
+   "label": "ONE EVENING",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "Easy fix. List every account that asks who it goes to.",
+     "show": "1. List every account that asks who it goes to."
+    },
+    {
+     "spk": "ROSE",
+     "say": "Check each name. Tell your family where the list is.",
+     "show": "2. Check each name. 3. Tell your family where it is."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "MARCUS",
+   "mood": "happy",
+   "item": "house",
+   "label": "UPDATED",
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "One evening. My wife's name is on every one now."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "MARCUS",
+    "ROSE"
+   ],
+   "moral": [
+    {
+     "text": "Your life changed."
+    },
+    {
+     "text": "Did your forms?",
+     "hl": true
+    }
+   ],
+   "cta_top": "Comment PLAN and I'll message you",
+   "cta": "COMMENT PLAN",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Your life changed. Did your forms?"
+    },
+    {
+     "spk": "N",
+     "say": "Comment PLAN and I'll message you about a money check-up with a licensed financial professional. Follow for more."
+    }
+   ]
+  }
+ ]
+}

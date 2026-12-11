@@ -1,0 +1,127 @@
+{
+ "id": "d11_reel1_store_card_story",
+ "category": "debt",
+ "topic": "store-card-register-discount",
+ "hook_style": "mistake-series",
+ "music": {
+  "mood": "drive",
+  "seed": 111
+ },
+ "caption": "Jay opened a store card to save $15. He was still paying for that TV in June.\n\n1. Before you sign up at the register, ask: would I buy this today without the card?\n2. Look at what's already due next month first.\n3. If it doesn't fit your plan, the discount isn't a deal.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #holidayshopping #moneyhabits #financialliteracy #budgeting #atlanta #duluthga #lawrencevillega #johnscreekga\n#ArdalanKarbasyoun",
+ "caption_fb": "Jay opened a store card to save $15. He was still paying for that TV in June.\n\n1. Before you sign up at the register, ask: would I buy this today without the card?\n2. Look at what's already due next month first.\n3. If it doesn't fit your plan, the discount isn't a deal.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #holidayshopping #moneyhabits #financialliteracy #budgeting #atlanta #duluthga #lawrencevillega #johnscreekga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "shock",
+   "text": "\"I opened a store card to save $15.\"",
+   "hl": [
+    "$15.\""
+   ],
+   "tag": "JAY'S MONEY MISTAKES",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I opened a store card to save fifteen dollars. I paid for that TV until June."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "items": [
+    "tv",
+    "card",
+    "gift"
+   ],
+   "label": "10% OFF TODAY",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Last December, Jay took home about thirty two hundred a month. The cashier said, save ten percent today.",
+     "show": "Jay took home about $3,200 a month."
+    },
+    {
+     "spk": "JAY",
+     "say": "Ten percent off a hundred fifty dollar TV? Sure!",
+     "show": "10% off a $150 TV? Sure!"
+    }
+   ]
+  },
+  {
+   "type": "skip",
+   "text": "Then January came...",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Then January came, with rent and one bill he forgot."
+    }
+   ]
+  },
+  {
+   "type": "shock",
+   "who": "JAY",
+   "what": "card",
+   "label": "STORE CARD BILL",
+   "debt": 150,
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Wait. I have a store card bill too?"
+    },
+    {
+     "spk": "N",
+     "say": "He paid a little each month, until June."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "card",
+   "label": "MAYA'S QUESTION",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "At the register, I ask one question. Would I buy this today without the card?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Then I check what's already due next month. If it doesn't fit, it's not a deal."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "$15 off isn't a deal"
+    },
+    {
+     "text": "if it takes 6 months.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know someone who always says yes at the register?",
+   "cta": "SEND THIS TO THEM",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Fifteen off isn't a deal if it takes six months to pay."
+    },
+    {
+     "spk": "N",
+     "say": "Send this to the friend who always says yes at the register. And follow for the next one of Jay's mistakes."
+    }
+   ]
+  }
+ ]
+}
