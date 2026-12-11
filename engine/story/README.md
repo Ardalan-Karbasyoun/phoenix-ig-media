@@ -5,6 +5,9 @@ a warm light leak and a zoom punch on every scene cut. Hook, skip and moral scen
 Same command as before; --classic gives the old burned-in subtitles. If Remotion fails, build.py falls back to classic
 by itself and prints "REMOTION FAILED". First run does `npm ci` in engine/remotion (a minute or two).
 Remotion is free for individuals and companies of up to 3 people (remotion.dev/license); keep it that way.
+STEP BADGE (Dec 10, 2026, Ardalan approved): when a Reel teaches numbered steps, a "STEP 2 OF 3" badge with dots shows top right
+while those steps play. Write step lines with "show" starting "1. ", "2. ", "3. " (or add "step": n to the line or scene).
+Every Reel that teaches 2 to 5 steps should mark them this way. No marked steps = no badge.
 Captions sit at the top third (paddingTop 300 in src/Reel.tsx) so they never cover the characters or Instagram's buttons.
 
 # Talking cartoon story Reels (Ardalan, Dec 2, 2026)

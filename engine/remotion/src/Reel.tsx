@@ -95,6 +95,39 @@ const BG: React.FC = () => {
   );
 };
 
+
+// "STEP 2 OF 3" badge, top right, like the step counters in top tutorial Reels (Ardalan, Dec 10, 2026).
+const steps: {n: number; start: number; sceneEnd: number}[] = (tl as any).steps || [];
+const TOTAL = steps.reduce((m, s) => Math.max(m, s.n), 0);
+const StepBadge: React.FC = () => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const t = frame / fps;
+  if (!TOTAL || TOTAL < 2) return null;
+  const first = steps[0].start, last = Math.max(...steps.map((s) => s.sceneEnd));
+  if (t < first || t > last) return null;
+  const cur = steps.filter((s) => s.start <= t + 0.05).reduce((m, s) => Math.max(m, s.n), 0);
+  const since = steps.filter((s) => s.n === cur)[0].start;
+  const pop = spring({frame: frame - Math.round(since * fps), fps, config: {damping: 11, stiffness: 200}});
+  const fade = interpolate(t, [first, first + 0.25, last - 0.3, last], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <AbsoluteFill style={{alignItems: 'flex-end', justifyContent: 'flex-start', padding: '70px 48px 0 0', opacity: fade}}>
+      <div style={{display: 'flex', alignItems: 'center', gap: 16, background: 'rgba(17,17,17,.82)', border: `4px solid ${GOLD}`,
+        borderRadius: 26, padding: '12px 26px', scale: interpolate(pop, [0, 1], [0.8, 1]), rotate: '2deg',
+        boxShadow: '0 10px 30px rgba(0,0,0,.45)'}}>
+        <span style={{fontFamily: 'PB', fontSize: 40, color: '#fff', letterSpacing: 2}}>STEP</span>
+        <span style={{fontFamily: 'PB', fontSize: 56, color: GOLD}}>{cur}</span>
+        <span style={{fontFamily: 'PB', fontSize: 34, color: '#bbb'}}>OF {TOTAL}</span>
+        <div style={{display: 'flex', gap: 8, marginLeft: 6}}>
+          {Array.from({length: TOTAL}).map((_, i) => (
+            <div key={i} style={{width: 16, height: 16, borderRadius: 8, background: i < cur ? GOLD : 'rgba(255,255,255,.25)'}} />
+          ))}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 export const Reel: React.FC = () => {
   const {fps} = useVideoConfig();
   return (
@@ -111,6 +144,7 @@ export const Reel: React.FC = () => {
           <Leak seed={i + 3} />
         </Sequence>
       ))}
+      <StepBadge />
       <Audio src={staticFile('audio.wav')} />
     </AbsoluteFill>
   );

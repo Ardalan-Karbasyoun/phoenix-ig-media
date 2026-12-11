@@ -133,7 +133,18 @@ def rm_cmd(args):
 def rm_prepare(work, silent, wav, tl):
     pub = os.path.join(RM, "public")
     shutil.copy(silent, os.path.join(pub, "bg.mp4")); shutil.copy(wav, os.path.join(pub, "audio.wav"))
-    json.dump({"dur": tl["dur"], "scenes": tl["scenes"], "segs": tl["segs"], "types": [s["type"] for s in tl["spec"]["scenes"]]},
+    # STEP BADGE (Dec 10, 2026): a line is a step if it (or its scene) has "step": n, or its on-screen text starts with "1." "2." ...
+    import re
+    flat = [(si, sc, ln) for si, sc in enumerate(tl["spec"]["scenes"]) for ln in sc.get("lines", [])]
+    steps = []
+    for (si, sc, ln), g in zip(flat, tl["segs"]):
+        n = ln.get("step") or sc.get("step")
+        if n: steps.append({"n": int(n), "start": g["start"], "sceneEnd": tl["scenes"][si]["end"]}); continue
+        txt = ln.get("show", ln["say"])  # "2. Check each name. 3. Tell your family" = step 2, then step 3 partway through the line
+        for m in re.finditer(r"(?:^|\s)(\d)[.)]\s", txt):
+            at = g["start"] + (g["end"] - g["start"]) * m.start(1) / max(1, len(txt))
+            steps.append({"n": int(m.group(1)), "start": round(at, 3), "sceneEnd": tl["scenes"][si]["end"]})
+    json.dump({"dur": tl["dur"], "scenes": tl["scenes"], "segs": tl["segs"], "types": [s["type"] for s in tl["spec"]["scenes"]], "steps": steps},
               open(os.path.join(pub, "timeline.json"), "w"))
 
 def main():
