@@ -1,6 +1,9 @@
 """Phoenix story Reel builder.
-python3 build.py spec.json out.mp4 [--logo logo.png] [--preview 1.0,5.0,...]
-Needs: kokoro-onnx + soundfile (pip), model files (downloaded to ~/.kokoro on first run), playwright + google-chrome, ffmpeg.
+python3 build.py spec.json out.mp4 [--logo logo.png] [--preview 1.0,5.0,...] [--classic]
+Since Dec 10, 2026 (Ardalan approved): the scene animation comes from engine.html, and the captions, speaker tags,
+scene-cut light leaks and zoom punches come from Remotion (engine/remotion). --classic = old burned-in subtitles.
+If Remotion fails for any reason, the build falls back to the classic look automatically.
+Needs: node + npm (Remotion installs itself into engine/remotion/node_modules on first run), kokoro-onnx + soundfile (pip), model files (downloaded to ~/.kokoro on first run), playwright + google-chrome, ffmpeg.
 """
 import json, os, sys, shutil, subprocess, base64, tempfile, argparse, urllib.request
 import numpy as np, soundfile as sf
@@ -117,11 +120,30 @@ def render(work, out_mp4, dur, preview=None):
         b.close()
     return tmp
 
+RM = os.path.join(os.path.dirname(HERE), "remotion")
+
+def rm_cmd(args):
+    if not os.path.isdir(os.path.join(RM, "node_modules", "remotion")):
+        subprocess.run(["npm", "ci", "--no-audit", "--no-fund"], cwd=RM, check=True)
+    chrome = shutil.which("google-chrome") or "/usr/bin/google-chrome"
+    conc = str(max(1, min(4, os.cpu_count() or 1)))
+    return subprocess.run(["npx", "remotion"] + args + ["--browser-executable=" + chrome, "--gl=swangle", "--concurrency=" + conc],
+                          cwd=RM, capture_output=True, text=True)
+
+def rm_prepare(work, silent, wav, tl):
+    pub = os.path.join(RM, "public")
+    shutil.copy(silent, os.path.join(pub, "bg.mp4")); shutil.copy(wav, os.path.join(pub, "audio.wav"))
+    json.dump({"dur": tl["dur"], "scenes": tl["scenes"], "segs": tl["segs"], "types": [s["type"] for s in tl["spec"]["scenes"]]},
+              open(os.path.join(pub, "timeline.json"), "w"))
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("spec"); ap.add_argument("out"); ap.add_argument("--logo"); ap.add_argument("--preview"); ap.add_argument("--cine", action="store_true")  # cinematic look is the default since Dec 9, 2026; flag kept for old commands
+    ap.add_argument("spec"); ap.add_argument("out"); ap.add_argument("--logo"); ap.add_argument("--preview"); ap.add_argument("--cine", action="store_true"); ap.add_argument("--classic", action="store_true")  # cinematic look is the default since Dec 9, 2026; flag kept for old commands
     a = ap.parse_args()
     spec = json.load(open(a.spec))
+    if not a.classic:
+        try: return build_remotion(a, spec)
+        except Exception as e: print("REMOTION FAILED, using classic look:", e)
     work = tempfile.mkdtemp(prefix="story_")
     shutil.copy(os.path.join(HERE, "engine.html"), os.path.join(work, "engine.html"))
     if a.logo: shutil.copy(a.logo, os.path.join(work, "logo.png"))
@@ -139,6 +161,43 @@ def main():
                     "-shortest", "-movflags", "+faststart", tmp_out], check=True)
     os.replace(tmp_out, a.out)
     print(json.dumps({"out": a.out, "seconds": tl["dur"], "scenes": [[s["start"], s["end"]] for s in tl["scenes"]]}))
+
+def build_remotion(a, spec):
+    """Engine renders the scenes with no subtitles; Remotion adds word-by-word captions, speaker tags, light leaks and cut zooms.
+    The silent engine render is cached per spec so --preview and the final build only render it once."""
+    import hashlib
+    spec2 = json.loads(json.dumps(spec))
+    for sc in spec2["scenes"]: sc["nosub"] = True
+    key = hashlib.md5(json.dumps(spec2, sort_keys=True).encode()).hexdigest()[:12]
+    work = os.path.join(tempfile.gettempdir(), "rm_" + spec2.get("id", "reel") + "_" + key)
+    silent, wav, tlf = (os.path.join(work, f) for f in ("silent.mp4", "audio.wav", "tl.json"))
+    if not all(os.path.exists(f) for f in (silent, wav, tlf)):
+        os.makedirs(work, exist_ok=True)
+        shutil.copy(os.path.join(HERE, "engine.html"), os.path.join(work, "engine.html"))
+        if a.logo: shutil.copy(a.logo, os.path.join(work, "logo.png"))
+        mix, tl = build_audio(spec2, kokoro())
+        open(os.path.join(work, "timeline.js"), "w").write("window.TL = " + json.dumps(tl) + ";")
+        sf.write(wav, mix, SR)
+        render(work, os.path.join(work, "x.mp4"), tl["dur"])
+        json.dump(tl, open(tlf, "w"))
+    tl = json.load(open(tlf))
+    rm_prepare(work, silent, wav, tl)
+    if a.preview:
+        ts = [round((x["start"] + x["end"]) / 2 + .6, 2) for x in tl["scenes"]] if a.preview == "auto" else [float(x) for x in a.preview.split(",")]
+        if a.preview == "auto": ts = [0.0] + ts
+        for t in ts:
+            f = os.path.abspath(a.out.replace(".mp4", f"_t{t:05.1f}.png"))
+            r = rm_cmd(["still", "src/index.ts", "Reel", f, "--frame=" + str(int(min(t, tl["dur"] - 0.1) * 30))])
+            if r.returncode: raise RuntimeError(r.stderr[-800:])
+            print(f)
+        return
+    out = os.path.abspath(a.out)
+    r = rm_cmd(["render", "src/index.ts", "Reel", out, "--codec=h264", "--crf=23"])
+    if r.returncode or not os.path.exists(out): raise RuntimeError((r.stderr or r.stdout)[-800:])
+    tmp = out.replace(".mp4", ".fs.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-c", "copy", "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, out)
+
 
 if __name__ == "__main__":
     main()

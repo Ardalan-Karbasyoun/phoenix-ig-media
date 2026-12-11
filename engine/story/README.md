@@ -1,3 +1,12 @@
+## REMOTION LAYER (Dec 10, 2026, Ardalan: "use it from now on")
+build.py now renders the scenes with engine.html WITHOUT subtitles, then Remotion (engine/remotion) adds:
+word-by-word captions (2 to 4 words, gold active word, numbers always gold), a speaker chip (JAY, MAYA...),
+a warm light leak and a zoom punch on every scene cut. Hook, skip and moral scenes keep the engine's own big text.
+Same command as before; --classic gives the old burned-in subtitles. If Remotion fails, build.py falls back to classic
+by itself and prints "REMOTION FAILED". First run does `npm ci` in engine/remotion (a minute or two).
+Remotion is free for individuals and companies of up to 3 people (remotion.dev/license); keep it that way.
+Captions sit at the top third (paddingTop 300 in src/Reel.tsx) so they never cover the characters or Instagram's buttons.
+
 # Talking cartoon story Reels (Ardalan, Dec 2, 2026)
 
 CINEMATIC LOOK (Ardalan approved Dec 9, 2026, "this looks a lot better, apply this to the build"): engine.html now renders every Reel in a 2.5D cinematic style: camera punch-in at each cut and slow push through the scene, parallax background with soft depth of field, lit city windows and a receding stage floor, warm key light, light rays, bokeh, vignette, film grain and drop shadows. It is the default; nothing to switch on. Money imagery was removed from the engine (WFG): bill() is now a paycheck envelope and coin() a plain gold token, no $ signs. Output is encoded at CRF 23 to stay well under 50 MB (about 20 to 27 MB). Do not go back to the flat look.

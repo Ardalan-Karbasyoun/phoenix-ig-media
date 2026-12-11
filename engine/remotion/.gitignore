@@ -1,0 +1,5 @@
+node_modules/
+public/bg.mp4
+public/audio.wav
+public/timeline.json
+out/
