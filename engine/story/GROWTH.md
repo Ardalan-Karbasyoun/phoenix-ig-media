@@ -11,6 +11,12 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
 - Faceless case study (Creator Strategies, 0 to 15K in 30 days): primed the algorithm by liking/saving 10 to 20 niche posts an hour for 2 to 3 days before posting; aimed for 2 to 3 posts a day; kept Reels 10 to 50 seconds; AI narration; tracked 3 numbers: 75%+ of viewers past 3 seconds, 50%+ average watch time, about 1 new follower per 100 views; used Trial Reels after 1,000 followers; archived early posts that didn't match the new style.
 
 ## Rules the nightly task applies
+0. STORY LOOP (Ardalan, Dec 11, 2026, from a creatorberry.ai Reel he sent): every story Reel follows this loop, and the strongest ones run it twice.
+   a) STAKES (hook scene): one character, something real at risk, a reason it matters now (e.g. "$3,200 a month and the card bill lands in 9 days").
+   b) BIG QUESTION (scene 2): plant one question the viewer wants answered ("So how did she end up with $650 extra?"). Say it or show it on screen.
+   c) HEAD FAKE (middle): set up what the viewer expects, then reveal the opposite (the "smart" move backfires, the boring habit wins, the person we think is broke isn't). One honest twist per Reel, never a scare line (G3b) and never a fake fact.
+   d) REHOOK (right after the twist): open the next small question fast ("But that's only step 1."), so there is no natural place to scroll away. The moral answers the BIG QUESTION.
+   In each spec, add "loop": {"stakes": "...", "question": "...", "fake": "...", "rehook": "..."} at the top level so the second check can confirm all four are there; a Reel missing one gets rewritten before rendering.
 1. FIRST 3 SECONDS: the hook scene must say the viewer's pain in their words AND show motion from frame 0. Keep the whole Reel 25 to 45 s. Cut any scene that doesn't move the story.
 2. REALISTIC MONEY: examples use $2,500 to $4,000 a month take-home pay. Never rich-person examples.
 3. OFFER CTA at least once a day (Ardalan, Dec 2): the offer is a "money check-up with a licensed financial professional" (use that exact phrase). Keep it calm and helpful, NOT like a sales page: no hype, no "FREE!!", no urgency or "limited spots", no pushy wording. Instagram: "DM us PLAN for a money check-up with a licensed financial professional". Facebook caption: "Comment PLAN ..." (Facebook page DMs are not answered automatically; comments are).

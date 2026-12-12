@@ -1,3 +1,6 @@
+## STORY LOOP (Dec 11, 2026): every spec follows the 4-beat loop in GROWTH.md rule 0 (stakes, big question, head fake, rehook)
+and carries a top-level "loop" object naming each beat. build.py ignores the object; it is for writing and the second check.
+
 ## REMOTION LAYER (Dec 10, 2026, Ardalan: "use it from now on")
 build.py now renders the scenes with engine.html WITHOUT subtitles, then Remotion (engine/remotion) adds:
 word-by-word captions (2 to 4 words, gold active word, numbers always gold), a speaker chip (JAY, MAYA...),
