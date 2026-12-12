@@ -1,0 +1,45 @@
+{
+ "stories": [
+  {
+   "id": "d12_story1_question",
+   "category": "general",
+   "tag": "QUICK POLL",
+   "tag_color": "orange",
+   "text": "Do you pick a holiday tip total before you start tipping?",
+   "hl": [
+    "tip",
+    "total"
+   ],
+   "size": 62,
+   "sub": "Reply YES or NOPE. No judgment."
+  },
+  {
+   "id": "d12_story2_tip",
+   "category": "saving",
+   "tag": "SATURDAY TIP",
+   "tag_color": "green",
+   "text": "Before you head out, look at your last 4 Saturdays in your bank app.",
+   "hl": [
+    "4",
+    "Saturdays"
+   ],
+   "size": 60,
+   "sub": "Keep the thing you loved. Swap one paid thing for a free one."
+  },
+  {
+   "id": "d12_story3_cta",
+   "category": "protection",
+   "tag": "WHEN YOU'RE READY",
+   "tag_color": "orange",
+   "text": "Do you know what one month of must-pay bills costs you?",
+   "hl": [
+    "one",
+    "month"
+   ],
+   "size": 60,
+   "sub": "A money check-up with a licensed financial professional.",
+   "cta": "Comment PLAN on today's Reel",
+   "logo": true
+  }
+ ]
+}

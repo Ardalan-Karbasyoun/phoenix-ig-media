@@ -1,0 +1,156 @@
+{
+ "id": "d12_reel3_bare_bones_story",
+ "category": "protection",
+ "topic": "bare-bones-monthly-number",
+ "hook_style": "what-if",
+ "music": {
+  "mood": "lift",
+  "seed": 123
+ },
+ "loop": {
+  "stakes": "Marcus brings home $3,400 and doesn't know what he'd pay first if it paused for a month.",
+  "question": "How much does Marcus really need for one month?",
+  "fake": "He says $3,400; his must-pay number is $2,350, $1,050 less.",
+  "rehook": "Right. And now step 3."
+ },
+ "caption": "\"If my $3,400 paycheck paused for a month, what would I pay first?\" Rose helped Marcus find his number in one evening.\n\n1. List only the must-pay bills: rent, car, lights and water, phone, groceries.\n2. Add them up. That's your bare bones number. Marcus's was $2,350.\n3. Save it on your phone and build a cushion toward one month of it, a little each payday.\n\nDo you know yours? Comment YES or NOT YET.\n\nThis is the exact habit I'd start with.\nSave this for later.\n\nComment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #budgeting #familymoney #emergencyfund #atlanta #duluthga #norcrossga #roswellga\n#ArdalanKarbasyoun",
+ "caption_fb": "\"If my $3,400 paycheck paused for a month, what would I pay first?\" Rose helped Marcus find his number in one evening.\n\n1. List only the must-pay bills: rent, car, lights and water, phone, groceries.\n2. Add them up. That's your bare bones number. Marcus's was $2,350.\n3. Save it on your phone and build a cushion toward one month of it, a little each payday.\n\nDo you know yours? Comment YES or NOT YET.\n\nThis is the exact habit I'd start with.\nSave this for later.\n\nComment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #budgeting #familymoney #emergencyfund #atlanta #duluthga #norcrossga #roswellga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MARCUS",
+   "mood": "think",
+   "text": "\"If my $3,400 paycheck paused, what's first?\"",
+   "hl": [
+    "$3,400"
+   ],
+   "tag": "WHAT IF?",
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "If my thirty four hundred dollar paycheck paused for a month, what would I pay first?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "MARCUS",
+    "ROSE"
+   ],
+   "mood": "think",
+   "item": "house",
+   "label": "THE BIG QUESTION",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "So how much do you really need for one month?"
+    },
+    {
+     "spk": "MARCUS",
+     "say": "Thirty four hundred. Obviously.",
+     "show": "$3,400. Obviously."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "ROSE",
+   "items": [
+    "house",
+    "car",
+    "phone",
+    "food"
+   ],
+   "label": "MUST-PAY ONLY",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "Step one. List only the must pay bills.",
+     "show": "1. List only the must-pay bills."
+    },
+    {
+     "spk": "ROSE",
+     "say": "Rent, car, lights and water, phone, groceries.",
+     "show": "Rent. Car. Lights and water. Phone. Groceries."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "ROSE",
+   "from": 0,
+   "to": 2350,
+   "prefix": "$",
+   "suffix": "",
+   "item": "calendar",
+   "label": "BARE BONES NUMBER",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "Step two. Add them up. Twenty three hundred fifty.",
+     "show": "2. Add them up: $2,350."
+    },
+    {
+     "spk": "MARCUS",
+     "say": "Wait. That's a thousand fifty less than my paycheck.",
+     "show": "That's $1,050 less than my paycheck."
+    },
+    {
+     "spk": "ROSE",
+     "say": "Right. And now step three.",
+     "show": "Now step 3."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "MARCUS",
+    "ROSE"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "label": "STEP 3",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "Step three. Save that number, then build a cushion toward one month of it.",
+     "show": "3. Build a cushion toward one month of $2,350."
+    },
+    {
+     "spk": "MARCUS",
+     "say": "One month of bare bones. That I can picture."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "MARCUS",
+    "ROSE"
+   ],
+   "moral": [
+    {
+     "text": "Know your"
+    },
+    {
+     "text": "bare bones number.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Do you know yours?",
+   "cta": "COMMENT YES OR NOT YET",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Know your bare bones number."
+    },
+    {
+     "spk": "N",
+     "say": "Do you know yours? Comment yes or not yet. And follow for more."
+    }
+   ]
+  }
+ ]
+}

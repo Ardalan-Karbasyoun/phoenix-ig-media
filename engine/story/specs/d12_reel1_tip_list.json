@@ -1,0 +1,204 @@
+{
+ "id": "d12_reel1_tip_list_story",
+ "category": "general",
+ "topic": "holiday-tip-total-first",
+ "hook_style": "mistake-series",
+ "music": {
+  "mood": "hype",
+  "seed": 121
+ },
+ "loop": {
+  "stakes": "Jay tipped $310 in December with no plan, and January bills are coming.",
+  "question": "How did Maya thank the same 5 people for $200?",
+  "fake": "We expect Maya skipped people; she gave the sitter more than Jay did.",
+  "rehook": "But the list is only step 1."
+ },
+ "caption": "\"I tipped $310 this December. I planned $0 of it.\" Maya thanked the same 5 people for $200.\n\n1. Write down who you want to thank this season.\n2. Pick one total before you spend a dollar.\n3. Split that total across your list before you leave the house.\n\nToo much or too little? Tell me below.\n\nSimple on purpose.\nSave this for later.\n\nSend this to the friend who tips everyone in December. Comment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #holidaytips #holidaybudget #budgeting #moneyhabits #atlanta #duluthga #lawrencevillega #johnscreekga\n#ArdalanKarbasyoun",
+ "caption_fb": "\"I tipped $310 this December. I planned $0 of it.\" Maya thanked the same 5 people for $200.\n\n1. Write down who you want to thank this season.\n2. Pick one total before you spend a dollar.\n3. Split that total across your list before you leave the house.\n\nToo much or too little? Tell me below.\n\nSimple on purpose.\nSave this for later.\n\nSend this to the friend who tips everyone in December. Comment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #holidaytips #holidaybudget #budgeting #moneyhabits #atlanta #duluthga #lawrencevillega #johnscreekga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "shock",
+   "text": "\"I tipped $310 this December. I planned $0 of it.\"",
+   "hl": [
+    "$310",
+    "$0"
+   ],
+   "tag": "JAY'S MONEY MISTAKES",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I tipped three hundred ten dollars this December. And I planned zero of it."
+    }
+   ]
+  },
+  {
+   "type": "drain",
+   "who": "JAY",
+   "amount": 310,
+   "bg": "bad",
+   "items": [
+    {
+     "label": "Sitter",
+     "amount": 60
+    },
+    {
+     "label": "Dog walker",
+     "amount": 50
+    },
+    {
+     "label": "Hair",
+     "amount": 60
+    },
+    {
+     "label": "Teacher",
+     "amount": 80
+    },
+    {
+     "label": "Trash crew",
+     "amount": 60
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Sixty here. Eighty there. Every time someone deserved a thank you, Jay just handed it out.",
+     "show": "$60 here. $80 there. No plan."
+    },
+    {
+     "spk": "JAY",
+     "say": "And my January bills haven't even shown up yet."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "gift",
+   "label": "THE BIG QUESTION",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "I thanked the same five people. I spent two hundred.",
+     "show": "Same 5 people. I spent $200."
+    },
+    {
+     "spk": "JAY",
+     "say": "Two hundred? Who did you skip?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "gift",
+   "label": "PLOT TWIST",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Nobody. I gave the sitter seventy. More than you did.",
+     "show": "Nobody. The sitter got $70. More than you."
+    },
+    {
+     "spk": "N",
+     "say": "But the list is only step one.",
+     "show": "But the list is only step 1."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "phone",
+    "calendar",
+    "gift"
+   ],
+   "label": "MAYA'S 3 STEPS",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Write down who you want to thank.",
+     "show": "1. Write down who you want to thank."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Pick one total first. Mine was two hundred.",
+     "show": "2. Pick one total first. Mine: $200."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Split it before you leave the house.",
+     "show": "3. Split it before you leave the house."
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "left": {
+    "title": "JAY",
+    "value": "$310",
+    "color": "red",
+    "mood": "sad"
+   },
+   "right": {
+    "title": "MAYA",
+    "value": "$200",
+    "color": "green",
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Same people. A hundred ten dollars more.",
+     "show": "Same people. $110 more."
+    },
+    {
+     "spk": "MAYA",
+     "say": "And nobody got skipped."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Make the list."
+    },
+    {
+     "text": "Then pick the total.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know someone who tips everyone in December?",
+   "cta": "SEND THIS TO THEM",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Make the list. Then pick the total."
+    },
+    {
+     "spk": "N",
+     "say": "Send this to the friend who tips everyone in December. And follow for Jay's next money mistake."
+    }
+   ]
+  }
+ ]
+}

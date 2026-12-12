@@ -1,14 +1,29 @@
 # Niche research log (finance Reels on Instagram)
 
 ## NEXT HOOKS (use oldest first, delete each once used; keep 15 or fewer)
-- 2026-12-10, from HIT d7_reel1_split_gifts_story (Jay confession, holiday pay later, 343 views vs 14 day median 129): "I had 7 little payment plans going and couldn't name 3 of them." (use after Dec 12, topic rule)
-- 2026-12-10, from HIT d7_reel1_split_gifts_story: "I spent $600 on gifts and told myself January me would handle it."
+- 2026-12-10, from HIT d7_reel1_split_gifts_story (Jay confession, holiday pay later, 343 views vs 14 day median 129): "I had 7 little payment plans going and couldn't name 3 of them." (use from Dec 13, topic rule)
+- 2026-12-10, from HIT d7_reel1_split_gifts_story: "I spent $600 on gifts and told myself January me would handle it." (held Dec 12: gift topic ran Dec 9, use from Dec 15)
   (third hook "I opened a store card to save $15." used Dec 11 in d11_reel1, deleted)
+- 2026-12-11, from HIT d8_reel2_raise_story (raise, this or that, IG 261 vs 14 day median 167): "I got a $200 raise. By the second paycheck it was gone." (use from Dec 14, topic rule)
+- 2026-12-11, from HIT d8_reel2_raise_story: "Maya got a $150 raise and acted like she didn't." (use from Dec 14)
+- 2026-12-11, from HIT d8_reel2_raise_story: "My raise was $180 a month. My new car payment was $240." (use from Dec 14)
 
 ## LESSONS (newest 20)
+- 2026-12-11, MISS d8_reel1_cushion_story ("I don't need a cushion. I have a credit card.", IG 130, 0:03): HOOK. Good confession but no number in it; put one plain number in the first line.
+- 2026-12-11, MISS d8_reel3_money_map_story ("I never knew where any of our accounts were.", IG 26): TOPIC + HOOK. Paperwork openers with no number and no stakes get skipped; lead with the everyday money moment, the paperwork comes later in the story.
 - 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-11 (nightly run, cloud; for Dec 12 posts)
+- Source: the Chrome chores task's Dec 11 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS from Business Suite). MINDSET: Telegram not reachable, so no mindset piece.
+- Outlier used: a holiday tipping list Reel (4.4x that creator's usual) drew a big comment debate. Our version: Jay's tips with no plan vs Maya's list then total, story numbers only (no "normal tip" amounts, which would need a source).
+- INSIGHTS: Jay's Money Mistakes still hold the most 3 s views; the "20 days left" steps Reel hit 264 on IG day one; what-if "Couldn't work for a month?" had 295. Most Reels still lose people by second 3, so the number stays on screen from frame 0 and hooks are kept short (Reel 3's first hook text was cut after it ran into the character in the preview).
+- 3-DAY REVIEW (Reels published Dec 8; page median of last 14 days about 167 IG views, HIT at 251+): d8_reel2 raise 261 = HIT (3 hooks to NEXT HOOKS, held until Dec 14 for the topic rule); d8_reel1 cushion 130 = MISS; d8_reel3 money map 26 = MISS (LESSONS above).
+- NEXT HOOKS not used Dec 12: all 3 would repeat a topic from the last 5 days (payment plans, gifts, raise); dates noted on each.
+- AUDIO: outliers use original voice with a light bed, no trending song this week. Our own synthesized beds (engine/music.py, no licensing needed); Dec 12 rotates hype, bounce and lift (Dec 11 used drive, bright, rise).
+- IDEAS USED: (1) Jay's Money Mistakes "I tipped $310 this December. I planned $0 of it.", send to a friend. (2) Lily's confession "$140 every Saturday", Sam keeps going out and swaps one paid thing ($55 x 4 = $220 a month), calm offer "Comment PLAN and I'll message you". (3) What-if with Marcus and Rose, "bare bones number" $2,350 vs $3,400 paycheck, ends "Comment YES or NOT YET".
+- Second check 2026-12-11 (fresh reviewer subagent): 5 lines fixed (moral order list then total, mail carrier tip relabeled dog walker, Lily's shopping $55 so the swap math matches, Reel 3 subtitle matched to speech, quotes added to 2 caption hooks), 0 cut. Later edits for length and layout (Reel 3 hook shortened, versus scene cut) re-checked line by line.
 
 ## 2026-12-10 (nightly run, cloud; for Dec 11 posts)
 - Source: the Chrome chores task's Dec 10 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x outlier rule, AUDIO, INSIGHTS from Instagram Reel insights pages).

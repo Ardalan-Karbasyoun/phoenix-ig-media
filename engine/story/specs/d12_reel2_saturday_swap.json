@@ -1,0 +1,190 @@
+{
+ "id": "d12_reel2_saturday_swap_story",
+ "category": "saving",
+ "topic": "saturday-spending-swap",
+ "hook_style": "confession-story",
+ "music": {
+  "mood": "bounce",
+  "seed": 122
+ },
+ "loop": {
+  "stakes": "Lily spends $140 every Saturday, $560 a month, and can't name half of it.",
+  "question": "How does Sam spend $220 less a month on weekends?",
+  "fake": "We expect Sam stays home; he went out every Saturday and swapped one thing.",
+  "rehook": "So what did he swap? Here are the 3 steps."
+ },
+ "caption": "\"I spend $140 every Saturday. I can't name half of it.\" Sam goes out every Saturday too and spends $220 less a month.\n\n1. Open your bank app and look at your last 4 Saturdays.\n2. Circle the one thing you actually loved.\n3. Swap one paid thing for a free one: a park, a potluck, a game night.\n\nNo product talk, just the habit.\nSave this for later.\n\nWant a money check-up with a licensed financial professional? Comment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #weekendvibes #budgeting #moneyhabits #savingmoney #atlanta #duluthga #suwaneega #alpharettaga\n#ArdalanKarbasyoun",
+ "caption_fb": "\"I spend $140 every Saturday. I can't name half of it.\" Sam goes out every Saturday too and spends $220 less a month.\n\n1. Open your bank app and look at your last 4 Saturdays.\n2. Circle the one thing you actually loved.\n3. Swap one paid thing for a free one: a park, a potluck, a game night.\n\nNo product talk, just the habit.\nSave this for later.\n\nWant a money check-up with a licensed financial professional? Comment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #weekendvibes #budgeting #moneyhabits #savingmoney #atlanta #duluthga #suwaneega #alpharettaga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "LILY",
+   "mood": "sad",
+   "text": "\"I spend $140 every Saturday. I can't name half of it.\"",
+   "hl": [
+    "$140"
+   ],
+   "tag": "LILY'S CONFESSION",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "I spend a hundred forty dollars every Saturday. And I can't even name half of it."
+    }
+   ]
+  },
+  {
+   "type": "drain",
+   "who": "LILY",
+   "amount": 140,
+   "bg": "bad",
+   "items": [
+    {
+     "label": "Brunch",
+     "amount": 45
+    },
+    {
+     "label": "Shopping",
+     "amount": 55
+    },
+    {
+     "label": "Rides",
+     "amount": 20
+    },
+    {
+     "label": "Snacks",
+     "amount": 20
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Brunch. A little shopping. A ride home. Snacks. Every Saturday.",
+     "show": "Brunch. Shopping. Rides. Snacks. Every Saturday."
+    },
+    {
+     "spk": "N",
+     "say": "That's five hundred sixty dollars a month.",
+     "show": "That's $560 a month."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "LILY",
+    "SAM"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "THE BIG QUESTION",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "Sam spends two hundred twenty less a month on weekends. How?",
+     "show": "Sam spends $220 less a month. How?"
+    },
+    {
+     "spk": "LILY",
+     "say": "He must just stay home."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "LILY",
+    "SAM"
+   ],
+   "mood": "happy",
+   "item": "food",
+   "label": "PLOT TWIST",
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "Nope. I went out every Saturday this month. I just swapped one thing.",
+     "show": "Nope. I went out every Saturday. I swapped one thing."
+    },
+    {
+     "spk": "N",
+     "say": "So what did he swap?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "SAM",
+   "items": [
+    "phone",
+    "calendar",
+    "food"
+   ],
+   "label": "SAM'S 3 STEPS",
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "One. Look at your last four Saturdays in your bank app.",
+     "show": "1. Look at your last 4 Saturdays."
+    },
+    {
+     "spk": "SAM",
+     "say": "Two. Keep the one thing you actually loved.",
+     "show": "2. Keep the one thing you loved."
+    },
+    {
+     "spk": "SAM",
+     "say": "Three. Swap one paid thing for a free one. Park, potluck, game night.",
+     "show": "3. Swap one paid thing for a free one."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "SAM",
+   "from": 0,
+   "to": 220,
+   "prefix": "$",
+   "suffix": "",
+   "item": "calendar",
+   "label": "PER MONTH",
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "Fifty five dollars less a Saturday. Two hundred twenty a month.",
+     "show": "$55 less a Saturday = $220 a month."
+    },
+    {
+     "spk": "LILY",
+     "say": "And I still get brunch?"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "LILY",
+    "SAM"
+   ],
+   "moral": [
+    {
+     "text": "Keep the fun."
+    },
+    {
+     "text": "Swap one thing.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Comment PLAN and I'll message you",
+   "cta": "COMMENT PLAN",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Keep the fun. Swap one thing."
+    },
+    {
+     "spk": "N",
+     "say": "Want a money check-up with a licensed financial professional? Comment PLAN and I'll message you. And follow for more."
+    }
+   ]
+  }
+ ]
+}
