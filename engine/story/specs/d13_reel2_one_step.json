@@ -1,0 +1,178 @@
+{
+ "id": "d13_reel2_one_step_story",
+ "category": "saving",
+ "topic": "one-step-money-plan",
+ "hook_style": "confession-contrast",
+ "music": {
+  "mood": "bright",
+  "seed": 132
+ },
+ "loop": {
+  "stakes": "Jay starts a big money plan every month and it is dead by Tuesday.",
+  "question": "How does Maya's 1 step beat Jay's 12?",
+  "fake": "We expect more steps means more progress; Jay's 12 lasted 2 days, Maya's 1 is still running at 8 weeks.",
+  "rehook": "So what is her one step, and what comes next?"
+ },
+ "caption": "\"I made a 12 step plan. I quit by Tuesday.\" Maya made a 1 step plan and she's 8 weeks in.\n\n1. Pick one money move that takes 5 minutes.\n2. Set it to happen on its own every payday. Maya moves $20 every Friday.\n3. Add the next step only after 4 weeks of the first one.\n\nSmall and boring on purpose.\nSave this for later.\n\nWant a money check-up with a licensed financial professional? Comment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #smallsteps #savingmoney #budgeting #atlanta #duluthga #suwaneega #peachtreecorners\n#ArdalanKarbasyoun",
+ "caption_fb": "\"I made a 12 step plan. I quit by Tuesday.\" Maya made a 1 step plan and she's 8 weeks in.\n\n1. Pick one money move that takes 5 minutes.\n2. Set it to happen on its own every payday. Maya moves $20 every Friday.\n3. Add the next step only after 4 weeks of the first one.\n\nSmall and boring on purpose.\nSave this for later.\n\nWant a money check-up with a licensed financial professional? Comment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #smallsteps #savingmoney #budgeting #atlanta #duluthga #suwaneega #peachtreecorners\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "sad",
+   "text": "\"I made a 12 step plan. I quit by Tuesday.\"",
+   "hl": [
+    "12"
+   ],
+   "tag": "MAYA'S BORING HABITS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I made a twelve step money plan. I quit by Tuesday."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "items": [
+    "phone",
+    "coffee",
+    "calendar",
+    "chart",
+    "card"
+   ],
+   "label": "JAY'S 12 STEPS",
+   "bg": "bad",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "New app. No coffee. Track every penny.",
+     "show": "New app. No coffee. Track every penny."
+    },
+    {
+     "spk": "N",
+     "say": "By Tuesday, zero of twelve.",
+     "show": "By Tuesday: 0 of 12."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "THE BIG QUESTION",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Maya's still going after eight weeks. With one step?",
+     "show": "Maya: 8 weeks in. With 1 step?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "One. That's the whole plan."
+    }
+   ]
+  },
+  {
+   "type": "save",
+   "who": "MAYA",
+   "jar": "FRIDAY $20",
+   "label": "8 WEEKS",
+   "meter": "Moves every Friday",
+   "amount": 160,
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Every Friday payday, twenty dollars moves on its own.",
+     "show": "Every payday Friday, $20 moves on its own."
+    },
+    {
+     "spk": "N",
+     "say": "Eight weeks. One hundred sixty dollars. It runs on its own.",
+     "show": "8 weeks = $160. It runs on its own."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "phone",
+   "label": "PLOT TWIST",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "That's too small to matter."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Small is why it's still running. Here's how to pick yours.",
+     "show": "Small is why it's still running."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "phone",
+    "calendar",
+    "piggy"
+   ],
+   "label": "MAYA'S RULE",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Pick one money move that takes five minutes.",
+     "show": "1. Pick one 5 minute money move."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Make it happen on its own every payday.",
+     "show": "2. Make it automatic on payday."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Add the next step after four weeks.",
+     "show": "3. Add the next step after 4 weeks."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "One step."
+    },
+    {
+     "text": "Then the next one.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Comment PLAN and I'll message you",
+   "cta": "COMMENT PLAN",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "One step. Then the next one."
+    },
+    {
+     "spk": "N",
+     "say": "Want a money check-up with a licensed financial professional? Comment PLAN and I'll message you. And follow for Maya's next boring habit."
+    }
+   ]
+  }
+ ]
+}

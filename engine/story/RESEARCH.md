@@ -1,19 +1,34 @@
 # Niche research log (finance Reels on Instagram)
 
 ## NEXT HOOKS (use oldest first, delete each once used; keep 15 or fewer)
-- 2026-12-10, from HIT d7_reel1_split_gifts_story (Jay confession, holiday pay later, 343 views vs 14 day median 129): "I had 7 little payment plans going and couldn't name 3 of them." (use from Dec 13, topic rule)
 - 2026-12-10, from HIT d7_reel1_split_gifts_story: "I spent $600 on gifts and told myself January me would handle it." (held Dec 12: gift topic ran Dec 9, use from Dec 15)
-  (third hook "I opened a store card to save $15." used Dec 11 in d11_reel1, deleted)
+  (first hook used Dec 13 in d13_reel1, third used Dec 11 in d11_reel1, both deleted)
 - 2026-12-11, from HIT d8_reel2_raise_story (raise, this or that, IG 261 vs 14 day median 167): "I got a $200 raise. By the second paycheck it was gone." (use from Dec 14, topic rule)
 - 2026-12-11, from HIT d8_reel2_raise_story: "Maya got a $150 raise and acted like she didn't." (use from Dec 14)
 - 2026-12-11, from HIT d8_reel2_raise_story: "My raise was $180 a month. My new car payment was $240." (use from Dec 14)
+- 2026-12-12, from HIT d9_reel2_payday_split_story (Maya splits one paycheck, IG 309 vs 14 day median 157): "Maya gets $1,450 every other Friday. It's split 3 ways before lunch." (use from Dec 14, topic rule)
+- 2026-12-12, from HIT d9_reel2_payday_split_story: "My paycheck hits at 6 AM. By 6:05 it's already in 3 places." (use from Dec 14)
+- 2026-12-12, from HIT d9_reel2_payday_split_story: "Jay spends his $1,500 paycheck in 4 days. Maya splits hers in 4 minutes." (use from Dec 15, so two split Reels don't run back to back)
 
 ## LESSONS (newest 20)
+- 2026-12-12, MISS d9_reel3_gift_number_story ("Gift shopping: pick a number first, or wing it?", IG 94, 1s avg): HOOK. An abstract this-or-that question with no character loses people in 1 second; give the choice to a named character with a $ number.
+- 2026-12-12, MISS d9_reel1_late_fees_story ("I paid a late fee three months in a row.", IG 229, just under the HIT line): HOOK. The number was spelled out and had no $ amount; show the digit and the cost ("$90 in late fees") on screen from frame 0.
 - 2026-12-11, MISS d8_reel1_cushion_story ("I don't need a cushion. I have a credit card.", IG 130, 0:03): HOOK. Good confession but no number in it; put one plain number in the first line.
 - 2026-12-11, MISS d8_reel3_money_map_story ("I never knew where any of our accounts were.", IG 26): TOPIC + HOOK. Paperwork openers with no number and no stakes get skipped; lead with the everyday money moment, the paperwork comes later in the story.
 - 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-12 (nightly run, cloud; for Dec 13 posts)
+- Source: the Chrome chores task's Dec 12 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS from Business Suite, MINDSET).
+- Outliers: a 4 s text Reel about a comeback money plan (3.6x that creator's usual, comments argued about it), the holiday tipping list (3.9x) and a market question (7.6x). Pattern: one bold line or question people want to argue about beats a list of tips. We keep the story format but end Reel 3 on a would you rather pick.
+- INSIGHTS: "20 days left" is the week's best (IG 562, 144 past 3 s, 6 s hold). Jay's Money Mistakes keep leading. The tipping Reel was weak on day one (IG 58). Most Reels still lose people by second 3, so all 3 hooks are short and the number shows from frame 0 (two hook texts were shortened after the previews showed them running into the character).
+- 3-DAY REVIEW (Reels published Dec 9; page median of last 14 days 157 IG views, HIT at 236+): d9_reel2 payday split 309 = HIT (3 hooks to NEXT HOOKS); d9_reel1 late fees 229 = MISS (close); d9_reel3 gift number 94 = MISS (LESSONS above).
+- AUDIO: outliers ride original voice; one new outlier used a trending rap track on a 4 s text Reel. Our own synthesized beds (engine/music.py, no licensing needed); Dec 13 rotates drive, bright and rise (Dec 12 used hype, bounce, lift).
+- mindset idea 2026-12-12: "take only the next step, then the one after it" became Reel 2, an original Maya's Boring Habits story (Jay's 12 step plan quits by Tuesday, Maya's one $20 payday move is 8 weeks in). First mindset piece in the last 7 days.
+- IDEAS USED: (1) NEXT HOOK from the Dec 7 hit: Jay's 7 payment plans, $214 a month, list them and pause new ones, built to send to a friend. (2) Mindset Reel with the calm offer, "Comment PLAN and I'll message you". (3) New test: would you rather, Lily's $1,000 now vs Marcus's $100 a month, the twist is where the money goes first, ends "Comment NOW or MONTHLY".
+- All numbers are story arithmetic ($20 x 8 = $160, $100 x 12 = $1,200, plan amounts add to $214); no statistics, so no sources needed.
+- Second check 2026-12-12 (fresh reviewer subagent): 6 lines fixed (Reel 1 plan amounts now add to $214, "no new plan until 3 are paid off" softened to "pause new plans" so it stays a general habit, Reel 2 trust line and "no willpower needed" reworded, Reel 3 Marcus set up as having the same choice, Reel 2 step two timing), 0 cut. Later cuts for length and layout re-checked line by line. Final lengths 44 s, 47 s (Reel 2 ran 1.6 s past the 45 s target; trim one scene next time), 42 s.
 
 ## 2026-12-11 (nightly run, cloud; for Dec 12 posts)
 - Source: the Chrome chores task's Dec 11 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS from Business Suite). MINDSET: Telegram not reachable, so no mindset piece.

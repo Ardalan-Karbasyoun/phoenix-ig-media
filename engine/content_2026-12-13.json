@@ -1,0 +1,43 @@
+{
+ "stories": [
+  {
+   "id": "d13_story1_question",
+   "category": "debt",
+   "tag": "QUICK POLL",
+   "tag_color": "orange",
+   "text": "How many pay later plans do you have going right now?",
+   "hl": [
+    "pay",
+    "later"
+   ],
+   "size": 60,
+   "sub": "Reply with a number. No judgment."
+  },
+  {
+   "id": "d13_story2_tip",
+   "category": "saving",
+   "tag": "SUNDAY TIP",
+   "tag_color": "green",
+   "text": "Pick one 5-minute money move this week. Just one.",
+   "hl": [
+    "one"
+   ],
+   "size": 62,
+   "sub": "Set it to happen on its own every payday. Add the next one in 4 weeks."
+  },
+  {
+   "id": "d13_story3_cta",
+   "category": "general",
+   "tag": "WHEN YOU'RE READY",
+   "tag_color": "orange",
+   "text": "What's the one money step you keep putting off?",
+   "hl": [
+    "one"
+   ],
+   "size": 60,
+   "sub": "A money check-up with a licensed financial professional.",
+   "cta": "Comment PLAN on today's Reel",
+   "logo": true
+  }
+ ]
+}

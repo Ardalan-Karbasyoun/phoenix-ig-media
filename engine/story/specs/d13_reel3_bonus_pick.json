@@ -1,0 +1,191 @@
+{
+ "id": "d13_reel3_bonus_pick_story",
+ "category": "general",
+ "topic": "lump-sum-vs-monthly",
+ "hook_style": "would-you-rather",
+ "music": {
+  "mood": "rise",
+  "seed": 133
+ },
+ "loop": {
+  "stakes": "Lily has to pick: $1,000 now or $100 a month for a year.",
+  "question": "One year later, which of them still has the money?",
+  "fake": "Marcus picks monthly and gets $200 more, yet ends December with $0 of it; Lily took less and still has $1,000.",
+  "rehook": "So is monthly the wrong pick? Not if you do this."
+ },
+ "caption": "\"My holiday bonus: $1,000 now, or $100 a month for a year?\" One year later, only one of them still had it.\n\n1. When extra money lands, decide where it goes before you spend any of it.\n2. Move it the same day, before it blends into checking.\n3. Getting it monthly? Set it to move on its own each time it lands.\n\nWhich would you pick? Comment NOW or MONTHLY.\n\nSimple on purpose.\nSave this for later.\n\nComment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #wouldyourather #moneyhabits #budgeting #holidaybonus #atlanta #duluthga #norcrossga #roswellga\n#ArdalanKarbasyoun",
+ "caption_fb": "\"My holiday bonus: $1,000 now, or $100 a month for a year?\" One year later, only one of them still had it.\n\n1. When extra money lands, decide where it goes before you spend any of it.\n2. Move it the same day, before it blends into checking.\n3. Getting it monthly? Set it to move on its own each time it lands.\n\nWhich would you pick? Comment NOW or MONTHLY.\n\nSimple on purpose.\nSave this for later.\n\nComment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #wouldyourather #moneyhabits #budgeting #holidaybonus #atlanta #duluthga #norcrossga #roswellga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "LILY",
+   "mood": "think",
+   "text": "\"My holiday bonus: $1,000 now, or $100 a month for a year?\"",
+   "hl": [
+    "$1,000",
+    "$100"
+   ],
+   "tag": "LILY'S BIG CHOICE",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "My holiday bonus. A thousand dollars now, or a hundred a month for a year?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "LILY",
+    "MARCUS"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "THE BIG QUESTION",
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "I got the same choice. Monthly. That's twelve hundred.",
+     "show": "Same choice. Monthly = $1,200."
+    },
+    {
+     "spk": "N",
+     "say": "One year later, only one of them still has it.",
+     "show": "1 year later, only 1 of them still has it."
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "who": [
+    "MARCUS",
+    "LILY"
+   ],
+   "left": {
+    "title": "MARCUS GOT",
+    "value": "$1,200",
+    "color": "green",
+    "mood": "happy"
+   },
+   "right": {
+    "title": "LILY GOT",
+    "value": "$1,000",
+    "color": "orange",
+    "mood": "think"
+   },
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Marcus picked monthly and got two hundred more.",
+     "show": "Marcus got $200 more."
+    }
+   ]
+  },
+  {
+   "type": "drain",
+   "who": "MARCUS",
+   "amount": 100,
+   "bg": "bad",
+   "items": [
+    {
+     "label": "Takeout",
+     "amount": 40
+    },
+    {
+     "label": "Rides",
+     "amount": 25
+    },
+    {
+     "label": "Apps",
+     "amount": 20
+    },
+    {
+     "label": "Snacks",
+     "amount": 15
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "But each hundred landed in his checking and blended in.",
+     "show": "But each $100 blended into his checking."
+    },
+    {
+     "spk": "N",
+     "say": "December. Zero of it left.",
+     "show": "December: $0 of it left."
+    }
+   ]
+  },
+  {
+   "type": "save",
+   "who": "LILY",
+   "jar": "CUSHION",
+   "label": "DECEMBER",
+   "meter": "Moved on day 1",
+   "amount": 1000,
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "I moved my thousand to a cushion the day it came.",
+     "show": "I moved my $1,000 to a cushion the day it came."
+    },
+    {
+     "spk": "N",
+     "say": "December. Still a thousand.",
+     "show": "December: still $1,000."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "LILY",
+    "MARCUS"
+   ],
+   "mood": "happy",
+   "item": "phone",
+   "label": "PLOT TWIST",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "So is monthly the wrong pick? Not if you do this.",
+     "show": "So is monthly wrong? Not if you do this."
+    },
+    {
+     "spk": "MARCUS",
+     "say": "Next year, my hundred moves on its own the day it lands.",
+     "show": "Next year, my $100 moves on its own the day it lands."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "LILY",
+    "MARCUS"
+   ],
+   "moral": [
+    {
+     "text": "It's not how much."
+    },
+    {
+     "text": "It's where it goes first.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Which would you pick?",
+   "cta": "COMMENT NOW OR MONTHLY",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "It's not how much. It's where it goes first."
+    },
+    {
+     "spk": "N",
+     "say": "Which would you pick? Comment now or monthly. And follow for more."
+    }
+   ]
+  }
+ ]
+}

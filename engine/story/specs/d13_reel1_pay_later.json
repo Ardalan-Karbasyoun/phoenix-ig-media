@@ -1,0 +1,186 @@
+{
+ "id": "d13_reel1_pay_later_story",
+ "category": "debt",
+ "topic": "pay-later-plans-list",
+ "hook_style": "mistake-series",
+ "music": {
+  "mood": "drive",
+  "seed": 131
+ },
+ "loop": {
+  "stakes": "Jay has 7 small payment plans, $214 a month, and can't name 3 of them.",
+  "question": "Where is Jay's $3,100 going every month?",
+  "fake": "Jay thinks he needs a bigger paycheck; the fix is a list.",
+  "rehook": "So what goes on the list? Maya's 3 steps."
+ },
+ "caption": "\"I had 7 payment plans. I couldn't name 3.\" Jay's 7 plans took $214 a month.\n\n1. Open every pay later app and write each plan down.\n2. Add up what they all take each month.\n3. Hold off on new plans while you get your list in order.\n\nNo product talk, just the habit.\nSave this for later.\n\nSend this to the friend with 5 pay later apps. Comment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #buynowpaylater #budgeting #moneyhabits #holidayspending #atlanta #duluthga #lawrencevillega #bufordga\n#ArdalanKarbasyoun",
+ "caption_fb": "\"I had 7 payment plans. I couldn't name 3.\" Jay's 7 plans took $214 a month.\n\n1. Open every pay later app and write each plan down.\n2. Add up what they all take each month.\n3. Hold off on new plans while you get your list in order.\n\nNo product talk, just the habit.\nSave this for later.\n\nSend this to the friend with 5 pay later apps. Comment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #buynowpaylater #budgeting #moneyhabits #holidayspending #atlanta #duluthga #lawrencevillega #bufordga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "sad",
+   "text": "\"I had 7 payment plans. I couldn't name 3.\"",
+   "hl": [
+    "7"
+   ],
+   "tag": "JAY'S MONEY MISTAKES",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I had seven payment plans. I couldn't name three."
+    }
+   ]
+  },
+  {
+   "type": "drain",
+   "who": "JAY",
+   "amount": 214,
+   "bg": "bad",
+   "items": [
+    {
+     "label": "Shoes",
+     "amount": 38
+    },
+    {
+     "label": "Gifts",
+     "amount": 45
+    },
+    {
+     "label": "Couch",
+     "amount": 64
+    },
+    {
+     "label": "3 forgotten",
+     "amount": 67
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Shoes. Gifts. A couch. Plus three he forgot.",
+     "show": "Shoes. Gifts. A couch. Plus 3 he forgot."
+    },
+    {
+     "spk": "N",
+     "say": "Seven small plans. Two hundred fourteen dollars a month.",
+     "show": "7 small plans. $214 a month."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "phone",
+   "label": "THE BIG QUESTION",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I take home thirty one hundred a month. Where is it all going?",
+     "show": "I take home $3,100. Where is it all going?"
+    },
+    {
+     "spk": "JAY",
+     "say": "I just need a bigger paycheck."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "label": "PLOT TWIST",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "You don't need a bigger paycheck yet. You need a list.",
+     "show": "You don't need a bigger paycheck yet. You need a list."
+    },
+    {
+     "spk": "N",
+     "say": "So what goes on the list?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "phone",
+    "calendar",
+    "card"
+   ],
+   "label": "MAYA'S 3 STEPS",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Open every pay later app and write each plan down.",
+     "show": "1. Write every plan down."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Add up what they all take each month.",
+     "show": "2. Add up the monthly total."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Pause new plans while you get this list in order.",
+     "show": "3. Pause new plans for now."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "JAY",
+   "from": 0,
+   "to": 214,
+   "prefix": "$",
+   "suffix": "",
+   "item": "calendar",
+   "label": "EVERY MONTH",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Two hundred fourteen dollars a month. For stuff I forgot I bought.",
+     "show": "$214 a month. For stuff I forgot I bought."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Write them all down."
+    },
+    {
+     "text": "Then stop adding.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know someone with 5 pay later apps?",
+   "cta": "SEND THIS TO THEM",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Write them all down. Then stop adding."
+    },
+    {
+     "spk": "N",
+     "say": "Send this to the friend with five pay later apps. And follow for Jay's next money mistake."
+    }
+   ]
+  }
+ ]
+}
