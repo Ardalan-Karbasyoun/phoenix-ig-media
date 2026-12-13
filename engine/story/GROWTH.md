@@ -11,6 +11,16 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
 - Faceless case study (Creator Strategies, 0 to 15K in 30 days): primed the algorithm by liking/saving 10 to 20 niche posts an hour for 2 to 3 days before posting; aimed for 2 to 3 posts a day; kept Reels 10 to 50 seconds; AI narration; tracked 3 numbers: 75%+ of viewers past 3 seconds, 50%+ average watch time, about 1 new follower per 100 views; used Trial Reels after 1,000 followers; archived early posts that didn't match the new style.
 
 ## Rules the nightly task applies
+0b. ATTENTION ARC 70/90 (Ardalan, Dec 12, 2026, from bart.explains.ai): people give a feed post about 1.7 seconds (Facebook, 2016).
+   - START AT 70: the first 5 seconds drop the viewer into a moment already happening ("Jay's at the register, card in hand, about to save $15"), not a setup or a greeting.
+   - SPIKE TO 90 BY SECOND 10: the head fake, a contrast, a contrarian line or a surprising number from the character's own story (no outside statistic unless sourced per G3b).
+   - NO FLAT STRETCH: a new small peak every 5 to 8 seconds (a reveal, a number, the next step, a question). No single climax in the middle; the moral lands as the last peak.
+   In each spec add "arc": {"s70": "what is happening at 0 to 5 s", "s90": "the spike by 10 s", "peaks": [seconds of each later peak]}.
+0c. STICKY + SHAREABLE CHECK (Ardalan, Dec 12, 2026; ideas from Made to Stick and Contagious, in our own words). Score every Reel before rendering, one point each:
+   simple (one idea a 12-year-old could repeat), unexpected (something they didn't see coming), concrete (a real number, object or moment, not a concept),
+   credible (true and checkable, no hype), emotional (a feeling: relief, pride, "that's me"), story (a character with something at stake),
+   practical value (one thing they can do tonight), social currency (makes the sharer look smart or caring), trigger (tied to an everyday moment like payday, the register, a bill).
+   A Reel needs 7 of 9. Below 7: rewrite the weakest beats, then check again. Log "Sticky score [n]/9" with each spec in RESEARCH.md.
 0. STORY LOOP (Ardalan, Dec 11, 2026, from a creatorberry.ai Reel he sent): every story Reel follows this loop, and the strongest ones run it twice.
    a) STAKES (hook scene): one character, something real at risk, a reason it matters now (e.g. "$3,200 a month and the card bill lands in 9 days").
    b) BIG QUESTION (scene 2): plant one question the viewer wants answered ("So how did she end up with $650 extra?"). Say it or show it on screen.
