@@ -1,0 +1,194 @@
+{
+ "id": "d14_reel2_bill_list_story",
+ "category": "protection",
+ "topic": "family-bill-list",
+ "hook_style": "confession-whatif",
+ "music": {
+  "mood": "lift",
+  "seed": 142
+ },
+ "loop": {
+  "stakes": "Marcus left town for 5 days and 3 bills went late, $105 in fees.",
+  "question": "His wife pays plenty of bills. So what went wrong?",
+  "fake": "You expect she forgot; she never knew those 9 bills existed.",
+  "rehook": "So how do you get them out?"
+ },
+ "arc": {
+  "s70": "Marcus mid-confession, back from a trip, 3 late bills on screen from frame 0",
+  "s90": "the late fees fly off, $105 from 1 trip, by about 9 s",
+  "peaks": [
+   9,
+   15,
+   21,
+   27,
+   33,
+   39
+  ]
+ },
+ "caption": "\"I left town for 5 days. 3 bills went late.\" Marcus paid the family's 9 bills from memory, and nobody else knew them.\n\n1. List every bill with its due date and amount.\n2. Write down how each one gets paid.\n3. Walk one person you trust through it. It takes about 15 minutes.\n\nNo product talk, just the habit.\nSave this for later.\n\nWant a money check-up with a licensed financial professional? Comment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #familymoney #bills #moneyhabits #atlanta #duluthga #alpharettaga #roswellga\n#ArdalanKarbasyoun",
+ "caption_fb": "\"I left town for 5 days. 3 bills went late.\" Marcus paid the family's 9 bills from memory, and nobody else knew them.\n\n1. List every bill with its due date and amount.\n2. Write down how each one gets paid.\n3. Walk one person you trust through it. It takes about 15 minutes.\n\nNo product talk, just the habit.\nSave this for later.\n\nWant a money check-up with a licensed financial professional? Comment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #familymoney #bills #moneyhabits #atlanta #duluthga #alpharettaga #roswellga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MARCUS",
+   "mood": "sad",
+   "text": "\"I left town for 5 days. 3 bills went late.\"",
+   "hl": [
+    "5",
+    "3"
+   ],
+   "tag": "WHAT IF YOU'RE AWAY?",
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "I left town for five days. Three bills went late."
+    }
+   ]
+  },
+  {
+   "type": "drain",
+   "who": "MARCUS",
+   "amount": 105,
+   "bg": "bad",
+   "items": [
+    {
+     "label": "Lights",
+     "amount": 35
+    },
+    {
+     "label": "Phone",
+     "amount": 30
+    },
+    {
+     "label": "Card",
+     "amount": 40
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "The lights. The phone. A card. Late."
+    },
+    {
+     "spk": "N",
+     "say": "A hundred five dollars in late fees. From one trip.",
+     "show": "$105 in late fees. From 1 trip."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "MARCUS",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "bill",
+   "label": "THE BIG QUESTION",
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "I pay nine bills from memory. No reminders. I figured my wife knew them.",
+     "show": "I pay 9 bills from memory. I figured my wife knew them."
+    },
+    {
+     "spk": "N",
+     "say": "So what went wrong?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "MARCUS",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "label": "PLOT TWIST",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "She didn't forget. She never knew. Those nine bills lived in your head.",
+     "show": "She didn't forget. She never knew. 9 bills lived in your head."
+    },
+    {
+     "spk": "N",
+     "say": "So how do you get them out?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "bill",
+    "phone"
+   ],
+   "label": "MAYA'S 3 STEPS",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. List every bill with its due date and amount.",
+     "show": "1. List each bill, due date, amount."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Write down how each one gets paid.",
+     "show": "2. Write how each one gets paid."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Walk one person you trust through it.",
+     "show": "3. Walk 1 person through it. 15 minutes."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "MARCUS",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "label": "ONE PAGE",
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "One page. Now if I'm away, she's got it.",
+     "show": "1 page. Now if I'm away, she's got it."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "MARCUS",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "If only you know,"
+    },
+    {
+     "text": "nobody knows.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Comment PLAN and I'll message you",
+   "cta": "COMMENT PLAN",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "If only you know, nobody knows."
+    },
+    {
+     "spk": "N",
+     "say": "Want a money check-up with a licensed financial professional? Comment PLAN and I'll message you. Follow for Maya's next fix."
+    }
+   ]
+  }
+ ]
+}

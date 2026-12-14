@@ -1,0 +1,186 @@
+{
+ "id": "d14_reel3_drive_thru_story",
+ "category": "saving",
+ "topic": "daily-coffee-keep-some",
+ "hook_style": "number-reveal-pick",
+ "music": {
+  "mood": "bounce",
+  "seed": 143
+ },
+ "loop": {
+  "stakes": "Lily's $6 a morning drive-thru is $1,560 a year.",
+  "question": "Does she have to give up her coffee?",
+  "fake": "You expect 'quit the coffee'; Sam says keep 3 mornings.",
+  "rehook": "But that's only half of it."
+ },
+ "arc": {
+  "s70": "Lily at the drive-thru window, $6 on screen from frame 0",
+  "s90": "Sam's count jumps to $1,560 a year by about 8 s",
+  "peaks": [
+   8,
+   13,
+   19,
+   25,
+   31,
+   38
+  ]
+ },
+ "caption": "\"It's just $6 a morning.\" Lily's drive-thru coffee adds up to $1,560 a year. Sam didn't tell her to quit.\n\n1. Pick 2 mornings a week to make it at home.\n2. Move about $10, what you didn't spend, the same day.\n3. Keep the other 3 mornings and enjoy them.\n\nSmall numbers, real math.\nSave this for later.\n\nWould you keep it or skip it? Comment KEEP or SKIP.\nComment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #coffee #budgeting #moneyhabits #atlanta #duluthga #lawrencevillega #cummingga\n#ArdalanKarbasyoun",
+ "caption_fb": "\"It's just $6 a morning.\" Lily's drive-thru coffee adds up to $1,560 a year. Sam didn't tell her to quit.\n\n1. Pick 2 mornings a week to make it at home.\n2. Move about $10, what you didn't spend, the same day.\n3. Keep the other 3 mornings and enjoy them.\n\nSmall numbers, real math.\nSave this for later.\n\nWould you keep it or skip it? Comment KEEP or SKIP.\nComment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #coffee #budgeting #moneyhabits #atlanta #duluthga #lawrencevillega #cummingga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "LILY",
+   "mood": "happy",
+   "text": "\"It's just $6 a morning.\"",
+   "hl": [
+    "$6"
+   ],
+   "tag": "SMALL MONEY, BIG YEAR",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "It's just six dollars a morning. Who cares?"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "SAM",
+   "from": 0,
+   "to": 1560,
+   "prefix": "$",
+   "suffix": "",
+   "item": "coffee",
+   "label": "IN 1 YEAR",
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "Six dollars, five mornings a week, fifty two weeks.",
+     "show": "$6 x 5 mornings x 52 weeks"
+    },
+    {
+     "spk": "SAM",
+     "say": "That's fifteen hundred sixty dollars a year.",
+     "show": "= $1,560 a year"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "LILY",
+    "SAM"
+   ],
+   "mood": "shock",
+   "item": "coffee",
+   "label": "THE BIG QUESTION",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "Okay. So I have to quit my coffee?"
+    },
+    {
+     "spk": "N",
+     "say": "Does she?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "LILY",
+    "SAM"
+   ],
+   "mood": "happy",
+   "item": "coffee",
+   "label": "PLOT TWIST",
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "Nope. Keep three mornings. Make it at home for two.",
+     "show": "Keep 3 mornings. Make it at home for 2."
+    },
+    {
+     "spk": "N",
+     "say": "But that's only half of it."
+    }
+   ]
+  },
+  {
+   "type": "save",
+   "who": "LILY",
+   "jar": "CUSHION",
+   "label": "SAME DAY",
+   "meter": "$10 a week",
+   "amount": 520,
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "Move about ten dollars, what you didn't spend. Same day.",
+     "show": "Move about $10 you didn't spend. Same day."
+    },
+    {
+     "spk": "N",
+     "say": "Ten a week. Five hundred twenty dollars a year.",
+     "show": "$10 a week = $520 a year"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "SAM",
+   "items": [
+    "coffee",
+    "calendar",
+    "piggy"
+   ],
+   "label": "SAM'S 3 STEPS",
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "One. Pick two mornings to make it at home.",
+     "show": "1. Pick 2 mornings at home."
+    },
+    {
+     "spk": "SAM",
+     "say": "Two. Move about ten dollars the same day.",
+     "show": "2. Move about $10 the same day."
+    },
+    {
+     "spk": "SAM",
+     "say": "Three. Keep the other three. Enjoy them.",
+     "show": "3. Keep the other 3. Enjoy them."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "LILY",
+    "SAM"
+   ],
+   "moral": [
+    {
+     "text": "Keep the coffee."
+    },
+    {
+     "text": "Move the difference.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Would you keep it or skip it?",
+   "cta": "COMMENT KEEP OR SKIP",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Keep the coffee. Move the difference."
+    },
+    {
+     "spk": "N",
+     "say": "Keep it or skip it? Comment keep or skip. Follow for more."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "stories": [
+  {
+   "id": "d14_story1_question",
+   "category": "growth",
+   "tag": "QUICK POLL",
+   "tag_color": "orange",
+   "text": "You get a $200 raise tomorrow. Where does it go first?",
+   "hl": [
+    "$200"
+   ],
+   "size": 58,
+   "sub": "Reply SPEND, SAVE or SPLIT."
+  },
+  {
+   "id": "d14_story2_tip",
+   "category": "saving",
+   "tag": "MONDAY TIP",
+   "tag_color": "green",
+   "text": "Make coffee at home 2 mornings this week. Move about $10.",
+   "hl": [
+    "2",
+    "$10"
+   ],
+   "size": 58,
+   "sub": "Move it the same day, so it doesn't get spent on something else."
+  },
+  {
+   "id": "d14_story3_cta",
+   "category": "protection",
+   "tag": "WHEN YOU'RE READY",
+   "tag_color": "orange",
+   "text": "Could someone else pay your bills for a week?",
+   "hl": [
+    "bills"
+   ],
+   "size": 60,
+   "sub": "A money check-up with a licensed financial professional.",
+   "cta": "Comment PLAN on today's Reel",
+   "logo": true
+  }
+ ]
+}

@@ -3,7 +3,7 @@
 ## NEXT HOOKS (use oldest first, delete each once used; keep 15 or fewer)
 - 2026-12-10, from HIT d7_reel1_split_gifts_story: "I spent $600 on gifts and told myself January me would handle it." (held Dec 12: gift topic ran Dec 9, use from Dec 15)
   (first hook used Dec 13 in d13_reel1, third used Dec 11 in d11_reel1, both deleted)
-- 2026-12-11, from HIT d8_reel2_raise_story (raise, this or that, IG 261 vs 14 day median 167): "I got a $200 raise. By the second paycheck it was gone." (use from Dec 14, topic rule)
+  (first raise hook "I got a $200 raise. By the second paycheck it was gone." used Dec 14 in d14_reel1, deleted)
 - 2026-12-11, from HIT d8_reel2_raise_story: "Maya got a $150 raise and acted like she didn't." (use from Dec 14)
 - 2026-12-11, from HIT d8_reel2_raise_story: "My raise was $180 a month. My new car payment was $240." (use from Dec 14)
 - 2026-12-12, from HIT d9_reel2_payday_split_story (Maya splits one paycheck, IG 309 vs 14 day median 157): "Maya gets $1,450 every other Friday. It's split 3 ways before lunch." (use from Dec 14, topic rule)
@@ -11,6 +11,9 @@
 - 2026-12-12, from HIT d9_reel2_payday_split_story: "Jay spends his $1,500 paycheck in 4 days. Maya splits hers in 4 minutes." (use from Dec 15, so two split Reels don't run back to back)
 
 ## LESSONS (newest 20)
+- 2026-12-13, MISS d10_reel3_baby_plan_story ("She's two. We still have no plan.", IG 170 = page median, 3s avg): HOOK. Real stakes but no dollar number; put one $ amount in the confession.
+- 2026-12-13, MISS d10_reel2_worth_it_story ("$65 membership. Worth it?", IG 31): TOPIC + HOOK. Break even math on a store membership has no person in pain; a character's confession has to carry the number.
+- 2026-12-13, MISS d10_reel1_next_year_story ("I'll start saving next year.", IG 47, 2s avg): HOOK. "Next year" is vague and has no number or moment; drop the viewer into a scene with a $ amount.
 - 2026-12-12, MISS d9_reel3_gift_number_story ("Gift shopping: pick a number first, or wing it?", IG 94, 1s avg): HOOK. An abstract this-or-that question with no character loses people in 1 second; give the choice to a named character with a $ number.
 - 2026-12-12, MISS d9_reel1_late_fees_story ("I paid a late fee three months in a row.", IG 229, just under the HIT line): HOOK. The number was spelled out and had no $ amount; show the digit and the cost ("$90 in late fees") on screen from frame 0.
 - 2026-12-11, MISS d8_reel1_cushion_story ("I don't need a cushion. I have a credit card.", IG 130, 0:03): HOOK. Good confession but no number in it; put one plain number in the first line.
@@ -18,6 +21,17 @@
 - 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-13 (nightly run, cloud; for Dec 14 posts)
+- Source: the Chrome chores task's Dec 13 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS, MINDSET).
+- Outliers: no new ones; big creators are quiet before the holidays. Still standing: one bold claim or surprising number in second 1 plus a comment keyword. Idea used: a small daily amount shown as a yearly total in second 8 (story arithmetic, no outside statistic).
+- INSIGHTS: the paycheck pause Reel (Dec 12 7 PM) had the best day one of the week (IG 318, 79 past 3 s, 6 s hold); "20 days left" still leads (IG 569). Sunday Reels did about average (IG 167 and 172). Paycheck pause angles can come back from Dec 17 (topic rule); tonight's protection Reel uses a nearby what if (bills nobody else knows about while you're away).
+- 3-DAY REVIEW (Reels published Dec 10; page median of last 14 days 167 IG views, HIT at 251+): d10_reel1 next year 47 = MISS; d10_reel2 membership 31 = MISS; d10_reel3 baby plan 170 = MISS (at median). LESSONS above. None meets the 3 second targets.
+- MINDSET Dec 13 ("one goal, not five") not used: a mindset Reel ran Dec 13 and the rule says never 2 days in a row. Keep it for Dec 15 or later.
+- AUDIO: no trending audio on finance outliers this week; original voice or quiet beds. Our own synthesized beds (engine/music.py, no licensing needed); Dec 14 rotates hype, lift, bounce (Dec 13 used drive, bright, rise).
+- IDEAS USED: (1) NEXT HOOK from the Dec 8 raise hit: Jay's $200 raise gone by paycheck 2, Maya splits hers half and half, built to send to a friend. (2) Marcus left town 5 days and 3 bills went late ($105), the one page bill list, calm offer "Comment PLAN and I'll message you". (3) New test: Lily's $6 drive-thru coffee = $1,560 a year, keep 3 mornings and move about $10 a week ($520 a year), ends "Comment KEEP or SKIP".
+- All numbers are story arithmetic ($100 x 12, $35 + $30 + $40, $6 x 5 x 52, $10 x 52); no statistics, so no sources needed.
+- Second check 2026-12-13 (fresh reviewer subagent): 11 lines fixed (two uses of "all" in Reel 2, Reel 1 drain line matched to the hook, "How?" added to plant the big question, Reel 2 "from memory, no reminders" so the late bills make sense, Reel 3 money moved changed from $12 to about $10 since coffee at home costs a little, Reel 3 trust line, caption order for the share and pick lines, one hashtag dropped per Reel so 9 plus #ArdalanKarbasyoun, moral lines shortened), 0 cut. Sticky scores 8/9, 8/9, 7/9. Length trims after the first voice pass (48 s and 45 s) re-checked line by line.
 
 ## 2026-12-12 (nightly run, cloud; for Dec 13 posts)
 - Source: the Chrome chores task's Dec 12 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS from Business Suite, MINDSET).

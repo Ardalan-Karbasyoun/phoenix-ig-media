@@ -1,0 +1,203 @@
+{
+ "id": "d14_reel1_raise_gone_story",
+ "category": "growth",
+ "topic": "raise-split-half",
+ "hook_style": "mistake-series",
+ "music": {
+  "mood": "hype",
+  "seed": 141
+ },
+ "loop": {
+  "stakes": "Jay's new $200 a month raise was gone by the second paycheck.",
+  "question": "Maya got the same raise last year and still has hers. How?",
+  "fake": "You expect Maya never touches hers; she spends half on purpose.",
+  "rehook": "But that's only step one."
+ },
+ "arc": {
+  "s70": "Jay mid-confession, the raise already gone, $200 on screen from frame 0",
+  "s90": "the $200 flies into 4 tags and is gone by about 8 s",
+  "peaks": [
+   8,
+   13,
+   19,
+   25,
+   31,
+   37,
+   42
+  ]
+ },
+ "caption": "\"I got a $200 raise. By the second paycheck it was gone.\" Jay takes home $3,200 a month now and still felt broke.\n\n1. Pick a split before the raise lands. Half and half works.\n2. Set your half to move on its own every payday.\n3. Enjoy the other half. No guilt.\n\nThis is the exact habit I'd start with.\nSend this to the friend who just got a raise.\nSave this for later.\n\nComment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #payraise #budgeting #moneyhabits #atlanta #duluthga #johnscreekga #suwaneega\n#ArdalanKarbasyoun",
+ "caption_fb": "\"I got a $200 raise. By the second paycheck it was gone.\" Jay takes home $3,200 a month now and still felt broke.\n\n1. Pick a split before the raise lands. Half and half works.\n2. Set your half to move on its own every payday.\n3. Enjoy the other half. No guilt.\n\nThis is the exact habit I'd start with.\nSend this to the friend who just got a raise.\nSave this for later.\n\nComment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #payraise #budgeting #moneyhabits #atlanta #duluthga #johnscreekga #suwaneega\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "sad",
+   "text": "\"I got a $200 raise. By paycheck 2, it was gone.\"",
+   "hl": [
+    "$200"
+   ],
+   "tag": "JAY'S MONEY MISTAKES",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I got a two hundred dollar raise. By the second paycheck, it was gone."
+    }
+   ]
+  },
+  {
+   "type": "drain",
+   "who": "JAY",
+   "amount": 200,
+   "bg": "bad",
+   "items": [
+    {
+     "label": "Phone",
+     "amount": 40
+    },
+    {
+     "label": "Takeout",
+     "amount": 85
+    },
+    {
+     "label": "Apps",
+     "amount": 25
+    },
+    {
+     "label": "Extras",
+     "amount": 50
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "A phone upgrade. More takeout. New apps."
+    },
+    {
+     "spk": "N",
+     "say": "Two hundred a month, gone by paycheck two.",
+     "show": "$200 a month. Gone by paycheck 2."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "phone",
+   "label": "THE BIG QUESTION",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I take home thirty two hundred now. Why do I still feel broke?",
+     "show": "I take home $3,200 now. Why do I still feel broke?"
+    },
+    {
+     "spk": "N",
+     "say": "Maya got the same raise. She still has hers. How?",
+     "show": "Maya got the same raise. She still has hers. How?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "label": "PLOT TWIST",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "You just never spend it?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "I spend half. The other half moves before I see it.",
+     "show": "I spend half. The other half moves before I see it."
+    },
+    {
+     "spk": "N",
+     "say": "But that's only step one."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "phone",
+    "piggy"
+   ],
+   "label": "MAYA'S 3 STEPS",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Pick a split before it lands. Half and half works.",
+     "show": "1. Pick a split. Half and half works."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Set your half to move on its own every payday.",
+     "show": "2. Set your half to move every payday."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Enjoy the other half. No guilt.",
+     "show": "3. Enjoy the other half. No guilt."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "JAY",
+   "from": 0,
+   "to": 1200,
+   "prefix": "$",
+   "suffix": "",
+   "item": "calendar",
+   "label": "IN 12 MONTHS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "A hundred a month for a year. Twelve hundred I'd still have.",
+     "show": "$100 a month for a year. $1,200 I'd still have."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Split the raise"
+    },
+    {
+     "text": "before you see it.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know someone who just got a raise?",
+   "cta": "SEND THIS TO THEM",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Split the raise before you see it."
+    },
+    {
+     "spk": "N",
+     "say": "Send this to a friend who just got a raise. Follow for Jay's next mistake."
+    }
+   ]
+  }
+ ]
+}
