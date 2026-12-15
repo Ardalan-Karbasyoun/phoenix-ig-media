@@ -475,9 +475,9 @@ function draw(t) {
   let si = SC.findIndex(s => t >= s.start && t < s.end); if (si < 0) si = SC.length - 1;
   const sc = TL.spec.scenes[si], lt = t - SC[si].start, sd = SC[si].end - SC[si].start;
   const [top, bot] = bgFor(sc, si);
-  // camera: punch-in at the cut, slow push through the scene, gentle drift
-  const punch = .05 * (1 - eo(lt / .6)), push = .07 * eio(lt / sd), dir = si % 2 ? 1 : -1;
-  const zoom = 1 + push + punch, camx = dir * 40 * eio(lt / sd) + Math.sin(t * .7) * 6, camy = Math.sin(t * .5) * 5;
+  // camera: punch-in at the cut, slow push through the scene, gentle drift (calmer in the moral scene so the CTA is never cut off)
+  const punch = .05 * (1 - eo(lt / .6)), calm = sc.type === 'moral' ? .25 : 1, push = .07 * calm * eio(lt / sd), dir = si % 2 ? 1 : -1;
+  const zoom = 1 + push + punch, camx = dir * 40 * calm * eio(lt / sd) + Math.sin(t * .7) * 6, camy = Math.sin(t * .5) * 5;
   const FX = W / 2, FY = 1150;
   // background layer: less camera movement (parallax) + soft focus
   const bg = scene_bg_cine(top, bot, t, sc.type !== 'moral' && sc.type !== 'skip', camx);

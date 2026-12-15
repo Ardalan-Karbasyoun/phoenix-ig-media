@@ -212,7 +212,8 @@ def build_remotion(a, spec):
     import hashlib
     spec2 = json.loads(json.dumps(spec))
     for sc in spec2["scenes"]: sc["nosub"] = True
-    key = hashlib.md5(json.dumps(spec2, sort_keys=True).encode()).hexdigest()[:12]
+    eng = open(os.path.join(HERE, "engine.html"), "rb").read()  # engine edits must bust the cache too
+    key = hashlib.md5(json.dumps(spec2, sort_keys=True).encode() + eng).hexdigest()[:12]
     work = os.path.join(tempfile.gettempdir(), "rm_" + spec2.get("id", "reel") + "_" + key)
     silent, wav, tlf = (os.path.join(work, f) for f in ("silent.mp4", "audio.wav", "tl.json"))
     if not all(os.path.exists(f) for f in (silent, wav, tlf)):
