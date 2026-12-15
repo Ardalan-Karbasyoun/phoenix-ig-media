@@ -1,0 +1,121 @@
+{
+ "id": "test_rockefeller_ledger_story",
+ "category": "saving",
+ "topic": "write-down-every-penny",
+ "hook_style": "famous-figure",
+ "music": {
+  "mood": "bounce",
+  "seed": 41
+ },
+ "caption": "example only",
+ "loop": {
+  "stakes": "where your paycheck goes",
+  "question": "what did he write down",
+  "head_fake": "Jay has no idea",
+  "rehook": "three lines tonight"
+ },
+ "arc": {
+  "p70": "hook number at 0s",
+  "p90": "Ledger A reveal by 6s"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "ROCKEFELLER",
+   "mood": "think",
+   "tag": "JOHN D. ROCKEFELLER",
+   "tag_color": "gold",
+   "text": "At 16 he wrote down every penny he spent.",
+   "hl": [
+    "every penny"
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "At sixteen, John D. Rockefeller wrote down every penny he spent."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "ROCKEFELLER",
+   "mood": "happy",
+   "item": "calendar",
+   "label": "LEDGER A",
+   "lines": [
+    {
+     "spk": "ROCKEFELLER",
+     "say": "I called it Ledger A. Every cent in, every cent out."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "bg": "bad",
+   "items": [
+    "coffee",
+    "food",
+    "phone"
+   ],
+   "meter": "Last paycheck",
+   "meter_value": 0.9,
+   "meter_color": "red",
+   "meter_text": "Gone",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Me? I can't even tell you where last week's paycheck went."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "ROCKEFELLER",
+    "JAY"
+   ],
+   "mood": "happy",
+   "lines": [
+    {
+     "spk": "ROCKEFELLER",
+     "say": "Tonight, write three lines. One, what came in.",
+     "show": "1. What came in"
+    },
+    {
+     "spk": "ROCKEFELLER",
+     "say": "Two, what went out. Three, one thing to cut.",
+     "show": "2. What went out  3. One thing to cut"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": "ROCKEFELLER",
+   "moral": [
+    {
+     "text": "Write it down. Every penny.",
+     "hl": [
+      "Every penny"
+     ]
+    }
+   ],
+   "cta_top": "START TONIGHT",
+   "cta": "Save this for later",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Write it down. Every penny. Save this for later."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "He tracked every penny at 16",
+  "gold": "every penny 16",
+  "name": "John D. Rockefeller",
+  "who": "ROCKEFELLER",
+  "mood": "happy"
+ },
+ "source": "Ron Chernow, Titan: The Life of John D. Rockefeller, Sr. (1998); Rockefeller Archive Center: Ledger A, begun 1855"
+}

@@ -1,3 +1,19 @@
+## DEC 14, 2026 UPDATE (Ardalan): 2 Reels a day, 20 to 30 seconds, famous money figures, real covers
+- LENGTH: every Reel is 20 to 30 seconds (hard max 30). 4 to 5 scenes, one short line per scene. build.py prints the
+  seconds; over 30 means cut lines and rebuild before scheduling.
+- FAMOUS MONEY FIGURES: build the story around a real HISTORICAL figure (died 50+ years ago) and one money habit they are
+  documented for, with Jay/Maya etc. as the modern person who tries it. Cast: ROCKEFELLER (Ledger A, wrote down every
+  cent from age 16), FRANKLIN (thrift and small savings, Poor Richard), CARNEGIE (started as a bobbin boy, reading and
+  saving), FORD (paid workers enough to buy what they built), WALKER (Madam C.J. Walker, built a business from 1.50 dollars
+  a day work), HETTY (Hetty Green, famously frugal). Only facts from a reputable source (biography, museum, archive,
+  encyclopedia), written in RESEARCH.md with the source. Never a living person, never a photo, never a quote they did
+  not say, never imply they endorse anything. Habits, not riches: no mansions, piles of money or net worth numbers.
+  Put the name in the hook "tag" (e.g. "JOHN D. ROCKEFELLER", tag_color gold).
+- COVER: every spec has "cover": {"text": "3 to 6 words, the hook", "gold": "the number or twist words", "name": "figure name or empty", "who": "CAST KEY", "mood": "happy"}.
+  Build it:  python3 engine/story/build.py SPEC.json x.mp4 --logo engine/logo_emblem.png --cover /tmp/ID_clean.png --cover-only
+             python3 engine/thumbnail.py /tmp/ID_clean.png media/DATE/ID_cover.jpg --text "..." --gold "..." --name "..."
+  LOOK at the JPG. Schedule it as media[0].thumbnail on both the Instagram and Facebook Reel posts.
+
 ## STORY LOOP (Dec 11, 2026): every spec follows the 4-beat loop in GROWTH.md rule 0 (stakes, big question, head fake, rehook)
 and carries a top-level "loop" object naming each beat. build.py ignores the object; it is for writing and the second check.
 
@@ -30,7 +46,7 @@ pip install --break-system-packages kokoro-onnx soundfile   # once per session (
 python3 engine/story/build.py engine/story/specs/SPEC.json media/DATE/ID.mp4 --logo engine/logo_emblem.png
 python3 engine/story/build.py SPEC.json /tmp/ID.mp4 --logo engine/logo_emblem.png --preview auto   # PNG frame per scene, LOOK at them first
 ```
-First run downloads the voice model (~350 MB) from GitHub into ~/.kokoro. Needs google-chrome, playwright (python), ffmpeg, Poppins fonts at /usr/share/fonts/truetype/google-fonts/. Output: 1080x1920 H.264 + AAC, 30 to 45 s, about 3 MB.
+First run downloads the voice model (~350 MB) from GitHub into ~/.kokoro. Needs google-chrome, playwright (python), ffmpeg, Poppins fonts at /usr/share/fonts/truetype/google-fonts/. Output: 1080x1920 H.264 + AAC, 20 to 30 s (Dec 14, 2026), about 2 MB.
 
 ## Spec format (see specs/*.json for 3 full examples)
 ```
@@ -62,7 +78,7 @@ Scene types and their params:
 ## Story rules that keep people watching
 1. Hook in the first second: a relatable line in the viewer's own words ("Payday Friday. Broke by Wednesday?").
 2. Situation, problem, turning point, lesson. One character makes the common mistake, another shows the simple fix.
-3. 6 to 7 scenes, 30 to 45 seconds. Every scene changes something on screen.
+3. 4 to 5 scenes, 20 to 30 seconds (Dec 14, 2026). Every scene changes something on screen.
 4. One lesson, one CTA, rotate CTAs (Save this, Send this to someone, Comment a word, DM us PLAN, Follow for part 2).
 5. Recurring cast so followers recognize them. Jay and Maya appear most days; guests rotate.
 6. General, well-established facts only. No products, rates, returns, guarantees or "tax-free". No recruiting.

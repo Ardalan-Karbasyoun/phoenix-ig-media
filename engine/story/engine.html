@@ -52,6 +52,13 @@ const CAST = {
   MARCUS: { skin: '#5C3A24', hair: '#111', hairStyle: 'buzz', shirt: '#2FB36B', pants: '#2B2B35', beard: true },
   LILY:   { skin: '#F1C7A5', hair: '#7A4A22', hairStyle: 'long', shirt: PURPLE, pants: '#2F3550' },
   SAM:    { skin: '#D7A07A', hair: '#3B2A1A', hairStyle: 'short', shirt: '#14B8A6', pants: '#334155', glasses: true },
+  // Dec 14, 2026 (Ardalan: use famous money figures as scenarios). Historical figures only, cartoon caricatures, never photos.
+  ROCKEFELLER: { skin: '#EBC2A2', hair: '#E6E6E6', hairStyle: 'bald', shirt: '#1F2937', pants: '#111827', older: true, mustache: true, tie: '#7F1D1D', vest: true, name: 'JOHN D. ROCKEFELLER' },
+  CARNEGIE:    { skin: '#EFC6A8', hair: '#F3F4F6', hairStyle: 'short', shirt: '#334155', pants: '#1E293B', older: true, beard: true, tie: '#1D4ED8', vest: true, name: 'ANDREW CARNEGIE' },
+  FRANKLIN:    { skin: '#F0C9A8', hair: '#D1D5DB', hairStyle: 'franklin', shirt: '#7C4A1E', pants: '#3F2A14', older: true, glasses: 'square', vest: true, name: 'BENJAMIN FRANKLIN' },
+  FORD:        { skin: '#EBC2A2', hair: '#9CA3AF', hairStyle: 'short', shirt: '#374151', pants: '#1F2937', older: true, tie: '#111827', hat: 'bowler', name: 'HENRY FORD' },
+  WALKER:      { skin: '#7A4B2E', hair: '#1A0F0A', hairStyle: 'bun', shirt: '#6D28D9', pants: '#3B0764', pearls: true, name: 'MADAM C.J. WALKER' },
+  HETTY:       { skin: '#EBC2A2', hair: '#4B5563', hairStyle: 'bun', shirt: '#111111', pants: '#111111', older: true, bonnet: true, name: 'HETTY GREEN' },
 };
 function person(x, y, s, o) {
   ctx.save(); ctx.translate(x, y); ctx.scale(s * (o.facing || 1), s);
@@ -74,7 +81,10 @@ function person(x, y, s, o) {
   arm(-1, o.armL ?? .15); arm(1, o.armR ?? .15);
   rr(-74, -350, 148, 200, 46); ctx.fillStyle = o.shirt; ctx.fill();
   rr(-74, -190, 148, 40, 14); ctx.fillStyle = o.pants; ctx.fill();
+  if (o.vest) { ctx.fillStyle = 'rgba(0,0,0,.28)'; ctx.beginPath(); ctx.moveTo(-74, -340); ctx.lineTo(-20, -340); ctx.lineTo(0, -230); ctx.lineTo(20, -340); ctx.lineTo(74, -340); ctx.lineTo(74, -190); ctx.lineTo(-74, -190); ctx.closePath(); ctx.fill(); }
+  if (o.tie) { ctx.fillStyle = '#F8FAFC'; ctx.beginPath(); ctx.moveTo(-26, -350); ctx.lineTo(0, -300); ctx.lineTo(26, -350); ctx.fill(); ctx.fillStyle = o.tie; ctx.beginPath(); ctx.moveTo(-10, -345); ctx.lineTo(10, -345); ctx.lineTo(16, -250); ctx.lineTo(0, -228); ctx.lineTo(-16, -250); ctx.closePath(); ctx.fill(); }
   rr(-18, -380, 36, 40, 10); ctx.fillStyle = o.skin; ctx.fill();
+  if (o.pearls) { for (let i = -4; i <= 4; i++) circle(i * 14, -350 + Math.abs(i) * -3 + 12, 8, '#F8FAFC'); }
   const hy = -470, hs = o.hairStyle;
   if (hs === 'bun') circle(0, hy - 110, 46, o.hair);
   if (hs === 'long') { rr(-112, hy - 40, 224, 190, 60); ctx.fillStyle = o.hair; ctx.fill(); }
@@ -82,6 +92,8 @@ function person(x, y, s, o) {
   circle(-102, hy + 6, 22, o.skin); circle(102, hy + 6, 22, o.skin);
   ctx.fillStyle = o.hair; ctx.beginPath();
   if (hs === 'bun' || hs === 'long') { ctx.arc(0, hy - 6, 108, Math.PI * 1.02, Math.PI * 1.98); ctx.quadraticCurveTo(70, hy - 60, 0, hy - 70); ctx.quadraticCurveTo(-60, hy - 60, -106, hy + 10); ctx.fill(); }
+  else if (hs === 'bald') { ctx.arc(0, hy + 10, 106, Math.PI * .92, Math.PI * 1.08); ctx.lineTo(-96, hy + 40); ctx.fill(); ctx.beginPath(); ctx.arc(0, hy + 10, 106, Math.PI * 1.92, Math.PI * 2.08); ctx.lineTo(96, hy + 40); ctx.fill(); }
+  else if (hs === 'franklin') { ctx.arc(0, hy + 10, 108, Math.PI * .8, Math.PI * 1.12); ctx.lineTo(-118, hy + 120); ctx.fill(); ctx.beginPath(); ctx.arc(0, hy + 10, 108, Math.PI * 1.88, Math.PI * 2.2); ctx.lineTo(118, hy + 120); ctx.fill(); }
   else if (hs === 'buzz') { ctx.arc(0, hy - 4, 106, Math.PI * 1.08, Math.PI * 1.92); ctx.quadraticCurveTo(0, hy - 76, -98, hy - 30); ctx.fill(); }
   else { ctx.arc(0, hy - 10, 106, Math.PI * 1.05, Math.PI * 1.95); ctx.quadraticCurveTo(40, hy - 70, -20, hy - 58); ctx.quadraticCurveTo(-70, hy - 55, -100, hy - 5); ctx.fill(); }
   if (o.beard) { ctx.beginPath(); ctx.arc(0, hy + 20, 100, Math.PI * .08, Math.PI * .92); ctx.quadraticCurveTo(0, hy + 70, 92, hy + 50); ctx.fillStyle = o.hair; ctx.fill(); }
@@ -93,7 +105,8 @@ function person(x, y, s, o) {
     else if (mood === 'sad') { circle(ex, eyeY + 4, 13, INK); }
     else { circle(ex, eyeY, 15, INK); circle(ex + 5, eyeY - 5, 5, '#fff'); }
   }
-  if (o.glasses) { ctx.lineWidth = 6; ctx.strokeStyle = INK; for (const ex of [-38, 38]) { ctx.beginPath(); ctx.arc(ex, eyeY, 30, 0, Math.PI * 2); ctx.stroke(); } ctx.beginPath(); ctx.moveTo(-8, eyeY); ctx.lineTo(8, eyeY); ctx.stroke(); }
+  if (o.glasses === 'square') { ctx.lineWidth = 6; ctx.strokeStyle = INK; for (const ex of [-38, 38]) { ctx.strokeRect(ex - 26, eyeY - 14, 52, 30); } ctx.beginPath(); ctx.moveTo(-12, eyeY); ctx.lineTo(12, eyeY); ctx.stroke(); }
+  else if (o.glasses) { ctx.lineWidth = 6; ctx.strokeStyle = INK; for (const ex of [-38, 38]) { ctx.beginPath(); ctx.arc(ex, eyeY, 30, 0, Math.PI * 2); ctx.stroke(); } ctx.beginPath(); ctx.moveTo(-8, eyeY); ctx.lineTo(8, eyeY); ctx.stroke(); }
   ctx.lineWidth = 9; ctx.strokeStyle = o.older ? '#bbb' : o.hair;
   const bt = { shock: -24, smug: 6, calm: 0, happy: -4, talk: -2, sad: -10, think: -6 }[mood] ?? 0;
   for (const side of [-1, 1]) {
@@ -113,6 +126,10 @@ function person(x, y, s, o) {
   else { ctx.beginPath(); ctx.arc(0, my - 12, 34, Math.PI * .15, Math.PI * .85); ctx.stroke(); }
   if (o.sweat) { ctx.fillStyle = '#7cc8ff'; ctx.beginPath(); const sx = 92, sy = hy - 40 + o.sweat * 30; ctx.moveTo(sx, sy - 26); ctx.quadraticCurveTo(sx + 18, sy, sx, sy + 12); ctx.quadraticCurveTo(sx - 18, sy, sx, sy - 26); ctx.fill(); }
   if (mood === 'think') { for (const [dx, dy, r] of [[125, -585, 10], [150, -608, 14], [180, -636, 19]]) circle(dx, dy, r, 'rgba(255,255,255,.85)'); }
+  if (o.mustache) { ctx.fillStyle = o.hair; ctx.beginPath(); ctx.ellipse(-22, my - 14, 26, 10, -.2, 0, Math.PI * 2); ctx.ellipse(22, my - 14, 26, 10, .2, 0, Math.PI * 2); ctx.fill(); }
+  if (o.hat === 'top') { rr(-130, hy - 112, 260, 26, 12); ctx.fillStyle = '#111'; ctx.fill(); rr(-80, hy - 260, 160, 160, 10); ctx.fill(); ctx.fillStyle = '#7F1D1D'; ctx.fillRect(-80, hy - 136, 160, 22); }
+  if (o.hat === 'bowler') { ctx.fillStyle = '#1F2937'; rr(-128, hy - 96, 256, 22, 11); ctx.fill(); ctx.beginPath(); ctx.arc(0, hy - 90, 92, Math.PI, 0); ctx.fill(); }
+  if (o.bonnet) { ctx.fillStyle = '#111'; ctx.beginPath(); ctx.arc(0, hy - 48, 122, Math.PI, 0); ctx.closePath(); ctx.fill(); }
   ctx.restore();
 }
 

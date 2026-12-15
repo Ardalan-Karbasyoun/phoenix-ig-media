@@ -12,7 +12,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 MODEL_DIR = os.path.expanduser("~/.kokoro")
 MODEL_URL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 VOICES = {"N": ("am_michael", 1.02), "JAY": ("am_puck", 1.05), "MAYA": ("af_heart", 1.0), "ROSE": ("af_nicole", 0.95),
-          "MARCUS": ("am_onyx", 1.0), "LILY": ("af_bella", 1.03), "SAM": ("am_eric", 1.02)}
+          "MARCUS": ("am_onyx", 1.0), "LILY": ("af_bella", 1.03), "SAM": ("am_eric", 1.02),
+          # Dec 14, 2026: historical money figures
+          "ROCKEFELLER": ("am_adam", 0.95), "CARNEGIE": ("bm_george", 0.95), "FRANKLIN": ("bm_lewis", 0.95),
+          "FORD": ("am_liam", 0.98), "WALKER": ("af_sarah", 1.0), "HETTY": ("bf_emma", 0.97)}
 MIN = {"hook": 2.6, "intro": 2.6, "talk": 2.4, "paycheck": 3.0, "drain": 4.5, "items": 3.5, "shock": 4.0, "save": 4.5, "jars": 4.5,
        "relief": 3.5, "versus": 4.0, "knockout": 4.5, "number": 3.5, "skip": 1.6, "moral": 5.5}
 NOSUB = {"hook", "moral", "skip"}
@@ -147,11 +150,40 @@ def rm_prepare(work, silent, wav, tl):
     json.dump({"dur": tl["dur"], "scenes": tl["scenes"], "segs": tl["segs"], "types": [s["type"] for s in tl["spec"]["scenes"]], "steps": steps},
               open(os.path.join(pub, "timeline.json"), "w"))
 
+def cover_frame(spec, out_png, logo=None):
+    """Clean frame for the Reel cover (Dec 14, 2026): the spec's cover character alone on the Reel's own background,
+    no captions or labels. engine/thumbnail.py then adds the big words. Uses spec["cover"]["who"] (else the hook's who)."""
+    cv = spec.get("cover", {})
+    who = cv.get("who") or spec["scenes"][0].get("who") or "JAY"
+    if isinstance(who, list): who = who[0]
+    sc = {"type": "talk", "who": who, "mood": cv.get("mood", "happy"), "nosub": True, "lines": [], "bg": cv.get("bg")}
+    sc = {k: v for k, v in sc.items() if v is not None}
+    tl = {"spec": {**spec, "scenes": [sc]}, "scenes": [{"start": 0, "end": 3}], "segs": [], "env": [0] * 200, "dur": 3}
+    work = tempfile.mkdtemp(prefix="cover_")
+    shutil.copy(os.path.join(HERE, "engine.html"), os.path.join(work, "engine.html"))
+    if logo: shutil.copy(logo, os.path.join(work, "logo.png"))
+    open(os.path.join(work, "timeline.js"), "w").write("window.TL = " + json.dumps(tl) + ";")
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path=shutil.which("google-chrome") or "/usr/bin/google-chrome", args=["--no-sandbox", "--allow-file-access-from-files"])
+        pg = b.new_page(viewport={"width": 1080, "height": 1920})
+        errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
+        pg.goto("file://" + os.path.join(work, "engine.html"))
+        pg.evaluate("document.fonts.load('700 40px P')"); pg.wait_for_timeout(600)
+        pg.evaluate("draw(2.0)"); pg.locator("canvas").screenshot(path=out_png)
+        b.close()
+        if errs: raise SystemExit("page error: " + "; ".join(errs))
+    return out_png
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("spec"); ap.add_argument("out"); ap.add_argument("--logo"); ap.add_argument("--preview"); ap.add_argument("--cine", action="store_true"); ap.add_argument("--classic", action="store_true")  # cinematic look is the default since Dec 9, 2026; flag kept for old commands
+    ap.add_argument("--cover", help="also write a clean cover frame PNG here (no video build if --cover-only)"); ap.add_argument("--cover-only", action="store_true")
     a = ap.parse_args()
     spec = json.load(open(a.spec))
+    if a.cover:
+        print(cover_frame(spec, a.cover, a.logo))
+        if a.cover_only: return
     if not a.classic:
         try: return build_remotion(a, spec)
         except Exception as e: print("REMOTION FAILED, using classic look:", e)
@@ -172,6 +204,7 @@ def main():
                     "-shortest", "-movflags", "+faststart", tmp_out], check=True)
     os.replace(tmp_out, a.out)
     print(json.dumps({"out": a.out, "seconds": tl["dur"], "scenes": [[s["start"], s["end"]] for s in tl["scenes"]]}))
+    if tl["dur"] > 30.5: print("TOO LONG: %.1f s (max 30 s, Dec 14, 2026). Cut lines and rebuild." % tl["dur"])
 
 def build_remotion(a, spec):
     """Engine renders the scenes with no subtitles; Remotion adds word-by-word captions, speaker tags, light leaks and cut zooms.
@@ -208,6 +241,8 @@ def build_remotion(a, spec):
     tmp = out.replace(".mp4", ".fs.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-c", "copy", "-movflags", "+faststart", tmp], check=True)
     os.replace(tmp, out)
+    print(json.dumps({"out": out, "seconds": tl["dur"]}))
+    if tl["dur"] > 30.5: print("TOO LONG: %.1f s (max 30 s, Dec 14, 2026). Cut lines and rebuild." % tl["dur"])
 
 
 if __name__ == "__main__":

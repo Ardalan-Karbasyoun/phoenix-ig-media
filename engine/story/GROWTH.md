@@ -1,3 +1,7 @@
+RULE 18 (Ardalan, Dec 14, 2026): 2 Reels a day (12:30 PM and 7:00 PM ET), each 20 to 30 seconds, at least one a day built
+around a famous historical money figure (see README "FAMOUS MONEY FIGURES"), every Reel with a made cover (README "COVER").
+Topics rotate the team's full message, not only saving 10%: spending rules, protecting income, and goals (see PLAYBOOK).
+
 # Growth playbook: what the big finance accounts do (Ardalan, Dec 2, 2026)
 
 Ardalan wants the account to grow FAST, like the biggest creators in the niche. The nightly task follows this file together with README.md.
