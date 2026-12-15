@@ -1,0 +1,42 @@
+{
+ "stories": [
+  {
+   "id": "d15_story1_question",
+   "category": "general",
+   "tag": "QUICK POLL",
+   "tag_color": "orange",
+   "text": "You need $70 a month. Gym, apps or phone?",
+   "hl": [
+    "$70"
+   ],
+   "size": 60,
+   "sub": "Reply GYM, APPS or PHONE."
+  },
+  {
+   "id": "d15_story2_tip",
+   "category": "saving",
+   "tag": "TUESDAY TIP",
+   "tag_color": "green",
+   "text": "Next payday, start a gift jar with $25.",
+   "hl": [
+    "$25"
+   ],
+   "size": 60,
+   "sub": "$25 every two weeks is $650 by next December."
+  },
+  {
+   "id": "d15_story3_cta",
+   "category": "growth",
+   "tag": "WHEN YOU'RE READY",
+   "tag_color": "orange",
+   "text": "Stop watching the number. Watch the habit.",
+   "hl": [
+    "habit."
+   ],
+   "size": 60,
+   "sub": "A money check-up with a licensed financial professional.",
+   "cta": "Comment PLAN on today's Reel",
+   "logo": true
+  }
+ ]
+}

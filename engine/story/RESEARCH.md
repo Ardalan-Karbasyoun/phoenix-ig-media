@@ -1,16 +1,20 @@
 # Niche research log (finance Reels on Instagram)
 
 ## NEXT HOOKS (use oldest first, delete each once used; keep 15 or fewer)
-- 2026-12-10, from HIT d7_reel1_split_gifts_story: "I spent $600 on gifts and told myself January me would handle it." (held Dec 12: gift topic ran Dec 9, use from Dec 15)
-  (first hook used Dec 13 in d13_reel1, third used Dec 11 in d11_reel1, both deleted)
+  (all 3 d7 split gifts hooks used: Dec 11, Dec 13, and "$600 on gifts, January me" Dec 15 in d15_reel1; deleted)
   (first raise hook "I got a $200 raise. By the second paycheck it was gone." used Dec 14 in d14_reel1, deleted)
 - 2026-12-11, from HIT d8_reel2_raise_story: "Maya got a $150 raise and acted like she didn't." (use from Dec 14)
 - 2026-12-11, from HIT d8_reel2_raise_story: "My raise was $180 a month. My new car payment was $240." (use from Dec 14)
 - 2026-12-12, from HIT d9_reel2_payday_split_story (Maya splits one paycheck, IG 309 vs 14 day median 157): "Maya gets $1,450 every other Friday. It's split 3 ways before lunch." (use from Dec 14, topic rule)
 - 2026-12-12, from HIT d9_reel2_payday_split_story: "My paycheck hits at 6 AM. By 6:05 it's already in 3 places." (use from Dec 14)
 - 2026-12-12, from HIT d9_reel2_payday_split_story: "Jay spends his $1,500 paycheck in 4 days. Maya splits hers in 4 minutes." (use from Dec 15, so two split Reels don't run back to back)
+- 2026-12-14, from HIT d11_reel2_twenty_days_story (IG 570 vs 14 day median 190): "17 days left in 2026. Maya's 3 money things take 10 minutes each." (use from Dec 17, only before Dec 31)
+- 2026-12-14, from HIT d11_reel2_twenty_days_story: "Jay has 2 weeks left in the year and 30 goals. Maya has 3." (use from Dec 17, before Dec 31)
+- 2026-12-14, from HIT d11_reel2_twenty_days_story: "10 days to January. Do these 3 before the 31st." (use Dec 21 to Dec 30)
 
 ## LESSONS (newest 20)
+- 2026-12-14, MISS d11_reel3_old_form_story ("I filled out that form in 2015.", IG 157, under the 285 HIT line): TOPIC. Third paperwork Reel under median; paperwork only works inside an everyday money moment with a $ number.
+- 2026-12-14, MISS d11_reel1_store_card_story ("I opened a store card to save $15.", IG 210, 4s avg): HOOK. The twist (the card cost more) was guessable from the first line; keep the twist out of the hook.
 - 2026-12-13, MISS d10_reel3_baby_plan_story ("She's two. We still have no plan.", IG 170 = page median, 3s avg): HOOK. Real stakes but no dollar number; put one $ amount in the confession.
 - 2026-12-13, MISS d10_reel2_worth_it_story ("$65 membership. Worth it?", IG 31): TOPIC + HOOK. Break even math on a store membership has no person in pain; a character's confession has to carry the number.
 - 2026-12-13, MISS d10_reel1_next_year_story ("I'll start saving next year.", IG 47, 2s avg): HOOK. "Next year" is vague and has no number or moment; drop the viewer into a scene with a $ amount.
@@ -21,6 +25,20 @@
 - 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-14 (nightly run, cloud; for Dec 15 posts; Monday)
+- Source: the Chrome chores task's Dec 14 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS, MINDSET, CREATOR STUDY, PINS).
+- Outliers: no new ones this week. Standing pattern: one short question or bold claim in second 1 that people want to answer.
+- CREATOR STUDY (Dec 14, from the Chrome task, our words): herfirst100k usual about 119K, one 9x Reel was a paid partner post (likely boosted, not counted); personalfinanceclub usual about 51K, a one plain question hook went 7.5x; minoritymindset usual about 7K, a 4 s one question text Reel went 3.9x with people arguing in comments; mrsdowjones no outlier (2.4x). WHY: every real outlier is one short question or bold claim people want to answer. IDEA TO TEST this week: question first. Our version keeps the story format (a 4 s text Reel would break our 25 to 45 s story rule): Reel 3 opens on Lily's question "Gym, apps or phone?" with prices on screen, then a one word pick.
+- PINS (Dec 14): not done; Instagram web shows no pin option. Top 3 to pin from the phone: "20 days left" (IG 570), holiday bonus $1,000 now or $100 a month (IG 544), Jay "I always pay the minimum" (IG 367).
+- INSIGHTS: holiday bonus choice Reel IG 544 in a day; Sunday Reels kept growing overnight (12 step plan 354, 7 payment plans 308). Most Reels still lose people by second 3.
+- INSTAGRAM DISCONNECTED: the Dec 14 7 PM Reel and 8 PM Story failed on Instagram ("Social Account token has expired"); Facebook copies published. Ardalan was pushed to reconnect. Next run: once Instagram is back, repost d14_reel3_drive_thru_story and d14_story3_cta on Instagram, and check Dec 15 posts.
+- 3-DAY REVIEW (Reels published Dec 11; page median of the 18 Reels Dec 8 to 13 is 190 IG views, HIT at 285+): d11_reel2 "20 days left" 570 = HIT (3 hooks to NEXT HOOKS); d11_reel1 store card 210 = MISS; d11_reel3 old form 157 = MISS (LESSONS above). None meets the 3 second targets.
+- mindset idea 2026-12-14 ("watch the habit, not the end number"): Reel 2, an original Maya's Boring Habits story (Sam checks his balance 31 times and it doesn't move; Maya checks one weekly box). Second mindset piece in the last 7 days (Dec 13, Dec 15), not on back to back days.
+- AUDIO: no trending audio on finance outliers; original voice or quiet beds. Our own synthesized beds (engine/music.py, no licensing needed); Dec 15 rotates drive, bright, rise (Dec 14 used hype, lift, bounce).
+- IDEAS USED: (1) NEXT HOOK from the Dec 7 hit: Jay's "$600 of gifts on my card, January me can handle it", Maya paid for December in June ($50 x 12 paydays), gift jar $25 every two weeks = $650, built to send to a friend. (2) Mindset Reel with the calm offer "Comment PLAN and I'll message you". (3) Creator study test: Lily needs $70 a month, gym, apps or phone, the 30 day use test finds $71, ends "Comment GYM, APPS or PHONE".
+- All numbers are story arithmetic ($50 x 12, $25 x 26, $25 x 4, $25 x 8, $45 + $26); no statistics, so no sources needed.
+- Second check 2026-12-14 (fresh reviewer subagent): 6 lines fixed (Reel 2 cut a line so the $100 spike lands by 10 s and it fits 45 s, Reel 2 "$200 moved" now shows 8 x $25, Reel 1 caption order "Save this for later." before the send line, Reel 1 big question shortened, Reel 3 head fake now "the phone bill is the big one" so the gym reveal is the twist, Reel 1 moral CTA shortened after the preview), 0 cut. Sticky scores 9/9, 7/9, 7/9 before fixes (Reel 3 gains the unexpected point after).
 
 ## 2026-12-13 (nightly run, cloud; for Dec 14 posts)
 - Source: the Chrome chores task's Dec 13 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS, MINDSET).

@@ -1,0 +1,167 @@
+{
+ "id": "d15_reel3_cut_first_story",
+ "category": "general",
+ "topic": "30-day-use-test",
+ "hook_style": "question-pick",
+ "music": {
+  "mood": "rise",
+  "seed": 153
+ },
+ "loop": {
+  "stakes": "Lily needs $70 a month for January and has to cut something.",
+  "question": "Gym, apps or phone: which goes first?",
+  "fake": "Everyone says cut the big phone bill; Sam says don't pick a bill at all, ask if you used it in 30 days.",
+  "rehook": "Her answers surprised her."
+ },
+ "arc": {
+  "s70": "Lily mid-decision, $70 and 3 choices on screen from frame 0",
+  "s90": "the 3 prices and 'which would you cut?' by about 9 s",
+  "peaks": [
+   9,
+   15,
+   21,
+   27,
+   33
+  ]
+ },
+ "caption": "\"I need $70 a month for January. Gym, apps or phone?\" Lily didn't pick a bill. She asked one question about each.\n\n1. List what you pay every month.\n2. Ask of each one: did I use it in the last 30 days?\n3. Cut what you didn't use. Keep what you love.\n\nSmall numbers, real math.\nSave this for later.\n\nWhat would you cut first? Comment GYM, APPS or PHONE.\nComment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #subscriptions #budgeting #moneyhabits #atlanta #duluthga #suwaneega #roswellga\n#ArdalanKarbasyoun",
+ "caption_fb": "\"I need $70 a month for January. Gym, apps or phone?\" Lily didn't pick a bill. She asked one question about each.\n\n1. List what you pay every month.\n2. Ask of each one: did I use it in the last 30 days?\n3. Cut what you didn't use. Keep what you love.\n\nSmall numbers, real math.\nSave this for later.\n\nWhat would you cut first? Comment GYM, APPS or PHONE.\nComment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #subscriptions #budgeting #moneyhabits #atlanta #duluthga #suwaneega #roswellga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "LILY",
+   "mood": "think",
+   "text": "\"I need $70 a month. Gym, apps or phone?\"",
+   "hl": [
+    "$70"
+   ],
+   "tag": "WHAT WOULD YOU CUT?",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "I need seventy dollars a month for January. Gym, apps, or phone. What goes first?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "LILY",
+   "items": [
+    "phone",
+    "tv",
+    "calendar"
+   ],
+   "label": "LILY'S 3 BILLS",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Gym, forty five. Four streaming apps, fifty two. Phone plan, ninety.",
+     "show": "Gym $45. 4 apps $52. Phone $90."
+    },
+    {
+     "spk": "N",
+     "say": "Pause. Which one would you cut?",
+     "show": "Pause. Which would you cut?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "LILY",
+    "SAM"
+   ],
+   "mood": "think",
+   "item": "tv",
+   "label": "THE BIG QUESTION",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "Everybody says the phone bill is the big one. That has to go, right?",
+     "show": "Everybody says the phone bill is the big one. Cut it?"
+    },
+    {
+     "spk": "SAM",
+     "say": "Don't pick a bill. Ask one question. Did I use it in the last thirty days?",
+     "show": "Don't pick a bill. Ask: did I use it in the last 30 days?"
+    },
+    {
+     "spk": "N",
+     "say": "Her answers surprised her."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "LILY",
+   "items": [
+    "calendar",
+    "tv",
+    "phone"
+   ],
+   "label": "THE 30 DAY TEST",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "One. The gym? Not since August. Forty five.",
+     "show": "1. Gym: not since August. $45."
+    },
+    {
+     "spk": "LILY",
+     "say": "Two. Two of my four apps? Not once. Twenty six.",
+     "show": "2. 2 of 4 apps: not once. $26."
+    },
+    {
+     "spk": "LILY",
+     "say": "Three. The phone? Every day. It stays.",
+     "show": "3. Phone: every day. It stays."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "LILY",
+   "from": 0,
+   "to": 71,
+   "prefix": "$",
+   "suffix": "",
+   "item": "tv",
+   "label": "FOUND EVERY MONTH",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "Seventy one a month. And I kept the shows I watch.",
+     "show": "$71 a month. I kept the shows I watch."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "LILY",
+    "SAM"
+   ],
+   "moral": [
+    {
+     "text": "Cut what you don't use,"
+    },
+    {
+     "text": "not what you love.",
+     "hl": true
+    }
+   ],
+   "cta_top": "What would you cut first?",
+   "cta": "COMMENT GYM, APPS OR PHONE",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Cut what you don't use, not what you love."
+    },
+    {
+     "spk": "N",
+     "say": "What would you cut first? Comment gym, apps, or phone. And follow for more."
+    }
+   ]
+  }
+ ]
+}

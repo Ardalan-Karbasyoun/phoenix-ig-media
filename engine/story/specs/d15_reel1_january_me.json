@@ -1,0 +1,182 @@
+{
+ "id": "d15_reel1_january_me_story",
+ "category": "debt",
+ "topic": "gift-jar-january-me",
+ "hook_style": "mistake-series",
+ "music": {
+  "mood": "drive",
+  "seed": 151
+ },
+ "loop": {
+  "stakes": "Jay put $600 of gifts on his card and left it for January.",
+  "question": "Maya spent the same $600. Why is her January calm?",
+  "fake": "You expect Maya spent less; she spent the same, she just paid for December back in June.",
+  "rehook": "But it's already December. Too late?"
+ },
+ "arc": {
+  "s70": "Jay mid-confession, $600 on screen from frame 0",
+  "s90": "January bill lands with +$600 by about 9 s",
+  "peaks": [
+   9,
+   15,
+   21,
+   27,
+   33,
+   39
+  ]
+ },
+ "caption": "\"I put $600 of gifts on my card. January me can handle it.\" Maya spent the same $600, and her January is calm.\n\n1. Add up what's left to buy before you buy it.\n2. Pick one number for the rest of December.\n3. Next payday, start a gift jar. $25 every two weeks is $650 in a year.\n\nThis is the exact habit I'd start with.\nSave this for later.\nSend this to the friend who says January me will handle it.\n\nComment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #holidayspending #giftbudget #moneyhabits #atlanta #duluthga #norcrossga #bufordga\n#ArdalanKarbasyoun",
+ "caption_fb": "\"I put $600 of gifts on my card. January me can handle it.\" Maya spent the same $600, and her January is calm.\n\n1. Add up what's left to buy before you buy it.\n2. Pick one number for the rest of December.\n3. Next payday, start a gift jar. $25 every two weeks is $650 in a year.\n\nThis is the exact habit I'd start with.\nSave this for later.\nSend this to the friend who says January me will handle it.\n\nComment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #holidayspending #giftbudget #moneyhabits #atlanta #duluthga #norcrossga #bufordga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "shock",
+   "text": "\"$600 of gifts on my card. January me can handle it.\"",
+   "hl": [
+    "$600"
+   ],
+   "tag": "JAY'S MONEY MISTAKES",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I put six hundred dollars of gifts on my card. January me can handle it."
+    }
+   ]
+  },
+  {
+   "type": "shock",
+   "who": "JAY",
+   "what": "card",
+   "label": "JANUARY",
+   "debt": 600,
+   "bg": "bad",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Then January me opens the bill.",
+     "show": "Then January me opens the bill."
+    },
+    {
+     "spk": "JAY",
+     "say": "Rent. Lights. Phone. And six hundred more.",
+     "show": "Rent. Lights. Phone. + $600."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "gift",
+   "label": "THE BIG QUESTION",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Maya bought the same six hundred in gifts. Her January? Calm. How?",
+     "show": "Maya spent the same $600. Her January is calm. How?"
+    }
+   ]
+  },
+  {
+   "type": "save",
+   "who": "MAYA",
+   "jar": "GIFT JAR",
+   "label": "SINCE JUNE",
+   "meter": "$50 every payday",
+   "amount": 600,
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "I didn't spend less. I paid for December back in June.",
+     "show": "I didn't spend less. I paid for December in June."
+    },
+    {
+     "spk": "N",
+     "say": "Fifty dollars a payday. Twelve paydays. Six hundred.",
+     "show": "$50 x 12 paydays = $600."
+    },
+    {
+     "spk": "N",
+     "say": "But it's already December. Too late?",
+     "show": "But it's December. Too late?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "gift",
+    "calendar",
+    "piggy"
+   ],
+   "label": "MAYA'S 3 STEPS",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Add up what's left to buy before you buy it.",
+     "show": "1. Add up what's left before you buy."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Pick one number for the rest of December.",
+     "show": "2. Pick 1 number for the rest of December."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Next payday, start a gift jar.",
+     "show": "3. Next payday, start a gift jar."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "who": "JAY",
+   "from": 0,
+   "to": 650,
+   "prefix": "$",
+   "suffix": "",
+   "item": "calendar",
+   "label": "NEXT DECEMBER",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Twenty five every two weeks. Six hundred fifty ready next December.",
+     "show": "$25 every 2 weeks. $650 ready next December."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "January me"
+    },
+    {
+     "text": "needs June me.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know someone who says this?",
+   "cta": "SEND THIS TO THEM",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "January me needs June me."
+    },
+    {
+     "spk": "N",
+     "say": "Send this to the friend who says January me will handle it. Follow for Jay's next mistake."
+    }
+   ]
+  }
+ ]
+}

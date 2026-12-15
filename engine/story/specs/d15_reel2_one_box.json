@@ -1,0 +1,168 @@
+{
+ "id": "d15_reel2_one_box_story",
+ "category": "growth",
+ "topic": "track-the-habit-not-the-total",
+ "hook_style": "number-confession",
+ "music": {
+  "mood": "bright",
+  "seed": 152
+ },
+ "loop": {
+  "stakes": "Sam checked his balance 31 times this month and it went up $0.",
+  "question": "Maya checks once a month and hers went up $100. How?",
+  "fake": "You expect watching closer helps; Maya looks less and watches one weekly box instead.",
+  "rehook": "So what counts as a move?"
+ },
+ "arc": {
+  "s70": "Sam mid-confession, 31 and $0 on screen from frame 0",
+  "s90": "Maya checks once a month and is up $100, by about 9 s",
+  "peaks": [
+   9,
+   15,
+   21,
+   27,
+   33,
+   39
+  ]
+ },
+ "caption": "\"I checked my balance 31 times this month. It went up $0.\" Sam watched the number. Maya watched one box.\n\n1. Pick one small move a week: move $25, set one bill to autopay, or pay one bill early.\n2. Check a box when it's done.\n3. Look at the total once a month, not every morning.\n\nNo product talk, just the habit.\nSave this for later.\n\nWant a money check-up with a licensed financial professional? Comment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneymindset #moneyhabits #budgeting #atlanta #duluthga #lawrencevillega #sugarhillga\n#ArdalanKarbasyoun",
+ "caption_fb": "\"I checked my balance 31 times this month. It went up $0.\" Sam watched the number. Maya watched one box.\n\n1. Pick one small move a week: move $25, set one bill to autopay, or pay one bill early.\n2. Check a box when it's done.\n3. Look at the total once a month, not every morning.\n\nNo product talk, just the habit.\nSave this for later.\n\nWant a money check-up with a licensed financial professional? Comment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneymindset #moneyhabits #budgeting #atlanta #duluthga #lawrencevillega #sugarhillga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "SAM",
+   "mood": "sad",
+   "text": "\"I checked my balance 31 times. It went up $0.\"",
+   "hl": [
+    "31",
+    "$0."
+   ],
+   "tag": "MAYA'S BORING HABITS",
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "I checked my balance thirty one times this month. It went up zero dollars."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "SAM",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "phone",
+   "label": "THE BIG QUESTION",
+   "bg": "bad",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Maya checks hers once a month. Hers went up a hundred. How?",
+     "show": "Maya checks once a month. Hers went up $100. How?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "SAM",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "label": "PLOT TWIST",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "I don't watch the number. I watch one box.",
+     "show": "I don't watch the number. I watch 1 box."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Every Friday. Did I do this week's move? Yes or no.",
+     "show": "Every Friday: did I do this week's move?"
+    },
+    {
+     "spk": "N",
+     "say": "So what counts as a move?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "phone",
+    "piggy"
+   ],
+   "label": "MAYA'S 3 STEPS",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Pick one small move a week. Move twenty five dollars, or set one bill to autopay.",
+     "show": "1. Pick 1 small move a week."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Check the box when it's done.",
+     "show": "2. Check the box when it's done."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Look at the total once a month. Not every morning.",
+     "show": "3. Look at the total once a month."
+    }
+   ]
+  },
+  {
+   "type": "save",
+   "who": "SAM",
+   "jar": "FRIDAY BOX",
+   "label": "8 WEEKS LATER",
+   "meter": "8 boxes checked",
+   "amount": 200,
+   "lines": [
+    {
+     "spk": "SAM",
+     "say": "Eight Fridays. Twenty five each time. Two hundred moved.",
+     "show": "8 Fridays x $25 = $200 moved."
+    },
+    {
+     "spk": "SAM",
+     "say": "And I stopped staring at my phone.",
+     "show": "And I stopped staring at my phone."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "SAM",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Stop watching the number."
+    },
+    {
+     "text": "Watch the habit.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Comment PLAN and I'll message you",
+   "cta": "COMMENT PLAN",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Stop watching the number. Watch the habit."
+    },
+    {
+     "spk": "N",
+     "say": "Want a money check-up with a licensed financial professional? Comment PLAN and I'll message you. Follow for Maya's next boring habit."
+    }
+   ]
+  }
+ ]
+}
