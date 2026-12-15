@@ -31,6 +31,7 @@ Read-only browsing from the @phoenix_financial_partners login. Notes are in our 
 - Engine: the closing scene's camera drift pushed wide CTA lines off the right edge by the last second. It now moves a quarter as much in "moral" scenes. Always look at the LAST second of a Reel too, --preview auto only shows mid scene.
 - build.py: the render cache now includes engine.html, so engine edits show up in the next build.
 - Instagram connected (expires 2027-02-13). Still not reposted on Instagram from Dec 14: d14_reel3_drive_thru_story (over 30 s, cut it and add a cover first, and it needs a free slot inside the 2 a day limit) and d14_story3_cta.
+- DONE Dec 15 12:13 PM run: both reposted on Instagram with the same media and caption per Ardalan's new repost rule (Story 12:40 PM, drive-thru Reel 2:45 PM). Do not recut or repost them again unless GoHighLevel shows them failed.
 
 ## 2026-12-14 (nightly run, cloud; for Dec 15 posts; Monday)
 - UPDATE Dec 14, 10:15 PM: Instagram is connected again in GoHighLevel (expires 2027-02-13). The Dec 15 8 AM Reel (d15_reel1_january_me_story) was moved to DRAFT on Instagram and Facebook because of the 2 Reels a day rule; B1 on Dec 15 should expect 2 Reels (12:30 PM, 7 PM), do not rebuild it. To reuse it later, cut it to 30 s or less and add a cover. The other two Dec 15 Reels are 46 s and 45 s with no cover (built before the new rule).
