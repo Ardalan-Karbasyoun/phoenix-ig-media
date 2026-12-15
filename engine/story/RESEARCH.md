@@ -26,6 +26,12 @@
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
+## 2026-12-15 (8 AM run, cloud)
+- Dec 15 Reels 2 and 3 were 46 s and 45 s with no cover (built before the new rule). Recut to 26 s each, covers added, the same scheduled posts edited (ids unchanged). Specs: d15_reel2_one_box_short.json, d15_reel3_cut_first_short.json. No new claims: only shorter versions of lines already checked on Dec 14, re-read against G1, G3 and G3b.
+- Engine: the closing scene's camera drift pushed wide CTA lines off the right edge by the last second. It now moves a quarter as much in "moral" scenes. Always look at the LAST second of a Reel too, --preview auto only shows mid scene.
+- build.py: the render cache now includes engine.html, so engine edits show up in the next build.
+- Instagram connected (expires 2027-02-13). Still not reposted on Instagram from Dec 14: d14_reel3_drive_thru_story (over 30 s, cut it and add a cover first, and it needs a free slot inside the 2 a day limit) and d14_story3_cta.
+
 ## 2026-12-14 (nightly run, cloud; for Dec 15 posts; Monday)
 - UPDATE Dec 14, 10:15 PM: Instagram is connected again in GoHighLevel (expires 2027-02-13). The Dec 15 8 AM Reel (d15_reel1_january_me_story) was moved to DRAFT on Instagram and Facebook because of the 2 Reels a day rule; B1 on Dec 15 should expect 2 Reels (12:30 PM, 7 PM), do not rebuild it. To reuse it later, cut it to 30 s or less and add a cover. The other two Dec 15 Reels are 46 s and 45 s with no cover (built before the new rule).
 - Source: the Chrome chores task's Dec 14 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS, MINDSET, CREATOR STUDY, PINS).
