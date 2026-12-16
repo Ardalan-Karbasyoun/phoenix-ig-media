@@ -14,6 +14,18 @@
              python3 engine/thumbnail.py /tmp/ID_clean.png media/DATE/ID_cover.jpg --text "..." --gold "..." --name "..."
   LOOK at the JPG. Schedule it as media[0].thumbnail on both the Instagram and Facebook Reel posts.
 
+## FAST HOOK BEATS (Dec 16, 2026, Ardalan approved): every new Reel opens this way (why and rules: GROWTH.md "FAST HOOK")
+The hook scene takes "beats", exactly one per spoken line, 3 of them (topic, lean, flip):
+  {"type": "hook", "who": "MAYA", "tag": "SAME PAYCHECK",
+   "beats": [{"text": "up to 11 words on screen", "hl": ["word to box"], "who": "JAY" or ["JAY","MAYA"], "mood": "shock", "item": "envelope", "bg": "bad"}, ...],
+   "lines": [{"spk": "N", "say": "..."}, ...]}
+- Every beat needs an "item" (it is drawn big beside the character). New items: envelope (a PAYDAY envelope), question (a gold "?").
+- "bg" per beat (bad, good, night, end) changes the background color at the cut. Two people = the item sits between them.
+- The engine adds the cuts, zooms and small jumps by itself, about one change a second. Keep each spoken line under about 3 seconds.
+- A "jars" scene can hold the secret: {"label": "?", "keep": true} stays empty with "?" and the moral scene names it.
+- build.py prints "HOOK CHECK: OK" or "HOOK CHECK: FIX: ...". Fix and rebuild until it says OK.
+- Full example: engine/story/examples/fast_hook_third_jar.json (example only, do not post it as is).
+
 ## STORY LOOP (Dec 11, 2026): every spec follows the 4-beat loop in GROWTH.md rule 0 (stakes, big question, head fake, rehook)
 and carries a top-level "loop" object naming each beat. build.py ignores the object; it is for writing and the second check.
 
@@ -59,7 +71,7 @@ Speakers: N = narrator. Cast (each has its own look and voice): JAY (young guy, 
 Write numbers out in "say" ("eighteen hundred dollars") and as digits in "show" ("$1,800"). Say "D M us PLAN" so the voice spells DM.
 
 Scene types and their params:
-- hook: FIRST scene always. Big text on screen from frame 0. text, hl [words to box in gold], tag, tag_color, mood (shock|think|happy|sad). No subtitles.
+- hook: FIRST scene always, with "beats" (see FAST HOOK BEATS). Old single-text form: big text on screen from frame 0. text, hl [words to box in gold], tag, tag_color, mood (shock|think|happy|sad). No subtitles.
 - intro: character walks in and waves. label, label_color, item.
 - talk: one or two characters speak (lip sync). mood, item, label.
 - paycheck: money rains, character jumps. label ("PAYCHECK  $3,000").

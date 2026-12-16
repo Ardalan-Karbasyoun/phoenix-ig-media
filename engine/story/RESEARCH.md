@@ -1,6 +1,7 @@
 # Niche research log (finance Reels on Instagram)
 
 ## NEXT HOOKS (use oldest first, delete each once used; keep 15 or fewer)
+  (Dec 16, 2026: each line below is now the LEAN or the TOPIC, not the whole hook. Build it into 3 beats per GROWTH.md FAST HOOK and run the duh test; "$2,350. Marcus found that number in 10 minutes." needs a topic beat first, nobody knows what the number is)
   (all 3 d7 split gifts hooks used: Dec 11, Dec 13, and "$600 on gifts, January me" Dec 15 in d15_reel1; deleted)
   (first raise hook "I got a $200 raise. By the second paycheck it was gone." used Dec 14 in d14_reel1, deleted)
 - 2026-12-11, from HIT d8_reel2_raise_story: "Maya got a $150 raise and acted like she didn't." (use from Dec 19, raise topic ran Dec 14)
@@ -30,6 +31,12 @@
 - 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-16 (Ardalan sent 2 Reels, both watched to the end)
+- adley, "duh" test, 0:37: a hook a viewer can answer with "duh" gets rewritten; make them feel something, open a gap, hold the answer to the end.
+- creatorberry.ai, triple hook, 2:24: make the topic clear at once (said, shown, written), make them lean in, then flip the direction. The picture changes every couple of seconds. Their skip rate claim is their own data, not checked; never quote it.
+- NOT TAKEN: their hype wording and a fear based parenting example (G3b: no scare tactics, nothing exaggerated).
+- ADDED: GROWTH.md FAST HOOK, README FAST HOOK BEATS, hook "beats", items envelope and question, jar "keep", HOOK CHECK in build.py.
 
 ## 2026-12-15 (nightly run, cloud; for Dec 16 posts; first full night of 2 Reels, 20 to 30 s, covers)
 - Source: the Chrome chores task's Dec 15 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS, MINDSET).

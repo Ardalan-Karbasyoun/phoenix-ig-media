@@ -1,0 +1,56 @@
+{
+ "id": "ex_fast_hook_third_jar",
+ "category": "saving",
+ "topic": "payday-split-with-fun",
+ "hook_style": "fast-hook-two-people",
+ "music": {"mood": "lift", "seed": 162},
+ "hook3": {
+  "context": "Payday: Maya and Jay both get $1,450 on Friday (said, shown as a payday envelope, written).",
+  "lean": "Same check, but Jay's is gone by Monday.",
+  "flip": "You expect Maya to be the one who never spends. She spends more on fun than he does.",
+  "duh": "Nobody answers 'duh' to a saver who spends more on fun.",
+  "payoff": "Last scene only: the third jar is fun, $300, on purpose."
+ },
+ "loop": {
+  "stakes": "Same $1,450, and Jay's is gone by Monday.",
+  "question": "How does Maya spend more on fun and still have money left?",
+  "fake": "The careful one isn't the one who skips fun.",
+  "rehook": "What's in the third jar?"
+ },
+ "arc": {"s70": "Payday envelope and $1,450 from frame 0", "s90": "Maya spends more on fun, by about 6 s", "peaks": [3, 5, 9, 14, 18, 22]},
+ "caption": "Example only, not for posting.",
+ "caption_fb": "Example only, not for posting.",
+ "scenes": [
+  {"type": "hook", "who": "MAYA", "tag": "SAME PAYCHECK",
+   "beats": [
+    {"text": "Maya and Jay. Same $1,450 paycheck.", "hl": ["$1,450"], "who": ["JAY", "MAYA"], "mood": "happy", "item": "envelope"},
+    {"text": "By Monday, Jay's is gone.", "hl": ["gone."], "who": "JAY", "mood": "shock", "item": "phone", "bg": "bad"},
+    {"text": "Maya spends MORE on fun than he does.", "hl": ["MORE"], "who": "MAYA", "mood": "smug", "item": "gift", "bg": "good"}
+   ],
+   "lines": [
+    {"spk": "N", "say": "Maya and Jay. Same fourteen fifty paycheck."},
+    {"spk": "N", "say": "By Monday, Jay's is gone."},
+    {"spk": "N", "say": "And Maya spends more on fun than he does."}
+   ]},
+  {"type": "talk", "who": ["JAY", "MAYA"], "mood": "think", "item": "question", "label": "HOW?", "bg": "bad",
+   "lines": [{"spk": "JAY", "say": "More than me? How do you have any left?"}]},
+  {"type": "jars", "who": "MAYA", "label": "PAYDAY  $1,450",
+   "jars": [
+    {"label": "BILLS + FOOD", "amount": "$1,000", "color": "blue", "fill": 0.9},
+    {"label": "LATER", "amount": "$150", "color": "green", "fill": 0.3},
+    {"label": "?", "keep": true, "color": "orange"}
+   ],
+   "lines": [
+    {"spk": "MAYA", "say": "One. A thousand for bills and food.", "show": "1. $1,000 for bills and food."},
+    {"spk": "MAYA", "say": "Two. One fifty for later.", "show": "2. $150 for later."},
+    {"spk": "JAY", "say": "And the third jar?", "show": "And the third jar?"}
+   ]},
+  {"type": "talk", "who": ["JAY", "MAYA"], "mood": "happy", "item": "calendar", "label": "$150 x 26 PAYDAYS",
+   "lines": [{"spk": "MAYA", "say": "First, the one fifty. That's thirty nine hundred in a year.", "show": "First, the $150. That's $3,900 in a year."}]},
+  {"type": "moral", "who": ["JAY", "MAYA"],
+   "moral": [{"text": "Jar 3 is fun. $300."}, {"text": "Plan it first.", "hl": true}],
+   "cta_top": "Comment PLAN and I'll message you", "cta": "COMMENT PLAN",
+   "lines": [{"spk": "MAYA", "say": "Jar three is fun. Three hundred, on purpose."}, {"spk": "N", "say": "Comment PLAN and I'll message you."}]}
+ ],
+ "cover": {"text": "Same check. She spends more.", "gold": "more.", "name": "", "who": "MAYA", "mood": "smug"}
+}

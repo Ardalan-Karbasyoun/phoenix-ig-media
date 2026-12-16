@@ -68,6 +68,21 @@ def music_bed(spec, total, env):
     k = np.ones(int(0.25 * SR)) / int(0.25 * SR); talk = np.clip(np.convolve(talk, k, "same") * 1.5, 0, 1)
     return bed * (0.42 - 0.24 * talk)
 
+def hook_check(spec, tl):
+    """FAST HOOK rule (Ardalan, Dec 16, 2026; GROWTH.md rule 0d). Prints what is off; the nightly task fixes it before scheduling."""
+    sc, bad = spec["scenes"][0], []
+    beats, secs = sc.get("beats") or [], tl["scenes"][0]["end"]
+    if sc.get("type") != "hook": bad.append("first scene is not a hook")
+    if len(beats) < 3: bad.append("needs 3 beats (topic, lean, flip), has %d" % len(beats))
+    if len(beats) != len(sc.get("lines", [])): bad.append("needs one spoken line per beat")
+    if any(not b.get("item") for b in beats): bad.append("every beat needs an item, so the topic is shown, not only said")
+    ls = tl["scenes"][0]["lines"] + [secs]
+    if len(ls) > 2 and max(b - a for a, b in zip(ls, ls[1:])) > 3.4: bad.append("one beat runs over 3.4 s, shorten that line")
+    if secs > 8.5: bad.append("hook runs %.1f s, max 8.5" % secs)
+    if any(len(b["text"].split()) > 11 for b in beats): bad.append("a beat has more than 11 words on screen")
+    if not (spec.get("hook3") or {}).get("duh"): bad.append("no hook3 note (duh test not written down)")
+    print("HOOK CHECK: " + ("OK, %.1f s" % secs if not bad else "FIX: " + "; ".join(bad)))
+
 def build_audio(spec, k):
     voice, scenes, segs, t = [], [], [], 0.0
     for si, sc in enumerate(spec["scenes"]):
@@ -226,6 +241,7 @@ def build_remotion(a, spec):
         render(work, os.path.join(work, "x.mp4"), tl["dur"])
         json.dump(tl, open(tlf, "w"))
     tl = json.load(open(tlf))
+    hook_check(spec, tl)
     rm_prepare(work, silent, wav, tl)
     if a.preview:
         ts = [round((x["start"] + x["end"]) / 2 + .6, 2) for x in tl["scenes"]] if a.preview == "auto" else [float(x) for x in a.preview.split(",")]

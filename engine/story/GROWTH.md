@@ -15,9 +15,30 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
 - Faceless case study (Creator Strategies, 0 to 15K in 30 days): primed the algorithm by liking/saving 10 to 20 niche posts an hour for 2 to 3 days before posting; aimed for 2 to 3 posts a day; kept Reels 10 to 50 seconds; AI narration; tracked 3 numbers: 75%+ of viewers past 3 seconds, 50%+ average watch time, about 1 new follower per 100 views; used Trial Reels after 1,000 followers; archived early posts that didn't match the new style.
 
 ## Rules the nightly task applies
+0. FAST HOOK (part of rule 0; Ardalan approved Dec 16, 2026, from two Reels he sent: adley's "duh" test and creatorberry.ai's triple hook;
+   ideas in our own words). Wins over any older hook or twist timing line here, in README.md or in PLAYBOOK.md. Applies to every Reel built from
+   Dec 16, 2026 on; Reels already scheduled stay as they are. WHY: our old openings held one still picture for about 5 seconds while the average
+   watch time was 2 to 6 seconds, and the best 3-second hold so far is about 44% of viewers (target 75%).
+   1) DUH TEST: read the hook out loud. If a viewer could answer "duh", "so what?" or "who cares?", rewrite it. It has to make them feel something
+      right away (that's me, a little worry, surprise, pride) AND leave a question open. Failed: "It's just $6 a morning" (15% held on Facebook).
+      Passed: "I left town for 5 days. 3 bills went late." (44% held on Facebook).
+   2) THREE BEATS IN THE FIRST 6 TO 8 SECONDS, one short spoken line each:
+      a. TOPIC: who and what money moment this is, clear on frame 0 in all three ways: said, shown as an object, written on screen.
+      b. LEAN: the stake, number or pain that makes them want more.
+      c. FLIP: turn what they now expect the other way. The flip opens the big question, it never answers it.
+   3) PICTURE CHANGES EVERY 1 TO 2 SECONDS in the opening: use "beats" in the hook scene (README.md "FAST HOOK BEATS"); each beat changes the words,
+      the character, the object and the side of the screen.
+   4) ANSWER LAST: the big question is answered only in the last scene, right before the CTA. Steps in the middle may help, but must leave the key
+      piece open (e.g. a jar with "keep": true stays "?" until the moral). It has to be answered honestly, never left hanging.
+   LIMITS: G3b still wins. A relatable everyday worry is fine; no scare lines, no shaming, no "impossible", "guaranteed" or "best".
+   In each spec add "hook3": {"context": "...", "lean": "...", "flip": "...", "duh": "why nobody answers duh", "payoff": "what the last scene reveals"}
+   and start hook_style with "fast-". build.py prints "HOOK CHECK"; it must say OK before a Reel is scheduled. The second check (C5b) confirms all 4
+   points and sends the spec back if one is missing.
+   MEASURE: in the 3-day review, compare "past 3s / viewers" and average watch time of "fast-" Reels with the older ones. From Dec 23, 2026, put one
+   line in the Monday report: is the fast hook holding more people, yes or no, with the numbers.
 0b. ATTENTION ARC 70/90 (Ardalan, Dec 12, 2026, from bart.explains.ai): people give a feed post about 1.7 seconds (Facebook, 2016).
    - START AT 70: the first 5 seconds drop the viewer into a moment already happening ("Jay's at the register, card in hand, about to save $15"), not a setup or a greeting.
-   - SPIKE TO 90 BY SECOND 10: the head fake, a contrast, a contrarian line or a surprising number from the character's own story (no outside statistic unless sourced per G3b).
+   - SPIKE TO 90 BY SECOND 8: the head fake, a contrast, a contrarian line or a surprising number from the character's own story (no outside statistic unless sourced per G3b).
    - NO FLAT STRETCH: a new small peak every 5 to 8 seconds (a reveal, a number, the next step, a question). No single climax in the middle; the moral lands as the last peak.
    In each spec add "arc": {"s70": "what is happening at 0 to 5 s", "s90": "the spike by 10 s", "peaks": [seconds of each later peak]}.
 0c. STICKY + SHAREABLE CHECK (Ardalan, Dec 12, 2026; ideas from Made to Stick and Contagious, in our own words). Score every Reel before rendering, one point each:
@@ -28,10 +49,10 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
 0. STORY LOOP (Ardalan, Dec 11, 2026, from a creatorberry.ai Reel he sent): every story Reel follows this loop, and the strongest ones run it twice.
    a) STAKES (hook scene): one character, something real at risk, a reason it matters now (e.g. "$3,200 a month and the card bill lands in 9 days").
    b) BIG QUESTION (scene 2): plant one question the viewer wants answered ("So how did she end up with $650 extra?"). Say it or show it on screen.
-   c) HEAD FAKE (middle): set up what the viewer expects, then reveal the opposite (the "smart" move backfires, the boring habit wins, the person we think is broke isn't). One honest twist per Reel, never a scare line (G3b) and never a fake fact.
+   c) HEAD FAKE (now the third beat of the hook, see FAST HOOK): set up what the viewer expects, then reveal the opposite (the "smart" move backfires, the boring habit wins, the person we think is broke isn't). One honest twist per Reel, never a scare line (G3b) and never a fake fact.
    d) REHOOK (right after the twist): open the next small question fast ("But that's only step 1."), so there is no natural place to scroll away. The moral answers the BIG QUESTION.
    In each spec, add "loop": {"stakes": "...", "question": "...", "fake": "...", "rehook": "..."} at the top level so the second check can confirm all four are there; a Reel missing one gets rewritten before rendering.
-1. FIRST 3 SECONDS: the hook scene drops into a moment already happening (rule 0b), names the viewer's pain in their words AND shows motion from frame 0. Keep the whole Reel 25 to 45 s. Cut any scene that doesn't move the story.
+1. FIRST 3 SECONDS: the hook scene drops into a moment already happening (rule 0b), names the viewer's pain in their words AND shows motion from frame 0. Keep the whole Reel 20 to 30 s (Dec 14, 2026). Cut any scene that doesn't move the story.
 2. REALISTIC MONEY: examples use $2,500 to $4,000 a month take-home pay. Never rich-person examples.
 3. OFFER CTA at least once a day (Ardalan, Dec 2): the offer is a "money check-up with a licensed financial professional" (use that exact phrase). Keep it calm and helpful, NOT like a sales page: no hype, no "FREE!!", no urgency or "limited spots", no pushy wording. Instagram: "DM us PLAN for a money check-up with a licensed financial professional". Facebook caption: "Comment PLAN ..." (Facebook page DMs are not answered automatically; comments are).
 4. SERIES: build recurring series people come back for: "Jay's Money Mistakes" (Jay messes up, Maya fixes it), "Maya's Boring Habits", "Snowball or Avalanche? (this or that)", "Part 1 / Part 2" cliffhangers (only when part 2 is actually scheduled next day).
