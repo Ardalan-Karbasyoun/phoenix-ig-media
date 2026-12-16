@@ -14,6 +14,10 @@
              python3 engine/thumbnail.py /tmp/ID_clean.png media/DATE/ID_cover.jpg --text "..." --gold "..." --name "..."
   LOOK at the JPG. Schedule it as media[0].thumbnail on both the Instagram and Facebook Reel posts.
 
+## SPEED (Dec 16, 2026): build.py now draws the engine frames on 2 Chrome pages at once (REEL_JOBS, default = CPU count, max 4)
+and joins the segments, and Remotion encodes with --x264-preset=veryfast. Same look (frames match the old render, PSNR 51 dB).
+Measured on a 26 s Reel: 6.5 min before, 5.2 min after. Most of what is left is the Remotion caption pass (about 3 min).
+
 ## FAST HOOK BEATS (Dec 16, 2026, Ardalan approved): every new Reel opens this way (why and rules: GROWTH.md "FAST HOOK")
 The hook scene takes "beats", exactly one per spoken line, 3 of them (topic, lean, flip):
   {"type": "hook", "who": "MAYA", "tag": "SAME PAYCHECK",

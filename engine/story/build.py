@@ -126,17 +126,39 @@ def render(work, out_mp4, dur, preview=None):
                 pg.evaluate(f"draw({min(t, dur - 0.05)})")
                 f = out_mp4.replace(".mp4", f"_t{t:05.1f}.png"); pg.locator("canvas").screenshot(path=f); outs.append(f)
             b.close(); return outs
-        tmp = os.path.join(work, "silent.mp4")
+        b.close()
+    # Dec 16, 2026: frames are drawn by 2 Chrome pages at once (one per CPU core), each into its own segment, then joined.
+    tmp = os.path.join(work, "silent.mp4")
+    n = int(dur * FPS); parts = max(1, min(int(os.environ.get("REEL_JOBS", os.cpu_count() or 1)), 4))
+    cuts = [n * i // parts for i in range(parts + 1)]
+    import multiprocessing as mp
+    ctx = mp.get_context("spawn")
+    jobs = [ctx.Process(target=_render_part, args=(work, cuts[i], cuts[i + 1], os.path.join(work, "part%d.mp4" % i))) for i in range(parts)]
+    for j in jobs: j.start()
+    for j in jobs: j.join()
+    if any(j.exitcode for j in jobs): raise SystemExit("frame render failed")
+    lst = os.path.join(work, "parts.txt")
+    open(lst, "w").write("".join("file '%s'\n" % os.path.join(work, "part%d.mp4" % i) for i in range(parts)))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", tmp], check=True)
+    return tmp
+
+def _render_part(work, f0, f1, out):
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path=shutil.which("google-chrome") or "/usr/bin/google-chrome", args=["--no-sandbox", "--allow-file-access-from-files"])
+        pg = b.new_page(viewport={"width": 1080, "height": 1920})
+        errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
+        pg.goto("file://" + os.path.join(work, "engine.html"))
+        pg.evaluate("document.fonts.load('700 40px P')"); pg.evaluate("document.fonts.load('40px PM')")
+        pg.wait_for_timeout(800)
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
-                               "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
-        for i in range(int(dur * FPS)):
+                               "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+        for i in range(f0, f1):
             data = pg.evaluate(f"(draw({i / FPS}), document.getElementById('c').toDataURL('image/jpeg', 0.92))")
             ff.stdin.write(base64.b64decode(data.split(",", 1)[1]))
         ff.stdin.close()
-        if ff.wait() != 0: raise SystemExit("ffmpeg failed")
-        if errs: raise SystemExit("page error: " + "; ".join(errs))
         b.close()
-    return tmp
+        if ff.wait() != 0 or errs: raise SystemExit("part failed: " + "; ".join(errs))
 
 RM = os.path.join(os.path.dirname(HERE), "remotion")
 
@@ -253,7 +275,7 @@ def build_remotion(a, spec):
             print(f)
         return
     out = os.path.abspath(a.out)
-    r = rm_cmd(["render", "src/index.ts", "Reel", out, "--codec=h264", "--crf=23"])
+    r = rm_cmd(["render", "src/index.ts", "Reel", out, "--codec=h264", "--crf=23", "--x264-preset=veryfast"])
     if r.returncode or not os.path.exists(out): raise RuntimeError((r.stderr or r.stdout)[-800:])
     tmp = out.replace(".mp4", ".fs.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-c", "copy", "-movflags", "+faststart", tmp], check=True)
