@@ -170,9 +170,7 @@ def rm_cmd(args):
     return subprocess.run(["npx", "remotion"] + args + ["--browser-executable=" + chrome, "--gl=swangle", "--concurrency=" + conc],
                           cwd=RM, capture_output=True, text=True)
 
-def rm_prepare(work, silent, wav, tl):
-    pub = os.path.join(RM, "public")
-    shutil.copy(silent, os.path.join(pub, "bg.mp4")); shutil.copy(wav, os.path.join(pub, "audio.wav"))
+def steps_of(tl):
     # STEP BADGE (Dec 10, 2026): a line is a step if it (or its scene) has "step": n, or its on-screen text starts with "1." "2." ...
     import re
     flat = [(si, sc, ln) for si, sc in enumerate(tl["spec"]["scenes"]) for ln in sc.get("lines", [])]
@@ -184,6 +182,12 @@ def rm_prepare(work, silent, wav, tl):
         for m in re.finditer(r"(?:^|\s)(\d)[.)]\s", txt):
             at = g["start"] + (g["end"] - g["start"]) * m.start(1) / max(1, len(txt))
             steps.append({"n": int(m.group(1)), "start": round(at, 3), "sceneEnd": tl["scenes"][si]["end"]})
+    return steps
+
+def rm_prepare(work, silent, wav, tl):
+    pub = os.path.join(RM, "public")
+    shutil.copy(silent, os.path.join(pub, "bg.mp4")); shutil.copy(wav, os.path.join(pub, "audio.wav"))
+    steps = steps_of(tl)
     json.dump({"dur": tl["dur"], "scenes": tl["scenes"], "segs": tl["segs"], "types": [s["type"] for s in tl["spec"]["scenes"]], "steps": steps},
               open(os.path.join(pub, "timeline.json"), "w"))
 
@@ -214,7 +218,7 @@ def cover_frame(spec, out_png, logo=None):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("spec"); ap.add_argument("out"); ap.add_argument("--logo"); ap.add_argument("--preview"); ap.add_argument("--cine", action="store_true"); ap.add_argument("--classic", action="store_true")  # cinematic look is the default since Dec 9, 2026; flag kept for old commands
+    ap.add_argument("spec"); ap.add_argument("out"); ap.add_argument("--logo"); ap.add_argument("--preview"); ap.add_argument("--cine", action="store_true"); ap.add_argument("--classic", action="store_true"); ap.add_argument("--remotion", action="store_true", help="old two-pass build with the Remotion caption layer")  # cinematic look is the default since Dec 9, 2026; flag kept for old commands
     ap.add_argument("--cover", help="also write a clean cover frame PNG here (no video build if --cover-only)"); ap.add_argument("--cover-only", action="store_true")
     a = ap.parse_args()
     spec = json.load(open(a.spec))
@@ -222,8 +226,8 @@ def main():
         print(cover_frame(spec, a.cover, a.logo))
         if a.cover_only: return
     if not a.classic:
-        try: return build_remotion(a, spec)
-        except Exception as e: print("REMOTION FAILED, using classic look:", e)
+        try: return build_remotion(a, spec) if a.remotion else build_onepass(a, spec)
+        except Exception as e: print("BUILD FAILED (%s), using classic look:" % ("remotion" if a.remotion else "one pass"), e)
     work = tempfile.mkdtemp(prefix="story_")
     shutil.copy(os.path.join(HERE, "engine.html"), os.path.join(work, "engine.html"))
     if a.logo: shutil.copy(a.logo, os.path.join(work, "logo.png"))
@@ -241,6 +245,40 @@ def main():
                     "-shortest", "-movflags", "+faststart", tmp_out], check=True)
     os.replace(tmp_out, a.out)
     print(json.dumps({"out": a.out, "seconds": tl["dur"], "scenes": [[s["start"], s["end"]] for s in tl["scenes"]]}))
+    if tl["dur"] > 30.5: print("TOO LONG: %.1f s (max 30 s, Dec 14, 2026). Cut lines and rebuild." % tl["dur"])
+
+def build_onepass(a, spec):
+    """ONE PASS (Dec 16, 2026, Ardalan approved): engine.html draws the scenes AND the captions, speaker chip, step badge,
+    cut zoom and cut light flash in the same frame (same look as the Remotion layer), so each Reel is rendered once.
+    About 2.5 min for a 26 s Reel instead of 5 to 6.5. --remotion gives the old two-pass build."""
+    import hashlib
+    spec2 = json.loads(json.dumps(spec))
+    for sc in spec2["scenes"]: sc["nosub"] = True
+    eng = open(os.path.join(HERE, "engine.html"), "rb").read()
+    key = hashlib.md5(json.dumps(spec2, sort_keys=True).encode() + eng + b"onepass").hexdigest()[:12]
+    work = os.path.join(tempfile.gettempdir(), "op_" + spec2.get("id", "reel") + "_" + key)
+    os.makedirs(work, exist_ok=True)
+    shutil.copy(os.path.join(HERE, "engine.html"), os.path.join(work, "engine.html"))
+    if a.logo: shutil.copy(a.logo, os.path.join(work, "logo.png"))
+    wav, tlf = os.path.join(work, "audio.wav"), os.path.join(work, "tl.json")
+    if not (os.path.exists(wav) and os.path.exists(tlf)):
+        mix, tl = build_audio(spec2, kokoro())
+        tl["onepass"] = True; tl["steps"] = steps_of(tl)
+        sf.write(wav, mix, SR); json.dump(tl, open(tlf, "w"))
+    tl = json.load(open(tlf))
+    open(os.path.join(work, "timeline.js"), "w").write("window.TL = " + json.dumps(tl) + ";")
+    hook_check(spec, tl)
+    if a.preview:
+        ts = [round((x["start"] + x["end"]) / 2 + .6, 2) for x in tl["scenes"]] if a.preview == "auto" else [float(x) for x in a.preview.split(",")]
+        if a.preview == "auto": ts = [0.0] + ts
+        for f in render(work, os.path.abspath(a.out), tl["dur"], ts): print(f)
+        return
+    silent = render(work, os.path.join(work, "x.mp4"), tl["dur"])
+    out = os.path.abspath(a.out); tmp_out = out.replace(".mp4", ".tmp.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                    "-shortest", "-movflags", "+faststart", tmp_out], check=True)
+    os.replace(tmp_out, out)
+    print(json.dumps({"out": out, "seconds": tl["dur"]}))
     if tl["dur"] > 30.5: print("TOO LONG: %.1f s (max 30 s, Dec 14, 2026). Cut lines and rebuild." % tl["dur"])
 
 def build_remotion(a, spec):

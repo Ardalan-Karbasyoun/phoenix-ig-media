@@ -14,9 +14,12 @@
              python3 engine/thumbnail.py /tmp/ID_clean.png media/DATE/ID_cover.jpg --text "..." --gold "..." --name "..."
   LOOK at the JPG. Schedule it as media[0].thumbnail on both the Instagram and Facebook Reel posts.
 
-## SPEED (Dec 16, 2026): build.py now draws the engine frames on 2 Chrome pages at once (REEL_JOBS, default = CPU count, max 4)
-and joins the segments, and Remotion encodes with --x264-preset=veryfast. Same look (frames match the old render, PSNR 51 dB).
-Measured on a 26 s Reel: 6.5 min before, 5.2 min after. Most of what is left is the Remotion caption pass (about 3 min).
+## ONE PASS (Dec 16, 2026, Ardalan approved): build.py now draws the captions, speaker chip, STEP badge, cut zoom and cut
+light flash inside engine.html, in the same frame as the scenes, so each Reel renders ONCE (the Remotion pass is no longer used).
+Frames are drawn by 2 Chrome pages at once (REEL_JOBS, default = CPU count, max 4). Same commands as before.
+Measured on a 26 s Reel: 6.5 min before, about 2 min now. --preview is fast too (it draws only the asked frames).
+--remotion gives the old two-pass build if ever needed; if the one-pass build fails, build.py falls back to the classic look.
+The REMOTION LAYER section below describes the look the one-pass layer copies (engine.html, function onepass).
 
 ## FAST HOOK BEATS (Dec 16, 2026, Ardalan approved): every new Reel opens this way (why and rules: GROWTH.md "FAST HOOK")
 The hook scene takes "beats", exactly one per spoken line, 3 of them (topic, lean, flip):

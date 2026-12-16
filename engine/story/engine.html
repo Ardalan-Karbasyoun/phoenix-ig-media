@@ -547,6 +547,105 @@ function draw(t) {
   brand();
   ctx.fillStyle = 'rgba(255,255,255,.2)'; ctx.fillRect(0, 0, W, 10); ctx.fillStyle = GOLD; ctx.fillRect(0, 0, W * t / TL.dur, 10);
   const f = 1 - clamp(lt / .25); if (f > 0 && si > 0) { ctx.fillStyle = `rgba(255,248,240,${f * .6})`; ctx.fillRect(0, 0, W, H); }
+  onepass(t);
 }
+
+/* ONE-PASS OVERLAY (Dec 16, 2026, Ardalan approved): the captions, speaker chip, step badge, cut zoom and cut light flash
+   that the Remotion pass used to add, drawn here in the same frame so each Reel is rendered only once. Matches src/Reel.tsx. */
+const OP = (() => {
+  if (!TL.onepass) return null;
+  const NOS = new Set(['hook', 'moral', 'skip']), SHORT = /^(a|an|the|to|of|in|on|at|and|or|for|my|is|i|it)$/i;
+  const types = TL.spec.scenes.map(s => s.type), pages = [];
+  for (const g of TL.segs) {
+    if (NOS.has(types[g.scene])) continue;
+    const ws = String(g.show).split(/\s+/).filter(Boolean), wt = ws.map(w => w.length + 2), tot = wt.reduce((a, b) => a + b, 0);
+    let t = g.start; const words = ws.map((w, i) => { const d = (g.end - g.start) * wt[i] / tot, o = { w, s: t, e: t + d }; t += d; return o; });
+    let ch = []; const flush = () => { if (ch.length) pages.push({ words: ch, s: ch[0].s, e: ch[ch.length - 1].e, spk: g.spk }); ch = []; };
+    words.forEach((w, i) => { ch.push(w); const end = /[.,?!:]$/.test(w.w), last = ch[ch.length - 1].w.replace(/[^A-Za-z]/g, '');
+      if (end || (ch.length >= 3 && !(SHORT.test(last) && i < words.length - 1)) || ch.length >= 4) flush(); });
+    flush();
+  }
+  const steps = TL.steps || [], TOTAL = steps.reduce((m, s) => Math.max(m, s.n), 0);
+  const tmp = mk(W, H), tmpx = tmp.getContext('2d');
+  return { pages, steps, TOTAL, tmp, tmpx };
+})();
+function spr(f, damping, stiffness) {  // Remotion-style spring, 0 to 1, f in frames
+  if (f <= 0) return 0; let x = 0, v = 0; const n = Math.min(f, 90) * 4, dt = 1 / 120;
+  for (let i = 0; i < n; i++) { const a = -stiffness * (x - 1) - damping * v; v += a * dt; x += v * dt; } return x;
+}
+const isNumW = w => /[$%]|\d/.test(w);
+function opCaption(t) {
+  const p = OP.pages.find(q => t >= q.s && t < q.e); if (!p) return;
+  const fr = Math.round((t - p.s) * FPS30), pop = spr(fr, 14, 180), sc = .7 + .3 * pop, dy = 40 * (1 - pop);
+  ctx.save(); ctx.translate(W / 2, 300 + dy); ctx.scale(sc, sc); ctx.translate(-W / 2, 0);
+  let y = 0;
+  if (p.spk !== 'N') {
+    ctx.font = '700 34px P'; const lab = p.spk.split('').join(String.fromCharCode(8202)), w = ctx.measureText(lab).width + 52 + p.spk.length * 3;
+    ctx.globalAlpha = clamp(fr / 6); rr(W / 2 - w / 2, 0, w, 58, 40); ctx.fillStyle = '#FFC83D'; ctx.fill();
+    ctx.fillStyle = '#1b1b1b'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(lab, W / 2, 31); ctx.globalAlpha = 1; y = 80;
+  }
+  const items = p.words.map(w => { const sz = isNumW(w.w) ? 112 : 96, txt = w.w.toUpperCase(); ctx.font = `700 ${sz}px P`; return { ...w, sz, txt, wd: ctx.measureText(txt).width }; });
+  const rows = []; let row = [], rw = 0;
+  for (const it of items) { const add = (row.length ? 26 : 0) + it.wd; if (row.length && rw + add > 960) { rows.push([row, rw]); row = []; rw = 0; } rw += (row.length ? 26 : 0) + it.wd; row.push(it); }
+  if (row.length) rows.push([row, rw]);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.lineJoin = 'round';
+  for (const [r, w] of rows) {
+    const lh = Math.max(...r.map(i => i.sz)) * 1.15; let x = W / 2 - w / 2; const base = y + lh * .78;
+    for (const it of r) {
+      const active = t >= it.s && t < it.e + .05, k = spr(fr - Math.round((it.s - p.s) * FPS30), 12, 220), s2 = active ? 1 + .12 * k : 1;
+      ctx.save(); ctx.translate(x + it.wd / 2, base - it.sz * .35); ctx.scale(s2, s2); ctx.translate(0, it.sz * .35);
+      ctx.font = `700 ${it.sz}px P`;
+      ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 10;
+      ctx.lineWidth = 20; ctx.strokeStyle = '#111'; ctx.strokeText(it.txt, 0, 0);
+      ctx.shadowColor = 'transparent'; ctx.fillStyle = isNumW(it.w) || active ? '#FFC83D' : '#ffffff'; ctx.fillText(it.txt, 0, 0);
+      ctx.restore(); x += it.wd + 26;
+    }
+    y += lh;
+  }
+  ctx.restore(); ctx.textAlign = 'left';
+}
+function opBadge(t) {
+  const S = OP.steps, TOT = OP.TOTAL; if (!TOT || TOT < 2) return;
+  const first = S[0].start, last = Math.max(...S.map(s => s.sceneEnd)); if (t < first || t > last) return;
+  const cur = S.filter(s => s.start <= t + .05).reduce((m, s) => Math.max(m, s.n), 0); if (!cur) return;
+  const since = S.filter(s => s.n === cur)[0].start, pop = spr(Math.round((t - since) * FPS30), 11, 200);
+  const fade = Math.min(clamp((t - first) / .25), clamp((last - t) / .3));
+  ctx.save(); ctx.globalAlpha = fade;
+  ctx.font = '700 40px P'; const a = ctx.measureText('STEP').width; ctx.font = '700 56px P'; const b = ctx.measureText(String(cur)).width;
+  ctx.font = '700 34px P'; const cW = ctx.measureText('OF ' + TOT).width; const dots = TOT * 16 + (TOT - 1) * 8;
+  const w = 26 + a + 16 + b + 16 + cW + 16 + 6 + dots + 26, h = 88, x1 = W - 48, x0 = x1 - w, y0 = 70;
+  ctx.translate(x0 + w / 2, y0 + h / 2); ctx.rotate(2 * Math.PI / 180); const s = .8 + .2 * pop; ctx.scale(s, s); ctx.translate(-w / 2, -h / 2);
+  ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 10;
+  rr(0, 0, w, h, 26); ctx.fillStyle = 'rgba(17,17,17,.82)'; ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.lineWidth = 4; ctx.strokeStyle = '#FFC83D'; ctx.stroke();
+  ctx.textBaseline = 'middle'; let x = 26;
+  ctx.font = '700 40px P'; ctx.fillStyle = '#fff'; ctx.fillText('STEP', x, h / 2 + 2); x += a + 16;
+  ctx.font = '700 56px P'; ctx.fillStyle = '#FFC83D'; ctx.fillText(String(cur), x, h / 2 + 2); x += b + 16;
+  ctx.font = '700 34px P'; ctx.fillStyle = '#bbb'; ctx.fillText('OF ' + TOT, x, h / 2 + 2); x += cW + 22;
+  for (let i = 0; i < TOT; i++) { ctx.beginPath(); ctx.arc(x + 8 + i * 24, h / 2, 8, 0, Math.PI * 2); ctx.fillStyle = i < cur ? '#FFC83D' : 'rgba(255,255,255,.25)'; ctx.fill(); }
+  ctx.restore(); ctx.textBaseline = 'alphabetic';
+}
+function opLeak(t) {  // warm light leak across each cut (screen blend), like the Remotion light-leak layer
+  TL.scenes.slice(1).forEach((s, i) => {
+    const u = (t - (s.start - .4)) / .8; if (u <= 0 || u >= 1) return;
+    const a = Math.sin(Math.PI * u) * .85, sd = i + 3, cx = W * (.15 + ((sd * 37) % 70) / 100) + (u - .5) * 300, cy = H * (.2 + ((sd * 53) % 60) / 100);
+    ctx.save(); ctx.globalCompositeOperation = 'screen';
+    ctx.fillStyle = `rgba(255,120,60,${.38 * a})`; ctx.fillRect(0, 0, W, H);
+    const g1 = ctx.createRadialGradient(cx, cy, 0, cx, cy, H * .95); g1.addColorStop(0, `rgba(255,190,110,${.95 * a})`); g1.addColorStop(.55, `rgba(255,110,80,${.55 * a})`); g1.addColorStop(1, 'rgba(255,90,120,0)');
+    ctx.fillStyle = g1; ctx.fillRect(0, 0, W, H);
+    const g2 = ctx.createRadialGradient(W - cx, H - cy, 0, W - cx, H - cy, H * .4); g2.addColorStop(0, `rgba(255,220,150,${.45 * a})`); g2.addColorStop(1, 'rgba(255,220,150,0)');
+    ctx.fillStyle = g2; ctx.fillRect(0, 0, W, H); ctx.restore();
+  });
+}
+function opZoom(t) {  // small whip zoom on every cut (applies to the whole frame, like Remotion's BG scale)
+  let z = 1;
+  for (const s of TL.scenes.slice(1)) { const d = t - s.start; if (d > -.12 && d < .35) z += d < 0 ? .06 * (d + .12) / .12 : .06 * (1 - (1 - Math.pow(1 - d / .35, 3))); }
+  if (z <= 1.0005) return;
+  OP.tmpx.clearRect(0, 0, W, H); OP.tmpx.drawImage(c, 0, 0);
+  ctx.save(); ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H); ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2); ctx.drawImage(OP.tmp, 0, 0); ctx.restore();
+}
+const FPS30 = 30;
+function onepass(t) { if (!OP) return; ctx = MAIN; opZoom(t); opCaption(t); opLeak(t); opBadge(t); }
+
 window.draw = draw;
 </script></body></html>
