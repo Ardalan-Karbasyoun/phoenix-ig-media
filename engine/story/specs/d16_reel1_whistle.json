@@ -1,0 +1,147 @@
+{
+ "id": "d16_reel1_whistle_story",
+ "category": "debt",
+ "topic": "do-not-overpay-for-the-whistle",
+ "hook_style": "famous-figure-confession",
+ "music": {
+  "mood": "bounce",
+  "seed": 161
+ },
+ "source": "Benjamin Franklin to Madame Brillon, Nov 10, 1779 (The Whistle), Founders Online, National Archives, founders.archives.gov/documents/Franklin/01-31-02-0041",
+ "loop": {
+  "stakes": "Jay paid $60 for a gift and it was $15 online.",
+  "question": "Ben Franklin did it too, at age 7. What did he learn?",
+  "fake": "You expect the famous thrifty man was born careful; he overpaid 4 times, just like Jay.",
+  "rehook": "He kept one rule."
+ },
+ "arc": {
+  "s70": "Jay mid-confession, $60 and $15 on screen from frame 0",
+  "s90": "Ben Franklin paid 4 times the worth, at age 7, by about 10 s",
+  "peaks": [
+   5,
+   10,
+   14,
+   18,
+   23
+  ]
+ },
+ "caption": "\"I paid $60 for a gift. It was $15 online.\" Jay paid 4 times the price. Ben Franklin did the same thing at age 7, with a whistle.\n\nYears later, when something tempted him, he told himself: \"Do not give too much for the whistle.\"\n\n1. Check the price at 2 stores.\n2. Wait one night.\n3. Ask: is it worth this much to me?\n\nNo product talk, just the habit.\nSave this for later.\nSend it to a last minute shopper.\n\nWhat was your whistle? Tell me in the comments.\nComment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #spendingtips #budgeting #moneyhabits #atlanta #duluthga #johnscreekga #alpharettaga\n#ArdalanKarbasyoun",
+ "caption_fb": "\"I paid $60 for a gift. It was $15 online.\" Jay paid 4 times the price. Ben Franklin did the same thing at age 7, with a whistle.\n\nYears later, when something tempted him, he told himself: \"Do not give too much for the whistle.\"\n\n1. Check the price at 2 stores.\n2. Wait one night.\n3. Ask: is it worth this much to me?\n\nNo product talk, just the habit.\nSave this for later.\nSend it to a last minute shopper.\n\nWhat was your whistle? Tell me in the comments.\nComment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #spendingtips #budgeting #moneyhabits #atlanta #duluthga #johnscreekga #alpharettaga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "mood": "shock",
+   "text": "\"I paid $60 for a gift. It was $15 online.\"",
+   "hl": [
+    "$15",
+    "$15"
+   ],
+   "tag": "BEN FRANKLIN DID IT TOO",
+   "tag_color": "gold",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I paid sixty dollars for a gift. It was fifteen online."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "FRANKLIN",
+   "mood": "sad",
+   "item": "whistle",
+   "label": "WHAT DID HE LEARN?",
+   "bg": "bad",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "At seven, even Ben Franklin did it. He gave every coin for a whistle.",
+     "show": "At 7, even Ben Franklin did it. He gave every coin for a whistle."
+    },
+    {
+     "spk": "N",
+     "say": "His family said he paid four times its worth.",
+     "show": "His family said he paid 4 times its worth."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "FRANKLIN",
+    "JAY"
+   ],
+   "mood": "happy",
+   "item": "whistle",
+   "label": "HIS OWN WORDS, 1779",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "He kept one rule from it."
+    },
+    {
+     "spk": "FRANKLIN",
+     "say": "Do not give too much for the whistle."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "items": [
+    "phone",
+    "calendar",
+    "gift"
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "One. Check two stores.",
+     "show": "1. Check 2 stores."
+    },
+    {
+     "spk": "JAY",
+     "say": "Two. Wait one night.",
+     "show": "2. Wait 1 night."
+    },
+    {
+     "spk": "JAY",
+     "say": "Three. Is it worth this much to me?",
+     "show": "3. Is it worth this much to me?"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "FRANKLIN",
+    "JAY"
+   ],
+   "moral": [
+    {
+     "text": "Don't overpay"
+    },
+    {
+     "text": "for the whistle.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know a last minute shopper?",
+   "cta": "SEND THIS TO THEM",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Don't overpay for the whistle. Send this to a last minute shopper."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "He paid 4X at age 7",
+  "gold": "4X 7",
+  "name": "Benjamin Franklin",
+  "who": "FRANKLIN",
+  "mood": "sad"
+ }
+}

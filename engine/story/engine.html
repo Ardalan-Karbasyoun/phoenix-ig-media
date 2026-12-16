@@ -150,6 +150,7 @@ const ITEM = {
   piggy: () => { ctx.beginPath(); ctx.ellipse(0, 0, 80, 60, 0, 0, Math.PI * 2); ctx.fillStyle = '#F9A8D4'; ctx.fill(); circle(70, -10, 22, '#F9A8D4'); circle(40, -20, 6, INK); ctx.fillStyle = INK; ctx.fillRect(-20, -62, 40, 8); },
   calendar: () => { rr(-80, -80, 160, 160, 14); ctx.fillStyle = '#fff'; ctx.fill(); rr(-80, -80, 160, 44, 14); ctx.fillStyle = RED; ctx.fill(); text('JAN', 0, 10, 54, INK); },
   shield: () => { ctx.beginPath(); ctx.moveTo(0, -90); ctx.lineTo(80, -60); ctx.quadraticCurveTo(80, 50, 0, 90); ctx.quadraticCurveTo(-80, 50, -80, -60); ctx.closePath(); ctx.fillStyle = GREEN; ctx.fill(); ctx.lineWidth = 14; ctx.strokeStyle = '#fff'; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-30, 0); ctx.lineTo(-6, 26); ctx.lineTo(36, -24); ctx.stroke(); },
+  whistle: () => { ctx.rotate(-.5); ctx.scale(1.25, 1.25); rr(-100, -20, 200, 40, 18); ctx.fillStyle = '#C58A3D'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = '#7C4A1E'; ctx.stroke(); rr(-112, -24, 34, 48, 10); ctx.fillStyle = '#7C4A1E'; ctx.fill(); for (const x of [-40, -5, 30, 65]) circle(x, -4, 9, '#3F2A14'); ctx.rotate(.5); text('\u266A', 96, -96, 70, GOLD); text('\u266B', 150, -30, 54, CREAM); },
   chart: () => { rr(-90, -80, 180, 160, 14); ctx.fillStyle = '#fff'; ctx.fill(); const hs = [30, 50, 80, 120]; hs.forEach((h, i) => { ctx.fillStyle = GREEN; ctx.fillRect(-70 + i * 38, 64 - h, 26, h); }); },
 };
 function item(kind, x, y, s) { if (ITEM[kind]) pop(s, x, y, ITEM[kind]); }
@@ -178,7 +179,7 @@ function tag(x, y, s, label, c1) {
   pop(s, x, y, () => {
     const size = 46; let w = tw(label, size) + 80; const ww = Math.min(w, 960);
     rr(-ww / 2, -50, ww, 100, 50); ctx.fillStyle = col(c1); ctx.fill();
-    fitText(label, 0, 2, size, '#fff', ww - 60);
+    fitText(label, 0, 2, size, (c1 === 'gold' ? INK : '#fff'), ww - 60);
   });
 }
 function meter(x, y, w, label, val, c1, amount) {
@@ -389,7 +390,7 @@ const T = {
     person(540, GROUND + 40, .55, { ...P(who), ...speaker(who, 'happy', t), armL: 2.5, armR: 2.5 });
     js.forEach((j, i) => {
       const t0 = .3 + span * i / js.length, f = eo(prog(lt, t0, .9));
-      jar(xs[i], 1150, f * (j.fill ?? .8), .8, j.label, col(j.color || 'gold'));
+      jar(xs[i], 1150, f * (j.fill ?? .8), .8, j.hide && lt < t0 + .3 ? '?' : j.label, col(j.color || 'gold'));
       pop(back(prog(lt, t0 + .3, .35)), xs[i], 1210, () => { text(j.amount || '', 0, 0, 52, CREAM); });
     });
     if (sc.label) tag(540, 700, back(prog(lt, .2, .4)), sc.label, sc.label_color || 'gold');

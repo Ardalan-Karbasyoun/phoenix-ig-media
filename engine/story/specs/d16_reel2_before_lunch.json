@@ -1,0 +1,161 @@
+{
+ "id": "d16_reel2_before_lunch_story",
+ "category": "saving",
+ "topic": "payday-split-with-fun",
+ "hook_style": "number-confession",
+ "music": {
+  "mood": "lift",
+  "seed": 162
+ },
+ "loop": {
+  "stakes": "Maya's $1,450 is split by lunch; Jay's paycheck is gone by Monday.",
+  "question": "What's the third spot for?",
+  "fake": "You expect the careful one to save it; the third spot is $300 for fun.",
+  "rehook": "And the $150? (it adds up to $3,900)"
+ },
+ "arc": {
+  "s70": "Maya's payday already happening, $1,450 on screen from frame 0",
+  "s90": "Jay's is gone by Monday, plus the big question, by about 8 s",
+  "peaks": [
+   5,
+   9,
+   15,
+   19,
+   24
+  ]
+ },
+ "caption": "\"My $1,450 check hits Friday. Split 3 ways by lunch.\" Maya's third spot isn't what Jay expected.\n\n1. $1,000 for bills and food.\n2. $150 for later. That's $3,900 over 26 paydays.\n3. $300 for fun, so she sticks with it.\n\nYour numbers will look different. The split is the habit.\nSave this for later.\n\nWant a money check-up with a licensed financial professional? Comment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #paydayroutine #budgeting #payyourselffirst #atlanta #duluthga #suwaneega #cummingga\n#ArdalanKarbasyoun",
+ "caption_fb": "\"My $1,450 check hits Friday. Split 3 ways by lunch.\" Maya's third spot isn't what Jay expected.\n\n1. $1,000 for bills and food.\n2. $150 for later. That's $3,900 over 26 paydays.\n3. $300 for fun, so she sticks with it.\n\nYour numbers will look different. The split is the habit.\nSave this for later.\n\nWant a money check-up with a licensed financial professional? Comment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #paydayroutine #budgeting #payyourselffirst #atlanta #duluthga #suwaneega #cummingga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MAYA",
+   "mood": "happy",
+   "text": "\"My $1,450 check hits Friday. Split 3 ways by lunch.\"",
+   "hl": [
+    "$1,450",
+    "3 ways"
+   ],
+   "tag": "MAYA'S BORING HABITS",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "My fourteen fifty paycheck hits Friday. Split three ways by lunch."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "phone",
+   "label": "WHAT'S NUMBER 3?",
+   "bg": "bad",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Mine's gone by Monday. Bills, savings, and what else?",
+     "show": "Mine's gone by Monday. Bills, savings, and what else?"
+    }
+   ]
+  },
+  {
+   "type": "jars",
+   "who": "MAYA",
+   "label": "PAYDAY  $1,450",
+   "jars": [
+    {
+     "label": "BILLS + FOOD",
+     "amount": "$1,000",
+     "color": "blue",
+     "fill": 0.9
+    },
+    {
+     "label": "LATER",
+     "amount": "$150",
+     "color": "green",
+     "fill": 0.3
+    },
+    {
+     "label": "FUN",
+      "hide": true,
+     "amount": "$300",
+     "color": "orange",
+     "fill": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. A thousand for bills and food.",
+     "show": "1. $1,000 for bills and food."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. One fifty for later.",
+     "show": "2. $150 for later."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Three hundred for fun.",
+     "show": "3. $300 for fun."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "calendar",
+   "label": "$150 x 26 PAYDAYS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Fun? And you still save?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Fun is why I stick with it. And that one fifty? Thirty nine hundred in a year.",
+     "show": "Fun is why I stick with it. And that $150? $3,900 in a year."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Split it first."
+    },
+    {
+     "text": "Fun included.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Comment PLAN and I'll message you",
+   "cta": "COMMENT PLAN",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Split it first, fun included. Comment PLAN and I'll message you."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "$1,450. Split by lunch.",
+  "gold": "$1,450",
+  "name": "",
+  "who": "MAYA",
+  "mood": "happy"
+ }
+}

@@ -3,16 +3,21 @@
 ## NEXT HOOKS (use oldest first, delete each once used; keep 15 or fewer)
   (all 3 d7 split gifts hooks used: Dec 11, Dec 13, and "$600 on gifts, January me" Dec 15 in d15_reel1; deleted)
   (first raise hook "I got a $200 raise. By the second paycheck it was gone." used Dec 14 in d14_reel1, deleted)
-- 2026-12-11, from HIT d8_reel2_raise_story: "Maya got a $150 raise and acted like she didn't." (use from Dec 14)
-- 2026-12-11, from HIT d8_reel2_raise_story: "My raise was $180 a month. My new car payment was $240." (use from Dec 14)
-- 2026-12-12, from HIT d9_reel2_payday_split_story (Maya splits one paycheck, IG 309 vs 14 day median 157): "Maya gets $1,450 every other Friday. It's split 3 ways before lunch." (use from Dec 14, topic rule)
-- 2026-12-12, from HIT d9_reel2_payday_split_story: "My paycheck hits at 6 AM. By 6:05 it's already in 3 places." (use from Dec 14)
-- 2026-12-12, from HIT d9_reel2_payday_split_story: "Jay spends his $1,500 paycheck in 4 days. Maya splits hers in 4 minutes." (use from Dec 15, so two split Reels don't run back to back)
+- 2026-12-11, from HIT d8_reel2_raise_story: "Maya got a $150 raise and acted like she didn't." (use from Dec 19, raise topic ran Dec 14)
+- 2026-12-11, from HIT d8_reel2_raise_story: "My raise was $180 a month. My new car payment was $240." (use from Dec 19, raise topic ran Dec 14)
+  (first payday split hook, "Maya gets $1,450 every other Friday", used Dec 16 in d16_reel2, deleted)
+- 2026-12-12, from HIT d9_reel2_payday_split_story: "My paycheck hits at 6 AM. By 6:05 it's already in 3 places." (use from Dec 21, split topic ran Dec 16)
+- 2026-12-12, from HIT d9_reel2_payday_split_story: "Jay spends his $1,500 paycheck in 4 days. Maya splits hers in 4 minutes." (use from Dec 21, split topic ran Dec 16)
 - 2026-12-14, from HIT d11_reel2_twenty_days_story (IG 570 vs 14 day median 190): "17 days left in 2026. Maya's 3 money things take 10 minutes each." (use from Dec 17, only before Dec 31)
 - 2026-12-14, from HIT d11_reel2_twenty_days_story: "Jay has 2 weeks left in the year and 30 goals. Maya has 3." (use from Dec 17, before Dec 31)
 - 2026-12-14, from HIT d11_reel2_twenty_days_story: "10 days to January. Do these 3 before the 31st." (use Dec 21 to Dec 30)
+- 2026-12-15, from HIT d12_reel3_bare_bones_story (IG 321 vs 14 day median 170): "My $3,400 paycheck paused. 5 bills. Which one first?" (use from Dec 17)
+- 2026-12-15, from HIT d12_reel3_bare_bones_story: "$2,350. Marcus found that number in 10 minutes." (use from Dec 17)
+- 2026-12-15, from HIT d12_reel3_bare_bones_story: "30 days, no paycheck. Rose had 1 page ready." (use from Dec 17)
 
 ## LESSONS (newest 20)
+- 2026-12-15, MISS d12_reel1_tip_list_story ("I tipped $310 this December. I planned $0 of it.", IG 130, 3s avg): TOPIC. Tipping is generous, so nobody feels the mistake; pick a slip up that costs the character something.
+- 2026-12-15, MISS d12_reel2 Saturday swap ("$140 every Saturday", IG 121): HOOK. The number had no consequence next to it; pair the $ amount with what it cost them (a late bill, a price they overpaid).
 - 2026-12-14, MISS d11_reel3_old_form_story ("I filled out that form in 2015.", IG 157, under the 285 HIT line): TOPIC. Third paperwork Reel under median; paperwork only works inside an everyday money moment with a $ number.
 - 2026-12-14, MISS d11_reel1_store_card_story ("I opened a store card to save $15.", IG 210, 4s avg): HOOK. The twist (the card cost more) was guessable from the first line; keep the twist out of the hook.
 - 2026-12-13, MISS d10_reel3_baby_plan_story ("She's two. We still have no plan.", IG 170 = page median, 3s avg): HOOK. Real stakes but no dollar number; put one $ amount in the confession.
@@ -25,6 +30,20 @@
 - 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-15 (nightly run, cloud; for Dec 16 posts; first full night of 2 Reels, 20 to 30 s, covers)
+- Source: the Chrome chores task's Dec 15 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS, MINDSET).
+- Outliers: no new ones. Still standing: one short question or bold claim in second 1. Idea kept for later this week: "say vs spend" (a goal said out loud, then the last 5 purchases).
+- INSIGHTS: Marcus "left town, 3 bills late" doubled overnight (IG 178 to 362, FB 219 with 90 past 3 s). Real life slip ups with a $ number in second 1 hold best, so Reel 1 opens on one.
+- 3-DAY REVIEW (Reels published Dec 12; 14 day page median 170 IG views, HIT at 255+): d12_reel3 paycheck paused 321 = HIT (3 hooks to NEXT HOOKS); d12_reel1 tips 130 = MISS; d12_reel2 Saturday 121 = MISS (LESSONS above). None meets the 3 second targets. 0 comments, 0 PLAN comments.
+- MINDSET Dec 15 (plans, words and actions pointing the same way) not used: a mindset Reel ran Dec 15 and the rule says never 2 days in a row. Good fit with "say vs spend" from Dec 17.
+- AUDIO: none read today. Our own synthesized beds (engine/music.py, no licensing needed); Dec 16 uses bounce and lift (Dec 15 used bright, rise).
+- FAMOUS FIGURE SOURCE (Reel 1, Benjamin Franklin, died 1790): his letter to Madame Brillon, Nov 10, 1779 ("The Whistle"), Founders Online, National Archives, https://founders.archives.gov/documents/Franklin/01-31-02-0041 . Documented there: at seven he gave his pocket of halfpence for a whistle; his brothers, sisters and cousins said he gave four times what it was worth; later, when tempted to buy something unnecessary, he told himself "Do not give too much for the Whistle". He speaks only that real line in the Reel, the narrator tells the rest.
+- NOT USED: Madam C.J. Walker's $1.50 a day wage; the museum page we opened has no wage figure, so find a source that states it before using it.
+- IDEAS USED: (1) new test, Jay's $60 gift that was $15 online, tied to Franklin's whistle, 3 check steps, built to send to a friend, question in the caption ("What was your whistle?"). (2) NEXT HOOK from the Dec 9 hit: Maya's $1,450 check split 3 ways by lunch, the third spot is fun, calm offer "Comment PLAN and I'll message you".
+- All other numbers are story arithmetic ($60 / $15, $1,000 + $150 + $300 = $1,450, $150 x 26 = $3,900); no statistics.
+- Second check 2026-12-15 (fresh reviewer subagent): 14 lines fixed (third jar label hidden until it's named so the twist holds, Jay's question reworded, "check" added to the payday hook, 4 times line shortened so it lands sooner, cover says paid 4X instead of overpaid 4X, Story lines that assumed you knew Jay), 0 cut; 2 suggestions skipped because the wording is Ardalan approved (trust line, on screen PLAN line). Sticky scores 8/9, 7/9.
+- ENGINE: new "whistle" item; jars can take "hide": true (label shows "?" until that jar fills); gold tags now use dark text so they read. A subtitle with a number then a period ("at 7. He") is read as a step and shows a wrong step badge; keep numbers off sentence ends. A final build takes about 5 to 8 minutes, so run one Reel per command.
 
 ## 2026-12-15 (8 AM run, cloud)
 - Dec 15 Reels 2 and 3 were 46 s and 45 s with no cover (built before the new rule). Recut to 26 s each, covers added, the same scheduled posts edited (ids unchanged). Specs: d15_reel2_one_box_short.json, d15_reel3_cut_first_short.json. No new claims: only shorter versions of lines already checked on Dec 14, re-read against G1, G3 and G3b.

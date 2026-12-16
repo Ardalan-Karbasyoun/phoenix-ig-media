@@ -1,0 +1,42 @@
+{
+ "stories": [
+  {
+   "id": "d16_story1_question",
+   "category": "debt",
+   "tag": "BE HONEST",
+   "tag_color": "orange",
+   "text": "What's the last thing you overpaid for?",
+   "hl": [
+    "overpaid"
+   ],
+   "size": 60,
+   "sub": "Reply with one word. No judgment."
+  },
+  {
+   "id": "d16_story2_tip",
+   "category": "saving",
+   "tag": "WEDNESDAY TIP",
+   "tag_color": "green",
+   "text": "Before you buy a gift, check the price at 2 stores.",
+   "hl": [
+    "2"
+   ],
+   "size": 60,
+   "sub": "Jay skipped it in today's Reel and paid $45 extra."
+  },
+  {
+   "id": "d16_story3_cta",
+   "category": "protection",
+   "tag": "WHEN YOU'RE READY",
+   "tag_color": "orange",
+   "text": "Does your paycheck have a plan before it lands?",
+   "hl": [
+    "plan"
+   ],
+   "size": 60,
+   "sub": "A money check-up with a licensed financial professional.",
+   "cta": "Comment PLAN on any Reel",
+   "logo": true
+  }
+ ]
+}
