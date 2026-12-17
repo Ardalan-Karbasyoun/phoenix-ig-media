@@ -81,6 +81,11 @@ def hook_check(spec, tl):
     if secs > 8.5: bad.append("hook runs %.1f s, max 8.5" % secs)
     if any(len(b["text"].split()) > 11 for b in beats): bad.append("a beat has more than 11 words on screen")
     if not (spec.get("hook3") or {}).get("duh"): bad.append("no hook3 note (duh test not written down)")
+    # NOVELTY + HOOK BANK (GROWTH.md rule 0d, Dec 17, 2026)
+    nv = spec.get("novelty") or {}
+    miss = [k for k in ("reveal", "contrast", "clock", "proof") if not nv.get(k)]
+    if miss: bad.append("novelty note missing: " + ", ".join(miss))
+    if not str(spec.get("hook_id", "")).startswith("H"): bad.append("no hook_id from HOOKS.md")
     print("HOOK CHECK: " + ("OK, %.1f s" % secs if not bad else "FIX: " + "; ".join(bad)))
 
 def build_audio(spec, k):

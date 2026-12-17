@@ -36,6 +36,19 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
    points and sends the spec back if one is missing.
    MEASURE: in the 3-day review, compare "past 3s / viewers" and average watch time of "fast-" Reels with the older ones. From Dec 23, 2026, put one
    line in the Monday report: is the fast hook holding more people, yes or no, with the numbers.
+0d. NOVELTY + HOOK BANK + JURY (Ardalan, Dec 17, 2026: "do all", from Reels he sent by quinn.tests.ai, apexradiusofficial, ai.erf and contentlab.cc; ideas in our own words). Applies to every Reel built from Dec 17, 2026 on.
+   1) NOVELTY FOUR (the shape of every money tip Reel; it works inside FAST HOOK and the STORY LOOP, it does not replace them). A topic doesn't have to be exciting, it has to feel new:
+      a. NEW REVEAL: one thing most viewers haven't heard (a rule, a fee, a habit, a number from the character's own story).
+      b. CONTRAST: set it against what people usually believe ("most people think the late fee is the problem; it's the interest after").
+      c. CLOCK: a real, honest reason it matters now (a due date, payday, the end of the month, tax season). Never fake urgency, never "limited", never scare (G3b).
+      d. PROOF: a real, checkable source when a fact or number is not from the character's own story: a .gov page, a regulator, or a study, dated within the last 2 years (WFG rule). No source, no number: say it as the character's own story instead.
+      In each spec add "novelty": {"reveal": "...", "contrast": "...", "clock": "...", "proof": "source name + year, or 'story only'"}.
+   2) HOOK BANK: pick the opening from engine/story/HOOKS.md (the hook patterns, ours, all WFG safe). Put "hook_id": "H07" (etc.) in the spec. After the 3-day insights, write that Reel's 3-second hold and average watch time next to its hook_id in the HOOKS.md score table. Every Monday, the weakest pattern with 3 or more uses and below-average hold is marked "resting" for 2 weeks, and one new pattern is added (from that week's research, rewritten in our words and checked against G3b). Never use the same pattern twice in one day.
+   3) JURY (before rendering, after the HOOK CHECK and the sticky score): read the script as three judges, each answering yes or no with one reason:
+      - SCROLLER: a busy 30-year-old with $3,000 take-home pay. Would they stop in the first 2 seconds and stay to the end?
+      - SKEPTIC: someone who hates salesy finance content. Does anything feel like hype, a pitch, a fake number or a lecture?
+      - COMPLIANCE: a WFG reviewer with the G3b list. Any banned word, income or results claim, superlative, scare line, unsourced stat, money imagery or missing "no obligation"?
+      COMPLIANCE "no" = rewrite, always. Two "no"s from the others = rewrite the weak beats and vote again (at most twice, then skip that idea for today and use the next one). Log "Jury [S/S/C]: yes/yes/yes" with the spec line in RESEARCH.md.
 0b. ATTENTION ARC 70/90 (Ardalan, Dec 12, 2026, from bart.explains.ai): people give a feed post about 1.7 seconds (Facebook, 2016).
    - START AT 70: the first 5 seconds drop the viewer into a moment already happening ("Jay's at the register, card in hand, about to save $15"), not a setup or a greeting.
    - SPIKE TO 90 BY SECOND 8: the head fake, a contrast, a contrarian line or a surprising number from the character's own story (no outside statistic unless sourced per G3b).
