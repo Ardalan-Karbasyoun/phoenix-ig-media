@@ -60,3 +60,17 @@ Load the master-sales-leader (and master-advertiser) skills if listed. Apply hon
 
 ## Dec 16, 2026 upgrade (Ardalan approved; wins over older hook lines above)
 - FAST HOOK: every new Reel passes the "duh" test, lands topic, lean and flip in the first 6 to 8 seconds, changes the picture every 1 to 2 seconds in the opening, and answers its big question only in the last scene before the CTA. Full rule in engine/story/GROWTH.md (rule 0, FAST HOOK), how to build it in engine/story/README.md (FAST HOOK BEATS).
+
+## Dec 17, 2026 upgrade: the whole money message (Ardalan: "apply it to everything"; adds topics, every compliance rule still wins)
+Our message in one breath: save the first 10%, know what helps or hurts your money, then plan in order (protect the paycheck, replace the paycheck one day, pass something on). Wealth building is discipline more than income.
+Build at least 1 Reel every 2 days from this list, still as an original Phoenix character story, still through FAST HOOK, the duh test, the 5 day topic gap and the second check. NEXT HOOKS and LESSONS still come first. Log the note "money message" in RESEARCH.md so the 3-day review can tell whether these beat the usual topics.
+1. SAVE FIRST, NOT WHAT'S LEFT: Jay saves whatever is left (nothing). Maya moves 10% before she spends. $5,000 month, $500 first.
+2. SMALL LEAKS: $17 a day is about $510 a month. Show where Jay's $17 went on one normal day.
+3. CAR VS SAVINGS: the car payment is bigger than what the family sets aside for itself. No shaming, the character notices it and starts with one small transfer.
+4. THE PAYCHECK IS THE BIG ASSET: they insured the phone and the car, but nobody planned for a month without the paycheck. Calm, practical, never illness or death as a scare.
+5. NOBODY TAUGHT US: a parent shows a kid the 10% jar because no one ever showed them. Built to send to a sibling or parent.
+6. START WHILE IT'S SMALL: the habit on $300 is what makes the habit on $3,000 possible. Answers "I'll save when I make more."
+7. WORKS FOR YOU OR AGAINST YOU: a balance that grows on a card next to a jar that grows. Idea only, no rates, no projections.
+8. ORDER MATTERS: Sam plans the big dream first and skips the basics. Protect, then build, then pass on.
+9. WHO YOU TALK MONEY WITH: one friend group only complains about money, one friend asks "what's your goal this month?"
+NEVER carry over from any team presentation: growth projections ("X a month becomes Y in 30 years"), rates of return, market drops, "tax-free", "guaranteed", predictions about taxes, account types, income or payout figures, anything about joining, company or team names, spiritual or religious lines. Never name the presenter, the team or the presentation (this repo is public too).
