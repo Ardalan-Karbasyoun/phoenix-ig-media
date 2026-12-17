@@ -1,0 +1,42 @@
+{
+ "stories": [
+  {
+   "id": "d17_story1_question",
+   "category": "growth",
+   "tag": "QUICK CHECK",
+   "tag_color": "orange",
+   "text": "Think of one money goal. Did your last purchase match it?",
+   "hl": [
+    "match"
+   ],
+   "size": 60,
+   "sub": "Reply YES or NOT REALLY."
+  },
+  {
+   "id": "d17_story2_tip",
+   "category": "saving",
+   "tag": "THURSDAY TIP",
+   "tag_color": "green",
+   "text": "Ask one company to move your due date to right after payday.",
+   "hl": [
+    "payday."
+   ],
+   "size": 60,
+   "sub": "One 10-minute call. Some say yes, some say no."
+  },
+  {
+   "id": "d17_story3_cta",
+   "category": "protection",
+   "tag": "WHEN YOU'RE READY",
+   "tag_color": "orange",
+   "text": "Want a second pair of eyes on your monthly budget?",
+   "hl": [
+    "eyes"
+   ],
+   "size": 60,
+   "sub": "A money check-up with a licensed financial professional.",
+   "cta": "Comment PLAN on any Reel",
+   "logo": true
+  }
+ ]
+}

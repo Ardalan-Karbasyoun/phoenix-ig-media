@@ -1,0 +1,198 @@
+{
+ "id": "d17_reel1_ledger_a_story",
+ "category": "growth",
+ "topic": "say-vs-spend-ledger",
+ "hook_style": "fast-famous-figure",
+ "music": {
+  "mood": "drive",
+  "seed": 171
+ },
+ "source": "John D. Rockefeller, Random Reminiscences of Men and Events (1909), chapter II, Project Gutenberg ebook 17090: a little book he called Ledger A, with his receipts and expenditures and an account of the small sums he was taught to give away regularly",
+ "hook3": {
+  "context": "Jay's week of spending, $212, said, written and shown as a shopping bag.",
+  "lean": "He says family comes first, and $0 went to them.",
+  "flip": "The fix isn't an app. It's a boy's notebook, and the boy was Rockefeller.",
+  "duh": "Nobody answers duh to someone who means well and sees $0 next to the people he loves.",
+  "payoff": "Last scene only: the third thing in the book was what he gave away."
+ },
+ "loop": {
+  "stakes": "Jay says family first, but this week's $212 says something else.",
+  "question": "What 3 things did the little book track?",
+  "fake": "You expect an app or a budget; it's a boy's notebook.",
+  "rehook": "Number 3 in Jay's week is blank."
+ },
+ "arc": {
+  "s70": "$212 already spent, bag in hand, from frame 0",
+  "s90": "$0 went to family, then the boy turns out to be Rockefeller, by about 8 s",
+  "peaks": [
+   3,
+   6,
+   10,
+   14,
+   18,
+   23
+  ]
+ },
+ "caption": "Jay spent $212 this week. He says family comes first. $0 went to them.\n\nAs a boy, John D. Rockefeller kept a little book he called Ledger A. He wrote about it in his own 1909 memoir. It tracked 3 things.\n\n1. What came in.\n2. What went out.\n3. What he gave away.\n\nTry it tonight with your last 5 purchases. Do they match what you say matters?\n\nNo product talk, just the habit.\nSave this for later.\nSend it to someone who'd start a little book with you.\n\nComment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #budgeting #spendingtracker #atlanta #duluthga #johnscreekga #alpharettaga\n#ArdalanKarbasyoun",
+ "caption_fb": "Jay spent $212 this week. He says family comes first. $0 went to them.\n\nAs a boy, John D. Rockefeller kept a little book he called Ledger A. He wrote about it in his own 1909 memoir. It tracked 3 things.\n\n1. What came in.\n2. What went out.\n3. What he gave away.\n\nTry it tonight with your last 5 purchases. Do they match what you say matters?\n\nNo product talk, just the habit.\nSave this for later.\nSend it to someone who'd start a little book with you.\n\nComment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #budgeting #spendingtracker #atlanta #duluthga #johnscreekga #alpharettaga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "ROCKEFELLER'S LITTLE BOOK",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "Jay spent $212. Family got $0.",
+     "hl": [
+      "$0"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "bag"
+    },
+    {
+     "text": "He says family comes first.",
+     "hl": [
+      "first."
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "house",
+     "bg": "bad"
+    },
+    {
+     "text": "The fix? Rockefeller's boyhood book.",
+     "hl": [
+      "boyhood"
+     ],
+     "who": "ROCKEFELLER",
+     "mood": "smug",
+     "item": "book",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay spent two twelve. Family got zero."
+    },
+    {
+     "spk": "N",
+     "say": "He says family comes first."
+    },
+    {
+     "spk": "N",
+     "say": "The fix? Rockefeller's boyhood book."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "ROCKEFELLER"
+   ],
+   "mood": "happy",
+   "item": "book",
+   "label": "IT TRACKED 3 THINGS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Rockefeller? What did he write in it?"
+    },
+    {
+     "spk": "N",
+     "say": "He called it Ledger A. It tracked three things.",
+     "show": "He called it Ledger A. It tracked 3 things."
+    }
+   ]
+  },
+  {
+   "type": "jars",
+   "who": "JAY",
+   "label": "JAY'S WEEK",
+   "jars": [
+    {
+     "label": "CAME IN",
+     "amount": "$740",
+     "color": "green",
+     "fill": 0.9
+    },
+    {
+     "label": "WENT OUT",
+     "amount": "$212",
+     "color": "orange",
+     "fill": 0.26
+    },
+    {
+     "label": "?",
+     "keep": true,
+     "color": "blue"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "One. What came in.",
+     "show": "1. What came in."
+    },
+    {
+     "spk": "JAY",
+     "say": "Two. What went out.",
+     "show": "2. What went out."
+    },
+    {
+     "spk": "JAY",
+     "say": "And the third one? Mine's blank.",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": "JAY",
+   "mood": "sad",
+   "item": "phone",
+   "label": "WHERE IT WENT",
+   "bg": "bad",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Shoes, takeout, a game. Nothing for my mom."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "ROCKEFELLER",
+    "JAY"
+   ],
+   "moral": [
+    {
+     "text": "3. What he gave away.",
+     "hl": true
+    },
+    {
+     "text": "What would yours say?"
+    }
+   ],
+   "cta_top": "Start a little book together",
+   "cta": "SEND THIS TO A FRIEND",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Number three was what he gave away. What would yours say? Send this to a friend."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "He wrote down 3 things",
+  "gold": "3 things",
+  "name": "John D. Rockefeller",
+  "who": "ROCKEFELLER",
+  "mood": "happy"
+ }
+}

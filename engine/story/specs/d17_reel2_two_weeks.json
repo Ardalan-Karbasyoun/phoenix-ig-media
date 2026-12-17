@@ -1,0 +1,187 @@
+{
+ "id": "d17_reel2_two_weeks_story",
+ "category": "general",
+ "topic": "two-weeks-three-small-fixes",
+ "hook_style": "fast-number-contrast",
+ "music": {
+  "mood": "hype",
+  "seed": 172
+ },
+ "hook3": {
+  "context": "Two weeks left in the year, Jay's 30 money goals, with a calendar on screen.",
+  "lean": "He finished 0 of them.",
+  "flip": "Maya has only 3, and one of them is to spend $60.",
+  "duh": "Nobody answers duh to spending money as a money goal.",
+  "payoff": "Last scene only: the $60 is the oil change she keeps skipping."
+ },
+ "loop": {
+  "stakes": "2 weeks left in the year, 30 goals, 0 finished.",
+  "question": "What is Maya spending $60 on, and why is that a goal?",
+  "fake": "You expect the careful one to save; her goal is to spend.",
+  "rehook": "That's number 3, here are the first two."
+ },
+ "arc": {
+  "s70": "30 money goals on screen from frame 0",
+  "s90": "Maya's goal is to SPEND $60, by about 7 s",
+  "peaks": [
+   3,
+   5,
+   9,
+   13,
+   17,
+   22
+  ]
+ },
+ "caption": "2 weeks left in 2026. Jay has 30 money goals and finished 0. Maya has 3, about 10 minutes each.\n\n1. Call your phone company and ask for a lower price.\n2. Ask to move one due date to right after payday.\n3. Book the oil change you keep skipping. Maya's is $60, and that car gets her to work.\n\nNot every company says yes. Asking takes 10 minutes.\nNo product talk, just the habit.\nSave this for later.\n\nWant a money check-up with a licensed financial professional? Comment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #yearendchecklist #budgeting #moneyhabits #atlanta #duluthga #suwaneega #cummingga\n#ArdalanKarbasyoun",
+ "caption_fb": "2 weeks left in 2026. Jay has 30 money goals and finished 0. Maya has 3, about 10 minutes each.\n\n1. Call your phone company and ask for a lower price.\n2. Ask to move one due date to right after payday.\n3. Book the oil change you keep skipping. Maya's is $60, and that car gets her to work.\n\nNot every company says yes. Asking takes 10 minutes.\nNo product talk, just the habit.\nSave this for later.\n\nWant a money check-up with a licensed financial professional? Comment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #yearendchecklist #budgeting #moneyhabits #atlanta #duluthga #suwaneega #cummingga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "MAYA'S BORING HABITS",
+   "beats": [
+    {
+     "text": "Jay set 30 money goals this year.",
+     "hl": [
+      "30 money"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "calendar"
+    },
+    {
+     "text": "2 weeks left. Finished: 0.",
+     "hl": [
+      "0."
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "phone",
+     "bg": "bad"
+    },
+    {
+     "text": "Maya has 3. One is to SPEND $60.",
+     "hl": [
+      "$60."
+     ],
+     "who": "MAYA",
+     "mood": "smug",
+     "item": "bag",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay set thirty money goals this year."
+    },
+    {
+     "spk": "N",
+     "say": "Two weeks left. He's finished zero."
+    },
+    {
+     "spk": "N",
+     "say": "Maya has three. One: spend sixty dollars."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "question",
+   "label": "SPEND IT ON WHAT?",
+   "bg": "bad",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Spending is a goal? On what?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "That's number three."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "phone",
+    "calendar"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Ask my phone company for a lower price.",
+     "show": "1. Ask my phone company for a lower price."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Move a due date to right after payday.",
+     "show": "2. Move a due date to right after payday."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "happy",
+   "item": "question",
+   "label": "SHE KEEPS SKIPPING IT",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "And the sixty dollars?",
+     "show": "And the $60?",
+     "step": 3
+    },
+    {
+     "spk": "MAYA",
+     "say": "Something I keep putting off."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "3. Her skipped oil change."
+    },
+    {
+     "text": "Her car gets her to work.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Comment PLAN and I'll message you",
+   "cta": "COMMENT PLAN",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "The oil change I keep skipping. My car gets me to work."
+    },
+    {
+     "spk": "N",
+     "say": "Comment PLAN and I'll message you."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "30 goals. Finished 0.",
+  "gold": "0",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ }
+}

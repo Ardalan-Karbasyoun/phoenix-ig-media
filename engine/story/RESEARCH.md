@@ -9,12 +9,18 @@
   (first payday split hook, "Maya gets $1,450 every other Friday", used Dec 16 in d16_reel2, deleted)
 - 2026-12-12, from HIT d9_reel2_payday_split_story: "My paycheck hits at 6 AM. By 6:05 it's already in 3 places." (use from Dec 21, split topic ran Dec 16)
 - 2026-12-12, from HIT d9_reel2_payday_split_story: "Jay spends his $1,500 paycheck in 4 days. Maya splits hers in 4 minutes." (use from Dec 21, split topic ran Dec 16)
-- 2026-12-14, from HIT d11_reel2_twenty_days_story (IG 570 vs 14 day median 190): "17 days left in 2026. Maya's 3 money things take 10 minutes each." (use from Dec 17, only before Dec 31)
-- 2026-12-14, from HIT d11_reel2_twenty_days_story: "Jay has 2 weeks left in the year and 30 goals. Maya has 3." (use from Dec 17, before Dec 31)
 - 2026-12-14, from HIT d11_reel2_twenty_days_story: "10 days to January. Do these 3 before the 31st." (use Dec 21 to Dec 30)
 - 2026-12-15, from HIT d12_reel3_bare_bones_story (IG 321 vs 14 day median 170): "My $3,400 paycheck paused. 5 bills. Which one first?" (use from Dec 17)
-- 2026-12-15, from HIT d12_reel3_bare_bones_story: "$2,350. Marcus found that number in 10 minutes." (use from Dec 17)
 - 2026-12-15, from HIT d12_reel3_bare_bones_story: "30 days, no paycheck. Rose had 1 page ready." (use from Dec 17)
+  ("Jay has 2 weeks left in the year and 30 goals" used Dec 17 in d17_reel2, deleted; "17 days left" and "$2,350" dropped Dec 16: date passed, no topic, and the list is capped at 15)
+- 2026-12-16, from HIT d13_reel3_bonus_pick_story (IG 551 vs 14 day median 191): "$500 extra this month. Jay has 5 ideas. Maya has 1." (use from Dec 19)
+- 2026-12-16, from HIT d13_reel3_bonus_pick_story (IG 551 vs 14 day median 191): "Lily's bonus: $800. Her whole family already has plans for it." (use from Dec 19)
+- 2026-12-16, from HIT d13_reel3_bonus_pick_story (IG 551 vs 14 day median 191): "$600 landed Friday. Pay the card, or keep it for January?" (use from Dec 20)
+- 2026-12-16, from HIT d13_reel2_one_step_story (IG 355): "Jay downloaded 4 budget apps. He opened 0 this week." (use from Dec 21, goals topic ran Dec 17)
+- 2026-12-16, from HIT d13_reel2_one_step_story (IG 355): "1 money move, 8 weeks. Maya hasn't quit. Here's why." (use from Dec 21)
+- 2026-12-16, from HIT d13_reel2_one_step_story (IG 355): "My budget has 22 categories. I've kept up with 2." (use from Dec 22)
+- 2026-12-16, from HIT d13_reel1_pay_later_story (IG 310): "Jay said he has 2 pay later plans. Maya counted 7." (use from Dec 19)
+- 2026-12-16, from HIT d13_reel1_pay_later_story (IG 310): "$154 left my account today. I bought nothing." (use from Dec 20)
 
 ## LESSONS (newest 20)
 - 2026-12-15, MISS d12_reel1_tip_list_story ("I tipped $310 this December. I planned $0 of it.", IG 130, 3s avg): TOPIC. Tipping is generous, so nobody feels the mistake; pick a slip up that costs the character something.
@@ -31,6 +37,19 @@
 - 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-16 (nightly run, cloud; for Dec 17 posts; first night with the FAST HOOK rule)
+- Source: the Chrome chores task's Dec 16 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS, MINDSET).
+- Outliers (our words): a plain market question ran 7.4x on personalfinanceclub, a one line "the answer" claim ran 3.6x on minoritymindset. Two others were paid partner posts, not copied. Watching: a "pick two" list of money wishes (2x after 1 day). IDEA FOR LATER THIS WEEK: pick two, in our story format.
+- INSIGHTS: Lily's "gym, apps or phone" reached 314 on Instagram in a day with a save; Franklin's whistle 214 in 7 hours (26 of 88 viewers past 3 s, about 30%).
+- 3-DAY REVIEW (Reels published Dec 13; 14 day page median 191 IG views, HIT at 287+): pay later 310 HIT, one step 355 HIT, bonus pick 551 HIT. 8 hooks added to NEXT HOOKS (cap 15). 0 comments, 0 PLAN comments. Caution: 3 second holds are still about 22 to 28% on these, so views came from reach; the fast hook is meant to fix the hold.
+- mindset idea 2026-12-15 (plans, words and actions pointing the same way): Reel 1, an original Jay story (family first, but $0 of $212 went to them). Third mindset piece in 7 days (Dec 13, 15, 17), so NO new mindset piece until Dec 20.
+- FAMOUS FIGURE SOURCE (Reel 1, John D. Rockefeller, died 1937): his own memoir, Random Reminiscences of Men and Events (1909), chapter II, https://gutenberg.org/cache/epub/17090/pg17090-images.html . Documented there: from early boyhood he kept a little book he called Ledger A, with his receipts and expenditures and an account of the small sums he was taught to give away regularly. He speaks no lines in the Reel. The fur glove story seen elsewhere was not found in the parts we read, so do not use it without a source.
+- AUDIO: no trending song; creators use original voice. Our own synthesized beds (engine/music.py, no licensing needed): drive, hype (Dec 16 used bounce, lift).
+- IDEAS USED: (1) winning format (Jay slip up + famous figure), built to send to a friend, answer held to the last scene. (2) NEXT HOOK from the Dec 11 hit: 30 goals vs 3, two weeks left, new steps (ask the phone company for a lower price, move a due date to after payday, the skipped oil change), calm offer Comment PLAN.
+- Story numbers only ($740, $212, $60); no statistics.
+- Second check 2026-12-16 (fresh reviewer subagent): 12 lines fixed, 1 cut (a second comment ask in the Reel 2 caption). Sticky 8/9, 7/9.
+- ENGINE: new "book" item (a red ledger). 3 jars now sit higher so the middle amount never covers the face. Put "step": 3 on the line that asks about the secret third step, or the badge says OF 2. Hook text that wraps to 4 lines covers the face; keep it to 3.
 
 ## 2026-12-16 (Ardalan sent 2 Reels, both watched to the end)
 - adley, "duh" test, 0:37: a hook a viewer can answer with "duh" gets rewritten; make them feel something, open a gap, hold the answer to the end.
