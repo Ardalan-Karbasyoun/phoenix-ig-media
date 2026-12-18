@@ -40,6 +40,9 @@
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
+## 2026-12-18 (8 AM run, cloud)
+- TRIAL OFF 2026-12-18: graph.facebook.com is refused by this task's cloud network settings (proxy HTTP 403, host not allowed), so the token was never reached. Tonight's 8 PM build schedules everything in GoHighLevel as before (no trial Reel for Dec 19) unless the check passes then.
+
 ## 2026-12-17 (nightly run, cloud; for Dec 18 posts)
 - Source: the Chrome chores task's Dec 17 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, INSIGHTS, MINDSET) plus its ARDALAN REQUEST of Dec 17 (question hook every day, first frame stops the thumb, hook text on screen in second one, a cut about every 2 s).
 - Outlier (our words): herfirst100k's "pick two" list is now 4.5x that creator's usual. Used it as Reel 1 (our own 5 wishes, Jay and Maya, "Which two are you picking? Comment your answer."). personalfinanceclub nothing new over 3x; thebudgetmom outlier is a paid partnership, not used.
