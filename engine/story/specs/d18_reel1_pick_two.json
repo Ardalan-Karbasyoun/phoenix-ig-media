@@ -1,0 +1,199 @@
+{
+ "id": "d18_reel1_pick_two_story",
+ "category": "protection",
+ "topic": "pick-two-money-wishes",
+ "hook_style": "fast-pick-two-question",
+ "hook_id": "H06",
+ "music": {
+  "mood": "drive",
+  "seed": 181
+ },
+ "hook3": {
+  "context": "5 money wishes on screen, you only get 2, Jay thinking.",
+  "lean": "Jay picks fast: the trip and the phone.",
+  "flip": "Maya takes 10 minutes and says her 2 help the rest.",
+  "duh": "Everyone has a pick, and nobody knows Maya's reason yet.",
+  "payoff": "Last scene only: why bills saved and no card balance come first."
+ },
+ "novelty": {
+  "reveal": "Picking 2 money wishes on purpose, not all 5 at once.",
+  "contrast": "Most people grab the fun wish first; Maya picks the ones that protect the fun one.",
+  "clock": "New year goals get picked in the next 2 weeks.",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "5 wishes, only 2 allowed.",
+  "question": "Why did Maya keep those 2?",
+  "fake": "You expect the careful one to skip the trip forever; she keeps it for later.",
+  "rehook": "Not forever, just not first."
+ },
+ "arc": {
+  "s70": "5 wishes, pick 2, on screen from frame 0",
+  "s90": "Maya's 2 make the other 3 easier, by about 7 s",
+  "peaks": [
+   3,
+   6,
+   10,
+   14,
+   18,
+   22
+  ]
+ },
+ "caption": "5 money wishes. You only get 2. Jay picked fast. Maya took 10 minutes.\n\n1. No car payment\n2. 3 months of bills saved\n3. No card balance\n4. A paid off phone\n5. A weekend trip\n\nNo product talk, just the habit. Watch for Maya's reason.\nSave this for later.\n\nWhich two are you picking? Comment your answer.\nComment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneygoals #budgeting #moneyhabits #atlanta #duluthga #lawrencevillega #roswellga\n#ArdalanKarbasyoun",
+ "caption_fb": "5 money wishes. You only get 2. Jay picked fast. Maya took 10 minutes.\n\n1. No car payment\n2. 3 months of bills saved\n3. No card balance\n4. A paid off phone\n5. A weekend trip\n\nNo product talk, just the habit. Watch for Maya's reason.\nSave this for later.\n\nWhich two are you picking? Comment your answer.\nComment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneygoals #budgeting #moneyhabits #atlanta #duluthga #lawrencevillega #roswellga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "PICK 2",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "5 money wishes. You only get 2.",
+     "hl": [
+      "2."
+     ],
+     "who": "JAY",
+     "mood": "think",
+     "item": "question"
+    },
+    {
+     "text": "Jay picks fast: the trip and the phone.",
+     "hl": [
+      "fast:"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "phone",
+     "bg": "bad"
+    },
+    {
+     "text": "Maya takes 10 minutes. Her 2 help the rest.",
+     "hl": [
+      "10 minutes."
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "calendar",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Five money wishes. You get two."
+    },
+    {
+     "spk": "N",
+     "say": "Jay picks fast. Trip and phone."
+    },
+    {
+     "spk": "N",
+     "say": "Maya takes ten minutes. Her two help the rest."
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "who": "MAYA",
+   "label": "PICK 2",
+   "debts": [
+    {
+     "label": "No car payment",
+     "amount": ""
+    },
+    {
+     "label": "3 months of bills saved",
+     "amount": ""
+    },
+    {
+     "label": "No card balance",
+     "amount": ""
+    },
+    {
+     "label": "A paid off phone",
+     "amount": ""
+    },
+    {
+     "label": "A weekend trip",
+     "amount": ""
+    }
+   ],
+   "order": [
+    4,
+    3,
+    0
+   ],
+   "keep": [
+    1,
+    2
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Pause. Which two would you pick?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "I'm crossing off the trip, the phone, and the car."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "shock",
+   "item": "question",
+   "label": "NOT FOREVER",
+   "bg": "bad",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "You crossed off the trip?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Not forever. Just not first."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Maya's 2: bills saved,"
+    },
+    {
+     "text": "no card balance.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Which 2 are you picking?",
+   "cta": "COMMENT YOUR ANSWER",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Bills saved, and no card balance. So my trip doesn't go on a card."
+    },
+    {
+     "spk": "N",
+     "say": "Which two are you picking? Comment your answer, and follow for more."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "5 money wishes. Pick only 2.",
+  "gold": "2",
+  "name": "",
+  "who": "MAYA",
+  "mood": "think"
+ }
+}

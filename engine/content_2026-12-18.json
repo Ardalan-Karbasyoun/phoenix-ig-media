@@ -1,0 +1,42 @@
+{
+ "stories": [
+  {
+   "id": "d18_story1_question",
+   "category": "protection",
+   "tag": "QUICK PICK",
+   "tag_color": "orange",
+   "text": "If you could fix only 2 money things next year, which 2?",
+   "hl": [
+    "2"
+   ],
+   "size": 60,
+   "sub": "Reply with your 2."
+  },
+  {
+   "id": "d18_story2_tip",
+   "category": "saving",
+   "tag": "FRIDAY TIP",
+   "tag_color": "green",
+   "text": "Text one friend: what's your one money move this week?",
+   "hl": [
+    "one"
+   ],
+   "size": 60,
+   "sub": "Answer it yourself first."
+  },
+  {
+   "id": "d18_story3_cta",
+   "category": "debt",
+   "tag": "WHEN YOU'RE READY",
+   "tag_color": "orange",
+   "text": "Not sure which money goal comes first?",
+   "hl": [
+    "first?"
+   ],
+   "size": 60,
+   "sub": "A money check-up with a licensed financial professional.",
+   "cta": "Comment PLAN on today's Reel",
+   "logo": true
+  }
+ ]
+}

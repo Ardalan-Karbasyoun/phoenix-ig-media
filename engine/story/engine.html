@@ -467,18 +467,30 @@ const T = {
     const ds = sc.debts || [];
     const order = sc.order || ds.map((_, i) => i);
     const span = Math.max(1.5, LE(si, sc.lines.length - 1) - .4);
+    const keep = sc.keep || [];
+    const big = ds.length > 4, y0 = big ? 560 : 700, rh = big ? 100 : 140;
+    const nCross = Math.max(1, order.length);
     ds.forEach((d, i) => {
-      const y = 700 + i * 140; const rank = order.indexOf(i); const tk = .5 + span * rank / ds.length;
+      const y = y0 + i * rh;
+      if (keep.includes(i)) {
+        // A kept row is never crossed: it lights up gold once the others are gone.
+        const tk = .5 + span * (nCross - 1) / nCross + .4, on = prog(lt, tk, .4);
+        rr(140, y - rh / 2 + 4, 800, rh - 8, 24); ctx.fillStyle = 'rgba(255,255,255,.14)'; ctx.fill();
+        if (on > 0) { ctx.lineWidth = 8; ctx.strokeStyle = GOLD; ctx.globalAlpha = on; rr(140, y - rh / 2 + 4, 800, rh - 8, 24); ctx.stroke(); ctx.globalAlpha = 1; }
+        text(d.label, 180, y, 40, on > .5 ? GOLD : CREAM, 'P', 'left'); text(d.amount || '', 900, y, 40, GOLD, 'P', 'right');
+        return;
+      }
+      const rank = order.indexOf(i); const tk = .5 + span * rank / nCross;
       const gone = prog(lt, tk, .5);
       ctx.globalAlpha = 1 - gone * .65;
-      rr(140, y - 50, 800, 100, 24); ctx.fillStyle = 'rgba(255,255,255,.14)'; ctx.fill();
+      rr(140, y - rh / 2 + 4, 800, rh - 8, 24); ctx.fillStyle = 'rgba(255,255,255,.14)'; ctx.fill();
       text(d.label, 180, y, 40, CREAM, 'P', 'left'); text(d.amount, 900, y, 40, d.color ? col(d.color) : GOLD, 'P', 'right');
       ctx.globalAlpha = 1;
       if (gone > 0) { ctx.lineWidth = 10; ctx.strokeStyle = GREEN; ctx.beginPath(); ctx.moveTo(160, y); ctx.lineTo(160 + 760 * eo(gone), y); ctx.stroke(); }
       if (lt > tk) pop(back(prog(lt, tk, .3)) * .5, 980, y, () => check(0, 0, 1));
     });
-    person(540, GROUND, .7, { ...P(who), ...speaker(who, 'happy', t), armR: 2.5 + Math.sin(lt * 8) * .2 });
-    if (sc.label) tag(540, 560, back(prog(lt, .2, .4)), sc.label, sc.label_color || 'gold');
+    person(540, GROUND, big ? .45 : .7, { ...P(who), ...speaker(who, 'happy', t), armR: 2.5 + Math.sin(lt * 8) * .2 });
+    if (sc.label && !big) tag(540, 560, back(prog(lt, .2, .4)), sc.label, sc.label_color || 'gold');
   },
   // Big number counting up with character pointing.
   number(sc, si, lt, t) {

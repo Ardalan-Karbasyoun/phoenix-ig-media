@@ -4,8 +4,6 @@
   (Dec 16, 2026: each line below is now the LEAN or the TOPIC, not the whole hook. Build it into 3 beats per GROWTH.md FAST HOOK and run the duh test; "$2,350. Marcus found that number in 10 minutes." needs a topic beat first, nobody knows what the number is)
   (all 3 d7 split gifts hooks used: Dec 11, Dec 13, and "$600 on gifts, January me" Dec 15 in d15_reel1; deleted)
   (first raise hook "I got a $200 raise. By the second paycheck it was gone." used Dec 14 in d14_reel1, deleted)
-- 2026-12-11, from HIT d8_reel2_raise_story: "Maya got a $150 raise and acted like she didn't." (use from Dec 19, raise topic ran Dec 14)
-- 2026-12-11, from HIT d8_reel2_raise_story: "My raise was $180 a month. My new car payment was $240." (use from Dec 19, raise topic ran Dec 14)
   (first payday split hook, "Maya gets $1,450 every other Friday", used Dec 16 in d16_reel2, deleted)
 - 2026-12-12, from HIT d9_reel2_payday_split_story: "My paycheck hits at 6 AM. By 6:05 it's already in 3 places." (use from Dec 21, split topic ran Dec 16)
 - 2026-12-12, from HIT d9_reel2_payday_split_story: "Jay spends his $1,500 paycheck in 4 days. Maya splits hers in 4 minutes." (use from Dec 21, split topic ran Dec 16)
@@ -20,9 +18,13 @@
 - 2026-12-16, from HIT d13_reel2_one_step_story (IG 355): "1 money move, 8 weeks. Maya hasn't quit. Here's why." (use from Dec 21)
 - 2026-12-16, from HIT d13_reel2_one_step_story (IG 355): "My budget has 22 categories. I've kept up with 2." (use from Dec 22)
 - 2026-12-16, from HIT d13_reel1_pay_later_story (IG 310): "Jay said he has 2 pay later plans. Maya counted 7." (use from Dec 19)
-- 2026-12-16, from HIT d13_reel1_pay_later_story (IG 310): "$154 left my account today. I bought nothing." (use from Dec 20)
+  (Dec 17: dropped the 2 raise hooks (the Dec 14 raise Reel missed, IG 117) and "$154 left my account" to stay at 15)
+- 2026-12-17, from HIT d15_reel3_cut_first_short_story (IG 315 vs 14 day median about 200): "$90 a month for January. Lily can cut 1 of 4 things. Which one?" (use from Dec 21)
+- 2026-12-17, from HIT d15_reel3_cut_first_short_story: "Marcus pays for 3 apps he opened once this month. Which 1 stays?" (use from Dec 21)
+- 2026-12-17, from HIT d15_reel3_cut_first_short_story: "Rose found $45 a month. Gym, phone or TV: which would you drop?" (use from Dec 22)
 
 ## LESSONS (newest 20)
+- 2026-12-17, MISS d15_reel2_one_box_short_story ("I checked my balance 31 times this month. It went up $0.", IG 160, 9 past 3s): HOOK. A count of a behavior (31 checks) had no cost the viewer could feel; pair the number with what it cost the character.
 - 2026-12-15, MISS d12_reel1_tip_list_story ("I tipped $310 this December. I planned $0 of it.", IG 130, 3s avg): TOPIC. Tipping is generous, so nobody feels the mistake; pick a slip up that costs the character something.
 - 2026-12-15, MISS d12_reel2 Saturday swap ("$140 every Saturday", IG 121): HOOK. The number had no consequence next to it; pair the $ amount with what it cost them (a late bill, a price they overpaid).
 - 2026-12-14, MISS d11_reel3_old_form_story ("I filled out that form in 2015.", IG 157, under the 285 HIT line): TOPIC. Third paperwork Reel under median; paperwork only works inside an everyday money moment with a $ number.
@@ -37,6 +39,21 @@
 - 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-17 (nightly run, cloud; for Dec 18 posts)
+- Source: the Chrome chores task's Dec 17 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, INSIGHTS, MINDSET) plus its ARDALAN REQUEST of Dec 17 (question hook every day, first frame stops the thumb, hook text on screen in second one, a cut about every 2 s).
+- Outlier (our words): herfirst100k's "pick two" list is now 4.5x that creator's usual. Used it as Reel 1 (our own 5 wishes, Jay and Maya, "Which two are you picking? Comment your answer."). personalfinanceclub nothing new over 3x; thebudgetmom outlier is a paid partnership, not used.
+- INSIGHTS: Dec 16 Reels both near 300 IG views; 3 s holds still 15 to 25 percent of views; 0 comments. The Dec 17 12:30 Rockefeller Reel had only 10 IG views after 7 hours though GoHighLevel shows it published normally on both platforms (nothing to repost).
+- 3-DAY REVIEW (Reels published Dec 15; 14 day median about 200 IG views, HIT at 300+): Lily "gym, apps or phone" 315 = HIT (3 hooks to NEXT HOOKS, 3 old hooks dropped to stay at 15); "31 balance checks" 160 = MISS (LESSON above). 0 comments, 0 PLAN comments.
+- NEXT HOOKS not used tonight: Ardalan's Dec 17 request named the pick two and question ideas first. The 2 paycheck paused hooks stay first in line for Dec 19.
+- MINDSET Dec 17 (getting back on track after a slip) not used: 3 mindset pieces already in the last 7 days (Dec 13, 15, 17); next one allowed Dec 20. Good fit then: the morning after an overspent holiday party.
+- FAMOUS FIGURE SOURCE (Reel 2, Benjamin Franklin, died 1790): his Autobiography, https://ushistory.org/franklin/autobiography/page28.htm ("we met on Friday evenings"; "every member, in his turn, should produce one or more queries"), and the Encyclopedia of Greater Philadelphia, "Junto", https://philadelphiaencyclopedia.org/essays/junto/ (founded 1727, Franklin was 21, capped at twelve members). The Junto talked morals, politics and natural philosophy, not money, so the Reel never calls it a money club; Franklin speaks no lines.
+- money message: Reel 2 is item 9 (who you talk money with). Reel 1 leans on item 8 (order matters).
+- AUDIO: not rechecked; our own synthesized beds, Dec 18 uses drive and bright (Dec 17 used hype).
+- Hook bank: Reel 1 H06, Reel 2 H08.
+- Story numbers only (5 wishes, 2 picks, 40 texts); the only dates are Franklin's, from the sources above. No statistics.
+- Second check 2026-12-17 (fresh reviewer subagent): 13 lines fixed (moral tied to Maya's own pick, "free weekend trip" to "weekend trip", "never" removed, "All 40" to "40 texts, 40 complaints", Junto line now says members took turns bringing questions per the source, cover says "question club" not "money club", follow ask added to both last lines, Story 1 says next year, Maya's reason moved out of the caption so the answer stays last), 0 cut. Sticky 8/9, 8/9. Jury round 2 [S/S/C]: yes/yes/yes for both after fixes.
+- ENGINE: knockout scene takes "keep": [indexes] (rows that are never crossed and turn gold at the end); lists of 5 or more rows sit tighter and the character is drawn smaller so rows don't cover the face.
 
 ## 2026-12-16 (nightly run, cloud; for Dec 17 posts; first night with the FAST HOOK rule)
 - Source: the Chrome chores task's Dec 16 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS, MINDSET).

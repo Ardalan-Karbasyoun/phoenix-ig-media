@@ -1,0 +1,179 @@
+{
+ "id": "d18_reel2_friday_club_story",
+ "category": "saving",
+ "topic": "who-you-talk-money-with",
+ "hook_style": "fast-famous-figure",
+ "hook_id": "H08",
+ "music": {
+  "mood": "bright",
+  "seed": 182
+ },
+ "source": "Franklin, Autobiography (ushistory.org/franklin/autobiography/page28.htm): 'we met on Friday evenings', 'every member, in his turn, should produce one or more queries'; Encyclopedia of Greater Philadelphia, 'Junto' (philadelphiaencyclopedia.org/essays/junto): founded 1727, Franklin 21.",
+ "hook3": {
+  "context": "Jay's group chat, 40 money messages.",
+  "lean": "40 messages, 40 complaints.",
+  "flip": "In 1727 Ben Franklin tried Friday nights instead.",
+  "duh": "Nobody expects Franklin in a group chat story.",
+  "payoff": "Last scene only: the one Friday question."
+ },
+ "novelty": {
+  "reveal": "Franklin's Junto met Friday evenings and every member brought questions.",
+  "contrast": "Most money talk with friends is complaining; this is one question a week.",
+  "clock": "Tomorrow is Friday.",
+  "proof": "Franklin's Autobiography; Encyclopedia of Greater Philadelphia, Junto"
+ },
+ "loop": {
+  "stakes": "40 money messages, all complaints.",
+  "question": "What's the one question?",
+  "fake": "You expect 'stop talking about money'; the fix is talking about it on purpose, with one question.",
+  "rehook": "Step 3: ask one question. Which one? Held to the end."
+ },
+ "arc": {
+  "s70": "40 complaints on Jay's phone from frame 0",
+  "s90": "Ben Franklin, Friday nights, 1727, by about 7 s",
+  "peaks": [
+   3,
+   6,
+   10,
+   14,
+   18,
+   23
+  ]
+ },
+ "caption": "Jay's group chat sent 40 money texts this week. 40 texts, 40 complaints.\n\nIn 1727, a 21 year old Ben Franklin started a club of friends called the Junto. They met on Friday evenings, and every member, in turn, brought questions to talk through (Franklin's Autobiography).\n\n1. Pick one friend who's working on money too.\n2. Same day every week. Friday works.\n3. Ask one question: what's your one money move this week?\n\nThis is the exact habit I'd start with.\nSave this for later.\n\nWho's your Friday money friend? Tag them.\nComment PLAN and follow for more, and I'll message you. Comments acting up? DM me PLAN.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #benjaminfranklin #savingmoney #atlanta #duluthga #suwaneega #johnscreekga\n#ArdalanKarbasyoun",
+ "caption_fb": "Jay's group chat sent 40 money texts this week. 40 texts, 40 complaints.\n\nIn 1727, a 21 year old Ben Franklin started a club of friends called the Junto. They met on Friday evenings, and every member, in turn, brought questions to talk through (Franklin's Autobiography).\n\n1. Pick one friend who's working on money too.\n2. Same day every week. Friday works.\n3. Ask one question: what's your one money move this week?\n\nThis is the exact habit I'd start with.\nSave this for later.\n\nWho's your Friday money friend? Tag them.\nComment PLAN and follow the page, and I'll message you.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #benjaminfranklin #savingmoney #atlanta #duluthga #suwaneega #johnscreekga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "BENJAMIN FRANKLIN",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "Jay's group chat: 40 money texts.",
+     "hl": [
+      "40"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "phone"
+    },
+    {
+     "text": "40 texts. 40 complaints.",
+     "hl": [
+      "complaints."
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "phone",
+     "bg": "bad"
+    },
+    {
+     "text": "1727: Ben Franklin tried Friday nights instead.",
+     "hl": [
+      "Friday"
+     ],
+     "who": "FRANKLIN",
+     "mood": "happy",
+     "item": "question",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay's chat. Forty money texts."
+    },
+    {
+     "spk": "N",
+     "say": "Forty complaints."
+    },
+    {
+     "spk": "N",
+     "say": "Ben Franklin tried Fridays."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "FRANKLIN",
+    "JAY"
+   ],
+   "mood": "happy",
+   "item": "question",
+   "label": "THE JUNTO, 1727",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "At twenty one, he started a club of friends called the Junto.",
+     "show": "At 21, he started a club of friends called the Junto."
+    },
+    {
+     "spk": "N",
+     "say": "Each Friday, members took turns bringing questions."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "phone",
+    "question"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Pick one friend.",
+     "show": "1. Pick one friend."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Same day every week.",
+     "show": "2. Same day every week."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Ask one question.",
+     "show": "3. Ask one question."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "MAYA",
+    "JAY"
+   ],
+   "moral": [
+    {
+     "text": "What's your one money move"
+    },
+    {
+     "text": "this week?",
+     "hl": true
+    }
+   ],
+   "cta_top": "Who's your Friday money friend?",
+   "cta": "TAG THEM BELOW",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "What's your one money move this week?"
+    },
+    {
+     "spk": "N",
+     "say": "Tag your Friday money friend, and follow for more."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "Franklin's Friday night question club",
+  "gold": "Friday",
+  "name": "Benjamin Franklin",
+  "who": "FRANKLIN",
+  "mood": "happy"
+ }
+}

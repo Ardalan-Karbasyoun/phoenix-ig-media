@@ -74,3 +74,7 @@ Build at least 1 Reel every 2 days from this list, still as an original Phoenix 
 8. ORDER MATTERS: Sam plans the big dream first and skips the basics. Protect, then build, then pass on.
 9. WHO YOU TALK MONEY WITH: one friend group only complains about money, one friend asks "what's your goal this month?"
 NEVER carry over from any team presentation: growth projections ("X a month becomes Y in 30 years"), rates of return, market drops, "tax-free", "guaranteed", predictions about taxes, account types, income or payout figures, anything about joining, company or team names, spiritual or religious lines. Never name the presenter, the team or the presentation (this repo is public too).
+
+## Dec 17, 2026 engagement request (passed on by the Chrome chores task in "Reel research notes", from Ardalan by voice; keep until he changes it)
+- At least one Reel a day is a question Reel (pick two, pick one, "your paycheck pauses, what goes first?"), asked in the first second, spoken CTA "Comment your answer." Every other Reel also ends on one short question for the comments.
+- First frame: movement or a face mid reaction, never a title card. Hook text big on screen from frame 0 (people scroll with sound off). A cut, zoom or new shot about every 2 seconds.
