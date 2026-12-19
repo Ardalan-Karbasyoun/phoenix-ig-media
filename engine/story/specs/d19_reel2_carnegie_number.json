@@ -1,0 +1,184 @@
+{
+ "id": "d19_reel2_carnegie_number_story",
+ "category": "growth",
+ "topic": "goal-as-one-monthly-number",
+ "hook_style": "fast-famous-figure",
+ "hook_id": "H08",
+ "music": {
+  "mood": "bounce",
+  "seed": 192
+ },
+ "source": "Andrew Carnegie, Autobiography (1920), ch. III 'Pittsburgh and Work' (gutenberg.org/ebooks/17976): just past 13, wanted the family to 'make and save enough of money to produce three hundred dollars a year', 'twenty-five dollars monthly', 'the sum required to keep us without being dependent upon others'.",
+ "hook3": {
+  "context": "$0 saved, Jay's 2027 goal: 'be better with money.'",
+  "lean": "Same goal, third year in a row.",
+  "flip": "At 13, Carnegie's goal had a number.",
+  "duh": "Everyone has a vague goal; a 13 year old with a sharper one is a surprise.",
+  "payoff": "Last scene: Jay's own number, $100 a month for car repairs."
+ },
+ "novelty": {
+  "reveal": "Carnegie's boyhood goal was one number: $25 a month so the family wouldn't depend on others.",
+  "contrast": "Most New Year money goals are a feeling, not a number.",
+  "clock": "2 weeks to 2027, goal setting week.",
+  "proof": "Carnegie, Autobiography (1920), ch. III, primary source"
+ },
+ "loop": {
+  "stakes": "Third year of the same goal, $0 to show.",
+  "question": "So what's Jay's number?",
+  "fake": "You expect 'think bigger'; the fix is a smaller, exact number.",
+  "rehook": "Jay: 'So what's my number?' held to the end."
+ },
+ "arc": {
+  "s70": "Jay's vague goal on screen from frame 0",
+  "s90": "Carnegie at 13 with a number, by about 7 s",
+  "peaks": [
+   3,
+   7,
+   11,
+   15,
+   19,
+   24
+  ]
+ },
+ "caption": "$0 saved. Jay's 2027 goal: be better with money. Same goal, third year in a row.\n\nAt 13, Andrew Carnegie's goal had a number. In his Autobiography he wrote that he wanted the family to make and save enough to produce $300 a year, $25 a month, the sum to keep them from depending on others.\n\n1. Say who the goal is for.\n2. Turn it into one number a month.\n3. Write it where you'll see it on payday.\n\nNo product talk, just the habit.\nSave this for later.\n\nSend this to the friend whose goal is \"be better with money.\"\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneygoals #andrewcarnegie #moneyhabits #atlanta #duluthga #suwaneega #alpharettaga\n#ArdalanKarbasyoun",
+ "caption_fb": "$0 saved. Jay's 2027 goal: be better with money. Same goal, third year in a row.\n\nAt 13, Andrew Carnegie's goal had a number. In his Autobiography he wrote that he wanted the family to make and save enough to produce $300 a year, $25 a month, the sum to keep them from depending on others.\n\n1. Say who the goal is for.\n2. Turn it into one number a month.\n3. Write it where you'll see it on payday.\n\nNo product talk, just the habit.\nSave this for later.\n\nSend this to the friend whose goal is \"be better with money.\"\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneygoals #andrewcarnegie #moneyhabits #atlanta #duluthga #suwaneega #alpharettaga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "ANDREW CARNEGIE",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "$0 saved. Jay's goal: \"better with money.\"",
+     "hl": [
+      "$0"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "calendar"
+    },
+    {
+     "text": "Same goal. Third year in a row.",
+     "hl": [
+      "Third"
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "envelope",
+     "bg": "bad"
+    },
+    {
+     "text": "At 13, Carnegie's goal had a number.",
+     "hl": [
+      "number."
+     ],
+     "who": "CARNEGIE",
+     "mood": "happy",
+     "item": "question",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Zero saved. Jay's goal? Be better with money."
+    },
+    {
+     "spk": "N",
+     "say": "Same goal, third year in a row."
+    },
+    {
+     "spk": "N",
+     "say": "At thirteen, Carnegie's goal had a number."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "CARNEGIE",
+    "JAY"
+   ],
+   "mood": "happy",
+   "item": "question",
+   "label": "PITTSBURGH, 1848",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "His goal: twenty five dollars a month,",
+     "show": "His goal: $25 a month,"
+    },
+    {
+     "spk": "N",
+     "say": "enough so his family wouldn't depend on others."
+    },
+    {
+     "spk": "JAY",
+     "say": "So what's my number?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "envelope"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Who's it for?",
+     "show": "1. Who's it for?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. One number a month.",
+     "show": "2. One number a month."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Put it where you see it on payday.",
+     "show": "3. See it on payday."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "$100 a month,"
+    },
+    {
+     "text": "for the next car repair.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know a friend with a vague goal? Send this.",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "A hundred a month, for the next car repair.",
+     "show": "$100 a month, for the next car repair."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "Carnegie's goal at 13 had a number",
+  "gold": "a number",
+  "name": "Andrew Carnegie",
+  "who": "CARNEGIE",
+  "mood": "happy"
+ }
+}

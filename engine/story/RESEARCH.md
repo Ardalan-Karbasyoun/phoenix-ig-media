@@ -5,10 +5,7 @@
   (all 3 d7 split gifts hooks used: Dec 11, Dec 13, and "$600 on gifts, January me" Dec 15 in d15_reel1; deleted)
   (first raise hook "I got a $200 raise. By the second paycheck it was gone." used Dec 14 in d14_reel1, deleted)
   (first payday split hook, "Maya gets $1,450 every other Friday", used Dec 16 in d16_reel2, deleted)
-- 2026-12-12, from HIT d9_reel2_payday_split_story: "My paycheck hits at 6 AM. By 6:05 it's already in 3 places." (use from Dec 21, split topic ran Dec 16)
-- 2026-12-12, from HIT d9_reel2_payday_split_story: "Jay spends his $1,500 paycheck in 4 days. Maya splits hers in 4 minutes." (use from Dec 21, split topic ran Dec 16)
 - 2026-12-14, from HIT d11_reel2_twenty_days_story: "10 days to January. Do these 3 before the 31st." (use Dec 21 to Dec 30)
-- 2026-12-15, from HIT d12_reel3_bare_bones_story (IG 321 vs 14 day median 170): "My $3,400 paycheck paused. 5 bills. Which one first?" (use from Dec 17)
 - 2026-12-15, from HIT d12_reel3_bare_bones_story: "30 days, no paycheck. Rose had 1 page ready." (use from Dec 17)
   ("Jay has 2 weeks left in the year and 30 goals" used Dec 17 in d17_reel2, deleted; "17 days left" and "$2,350" dropped Dec 16: date passed, no topic, and the list is capped at 15)
 - 2026-12-16, from HIT d13_reel3_bonus_pick_story (IG 551 vs 14 day median 191): "$500 extra this month. Jay has 5 ideas. Maya has 1." (use from Dec 19)
@@ -22,8 +19,13 @@
 - 2026-12-17, from HIT d15_reel3_cut_first_short_story (IG 315 vs 14 day median about 200): "$90 a month for January. Lily can cut 1 of 4 things. Which one?" (use from Dec 21)
 - 2026-12-17, from HIT d15_reel3_cut_first_short_story: "Marcus pays for 3 apps he opened once this month. Which 1 stays?" (use from Dec 21)
 - 2026-12-17, from HIT d15_reel3_cut_first_short_story: "Rose found $45 a month. Gym, phone or TV: which would you drop?" (use from Dec 22)
+  (Dec 18: "My $3,400 paycheck paused" used in d19_reel1, deleted; the 2 Dec 12 payday split hooks dropped for the 3 newer split hooks below, cap 15)
+- 2026-12-18, from HIT d16_reel2_before_lunch_story (IG 301): "Maya's $1,450 check lands Friday. Jay's is gone by Monday. Hers is in 3 places." (use from Dec 23, split topic)
+- 2026-12-18, from HIT d16_reel2_before_lunch_story: "Same $1,450 paycheck. Jay has $40 left Monday. Maya hasn't touched spot 3." (use from Dec 23)
+- 2026-12-18, from HIT d16_reel2_before_lunch_story: "Lily splits her $1,600 check before she opens one app. Takes 4 minutes." (use from Dec 24)
 
 ## LESSONS (newest 20)
+- 2026-12-18, MISS d16_reel1_whistle_story ("I paid $60 for a gift. It was $15 online.", IG 298, 3s avg, 0 likes): HOOK. A $45 overpay on one gift is a small private stake that viewers shrug at; the number needs a cost they would feel this month (a late bill, a short week).
 - 2026-12-17, MISS d15_reel2_one_box_short_story ("I checked my balance 31 times this month. It went up $0.", IG 160, 9 past 3s): HOOK. A count of a behavior (31 checks) had no cost the viewer could feel; pair the number with what it cost the character.
 - 2026-12-15, MISS d12_reel1_tip_list_story ("I tipped $310 this December. I planned $0 of it.", IG 130, 3s avg): TOPIC. Tipping is generous, so nobody feels the mistake; pick a slip up that costs the character something.
 - 2026-12-15, MISS d12_reel2 Saturday swap ("$140 every Saturday", IG 121): HOOK. The number had no consequence next to it; pair the $ amount with what it cost them (a late bill, a price they overpaid).
@@ -39,6 +41,21 @@
 - 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-18 (nightly run, cloud; for Dec 19 posts)
+- Source: the Chrome chores task's Dec 18 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, INSIGHTS, MINDSET) plus the standing Dec 17 ARDALAN REQUEST (question Reel daily, hook on screen from frame 0).
+- Outliers (our words): herfirst100k "pick two" still climbing (4.8x). Nothing else over 3x. Idea b from the Dec 16 notes (paycheck stops, what goes first?) used as Reel 1, built from the oldest NEXT HOOK.
+- TRIAL OFF 2026-12-18 (8:13 PM recheck): graph.facebook.com still refused by the cloud network settings (proxy 403). Dec 19 7 PM Reel scheduled the normal way in GoHighLevel.
+- INSIGHTS: pick two Reel 177 IG in 7 hrs, 4 s avg, 0 comments. The Dec 17 Rockefeller Reel is still stuck at 11 IG views though GoHighLevel shows it published on both. Dec 17 7 PM 147 IG.
+- 3-DAY REVIEW (Reels published Dec 16; 14 day median about 200 IG, HIT line 300): Maya $1,450 split 301 = HIT (3 hooks to NEXT HOOKS); Jay $60 whistle 298 = MISS by 2 (LESSON above). Neither meets the 3 s targets (about 25 to 35% past 3 s). Dec 16 Reels have no hook_id (built before the hook bank), so no HOOKS.md score row. 0 comments, 0 CLASS or PLAN comments.
+- MINDSET Dec 18 (map the goal instead of daydreaming) not used: 3 mindset pieces in the rolling 7 days (Dec 13, 15, 17); next one allowed Dec 20. Fits Dec 20 well: list each balance and due date, pick one.
+- FAMOUS FIGURE SOURCE (Reel 2, Andrew Carnegie, died 1919): Autobiography of Andrew Carnegie (1920), chapter III "Pittsburgh and Work", Project Gutenberg ebook 17976, https://www.gutenberg.org/ebooks/17976 . Documented there: having just completed his 13th year (1848), he wanted the family to "make and save enough of money to produce three hundred dollars a year", "twenty-five dollars monthly", "the sum required to keep us without being dependent upon others". The Reel says his goal was $25 a month, enough so his family wouldn't depend on others. Carnegie speaks no lines. Not used: the Mrs. Henderson twenty pound passage loan (the parts read don't say how it was repaid).
+- money message: Reel 1 leans on item 4 (the paycheck is the big asset, calm, a one page list). Reel 2 is "setting goals".
+- CTA: first night with Ardalan's Dec 18 CLASS CTA (Comment CLASS for a free seat at our next money class). Reel 1 is the question Reel ("Comment your answer" on screen, CLASS in the caption), Reel 2 says CLASS out loud and on screen and is the send to a friend Reel.
+- AUDIO: not rechecked; our own synthesized beds (engine/music.py, no licensing needed), Dec 19 uses lift and bounce (Dec 18 drive and bright).
+- Hook bank: Reel 1 H06, Reel 2 H08. Story numbers only ($3,400, bill amounts, $0, $100); the only outside fact is Carnegie's, sourced above.
+- Second check 2026-12-18 (fresh reviewer subagent): 9 lines fixed (Reel 1 step 2 no longer says which bills to circle, it is now "the amount next to each" so it is not bill priority advice; Reel 1 comment question now "Could you answer in 2 seconds?"; Maya's June answer moved to the last scene; Reel 2 Carnegie line now matches the source, $25 a month to keep the family from depending on others, not a savings target; Reel 2 hook shows $0 from frame 0; Reel 2 caption question cut so the send line and CLASS are the asks; on screen send line added; Story 3 sub now matches the CLASS ask), 0 cut. After previews: Rockefeller's "Ledger A" book item swapped out of both Reels, Reel 2 first hook text shortened. Sticky 8/9, 9/9. Jury round 2 [S/S/C]: yes/yes/yes for both after fixes (round 1 compliance no on both).
+- Lengths 25.3 s and 27.8 s. HOOK CHECK OK 7.2 s and 8.4 s.
 
 ## 2026-12-18 (8 AM run, cloud)
 - TRIAL OFF 2026-12-18: graph.facebook.com is refused by this task's cloud network settings (proxy HTTP 403, host not allowed), so the token was never reached. Tonight's 8 PM build schedules everything in GoHighLevel as before (no trial Reel for Dec 19) unless the check passes then.

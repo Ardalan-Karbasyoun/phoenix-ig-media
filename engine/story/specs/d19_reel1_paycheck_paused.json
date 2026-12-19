@@ -1,0 +1,180 @@
+{
+ "id": "d19_reel1_paycheck_paused_story",
+ "category": "general",
+ "topic": "paycheck-paused-which-bill-first",
+ "hook_style": "fast-question",
+ "hook_id": "H06",
+ "music": {
+  "mood": "lift",
+  "seed": 191
+ },
+ "source": "story only (Marcus's and Maya's own numbers)",
+ "hook3": {
+  "context": "Marcus's $3,400 paycheck paused, 5 bills due.",
+  "lean": "Rent $1,400, car $380, phone $90, card $45, gym $30: which first?",
+  "flip": "Maya answered in 2 seconds, because she decided back in June.",
+  "duh": "Nobody answers 'duh' to which bill goes first; people want to compare their pick.",
+  "payoff": "Last scene: decide on a calm day, not the bad one."
+ },
+ "novelty": {
+  "reveal": "The hard part is deciding on the bad day; Maya decided months earlier.",
+  "contrast": "Most people rank bills in a panic the day it happens.",
+  "clock": "Saturday is a calm day to write the page before January bills.",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "Paycheck paused, 5 bills due.",
+  "question": "How did Maya answer so fast?",
+  "fake": "You expect a ranking of bills; the answer is when she decided.",
+  "rehook": "Maya: 'I didn't decide that day.' When she did is held to the end."
+ },
+ "arc": {
+  "s70": "Paycheck paused and the question on screen from frame 0",
+  "s90": "5 bills with amounts, then Maya answers in 2 seconds by 7 s",
+  "peaks": [
+   3,
+   7,
+   11,
+   15,
+   19,
+   23
+  ]
+ },
+ "caption": "Marcus's $3,400 paycheck just paused. 5 bills are due. Which one goes first?\n\nMaya answered in 2 seconds.\n\n1. List every bill and its due date.\n2. Write the amount next to each one.\n3. Keep the page where you'd find it on a bad day.\n\nNo product talk, just the habit.\nSave this for later.\n\nCould you answer in 2 seconds? Comment your answer.\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #budgeting #billsdue #moneyhabits #atlanta #duluthga #lawrencevillega #norcrossga\n#ArdalanKarbasyoun",
+ "caption_fb": "Marcus's $3,400 paycheck just paused. 5 bills are due. Which one goes first?\n\nMaya answered in 2 seconds.\n\n1. List every bill and its due date.\n2. Write the amount next to each one.\n3. Keep the page where you'd find it on a bad day.\n\nNo product talk, just the habit.\nSave this for later.\n\nCould you answer in 2 seconds? Comment your answer.\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #budgeting #billsdue #moneyhabits #atlanta #duluthga #lawrencevillega #norcrossga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MARCUS",
+   "tag": "QUICK QUESTION",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "$3,400 paycheck paused. Which bill goes first?",
+     "hl": [
+      "$3,400",
+      "first?"
+     ],
+     "who": "MARCUS",
+     "mood": "shock",
+     "item": "envelope",
+     "bg": "bad"
+    },
+    {
+     "text": "Rent $1,400. Car $380. Phone $90. Card $45. Gym $30.",
+     "hl": [
+      "$1,400"
+     ],
+     "who": "MARCUS",
+     "mood": "think",
+     "item": "bill"
+    },
+    {
+     "text": "Maya answered in 2 seconds.",
+     "hl": [
+      "2"
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "question",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Paycheck paused. Which bill goes first?"
+    },
+    {
+     "spk": "N",
+     "say": "Rent, car, phone, card, gym."
+    },
+    {
+     "spk": "N",
+     "say": "Maya answered in two seconds."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "MAYA",
+    "MARCUS"
+   ],
+   "mood": "happy",
+   "item": "bill",
+   "label": "MAYA'S ONE PAGE",
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "How'd you know so fast?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "I didn't decide that day."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "bill",
+    "calendar",
+    "house"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Every bill and its due date.",
+     "show": "1. Every bill and its due date."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. The amount next to each one.",
+     "show": "2. The amount next to each."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Keep it where you'd find it.",
+     "show": "3. Keep it where you'd find it."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "MAYA",
+    "MARCUS"
+   ],
+   "moral": [
+    {
+     "text": "Decide on a calm day,"
+    },
+    {
+     "text": "not the bad one.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Could you answer in 2 seconds?",
+   "cta": "COMMENT YOUR ANSWER",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "I decided in June, on a calm day. Not the bad one."
+    },
+    {
+     "spk": "N",
+     "say": "Could you answer in two seconds? Comment, and follow for more."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "Paycheck paused. Which bill first?",
+  "gold": "Which bill first?",
+  "name": "",
+  "who": "MARCUS",
+  "mood": "shock"
+ }
+}
