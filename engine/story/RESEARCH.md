@@ -42,6 +42,9 @@
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
+## 2026-12-19 (8 AM run, cloud)
+- TRIAL OFF 2026-12-19: graph.facebook.com still refused by this task's cloud network settings (proxy HTTP 403, host not allowed). No trial Reel tonight; the 7 PM Reel is already scheduled the normal way in GoHighLevel.
+
 ## 2026-12-18 (nightly run, cloud; for Dec 19 posts)
 - Source: the Chrome chores task's Dec 18 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, INSIGHTS, MINDSET) plus the standing Dec 17 ARDALAN REQUEST (question Reel daily, hook on screen from frame 0).
 - Outliers (our words): herfirst100k "pick two" still climbing (4.8x). Nothing else over 3x. Idea b from the Dec 16 notes (paycheck stops, what goes first?) used as Reel 1, built from the oldest NEXT HOOK.
