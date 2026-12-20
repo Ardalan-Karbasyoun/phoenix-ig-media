@@ -44,6 +44,9 @@
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
+## 2026-12-20 (8:13 AM run, cloud)
+- TRIAL OFF 2026-12-20: graph.facebook.com still refused by this task's cloud network settings (proxy HTTP 403, host not allowed). Today's 7 PM Reel is already scheduled the normal way in GoHighLevel.
+
 ## 2026-12-19 (nightly run, cloud; for Dec 20 posts)
 - Source: the Chrome chores task's Dec 19 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS, MINDSET) plus the standing Dec 17 ARDALAN REQUEST.
 - Outliers (our words): herfirst100k "pick two" still climbing (5.0x). thebudgetmom 3.3x on celebrity news commentary, not copied; takeaway only: a timely "what is this really worth" take gets shared. personalfinanceclub nothing new over 3x.
