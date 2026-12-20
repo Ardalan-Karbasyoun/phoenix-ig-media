@@ -1,0 +1,208 @@
+{
+ "id": "d20_reel1_five_ideas_story",
+ "category": "saving",
+ "topic": "extra-500-one-job",
+ "hook_style": "fast-this-or-that",
+ "hook_id": "H09",
+ "music": {
+  "mood": "drive",
+  "seed": 201
+ },
+ "source": "story only (Jay's and Maya's own numbers)",
+ "hook3": {
+  "context": "$500 extra this month, Jay has 5 ideas.",
+  "lean": "Maya has only 1.",
+  "flip": "Hers doesn't spend a dollar today.",
+  "duh": "Everyone has a list for extra money; one idea that spends nothing today is a puzzle.",
+  "payoff": "Last scene: January gets it first."
+ },
+ "novelty": {
+  "reveal": "Jay's 5 ideas add up to $580, more than the $500.",
+  "contrast": "Most people treat extra money as fun money the day it lands.",
+  "clock": "Late December, January bills are 2 weeks away.",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$500 extra and 5 ways to spend it.",
+  "question": "What's Maya's 1 idea?",
+  "fake": "You expect Maya to pick the smartest of Jay's 5; hers isn't on his list.",
+  "rehook": "Jay: 'Wait, that's $580.' Maya's idea held to the end."
+ },
+ "arc": {
+  "s70": "$500 and Jay's 5 ideas on screen from frame 0",
+  "s90": "Maya has 1, it spends nothing today, by about 7 s",
+  "peaks": [
+   3,
+   7,
+   11,
+   15,
+   19,
+   24
+  ]
+ },
+ "caption": "$500 extra this month. Jay has 5 ideas. Maya has 1, and it doesn't spend a dollar today.\n\n1. Wait 2 days before you spend it.\n2. List the bills due soon.\n3. Decide where the $500 goes first.\n\nNo product talk, just the habit.\nSave this for later.\n\nJay's way or Maya's? Comment JAY or MAYA.\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #budgeting #holidaymoney #moneyhabits #atlanta #duluthga #lawrencevillega #bufordga\n#ArdalanKarbasyoun",
+ "caption_fb": "$500 extra this month. Jay has 5 ideas. Maya has 1, and it doesn't spend a dollar today.\n\n1. Wait 2 days before you spend it.\n2. List the bills due soon.\n3. Decide where the $500 goes first.\n\nNo product talk, just the habit.\nSave this for later.\n\nJay's way or Maya's? Comment JAY or MAYA.\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #budgeting #holidaymoney #moneyhabits #atlanta #duluthga #lawrencevillega #bufordga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "JAY OR MAYA?",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "$500 extra. Jay has 5 ideas.",
+     "hl": [
+      "$500",
+      "5"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "envelope"
+    },
+    {
+     "text": "Maya has 1.",
+     "hl": [
+      "1."
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "question",
+     "bg": "night"
+    },
+    {
+     "text": "Hers doesn't spend a dollar today.",
+     "hl": [
+      "today."
+     ],
+     "who": [
+      "JAY",
+      "MAYA"
+     ],
+     "mood": "shock",
+     "item": "calendar",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Five hundred extra. Jay has five ideas."
+    },
+    {
+     "spk": "N",
+     "say": "Maya has one."
+    },
+    {
+     "spk": "N",
+     "say": "And hers doesn't spend a dollar today."
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "who": "JAY",
+   "label": "JAY'S 5 IDEAS",
+   "debts": [
+    {
+     "label": "Headphones",
+     "amount": "$120"
+    },
+    {
+     "label": "Weekend trip",
+     "amount": "$250"
+    },
+    {
+     "label": "Dinner out",
+     "amount": "$80"
+    },
+    {
+     "label": "New game",
+     "amount": "$70"
+    },
+    {
+     "label": "Shoes",
+     "amount": "$60"
+    }
+   ],
+   "order": [],
+   "keep": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Headphones, a trip, dinner, a game, shoes."
+    },
+    {
+     "spk": "JAY",
+     "say": "Wait. That's five eighty.",
+     "show": "Wait. That's $580."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "envelope"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Wait two days.",
+     "show": "1. Wait 2 days."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. List the bills due soon.",
+     "show": "2. List the bills due soon."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Pick where it goes first.",
+     "show": "3. Pick where it goes first."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Maya's 1 idea:"
+    },
+    {
+     "text": "January gets it first.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Jay's way or Maya's?",
+   "cta": "COMMENT JAY OR MAYA",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "January gets it first. Fun gets the next one."
+    },
+    {
+     "spk": "N",
+     "say": "Jay's way or Maya's? Comment below."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "$500 extra. Jay has 5 ideas. Maya has 1.",
+  "gold": "Maya has 1",
+  "name": "",
+  "who": "MAYA",
+  "mood": "think"
+ }
+}

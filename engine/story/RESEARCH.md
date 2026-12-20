@@ -8,7 +8,7 @@
 - 2026-12-14, from HIT d11_reel2_twenty_days_story: "10 days to January. Do these 3 before the 31st." (use Dec 21 to Dec 30)
 - 2026-12-15, from HIT d12_reel3_bare_bones_story: "30 days, no paycheck. Rose had 1 page ready." (use from Dec 17)
   ("Jay has 2 weeks left in the year and 30 goals" used Dec 17 in d17_reel2, deleted; "17 days left" and "$2,350" dropped Dec 16: date passed, no topic, and the list is capped at 15)
-- 2026-12-16, from HIT d13_reel3_bonus_pick_story (IG 551 vs 14 day median 191): "$500 extra this month. Jay has 5 ideas. Maya has 1." (use from Dec 19)
+  ("$500 extra this month. Jay has 5 ideas. Maya has 1." used Dec 20 in d20_reel1, deleted)
 - 2026-12-16, from HIT d13_reel3_bonus_pick_story (IG 551 vs 14 day median 191): "Lily's bonus: $800. Her whole family already has plans for it." (use from Dec 19)
 - 2026-12-16, from HIT d13_reel3_bonus_pick_story (IG 551 vs 14 day median 191): "$600 landed Friday. Pay the card, or keep it for January?" (use from Dec 20)
 - 2026-12-16, from HIT d13_reel2_one_step_story (IG 355): "Jay downloaded 4 budget apps. He opened 0 this week." (use from Dec 21, goals topic ran Dec 17)
@@ -25,6 +25,8 @@
 - 2026-12-18, from HIT d16_reel2_before_lunch_story: "Lily splits her $1,600 check before she opens one app. Takes 4 minutes." (use from Dec 24)
 
 ## LESSONS (newest 20)
+- 2026-12-19, MISS d17_reel1_ledger_a_story ("Jay spent $212. Family got $0.", IG 13, 1 past 3s): TOPIC + REACH. A guilt number (money that should have gone to family) makes people look away, and reach stalled under 20 views, like the Dec 18 7 PM Franklin Reel (IG 18). Famous figure Reels need a relatable everyday moment first, the figure second.
+- 2026-12-19, MISS d17_reel2_two_weeks_story ("Jay set 30 money goals. 2 weeks left. Finished: 0.", IG 148, 27 past 3s): HOOK. A count of goals has no cost the viewer feels (same flaw as the 31 balance checks); attach a $ amount the character lost or needs.
 - 2026-12-18, MISS d16_reel1_whistle_story ("I paid $60 for a gift. It was $15 online.", IG 298, 3s avg, 0 likes): HOOK. A $45 overpay on one gift is a small private stake that viewers shrug at; the number needs a cost they would feel this month (a late bill, a short week).
 - 2026-12-17, MISS d15_reel2_one_box_short_story ("I checked my balance 31 times this month. It went up $0.", IG 160, 9 past 3s): HOOK. A count of a behavior (31 checks) had no cost the viewer could feel; pair the number with what it cost the character.
 - 2026-12-15, MISS d12_reel1_tip_list_story ("I tipped $310 this December. I planned $0 of it.", IG 130, 3s avg): TOPIC. Tipping is generous, so nobody feels the mistake; pick a slip up that costs the character something.
@@ -41,6 +43,21 @@
 - 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-19 (nightly run, cloud; for Dec 20 posts)
+- Source: the Chrome chores task's Dec 19 7:23 PM entry in "Reel research notes" (RESEARCH with the 3x rule, AUDIO, INSIGHTS, MINDSET) plus the standing Dec 17 ARDALAN REQUEST.
+- Outliers (our words): herfirst100k "pick two" still climbing (5.0x). thebudgetmom 3.3x on celebrity news commentary, not copied; takeaway only: a timely "what is this really worth" take gets shared. personalfinanceclub nothing new over 3x.
+- TRIAL OFF 2026-12-19 (8:13 PM recheck): graph.facebook.com still refused by the cloud network settings (proxy 403). Dec 20 7 PM Reel scheduled the normal way in GoHighLevel. Ardalan already pushed today.
+- INSIGHTS: pick two 262 IG (53 past 3 s, best new hold rate about 20% of views). Dec 18 7 PM Franklin group chat only 18 IG in a day and Dec 17 Rockefeller 13: two famous figure Reels stalled under 20 views while the others reach 150 to 300. Watch the Dec 19 Carnegie Reel; if it stalls too, test a famous figure Reel without the name in the hook tag.
+- 3-DAY REVIEW (Reels published Dec 17; 14 day median about 200 IG, HIT line 300): Rockefeller $212 = MISS (13), Jay 30 goals = MISS (148). LESSONS above. Built before the hook bank, so no HOOKS.md score row. 0 comments, 0 CLASS or PLAN comments.
+- mindset idea 2026-12-19 (courage first: open the bill you have been avoiding and look at the real number): Reel 2, an original story (Jay's card bill unopened 3 weeks, he dreads $900, it is $410). Mindset pieces in the rolling 7 days: Dec 15, 17, 20 = 3; next allowed Dec 22 at the earliest (Dec 15 drops out).
+- FAMOUS FIGURE SOURCE (Reel 2, Benjamin Franklin, died 1790): his Autobiography, https://ushistory.org/franklin/autobiography/page41.htm . Documented there: he moved his virtue tables into a memorandum book, "marked my faults with a black leading pencil", "I always carried my little book with me", and "I was surprised to find myself so much fuller of faults than I had imagined". The Reel says he carried a little book, marked his faults in pencil, and wrote he had more faults than he imagined. Franklin speaks no lines.
+- IDEAS USED: (1) NEXT HOOK from the Dec 13 hit: $500 extra, Jay's 5 ideas add to $580, Maya's 1 idea is to let January have it first; one word pick "Comment JAY or MAYA" (question Reel). (2) Mindset + Franklin, send to a friend, Comment CLASS spoken.
+- money message: Reel 1 simple spending rules (extra money gets one decision before it is spent); Reel 2 protecting the month (look at the real number before it is due).
+- AUDIO: our own synthesized beds (engine/music.py, no licensing needed); Dec 20 uses drive and rise (Dec 19 lift and bounce).
+- Hook bank: Reel 1 H09, Reel 2 H08. Story numbers only ($500, $580 list, $900, $410); the only outside fact is Franklin's, sourced above.
+- Second check 2026-12-19 (fresh reviewer subagent): 9 fixed (the word "job" removed from Reel 1 steps, caption and Story 1; step 2 no longer gives away January before the moral; Reel 1 last line one ask; Franklin lines now match the source, "kept looking anyway" became "kept the little book with him anyway"; Story 2 sub no longer an unsourced claim; 2 hook lines shortened for HOOK CHECK; Reel 2 JAN calendar swapped for a bill since the bill is due Dec 26), 0 cut. Skipped: adding "no obligation" to the class seat line (it is required for life insurance or final expense mentions; neither appears). Sticky 8/9, 9/9. Jury round 2 [S/S/C]: yes/yes/yes for both (round 1 compliance no on both).
+- Lengths 23.8 s and 28.7 s. HOOK CHECK OK 7.1 s and 8.3 s.
 
 ## 2026-12-19 (8 AM run, cloud)
 - TRIAL OFF 2026-12-19: graph.facebook.com still refused by this task's cloud network settings (proxy HTTP 403, host not allowed). No trial Reel tonight; the 7 PM Reel is already scheduled the normal way in GoHighLevel.

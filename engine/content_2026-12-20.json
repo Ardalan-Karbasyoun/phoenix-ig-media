@@ -1,0 +1,42 @@
+{
+ "stories": [
+  {
+   "id": "d20_story1_question",
+   "category": "saving",
+   "tag": "QUICK PICK",
+   "tag_color": "orange",
+   "text": "$500 extra lands tomorrow. Where does it go first?",
+   "hl": [
+    "first?"
+   ],
+   "size": 60,
+   "sub": "Reply with your pick."
+  },
+  {
+   "id": "d20_story2_tip",
+   "category": "debt",
+   "tag": "SUNDAY TIP",
+   "tag_color": "green",
+   "text": "Open the one bill you've been putting off.",
+   "hl": [
+    "one"
+   ],
+   "size": 60,
+   "sub": "A real number is easier to plan with than a guess."
+  },
+  {
+   "id": "d20_story3_cta",
+   "category": "general",
+   "tag": "WHEN YOU'RE READY",
+   "tag_color": "orange",
+   "text": "Not sure where extra money should go first?",
+   "hl": [
+    "first?"
+   ],
+   "size": 60,
+   "sub": "Free seat at our next money class.",
+   "cta": "Comment CLASS on today's Reel",
+   "logo": true
+  }
+ ]
+}

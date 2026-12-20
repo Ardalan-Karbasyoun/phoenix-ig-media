@@ -1,0 +1,184 @@
+{
+ "id": "d20_reel2_franklin_open_it_story",
+ "category": "debt",
+ "topic": "open-the-bill-you-avoid",
+ "hook_style": "fast-famous-figure",
+ "hook_id": "H08",
+ "music": {
+  "mood": "rise",
+  "seed": 202
+ },
+ "source": "Benjamin Franklin, Autobiography, ushistory.org/franklin/autobiography/page41.htm: he transferred his tables to a memorandum book, 'marked my faults with a black leading pencil', 'I always carried my little book with me', 'I was surprised to find myself so much fuller of faults than I had imagined'.",
+ "mindset": "mindset idea 2026-12-19 (courage first: open the bill you've been avoiding)",
+ "hook3": {
+  "context": "Jay's card bill unopened for 3 weeks.",
+  "lean": "He's sure it says $900, due in 6 days.",
+  "flip": "Ben Franklin made himself look.",
+  "duh": "Everyone has avoided an envelope; a founding father doing the same thing is a surprise.",
+  "payoff": "Last scene: the real number is $410, not $900."
+ },
+ "novelty": {
+  "reveal": "Franklin carried a little book of his own faults and looked at it anyway.",
+  "contrast": "Most people think not looking keeps the stress away; the guess is usually what's stressful.",
+  "clock": "Due in 6 days, and Sunday night is a calm time to open it.",
+  "proof": "Franklin, Autobiography, primary source"
+ },
+ "loop": {
+  "stakes": "Unopened bill, due in 6 days, dreading $900.",
+  "question": "What does it really say?",
+  "fake": "You expect the bill to be worse; it's smaller than the dread.",
+  "rehook": "Jay: 'So I just open it?' The number held to the end."
+ },
+ "arc": {
+  "s70": "Unopened bill and 3 weeks on screen from frame 0",
+  "s90": "$900 dread then Franklin by about 7 s",
+  "peaks": [
+   3,
+   7,
+   11,
+   15,
+   19,
+   24
+  ]
+ },
+ "caption": "Jay's card bill sat unopened for 3 weeks. He was sure it said $900.\n\nBen Franklin carried a little book and marked his faults in it in pencil. In his Autobiography he wrote that he was surprised to find himself so much fuller of faults than he had imagined. He kept the little book with him anyway.\n\n1. Open it tonight.\n2. Write the real number down.\n3. Pick one next step before bed.\n\nNo product talk, just the habit.\nSave this for later.\n\nSend this to the friend with an unopened bill on the counter.\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneymindset #benjaminfranklin #moneyhabits #atlanta #duluthga #suwaneega #johnscreekga\n#ArdalanKarbasyoun",
+ "caption_fb": "Jay's card bill sat unopened for 3 weeks. He was sure it said $900.\n\nBen Franklin carried a little book and marked his faults in it in pencil. In his Autobiography he wrote that he was surprised to find himself so much fuller of faults than he had imagined. He kept the little book with him anyway.\n\n1. Open it tonight.\n2. Write the real number down.\n3. Pick one next step before bed.\n\nNo product talk, just the habit.\nSave this for later.\n\nSend this to the friend with an unopened bill on the counter.\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneymindset #benjaminfranklin #moneyhabits #atlanta #duluthga #suwaneega #johnscreekga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "BEN FRANKLIN",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "Jay's card bill: unopened for 3 weeks.",
+     "hl": [
+      "3"
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "envelope",
+     "bg": "bad"
+    },
+    {
+     "text": "He's sure it says $900. Due in 6 days.",
+     "hl": [
+      "$900."
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "bill"
+    },
+    {
+     "text": "Ben Franklin made himself look.",
+     "hl": [
+      "look."
+     ],
+     "who": "FRANKLIN",
+     "mood": "happy",
+     "item": "question",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay's card bill. Three weeks, unopened."
+    },
+    {
+     "spk": "N",
+     "say": "Sure it says nine hundred. Due in six days."
+    },
+    {
+     "spk": "N",
+     "say": "Ben Franklin made himself look."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "FRANKLIN",
+    "JAY"
+   ],
+   "mood": "happy",
+   "item": "question",
+   "label": "FRANKLIN'S LITTLE BOOK",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "He carried a little book and marked his faults in pencil."
+    },
+    {
+     "spk": "N",
+     "say": "He wrote he had more faults than he imagined."
+    },
+    {
+     "spk": "JAY",
+     "say": "So I just open it?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "envelope",
+    "bill"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Open it tonight.",
+     "show": "1. Open it tonight."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Write the real number down.",
+     "show": "2. Write the real number down."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Pick one next step.",
+     "show": "3. Pick one next step."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Real number: $410."
+    },
+    {
+     "text": "Not $900.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know someone avoiding a bill? Send this.",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Four hundred ten. Not nine hundred.",
+     "show": "$410. Not $900."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "Franklin made himself look",
+  "gold": "look",
+  "name": "Ben Franklin",
+  "who": "FRANKLIN",
+  "mood": "happy"
+ }
+}
