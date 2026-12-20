@@ -1,3 +1,5 @@
+BASELINE (big model only, all cartoon Reels Dec 1 to Dec 19, 2026, recorded Dec 20 for the worker/reviewer test): Instagram 27 Reels, median 170 views (average 215); Facebook 26 Reels, median 119 views (average 113); 28% of viewers stay past 3 seconds; average watch 3.8 s; PLAN/CLASS comments 0. From the Dec 20 8:13 PM build on, Sonnet writes and Opus reviews. Compare the Reels built Dec 20 to Dec 26 against this on Sun Dec 27; if they are clearly worse, Ardalan wants the task switched back to the big model.
+
 # Niche research log (finance Reels on Instagram)
 
 ## NEXT HOOKS (use oldest first, delete each once used; keep 15 or fewer)
