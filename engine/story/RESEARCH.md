@@ -7,7 +7,7 @@ BASELINE (big model only, all cartoon Reels Dec 1 to Dec 19, 2026, recorded Dec 
   (all 3 d7 split gifts hooks used: Dec 11, Dec 13, and "$600 on gifts, January me" Dec 15 in d15_reel1; deleted)
   (first raise hook "I got a $200 raise. By the second paycheck it was gone." used Dec 14 in d14_reel1, deleted)
   (first payday split hook, "Maya gets $1,450 every other Friday", used Dec 16 in d16_reel2, deleted)
-- 2026-12-14, from HIT d11_reel2_twenty_days_story: "10 days to January. Do these 3 before the 31st." (use Dec 21 to Dec 30)
+  ("10 days to January. Do these 3 before the 31st." used Dec 21 as "11 days" in d21_reel1, deleted)
 - 2026-12-15, from HIT d12_reel3_bare_bones_story: "30 days, no paycheck. Rose had 1 page ready." (use from Dec 17)
   ("Jay has 2 weeks left in the year and 30 goals" used Dec 17 in d17_reel2, deleted; "17 days left" and "$2,350" dropped Dec 16: date passed, no topic, and the list is capped at 15)
   ("$500 extra this month. Jay has 5 ideas. Maya has 1." used Dec 20 in d20_reel1, deleted)
@@ -45,6 +45,14 @@ BASELINE (big model only, all cartoon Reels Dec 1 to Dec 19, 2026, recorded Dec 
 - 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-20 8:13 PM (build for Dec 21, Sonnet worker + Opus reviewer)
+- Source: no Chrome notes read this run; ideas from NEXT HOOKS (Dec 14 countdown hit) and the Dec 19 INSIGHTS lesson (relatable moment first, figure second).
+- TRIAL OFF 2026-12-20 (8:13 PM recheck): graph.facebook.com still refused (proxy 403). Dec 21 7 PM Reel scheduled the normal way in GoHighLevel.
+- FAMOUS FIGURE SOURCE (Reel 2, Madam C.J. Walker, Sarah Breedlove, died 1919): PBS, African Americans: Many Rivers to Cross, 100 Amazing Facts, https://www.pbs.org/wnet/african-americans-many-rivers-to-cross/history/100-amazing-facts/madam-walker-the-first-black-american-woman-to-be-a-self-made-millionaire : "Living on $1.50 a day as a laundress and cook, Sarah struggled to send Lelia to school, and did." Also https://www.biography.com/business-leaders/madam-cj-walker : washerwoman earning $1.50 a day, enough to send her daughter to the city's public schools. The Reel states only those facts; the pay-first habit is Lily's takeaway, and the Reel says "We don't know her method". No quotes from her.
+- IDEAS USED: (1) NEXT HOOK countdown, now 11 days (Dec 21 to Jan 1): Jay's balance $2,400 minus $1,630 due Jan 1 to 10 = $770 real number; send to a friend. (2) Lily $212, $85 school fee, pay the important thing first, $127 left; ends with the question "What gets paid first in your house?". Hook bank: Reel 1 H07, Reel 2 H08. Spoken CTA Comment CLASS on both. All other numbers are story arithmetic.
+- REVIEW 2026-12-20 Reels: 8 items, approved round 1: 3 (3 Stories), round 2: 5 (2 specs, 2 caption sets, covers), round 3: 0, Opus wrote: 0
+- Second check 2026-12-20 (Opus reviewer): 11 lines fixed (11 not 10 days, stake in the Reel 1 hook, scene 2 matches step 1, question moved to Reel 2 only; banned word "job" removed from speech, on-screen text and caption; Walker habit no longer attributed to her; Reel 2 tag and cover lead with Lily; "St. Louis" dropped), sticky 8/9 and 8/9, jury Reel 1 yes/yes/yes, Reel 2 yes/yes/yes.
 
 ## 2026-12-20 (8:13 AM run, cloud)
 - TRIAL OFF 2026-12-20: graph.facebook.com still refused by this task's cloud network settings (proxy HTTP 403, host not allowed). Today's 7 PM Reel is already scheduled the normal way in GoHighLevel.
@@ -127,7 +135,7 @@ Read-only browsing from the @phoenix_financial_partners login. Notes are in our 
 - MINDSET Dec 15 (plans, words and actions pointing the same way) not used: a mindset Reel ran Dec 15 and the rule says never 2 days in a row. Good fit with "say vs spend" from Dec 17.
 - AUDIO: none read today. Our own synthesized beds (engine/music.py, no licensing needed); Dec 16 uses bounce and lift (Dec 15 used bright, rise).
 - FAMOUS FIGURE SOURCE (Reel 1, Benjamin Franklin, died 1790): his letter to Madame Brillon, Nov 10, 1779 ("The Whistle"), Founders Online, National Archives, https://founders.archives.gov/documents/Franklin/01-31-02-0041 . Documented there: at seven he gave his pocket of halfpence for a whistle; his brothers, sisters and cousins said he gave four times what it was worth; later, when tempted to buy something unnecessary, he told himself "Do not give too much for the Whistle". He speaks only that real line in the Reel, the narrator tells the rest.
-- NOT USED: Madam C.J. Walker's $1.50 a day wage; the museum page we opened has no wage figure, so find a source that states it before using it.
+- Walker's $1.50 a day wage is now sourced (Dec 20 build, see the 2026-12-20 8:13 PM entry).
 - IDEAS USED: (1) new test, Jay's $60 gift that was $15 online, tied to Franklin's whistle, 3 check steps, built to send to a friend, question in the caption ("What was your whistle?"). (2) NEXT HOOK from the Dec 9 hit: Maya's $1,450 check split 3 ways by lunch, the third spot is fun, calm offer "Comment PLAN and I'll message you".
 - All other numbers are story arithmetic ($60 / $15, $1,000 + $150 + $300 = $1,450, $150 x 26 = $3,900); no statistics.
 - Second check 2026-12-15 (fresh reviewer subagent): 14 lines fixed (third jar label hidden until it's named so the twist holds, Jay's question reworded, "check" added to the payday hook, 4 times line shortened so it lands sooner, cover says paid 4X instead of overpaid 4X, Story lines that assumed you knew Jay), 0 cut; 2 suggestions skipped because the wording is Ardalan approved (trust line, on screen PLAN line). Sticky scores 8/9, 7/9.

@@ -1,0 +1,183 @@
+{
+ "id": "d21_reel1_real_number_story",
+ "category": "general",
+ "topic": "balance-minus-bills-due",
+ "hook_style": "fast-countdown",
+ "hook_id": "H07",
+ "music": {
+  "mood": "bright",
+  "seed": 211
+ },
+ "source": "Story arithmetic only: $1,100 + $330 + $200 = $1,630; $2,400 minus $1,630 = $770. No outside statistic.",
+ "hook3": {
+  "context": "Jay's checking says $2,400 and he feels fine.",
+  "lean": "January 1st is 11 days away: rent, car, card.",
+  "flip": "Maya: that's not your number.",
+  "duh": "A balance that looks safe but isn't is a thing everyone has felt; the real number stays hidden until the last scene.",
+  "payoff": "Last scene: $2,400 minus $1,630 = $770 is the real spare number."
+ },
+ "novelty": {
+  "reveal": "Your balance is not your spare money: subtract what's due in the first 10 days of January.",
+  "contrast": "Most people read the balance as what they can spend.",
+  "clock": "11 days to January 1st, when rent, car and card are due.",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$2,400 in checking, rent, car and card due in 11 days.",
+  "question": "What is Jay's real spare number?",
+  "fake": "The balance looks big enough, so he feels fine.",
+  "rehook": "Maya: 'Three steps, two minutes.'"
+ },
+ "arc": {
+  "s70": "Jay with $2,400 and the countdown on screen from frame 0",
+  "s90": "Maya says it's not his number by about 6 s",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "caption": "Jay's checking says $2,400. Rent, car, card hit Jan 1st. 11 days.\n\n1. List what's due Jan 1 to 10.\n2. Add it up.\n3. Subtract it from your balance.\n\nRent $1,100 + car $330 + card $200 = $1,630. Jay's real number: $770.\n\nNo product talk, just the habit.\nSave this for later.\n\nSend this to the friend who checks the balance first.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #newyearmoney #moneyhabits #budgeting #atlanta #duluthga #suwaneega #johnscreekga\n#ArdalanKarbasyoun",
+ "caption_fb": "Jay's checking says $2,400. Rent, car, card hit Jan 1st. 11 days.\n\n1. List what's due Jan 1 to 10.\n2. Add it up.\n3. Subtract it from your balance.\n\nRent $1,100 + car $330 + card $200 = $1,630. Jay's real number: $770.\n\nNo product talk, just the habit.\nSave this for later.\n\nSend this to the friend who checks the balance first.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #newyearmoney #moneyhabits #budgeting #atlanta #duluthga #suwaneega #johnscreekga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "11 DAYS LEFT",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "Jay's checking: $2,400. He feels fine.",
+     "hl": [
+      "$2,400."
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "card",
+     "bg": "good"
+    },
+    {
+     "text": "Rent, car, card hit Jan 1st. 11 days.",
+     "hl": [
+      "11"
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "calendar"
+    },
+    {
+     "text": "Maya: \"That's not your number.\"",
+     "hl": [
+      "number."
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "question",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Jay's checking says twenty-four hundred."
+    },
+    {
+     "spk": "N",
+     "say": "Rent, car, card hit in eleven days."
+    },
+    {
+     "spk": "N",
+     "say": "Maya says that's not his number."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "bill",
+   "label": "RENT, CAR, CARD",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Twenty-four hundred. Right there."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Rent, car, card. Due January first to tenth."
+    },
+    {
+     "spk": "JAY",
+     "say": "Oh. So what's my number?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "bill"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. List what's due January first to tenth.",
+     "show": "1. List what's due Jan 1 to 10."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Add it up. Sixteen thirty.",
+     "show": "2. Add it up: $1,630"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Subtract it from your balance.",
+     "show": "3. Subtract it from your balance."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "$2,400 minus $1,630."
+    },
+    {
+     "text": "Real number: $770.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Know a friend who checks the balance first? Send this.",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Seven seventy. Not twenty-four hundred.",
+     "show": "$770. Not $2,400."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow for Jay's next one."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "$2,400 in checking. Real number: ?",
+  "gold": "Real number",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ }
+}

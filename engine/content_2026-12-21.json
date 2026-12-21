@@ -1,0 +1,42 @@
+{
+ "stories": [
+  {
+   "id": "d21_story1_question",
+   "category": "general",
+   "tag": "QUICK PICK",
+   "tag_color": "orange",
+   "text": "11 days to January. Do you know what's due on the 1st?",
+   "hl": [
+    "1st?"
+   ],
+   "size": 60,
+   "sub": "Reply yes or no."
+  },
+  {
+   "id": "d21_story2_tip",
+   "category": "saving",
+   "tag": "MONDAY TIP",
+   "tag_color": "green",
+   "text": "Your balance minus the bills due this week is your real number.",
+   "hl": [
+    "real"
+   ],
+   "size": 60,
+   "sub": "Takes two minutes tonight."
+  },
+  {
+   "id": "d21_story3_cta",
+   "category": "general",
+   "tag": "WHEN YOU'RE READY",
+   "tag_color": "orange",
+   "text": "Not sure what's really yours to spend?",
+   "hl": [
+    "yours"
+   ],
+   "size": 60,
+   "sub": "Free seat at our next money class.",
+   "cta": "Comment CLASS on today's Reel",
+   "logo": true
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "d21_reel2_walker_pay_first_story",
+ "category": "protection",
+ "topic": "pay-the-important-thing-first",
+ "hook_style": "fast-famous-figure",
+ "hook_id": "H08",
+ "music": {
+  "mood": "warm",
+  "seed": 212
+ },
+ "source": "Madam C.J. Walker (Sarah Breedlove, died 1919). PBS, African Americans: Many Rivers to Cross, '100 Amazing Facts', https://www.pbs.org/wnet/african-americans-many-rivers-to-cross/history/100-amazing-facts/madam-walker-the-first-black-american-woman-to-be-a-self-made-millionaire : 'Living on $1.50 a day as a laundress and cook, Sarah struggled to send Lelia to school, and did.' Also biography.com/business-leaders/madam-cj-walker: washerwoman earning $1.50 a day, enough to send her daughter to the city's public schools. Story numbers: $212 minus $85 = $127.",
+ "hook3": {
+  "context": "Lily has $212 left and an $85 school fee due Friday.",
+  "lean": "The school fee always gets paid last, after everything else.",
+  "flip": "Madam Walker, a laundress, earned $1.50 a day, and her daughter still went to school.",
+  "duh": "A parent's squeeze plus a $1.50 a day comparison makes people ask how.",
+  "payoff": "Last scene: pay the school fee first, $85 paid, $127 left."
+ },
+ "novelty": {
+  "reveal": "Pay the important thing the day the check lands, before the week spends it.",
+  "contrast": "Most people pay the important thing last, with whatever is left.",
+  "clock": "The $85 fee is due Friday.",
+  "proof": "PBS, African Americans: Many Rivers to Cross; biography.com (Walker earned $1.50 a day and sent her daughter to school)"
+ },
+ "loop": {
+  "stakes": "$212 left, $85 school fee due Friday.",
+  "question": "How does Lily cover it and still have a week?",
+  "fake": "Paying it last feels natural; paying it first feels like it leaves too little.",
+  "rehook": "Lily: 'Is there a method?'"
+ },
+ "arc": {
+  "s70": "Lily, $212 and the $85 fee on screen from frame 0",
+  "s90": "Walker's $1.50 a day by about 7 s",
+  "peaks": [
+   3,
+   7,
+   11,
+   16,
+   21,
+   26
+  ]
+ },
+ "caption": "Lily has $212 left and an $85 school fee due Friday.\n\nMadam C.J. Walker, born Sarah Breedlove, lived on $1.50 a day as a laundress and cook, and still sent her daughter Lelia to school (source: PBS, African Americans: Many Rivers to Cross).\n\n1. Name the one thing that matters most this week.\n2. Pay it the day your check lands.\n3. Spend from what's left.\n\nNo product talk, just the habit.\nSave this for later.\n\nWhat gets paid first in your house? Tell us below.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #madamcjwalker #atlanta #duluthga #suwaneega #johnscreekga\n#ArdalanKarbasyoun",
+ "caption_fb": "Lily has $212 left and an $85 school fee due Friday.\n\nMadam C.J. Walker, born Sarah Breedlove, lived on $1.50 a day as a laundress and cook, and still sent her daughter Lelia to school (source: PBS, African Americans: Many Rivers to Cross).\n\n1. Name the one thing that matters most this week.\n2. Pay it the day your check lands.\n3. Spend from what's left.\n\nNo product talk, just the habit.\nSave this for later.\n\nWhat gets paid first in your house? Tell us below.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #madamcjwalker #atlanta #duluthga #suwaneega #johnscreekga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "LILY",
+   "tag": "DUE FRIDAY",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "Lily: $212 left. School fee: $85, due Friday.",
+     "hl": [
+      "$212",
+      "$85,"
+     ],
+     "who": "LILY",
+     "mood": "shock",
+     "item": "bill",
+     "bg": "bad"
+    },
+    {
+     "text": "The fee always gets paid last.",
+     "hl": [
+      "last."
+     ],
+     "who": "LILY",
+     "mood": "sad",
+     "item": "piggy"
+    },
+    {
+     "text": "Madam Walker: laundress, $1.50 a day.",
+     "hl": [
+      "$1.50"
+     ],
+     "who": "WALKER",
+     "mood": "happy",
+     "item": "question",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Lily: two twelve left. Fee, eighty-five."
+    },
+    {
+     "spk": "N",
+     "say": "Always paid last."
+    },
+    {
+     "spk": "N",
+     "say": "Madam Walker earned a dollar fifty a day."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "WALKER",
+    "LILY"
+   ],
+   "mood": "happy",
+   "item": "question",
+   "label": "MADAM C.J. WALKER",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Her daughter still went to school."
+    },
+    {
+     "spk": "LILY",
+     "say": "How?"
+    },
+    {
+     "spk": "N",
+     "say": "We don't know her method. Try this: pay the important thing first."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "LILY",
+   "items": [
+    "piggy",
+    "bill"
+   ],
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "One. Name what matters most.",
+     "show": "1. Name the one thing that matters most."
+    },
+    {
+     "spk": "LILY",
+     "say": "Two. Pay it when your check lands.",
+     "show": "2. Pay it the day your check lands."
+    },
+    {
+     "spk": "LILY",
+     "say": "Three. Spend what's left.",
+     "show": "3. Spend from what's left."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "LILY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "School fee paid first: $85."
+    },
+    {
+     "text": "Still $127 left.",
+     "hl": true
+    }
+   ],
+   "cta_top": "What gets paid first in your house?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "Eighty-five paid. A hundred twenty-seven left.",
+     "show": "$85 paid. $127 left."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "$212 left. $85 due Friday.",
+  "gold": "$85",
+  "name": "",
+  "who": "LILY",
+  "mood": "shock"
+ }
+}
