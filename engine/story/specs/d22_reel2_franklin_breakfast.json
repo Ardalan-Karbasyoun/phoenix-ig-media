@@ -1,0 +1,185 @@
+{
+ "id": "d22_reel2_franklin_breakfast_story",
+ "category": "debt",
+ "topic": "small-things-wait-for-payday",
+ "hook_style": "fast-famous-figure",
+ "hook_id": "H11",
+ "music": {
+  "mood": "bounce",
+  "seed": 223
+ },
+ "source": "Poor Richard, 1739 (Franklin Papers, Founders Online, https://founders.archives.gov/documents/Franklin/01-02-02-0046): printed line 'Rather go to bed supperless, than run in debt for a Breakfast.' Franklin speaks no lines in the Reel; the line is shown on screen as printed in the almanac. Story numbers: $19 x 4 = $76.",
+ "hook3": {
+  "context": "Jay says 'it's just $19, put it on the card' for the fourth breakfast this week.",
+  "lean": "Four breakfasts is $76 on the card.",
+  "flip": "A 1739 almanac Franklin printed had a rule for exactly this.",
+  "duh": "Nobody expects a 1739 almanac to have a line about breakfast on the card.",
+  "payoff": "Last scene: Jay's new rule, small things wait for payday, and next week's $76 stays put."
+ },
+ "novelty": {
+  "reveal": "A 1739 almanac already had a line about running up a tab for breakfast.",
+  "contrast": "Small purchases feel too small to count, but four of them is $76.",
+  "clock": "Payday is Friday, 3 days away.",
+  "proof": "Poor Richard, 1739, Franklin Papers (Founders Online)"
+ },
+ "loop": {
+  "stakes": "4 breakfasts on the card, $76, payday not until Friday.",
+  "question": "What did the almanac say, and what is Jay's new rule?",
+  "fake": "It's just $19 feels harmless; the line says otherwise.",
+  "rehook": "Jay: 'For a breakfast?'"
+ },
+ "arc": {
+  "s70": "Jay at the counter, card out, $19 on screen from frame 0",
+  "s90": "the 1739 almanac line by about 7 s",
+  "peaks": [
+   3,
+   7,
+   11,
+   16,
+   21,
+   26
+  ]
+ },
+ "caption": "Jay: \"It's just $19, put it on the card.\" Fourth breakfast this week. That's $76.\n\nThe 1739 Poor Richard's Almanack, printed by Benjamin Franklin, carried this line: \"Rather go to bed supperless, than run in debt for a Breakfast.\" (source: Founders Online, Franklin Papers)\n\n1. Before you tap, ask: can I pay for this today?\n2. If not, it waits.\n3. Put a date on it in your phone.\n\nNo product talk, just the habit.\nSave this for later.\n\nSend this to the friend who says \"it's just $19.\"\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #benjaminfranklin #payday #atlanta #duluthga #suwaneega #johnscreekga\n#ArdalanKarbasyoun",
+ "caption_fb": "Jay: \"It's just $19, put it on the card.\" Fourth breakfast this week. That's $76.\n\nThe 1739 Poor Richard's Almanack, printed by Benjamin Franklin, carried this line: \"Rather go to bed supperless, than run in debt for a Breakfast.\" (source: Founders Online, Franklin Papers)\n\n1. Before you tap, ask: can I pay for this today?\n2. If not, it waits.\n3. Put a date on it in your phone.\n\nNo product talk, just the habit.\nSave this for later.\n\nSend this to the friend who says \"it's just $19.\"\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #benjaminfranklin #payday #atlanta #duluthga #suwaneega #johnscreekga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "JUST $19",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "Jay: \"It's just $19. Put it on the card.\"",
+     "hl": [
+      "$19."
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "card",
+     "bg": "bad"
+    },
+    {
+     "text": "Fourth breakfast this week. $76.",
+     "hl": [
+      "$76."
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "food"
+    },
+    {
+     "text": "Franklin printed a rule for this. 1739.",
+     "hl": [
+      "1739"
+     ],
+     "who": "FRANKLIN",
+     "mood": "think",
+     "item": "question",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Just nineteen. On the card."
+    },
+    {
+     "spk": "N",
+     "say": "Fourth breakfast. Seventy-six dollars."
+    },
+    {
+     "spk": "N",
+     "say": "Franklin printed a rule for this."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "FRANKLIN",
+    "JAY"
+   ],
+   "mood": "think",
+   "item": "question",
+   "label": "POOR RICHARD, 1739",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "Rather go to bed supperless, than run in debt for a breakfast.",
+     "show": "\"Rather go to bed supperless, than run in debt for a Breakfast.\""
+    },
+    {
+     "spk": "JAY",
+     "say": "For a breakfast?"
+    },
+    {
+     "spk": "N",
+     "say": "So Jay made a rule."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "items": [
+    "card",
+    "calendar",
+    "piggy"
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Can I pay for this today?",
+     "show": "1. Before you tap, ask: can I pay for this today?"
+    },
+    {
+     "spk": "JAY",
+     "say": "If not, it waits.",
+     "show": "2. If not, it waits."
+    },
+    {
+     "spk": "JAY",
+     "say": "Put a date on it.",
+     "show": "3. Put a date on it in your phone."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Small things wait for payday."
+    },
+    {
+     "text": "Next week's $76 stays put.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Send this to the friend who says \"it's just $19.\"",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Small things wait for payday.",
+     "show": "Next week's $76 stays put."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "\"It's just $19.\" Four times.",
+  "gold": "$19",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ }
+}

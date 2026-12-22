@@ -1,0 +1,42 @@
+{
+ "stories": [
+  {
+   "id": "d22_story1_question",
+   "category": "saving",
+   "tag": "QUICK PICK",
+   "tag_color": "orange",
+   "text": "How many apps do you pay for each month? Guess before you check.",
+   "hl": [
+    "Guess"
+   ],
+   "size": 60,
+   "sub": "Reply with a number."
+  },
+  {
+   "id": "d22_story2_tip",
+   "category": "saving",
+   "tag": "TUESDAY TIP",
+   "tag_color": "green",
+   "text": "Open last month's charges and mark what you didn't use.",
+   "hl": [
+    "didn't"
+   ],
+   "size": 60,
+   "sub": "Takes three minutes tonight."
+  },
+  {
+   "id": "d22_story3_cta",
+   "category": "general",
+   "tag": "WHEN YOU'RE READY",
+   "tag_color": "orange",
+   "text": "Not sure what you're paying for?",
+   "hl": [
+    "paying"
+   ],
+   "size": 60,
+   "sub": "Free seat at our next money class.",
+   "cta": "Comment CLASS on today's Reel",
+   "logo": true
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "d22_reel1_three_apps_story",
+ "category": "saving",
+ "topic": "three-apps-keep-the-one-you-miss",
+ "hook_style": "fast-pick-one",
+ "hook_id": "H02",
+ "music": {
+  "mood": "bright",
+  "seed": 222
+ },
+ "source": "Story numbers only: $12 + $16 + $13 = $41 a month; $41 x 12 = $492 a year; drop $29 a month = $348 a year.",
+ "hook3": {
+  "context": "Marcus pays $41 a month for 3 apps and opened each one once.",
+  "lean": "That adds up to $492 a year.",
+  "flip": "Maya says keep one, and don't pick it by price.",
+  "duh": "A $492 cost with a pick-one question: viewers want to know which one and why not the cheapest.",
+  "payoff": "Last scene: Marcus keeps the one he'd miss, music for $12, and drops $29 a month."
+ },
+ "novelty": {
+  "reveal": "Pick the one you'd miss, not the cheapest.",
+  "contrast": "Most people cut the priciest one, or drop nothing.",
+  "clock": "The 3 charges hit again on Jan 1, 10 days away.",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$41 a month, 3 apps opened once each, $492 a year.",
+  "question": "Which one does Marcus keep?",
+  "fake": "Keep the cheapest, or cut the priciest. Maya says neither.",
+  "rehook": "Marcus: 'Then what?'"
+ },
+ "arc": {
+  "s70": "Marcus, $41 and 3 apps on screen from frame 0",
+  "s90": "$492 a year by about 5 s, Maya's pick-by-missing rule by 8 s",
+  "peaks": [
+   3,
+   6,
+   9,
+   14,
+   19,
+   24
+  ]
+ },
+ "caption": "Marcus pays $41 a month for 3 apps. He opened each one once. That's $492 a year.\n\n1. Open last month's charges.\n2. Mark the apps you opened this month.\n3. Keep the one you'd miss. Drop the rest.\n\nNo product talk, just the habit.\nSave this for later.\n\nWhich one stays? Comment ONE word: MUSIC, MOVIES or GYM.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #subscriptions #atlanta #duluthga #lawrencevillega #bufordga\n#ArdalanKarbasyoun",
+ "caption_fb": "Marcus pays $41 a month for 3 apps. He opened each one once. That's $492 a year.\n\n1. Open last month's charges.\n2. Mark the apps you opened this month.\n3. Keep the one you'd miss. Drop the rest.\n\nNo product talk, just the habit.\nSave this for later.\n\nWhich one stays? Comment ONE word: MUSIC, MOVIES or GYM.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #subscriptions #atlanta #duluthga #lawrencevillega #bufordga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MARCUS",
+   "tag": "JAN 1: $41 AGAIN",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "Marcus pays $41 a month for 3 apps.",
+     "hl": [
+      "$41"
+     ],
+     "who": "MARCUS",
+     "mood": "shock",
+     "item": "phone",
+     "bg": "bad"
+    },
+    {
+     "text": "He opened each one once. $492 a year.",
+     "hl": [
+      "$492"
+     ],
+     "who": "MARCUS",
+     "mood": "sad",
+     "item": "card"
+    },
+    {
+     "text": "Maya: Keep one. Don't pick by price.",
+     "hl": [
+      "one."
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "question",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "Forty-one dollars a month. Three apps."
+    },
+    {
+     "spk": "N",
+     "say": "He opened each one once."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Keep one. Don't pick by price."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "MAYA",
+    "MARCUS"
+   ],
+   "mood": "think",
+   "item": "question",
+   "label": "WHICH ONE STAYS?",
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "The cheapest one, right?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Nope. The one you'd miss by Friday."
+    },
+    {
+     "spk": "MARCUS",
+     "say": "Okay. How?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "phone",
+    "card",
+    "calendar"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Open last month's charges.",
+     "show": "1. Open last month's charges."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Mark what you opened.",
+     "show": "2. Mark the apps you opened this month."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Keep the one you'd miss.",
+     "show": "3. Keep the one you'd miss."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "MARCUS",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Marcus keeps music: $12."
+    },
+    {
+     "text": "Drops $29. That's $348 a year.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Which one stays? One word below.",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "I'm keeping music. Twelve dollars. I drop twenty-nine a month.",
+     "show": "Keeps $12. Drops $29 a month."
+    },
+    {
+     "spk": "N",
+     "say": "Music, movies or gym? Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "$41 a month. Opened once.",
+  "gold": "$41",
+  "name": "",
+  "who": "MARCUS",
+  "mood": "shock"
+ }
+}

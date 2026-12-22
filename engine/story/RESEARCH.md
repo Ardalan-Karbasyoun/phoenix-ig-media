@@ -19,7 +19,7 @@ BASELINE (big model only, all cartoon Reels Dec 1 to Dec 19, 2026, recorded Dec 
 - 2026-12-16, from HIT d13_reel1_pay_later_story (IG 310): "Jay said he has 2 pay later plans. Maya counted 7." (use from Dec 19)
   (Dec 17: dropped the 2 raise hooks (the Dec 14 raise Reel missed, IG 117) and "$154 left my account" to stay at 15)
 - 2026-12-17, from HIT d15_reel3_cut_first_short_story (IG 315 vs 14 day median about 200): "$90 a month for January. Lily can cut 1 of 4 things. Which one?" (use from Dec 21)
-- 2026-12-17, from HIT d15_reel3_cut_first_short_story: "Marcus pays for 3 apps he opened once this month. Which 1 stays?" (use from Dec 21)
+  ("Marcus pays for 3 apps he opened once" used Dec 22 in d22_reel1 as "$41 a month for 3 apps", deleted)
 - 2026-12-17, from HIT d15_reel3_cut_first_short_story: "Rose found $45 a month. Gym, phone or TV: which would you drop?" (use from Dec 22)
   (Dec 18: "My $3,400 paycheck paused" used in d19_reel1, deleted; the 2 Dec 12 payday split hooks dropped for the 3 newer split hooks below, cap 15)
 - 2026-12-18, from HIT d16_reel2_before_lunch_story (IG 301): "Maya's $1,450 check lands Friday. Jay's is gone by Monday. Hers is in 3 places." (use from Dec 23, split topic)
@@ -27,6 +27,8 @@ BASELINE (big model only, all cartoon Reels Dec 1 to Dec 19, 2026, recorded Dec 
 - 2026-12-18, from HIT d16_reel2_before_lunch_story: "Lily splits her $1,600 check before she opens one app. Takes 4 minutes." (use from Dec 24)
 
 ## LESSONS (newest 20)
+- 2026-12-21, MISS d19_reel1_paycheck_paused_story ("Marcus's $3,400 paycheck paused. Which bill goes first?", IG 85, FB 10, 4s avg): TOPIC. A paused paycheck is a worry with nothing for the viewer to pick or send; "which one stays/which two" formats with a small $ cost beat it. Keep the pick-one shape and a cost they feel.
+- 2026-12-21, MISS d19_reel2_carnegie_number_story ("$0 saved. Jay's 2027 goal: be better with money.", IG 38, 2s avg): HOOK. A $0 confession with a vague goal has no cost this month, same flaw as the 30 goals Reel; 7 PM Jay and famous figure Reels keep stalling under 130.
 - 2026-12-19, MISS d17_reel1_ledger_a_story ("Jay spent $212. Family got $0.", IG 13, 1 past 3s): TOPIC + REACH. A guilt number (money that should have gone to family) makes people look away, and reach stalled under 20 views, like the Dec 18 7 PM Franklin Reel (IG 18). Famous figure Reels need a relatable everyday moment first, the figure second.
 - 2026-12-19, MISS d17_reel2_two_weeks_story ("Jay set 30 money goals. 2 weeks left. Finished: 0.", IG 148, 27 past 3s): HOOK. A count of goals has no cost the viewer feels (same flaw as the 31 balance checks); attach a $ amount the character lost or needs.
 - 2026-12-18, MISS d16_reel1_whistle_story ("I paid $60 for a gift. It was $15 online.", IG 298, 3s avg, 0 likes): HOOK. A $45 overpay on one gift is a small private stake that viewers shrug at; the number needs a cost they would feel this month (a late bill, a short week).
@@ -45,6 +47,19 @@ BASELINE (big model only, all cartoon Reels Dec 1 to Dec 19, 2026, recorded Dec 
 - 2026-12-10, MISS d7_reel2_pay_first_story ("Same $3,000 paycheck. Two different years.", 143 views, 0:02 watch): HOOK. An abstract side by side opener has no person and no pain; open on a character's confession with the number in it instead.
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
+
+## 2026-12-21 8:13 PM (build for Dec 22, Sonnet worker + Opus reviewer)
+- Source: the Chrome chores Dec 21 7:23 PM entry (RESEARCH, AUDIO, MINDSET, INSIGHTS, CREATOR STUDY). No new 3x outliers; herfirst100k "pick two" still 5.2x (our words: a pick-one list wins) and a one word comment ask got 715 comments. Test this week: idea f, a one word comment ask on a 12:30 Reel (Reel 1 asks "Which one stays? One word: MUSIC, MOVIES or GYM").
+- TRIAL OFF 2026-12-21 (8:13 PM recheck): graph.facebook.com still refused (proxy 403). Dec 22 7 PM Reel scheduled the normal way in GoHighLevel.
+- INSIGHTS: 12:30 slot keeps winning on IG (266, 262, 299); 7 PM Jay Reels under 130. Dec 21 12:30 only 50 IG in 7 hours.
+- 3-DAY REVIEW (Reels published Dec 19; HIT line about 300): Marcus paycheck paused IG 85 = MISS, Jay $0 saved IG 38 = MISS. LESSONS above. No HIT, no new NEXT HOOKS. No hook score rows (empty table, built before bank use).
+- FAMOUS FIGURE SOURCE (Reel 2, Benjamin Franklin, died 1790): Poor Richard, 1739, Franklin Papers, Founders Online, https://founders.archives.gov/documents/Franklin/01-02-02-0046 : printed line "Rather go to bed supperless, than run in debt for a Breakfast." Shown on screen as printed, attributed to the almanac Franklin printed, Franklin speaks no lines, no name on the cover.
+- IDEAS USED: (1) NEXT HOOK from the Dec 17 hit, now $41 a month for 3 apps ($12 + $16 + $13, $492 a year, keep music $12, drop $29 = $348 a year), pick-one question Reel, one word comment ask. (2) Overheard line "It's just $19, put it on the card" (4 x $19 = $76) then the 1739 almanac line, Jay's own rule small things wait for payday, send to a friend. Reel 2 not from NEXT HOOKS: it is the day's famous figure Reel and the NEXT HOOKS left do not fit one.
+- money message: Reel 1 simple spending rules; Reel 2 spending habit before payday. No mindset piece today (Dec 15 and Dec 20 are in the 7 day window).
+- AUDIO: our own synthesized beds, Reel 1 bright (seed 222), Reel 2 bounce (seed 223).
+- Hook bank: Reel 1 H02, Reel 2 H11. Story numbers only; the only outside fact is the Franklin almanac line.
+- REVIEW 2026-12-21 Reels: 7 items, approved round 1: 5 (Reel 2 captions, 3 Stories), round 2: 2 (Reel 1 spec, Reel 2 spec), round 3: 0, Opus wrote: 0
+- Second check 2026-12-21 (Opus reviewer): 11 lines fixed (both Reels were over 30 s by word count so lines cut, Reel 1 tag "10 DAYS LEFT" replaced by "JAN 1: $41 AGAIN", Reel 2 answer no longer given in scene 2, "$76 stays put" changed to next week's $76, FRANKLIN name removed from the cover), sticky 7/9 and 8/9, jury Reel 1 yes/yes/yes, Reel 2 yes/yes/yes after fixes. Real lengths 29.1 s and 24.5 s, HOOK CHECK OK 6.8 s and 6.9 s.
 
 ## 2026-12-20 8:13 PM (build for Dec 21, Sonnet worker + Opus reviewer)
 - Source: no Chrome notes read this run; ideas from NEXT HOOKS (Dec 14 countdown hit) and the Dec 19 INSIGHTS lesson (relatable moment first, figure second).
