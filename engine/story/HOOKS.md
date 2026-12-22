@@ -18,6 +18,7 @@ Status "resting" = skip until the date shown. Add one new pattern each Monday (f
 | H10 | The one-minute fix | "One thing to do on payday before you spend a dollar." | active |
 | H11 | Overheard line | "'I'll start saving when I make more.' Here's the catch." | active |
 | H12 | Myth vs. habit | "Budgets don't fail. Calendars do." | active |
+| H13 | One word pick: a pick-one question where the answer is a single word | "Which one stays? Music, movies or gym. One word." | active (added Dec 21 from research) |
 
 ## Score table (fill after each 3-day review)
 | date | reel | hook_id | 3s hold | avg watch | views |

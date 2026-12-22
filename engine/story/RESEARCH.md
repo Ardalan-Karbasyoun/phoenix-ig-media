@@ -48,6 +48,11 @@ BASELINE (big model only, all cartoon Reels Dec 1 to Dec 19, 2026, recorded Dec 
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
+## 2026-12-21 WEEKLY (Monday, W1 and W2, copied from "Reel research notes")
+- CREATOR STUDY: same five accounts (herfirst100k, your.richbff, personalfinanceclub, breakyourbudget, thebudgetmom). The only real outlier in their last 10 is a pick two list (5.2x). The strongest comment getter asks for ONE word (715 comments on 716 likes). TEST this week: idea f, a one word comment ask on a 12:30 Reel (Dec 22 Reel 1).
+- PINS: not done, Instagram on the web shows no pin option. Top 3 of Dec 7 to 20 by IG views would be: Dec 11 "20 days left in 2026" (589), Dec 13 "holiday bonus: $1,000 now or $100 a month" (551), Dec 14 "left town 5 days, 3 bills late" (366).
+- WEEKLY ARCHIVE (week Dec 7 to 13): Facebook page archived the 3 weakest (Rose's confession IG 32, $65 store membership IG 35, Jay "I'll start saving next year" IG 48; 5 copies). Instagram web has no Archive option, listed for Ardalan.
+
 ## 2026-12-21 8:13 PM (build for Dec 22, Sonnet worker + Opus reviewer)
 - Source: the Chrome chores Dec 21 7:23 PM entry (RESEARCH, AUDIO, MINDSET, INSIGHTS, CREATOR STUDY). No new 3x outliers; herfirst100k "pick two" still 5.2x (our words: a pick-one list wins) and a one word comment ask got 715 comments. Test this week: idea f, a one word comment ask on a 12:30 Reel (Reel 1 asks "Which one stays? One word: MUSIC, MOVIES or GYM").
 - TRIAL OFF 2026-12-21 (8:13 PM recheck): graph.facebook.com still refused (proxy 403). Dec 22 7 PM Reel scheduled the normal way in GoHighLevel.
