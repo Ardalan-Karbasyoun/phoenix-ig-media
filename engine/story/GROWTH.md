@@ -92,6 +92,17 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
    LOG in RESEARCH.md: "training idea [training date]: [lesson in a few words], Reel [id]", or "no training idea fits [date]". In post_log.csv keep the Reel's normal category and write "training" in its perf note,
    so the 3-day review can compare the 3-second hold and average watch of training stories with the other Reels.
    The C5b reviewer checks this rule too.
+23. TIKTOK (Ardalan asked for this himself, Dec 22, 2026: put the Reels on TikTok too, each ending "come follow us on Instagram"). This is the new platform Ardalan asked for, so the task's
+   "no new platforms until Ardalan asks" line does not stop it. TikTok Reels only: no Live, no TikTok Stories, no trial Reels.
+   SWITCH: at each build, call GoHighLevel get-account. No active account with platform "tiktok": skip this rule silently. It starts by itself on the first build after Ardalan connects TikTok.
+   More than one TikTok account: use phoenixfinancialpartners; if that is not one of them, add one line to "Ardalan alerts" and skip.
+   VERSION: for every Reel that passed C5b, run python3 engine/story/tiktok_version.py SPEC /tmp/ID_tiktok.json. It changes only the last spoken line, the end card and the caption
+   (saved as "caption_tiktok"). Never write a TikTok ending by hand. The C5b reviewer checks caption_tiktok in the same batch.
+   BUILD: python3 engine/story/build.py /tmp/ID_tiktok.json media/DATE/ID_tiktok.mp4 --logo engine/logo_emblem.png, look at the end card, use the Instagram cover JPG, push with C7, wait for HTTP 200.
+   SCHEDULE: one create-post per Reel for the TikTok account id only, at that Reel's Instagram slot time (also when Instagram gets it as a trial): type "reel", the C8 media fields with the _tiktok.mp4 URL,
+   summary = caption_tiktok, tiktokPostDetails {privacyLevel "PUBLIC_TO_EVERYONE", enableComment true, enableDuet false, enableStitch false, videoDisclosure true, promoteYourBrand true,
+   promoteOtherBrand false}, idempotencyKey "pfp-tt-DATE-<id>". Log it in post_log.csv as type "reel-tiktok".
+   CHECK: at each build, look at the TikTok posts of the last 48 hours; repost a failed one once. TikTok disconnected or failing: one "Ardalan alerts" line a day, and never hold back Instagram or Facebook for it.
 Rules 10 to 15 apply to new Reels only. Leave Reels that are already scheduled as they are. Crossposting to Facebook and the pace of 3 Reels a day stay the same.
 
 ## Approved by Ardalan (Dec 2, 2026, 11:36 PM)
