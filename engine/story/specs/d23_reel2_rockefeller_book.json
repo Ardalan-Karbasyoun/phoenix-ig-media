@@ -1,0 +1,185 @@
+{
+ "id": "d23_reel2_rockefeller_book_story",
+ "category": "general",
+ "topic": "where-did-it-go-write-it-down",
+ "hook_style": "fast-famous-figure",
+ "hook_id": "H06",
+ "music": {
+  "mood": "bounce",
+  "seed": 232
+ },
+ "source": "John D. Rockefeller, Random Reminiscences of Men and Events (1909), chapter II, https://gutenberg.org/cache/epub/17090/pg17090-images.html : from early boyhood he kept a little book he called Ledger A, with his receipts and expenditures. Rockefeller speaks no lines; the Reel says only that his memoir says he kept a little book of what came in and went out. Story numbers: $600 spent, $140 named, $460 unknown; week one finds $64.",
+ "hook3": {
+  "context": "Marcus asks where $600 went this month.",
+  "lean": "He can name $140 of it. The other $460 is a mystery.",
+  "flip": "Rockefeller kept a little book as a boy.",
+  "duh": "Nobody can answer where $460 went; viewers want to know how a boy's little book fixes it.",
+  "payoff": "Last scene: week one of notes showed $64 of drive-thru he hadn't noticed."
+ },
+ "novelty": {
+  "reveal": "One week of same-day notes finds money you didn't know you spent.",
+  "contrast": "Most people check their balance; they don't write down what left.",
+  "clock": "Sunday add-up, 4 days away.",
+  "proof": "Rockefeller memoir 1909 (Project Gutenberg)"
+ },
+ "loop": {
+  "stakes": "$460 of a $600 month is unexplained.",
+  "question": "How does a boy's little book find it?",
+  "fake": "Checking the balance feels like tracking; it isn't.",
+  "rehook": "Marcus tried it."
+ },
+ "arc": {
+  "s70": "Marcus, $600 and $460 on screen from frame 0",
+  "s90": "Rockefeller's little book by about 7 s",
+  "peaks": [
+   3,
+   6,
+   9,
+   14,
+   19,
+   24
+  ]
+ },
+ "caption": "Marcus can name $140 of the $600 he spent this month. The other $460? No idea. Rockefeller's own memoir says he kept a little book as a boy: what came in, what went out.\n\n1. Write each purchase the same day.\n2. On Sunday, add up the week.\n3. Circle the one that surprised you.\n\nSend this to the friend who says \"where did it go?\"\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #spendingtracker #budgeting #atlanta #duluthga #lawrencevillega #bufordga\n#ArdalanKarbasyoun",
+ "caption_fb": "Marcus can name $140 of the $600 he spent this month. The other $460? No idea. Rockefeller's own memoir says he kept a little book as a boy: what came in, what went out.\n\n1. Write each purchase the same day.\n2. On Sunday, add up the week.\n3. Circle the one that surprised you.\n\nSend this to the friend who says \"where did it go?\"\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #spendingtracker #budgeting #atlanta #duluthga #lawrencevillega #bufordga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MARCUS",
+   "tag": "WHERE DID $600 GO?",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "Where did $600 go this month?",
+     "hl": [
+      "$600"
+     ],
+     "who": "MARCUS",
+     "mood": "shock",
+     "item": "card",
+     "bg": "bad"
+    },
+    {
+     "text": "He can name $140. The other $460?",
+     "hl": [
+      "$460?"
+     ],
+     "who": "MARCUS",
+     "mood": "sad",
+     "item": "question"
+    },
+    {
+     "text": "Rockefeller kept a little book as a boy.",
+     "hl": [
+      "book"
+     ],
+     "who": "ROCKEFELLER",
+     "mood": "think",
+     "item": "calendar",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "Where did six hundred go?"
+    },
+    {
+     "spk": "N",
+     "say": "He can name one forty."
+    },
+    {
+     "spk": "N",
+     "say": "Rockefeller kept a little book as a boy."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "ROCKEFELLER",
+    "MARCUS"
+   ],
+   "mood": "think",
+   "item": "question",
+   "label": "HIS OWN MEMOIR, 1909",
+   "lines": [
+    {
+     "spk": "N",
+     "say": "His memoir: what came in, what went out.",
+     "show": "What came in. What went out."
+    },
+    {
+     "spk": "MARCUS",
+     "say": "I just check my balance."
+    },
+    {
+     "spk": "N",
+     "say": "Marcus tried it."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MARCUS",
+   "items": [
+    "phone",
+    "calendar",
+    "chart"
+   ],
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "One. Write it down, same day.",
+     "show": "1. Write each purchase the same day."
+    },
+    {
+     "spk": "MARCUS",
+     "say": "Two. Sunday, add it up.",
+     "show": "2. On Sunday, add up the week."
+    },
+    {
+     "spk": "MARCUS",
+     "say": "Three. Circle the surprise.",
+     "show": "3. Circle the one that surprised you."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "MARCUS",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Week one found $64."
+    },
+    {
+     "text": "Drive-thru. He never saw it.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Send this to the friend who says \"where did it go?\"",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "MARCUS",
+     "say": "Week one found sixty-four dollars. Drive-thru.",
+     "show": "Week one found $64."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "$600 spent. Only $140 named.",
+  "gold": "$600",
+  "name": "",
+  "who": "MARCUS",
+  "mood": "shock"
+ }
+}

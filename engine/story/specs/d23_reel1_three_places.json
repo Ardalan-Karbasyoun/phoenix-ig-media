@@ -1,0 +1,185 @@
+{
+ "id": "d23_reel1_three_places_story",
+ "category": "growth",
+ "topic": "payday-three-places-cushion-first",
+ "hook_style": "fast-pick-one",
+ "hook_id": "H09",
+ "music": {
+  "mood": "rise",
+  "seed": 231
+ },
+ "source": "Story numbers only: $900 bills + $145 cushion + $405 fun = $1,450; $145 x 26 checks = $3,770 a year (paid every other Friday).",
+ "hook3": {
+  "context": "Maya's $1,450 check lands Friday and Jay's is gone by Monday.",
+  "lean": "Same pay: Jay has nothing left by Monday.",
+  "flip": "Maya's is split in 3 places before she spends a dollar.",
+  "duh": "Same check, two Mondays: viewers want to know which of the 3 places Maya fills first.",
+  "payoff": "Last scene: cushion first, $145, then bills $900 and fun $405."
+ },
+ "novelty": {
+  "reveal": "The cushion gets filled first, before bills.",
+  "contrast": "Most people pay bills first and save what is left.",
+  "clock": "Payday is Friday.",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "A $1,450 check on Friday, gone by Monday for Jay.",
+  "question": "Which of the 3 places does Maya fill first?",
+  "fake": "Bills first looks obvious; Maya says nope.",
+  "rehook": "Jay: 'Fun first?'"
+ },
+ "arc": {
+  "s70": "Maya and Jay, $1,450 on screen from frame 0",
+  "s90": "Maya says 'Nope' to bills first by about 8 s",
+  "peaks": [
+   3,
+   6,
+   9,
+   14,
+   19,
+   24
+  ]
+ },
+ "caption": "Maya's $1,450 check lands Friday. Jay's is gone by Monday. Same pay, 3 places.\n\n1. Name 3 places: bills, cushion, fun.\n2. Give each place a number.\n3. Move the first one Friday morning.\n\nWhich place do you fill first?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #payday #budgeting #atlanta #duluthga #lawrencevillega #bufordga\n#ArdalanKarbasyoun",
+ "caption_fb": "Maya's $1,450 check lands Friday. Jay's is gone by Monday. Same pay, 3 places.\n\n1. Name 3 places: bills, cushion, fun.\n2. Give each place a number.\n3. Move the first one Friday morning.\n\nWhich place do you fill first?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #payday #budgeting #atlanta #duluthga #lawrencevillega #bufordga\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MAYA",
+   "tag": "SAME $1,450",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "Maya's $1,450 check lands Friday.",
+     "hl": [
+      "$1,450"
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "envelope",
+     "bg": "good"
+    },
+    {
+     "text": "Jay's is gone by Monday.",
+     "hl": [
+      "Monday."
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "card",
+     "bg": "bad"
+    },
+    {
+     "text": "Hers is in 3 places by lunch.",
+     "hl": [
+      "3"
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "question",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "My check lands Friday. Fourteen fifty."
+    },
+    {
+     "spk": "JAY",
+     "say": "Mine's gone by Monday."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Mine is in three places by lunch."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "question",
+   "label": "WHICH FIRST?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Bills first, right?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Nope."
+    },
+    {
+     "spk": "JAY",
+     "say": "Fun first?!"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "envelope",
+    "calendar",
+    "piggy"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Name three places.",
+     "show": "1. Name 3 places: bills, cushion, fun."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Give each a number.",
+     "show": "2. Give each place a number."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Move the first one Friday morning.",
+     "show": "3. Move the first one Friday morning."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Cushion first: $145."
+    },
+    {
+     "text": "Then bills $900, fun $405.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Which place do you fill first?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Cushion first. One forty-five. Then bills, then fun.",
+     "show": "Cushion first: $145."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "Same $1,450. Gone by Monday.",
+  "gold": "$1,450",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ }
+}
