@@ -302,3 +302,4 @@ Used in: Dec 3 Reels already set (payday/50 30 20, holiday, snowball). Apply fro
 
 - TRIAL OFF 2026-12-21: graph.facebook.com still refused by this task's cloud network settings (proxy HTTP 403, host not allowed). Posting the normal way. 8:13 AM check: D none (only test account), F no comments, P/B all Dec 21 posts scheduled on both platforms, none failed.
 - TRIAL OFF 2026-12-22: graph.facebook.com still refused by this task's cloud network settings (proxy HTTP 403). Posting the normal way. 8:13 AM check: D none (only test account), F no comments on Instagram or Facebook, P/B all Dec 22 and Dec 23-early posts scheduled on both platforms, none failed.
+- TRIAL OFF 2026-12-23: graph.facebook.com still refused by this task's cloud network settings (proxy HTTP 403). Posting the normal way. 8:13 AM check: D none (only test account), F no comments on Instagram or Facebook, P/B all Dec 23 posts (2 Reels + 3 Stories, IG+FB+TikTok) and Dec 24 Reels scheduled, none failed.
