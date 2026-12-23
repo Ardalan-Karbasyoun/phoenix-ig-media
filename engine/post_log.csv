@@ -227,3 +227,12 @@ date,slot,type,id,topic,hook_style,hook,ghl_post_id,media_url,category,perf
 2026-12-23,14:00,story-fb,d23_story2_tip,write-it-down-tip,tip,"Write down what you spend today, even the small things.",6b2b23383c7db38b50d5926b,media/2026-12-23/d23_story2_tip.jpg,general,scheduled,
 2026-12-23,20:00,story,d23_story3_cta,class-offer,cta,Not sure where last month's money went?,6b2b2337cd1479e146b01fdf,media/2026-12-23/d23_story3_cta.jpg,general,scheduled,
 2026-12-23,20:00,story-fb,d23_story3_cta,class-offer,cta,Not sure where last month's money went?,6b2b2339b8f851d4f4df145e,media/2026-12-23/d23_story3_cta.jpg,general,scheduled,
+2026-12-24,12:10,reel,d24_story_p3_run_it_again,forgotten-yearly-renewal,cine-dialogue,Please! I need that money back!,6b2b2611ffc7c2e53c05bf37,media/2026-12-24/d24_story_p3_run_it_again.mp4,saving,scheduled,H11
+2026-12-24,12:20,reel,d24_story_p2_run_it_again,forgotten-yearly-renewal,cine-dialogue,Freeze my card! Somebody robbed me!,6b2b2639cd1479e146b1a64c,media/2026-12-24/d24_story_p2_run_it_again.mp4,saving,scheduled,H11
+2026-12-24,12:30,reel,d24_story_p1_run_it_again,forgotten-yearly-renewal,cine-dialogue,Run it again!,6b2b263a4b86cef82a275dad,media/2026-12-24/d24_story_p1_run_it_again.mp4,saving,scheduled,H11
+2026-12-24,12:10,reel-fb,d24_story_p3_run_it_again,forgotten-yearly-renewal,cine-dialogue,Please! I need that money back!,6b2b263a1b05645428228ff2,media/2026-12-24/d24_story_p3_run_it_again.mp4,saving,scheduled,H11
+2026-12-24,12:20,reel-fb,d24_story_p2_run_it_again,forgotten-yearly-renewal,cine-dialogue,Freeze my card! Somebody robbed me!,6b2b263bf3a705d2abce2d84,media/2026-12-24/d24_story_p2_run_it_again.mp4,saving,scheduled,H11
+2026-12-24,12:30,reel-fb,d24_story_p1_run_it_again,forgotten-yearly-renewal,cine-dialogue,Run it again!,6b2b263c2b2a29ab406631fd,media/2026-12-24/d24_story_p1_run_it_again.mp4,saving,scheduled,H11
+2026-12-24,12:10,reel-tiktok,d24_story_p3_run_it_again,forgotten-yearly-renewal,cine-dialogue,Please! I need that money back!,6b2b263cff6221f1bcee859c,media/2026-12-24/d24_story_p3_run_it_again_tiktok.mp4,saving,scheduled,H11
+2026-12-24,12:20,reel-tiktok,d24_story_p2_run_it_again,forgotten-yearly-renewal,cine-dialogue,Freeze my card! Somebody robbed me!,6b2b265086441577e879e0f9,media/2026-12-24/d24_story_p2_run_it_again_tiktok.mp4,saving,scheduled,H11
+2026-12-24,12:30,reel-tiktok,d24_story_p1_run_it_again,forgotten-yearly-renewal,cine-dialogue,Run it again!,6b2b2650cd6ac856daa9d0e4,media/2026-12-24/d24_story_p1_run_it_again_tiktok.mp4,saving,scheduled,H11
