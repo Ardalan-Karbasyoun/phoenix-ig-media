@@ -95,7 +95,8 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
 23. TIKTOK (Ardalan asked for this himself, Dec 22, 2026: put the Reels on TikTok too, each ending "come follow us on Instagram"). This is the new platform Ardalan asked for, so the task's
    "no new platforms until Ardalan asks" line does not stop it. TikTok Reels only: no Live, no TikTok Stories, no trial Reels.
    SWITCH: at each build, call GoHighLevel get-account. No active account with platform "tiktok": skip this rule silently. It starts by itself on the first build after Ardalan connects TikTok.
-   More than one TikTok account: use phoenixfinancialpartners; if that is not one of them, add one line to "Ardalan alerts" and skip.
+   ACCOUNT CHECK: post only to the TikTok username(s) on this line: phoenixfinancialpartners. "mysteriesinformation" was connected on Dec 22, 2026 and is ON HOLD until Ardalan confirms it: never post there
+   while it is not on this line. No connected account matches: add one line to "Ardalan alerts" and skip this rule.
    VERSION: for every Reel that passed C5b, run python3 engine/story/tiktok_version.py SPEC /tmp/ID_tiktok.json. It changes only the last spoken line, the end card and the caption
    (saved as "caption_tiktok"). Never write a TikTok ending by hand. The C5b reviewer checks caption_tiktok in the same batch.
    BUILD: python3 engine/story/build.py /tmp/ID_tiktok.json media/DATE/ID_tiktok.mp4 --logo engine/logo_emblem.png, look at the end card, use the Instagram cover JPG, push with C7, wait for HTTP 200.
