@@ -105,6 +105,11 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
    summary = caption_tiktok, tiktokPostDetails {privacyLevel "PUBLIC_TO_EVERYONE", enableComment true, enableDuet false, enableStitch false, videoDisclosure true, promoteYourBrand true,
    promoteOtherBrand false}, idempotencyKey "pfp-tt-DATE-<id>". Log it in post_log.csv as type "reel-tiktok".
    CHECK: at each build, look at the TikTok posts of the last 48 hours; repost a failed one once. TikTok disconnected or failing: one "Ardalan alerts" line a day, and never hold back Instagram or Facebook for it.
+   LEARN (Ardalan, Dec 22, 2026: "do the same" learning for TikTok as for Instagram): at each build from Dec 24, 2026 on, call get-statistics once for TikTok alone, last 7 days: profileIds = that account's
+   profileId from get-account, platforms ["tiktok"]. Write one line in RESEARCH.md: "TIKTOK [date]: views, likes, comments, shares, followers by day". The numbers are per day, not per Reel, so never credit them
+   to one Reel. In the 3-day review set that day's TikTok views next to the Instagram ones and write the difference in the "reel-tiktok" row's perf note. TikTok and Instagram can like different
+   stories: a TikTok result never makes an Instagram Reel a HIT or a MISS. Mondays: one report line with TikTok views this week against last week, and the best day with its hooks. After 14 days of TikTok posts,
+   if the same kind of hook leads on the best days at least 3 times, add it to NEXT HOOKS marked "TikTok". Reading only: this rule never likes, comments, follows or messages on TikTok.
 Rules 10 to 15 apply to new Reels only. Leave Reels that are already scheduled as they are. Crossposting to Facebook and the pace of 3 Reels a day stay the same.
 
 ## Approved by Ardalan (Dec 2, 2026, 11:36 PM)
