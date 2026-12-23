@@ -1,0 +1,355 @@
+{
+ "id": "d24_story_p3_run_it_again",
+ "topic": "forgotten yearly renewal",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "WHO TOOK THE $280?",
+  "gold": "$280?",
+  "art": "jay3"
+ },
+ "caption": "$60 left. A $95 phone bill due tomorrow. One call changed Jay's week.\n\n1. Call before the bill is late, not after.\n2. Ask: “Can you move my due date?” Not every company says yes, but you have to ask.\n3. Set an alarm one week before every yearly renewal.\n4. Divide it by 12. $280 a year is about $24 a month.\n\nWhich renewal did you forget about? Comment it, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #Budgeting #Payday #Subscriptions #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "$60 left. A $95 phone bill due tomorrow. One call changed Jay's week.\n\n1. Call before the bill is late, not after.\n2. Ask: “Can you move my due date?” Not every company says yes, but you have to ask.\n3. Set an alarm one week before every yearly renewal.\n4. Divide it by 12. $280 a year is about $24 a month.\n\nWhich renewal did you forget about? Comment it, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #Budgeting #Payday #Subscriptions #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "jaycall": {
+   "seed": 401,
+   "prompt": "close-up of a panicked {JAY} shouting into a smartphone held to his ear, rainy city street at night, neon light, sweat, dramatic",
+   "look": {
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "fx": "rain"
+   }
+  },
+  "mayacall": {
+   "seed": 402,
+   "prompt": "{MAYA} holding a smartphone to her ear, sharp focused serious look, one hand raised to say wait, warm kitchen at night",
+   "look": {
+    "face": true,
+    "focus": [
+     0.5,
+     0.25
+    ],
+    "fx": "embers"
+   }
+  },
+  "agent": {
+   "seed": 507,
+   "prompt": "close-up portrait of an older call center woman with short grey brown hair, headset with microphone, buttoned up navy turtleneck sweater, polite cold expression, dark office, blue monitor light",
+   "neg": "shirt",
+   "look": {
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "fx": "dust"
+   }
+  },
+  "bill": {
+   "seed": 408,
+   "prompt": "a single sealed white envelope lying on a dark wooden floor in front of a door, red light coming through under the door, ominous, low angle, no people",
+   "look": {
+    "fx": "redpulse"
+   }
+  },
+  "beg": {
+   "seed": 509,
+   "prompt": "desperate crying young man begging on the phone, extreme close-up of one face, mouth wide open, tears, eyebrows raised, {JAY} holding a smartphone to his ear, kitchen, dramatic light",
+   "look": {
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "fx": "dust shake"
+   }
+  },
+  "hope": {
+   "seed": 510,
+   "prompt": "amazed happy surprised face, open mouth smile, wide sparkling eyes, close-up of {JAY} with a smartphone held to his ear, golden morning light, kitchen window",
+   "neg": "frown, serious",
+   "look": {
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "fx": "embers leak"
+   }
+  },
+  "clock": {
+   "seed": 411,
+   "prompt": "extreme close-up of an old round alarm clock ringing on a bedside table at dawn, golden light, blank clock face with two hands, dramatic, no people",
+   "look": {
+    "fx": "embers"
+   }
+  },
+  "relief": {
+   "seed": 512,
+   "prompt": "big happy smile, laughing with relief, close-up portrait of {JAY}, eyes closed, warm golden sunrise light, kitchen window",
+   "neg": "frown, serious",
+   "look": {
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "fx": "embers leak"
+   }
+  },
+  "morning": {
+   "seed": 513,
+   "prompt": "{JAY} smiling, alone, walking out of a grocery store carrying a full brown paper bag of groceries in both arms, golden sunrise behind him, long shadow, hopeful, low angle",
+   "look": {
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "fx": "embers leak"
+   }
+  },
+  "ears": {
+   "seed": 514,
+   "prompt": "extreme close-up of a smartphone pressed against the ear of {JAY}, side profile, clenched jaw, sweat drop, dark blue night light, tense",
+   "look": {
+    "fx": "dust"
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "Please! I need that money back!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "beg",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I NEED THAT|*MONEY BACK!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "I'm sorry. The year already started.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "agent",
+     0
+    ],
+    [
+     "ears",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THE YEAR|*ALREADY STARTED*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Sixty dollars. A ninety five dollar phone bill. Tomorrow.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "wallet",
+     0
+    ],
+    [
+     "bill",
+     0.35
+    ],
+    [
+     "jay3",
+     0.68
+    ]
+   ],
+   "text": [
+    [
+     "*$60* LEFT",
+     0
+    ],
+    [
+     "*$95* PHONE BILL|TOMORROW",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Call them now. Before it's late.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mayacall",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "CALL THEM|*BEFORE IT'S LATE*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Can you move my due date?",
+   "gap": 0.22,
+   "shots": [
+    [
+     "jaycall",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“CAN YOU *MOVE*|*MY DUE DATE?*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Let me check... The day after payday. Done.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "agent",
+     0
+    ],
+    [
+     "hope",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“LET ME CHECK...”",
+     0
+    ],
+    [
+     "*DAY AFTER PAYDAY.*|DONE.",
+     0.45
+    ]
+   ],
+   "quiet": 0.45
+  },
+  {
+   "spk": "N",
+   "say": "One call. Not every company says yes. But you have to ask.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "relief",
+     0
+    ],
+    [
+     "phone",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*ONE CALL*",
+     0
+    ],
+    [
+     "NOT ALL SAY YES.|*ASK ANYWAY*",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Now set an alarm. One week before every renewal.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "clock",
+     0
+    ],
+    [
+     "maya",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "SET AN ALARM|*1 WEEK BEFORE*",
+     0
+    ],
+    [
+     "EVERY *RENEWAL*",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Two eighty a year. That's about twenty four a month. I can plan for that.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "both",
+     0
+    ],
+    [
+     "payday",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$280* A YEAR",
+     0
+    ],
+    [
+     "ABOUT *$24* A MONTH",
+     0.33
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Which renewal did you forget? Comment it, and follow for tomorrow's story.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "morning",
+     0
+    ],
+    [
+     "relief",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "WHICH RENEWAL|DID *YOU* FORGET?",
+     0
+    ],
+    [
+     "COMMENT + *FOLLOW*|NEW STORY TOMORROW",
+     0.45
+    ]
+   ]
+  }
+ ]
+}

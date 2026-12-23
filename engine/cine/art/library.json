@@ -1,0 +1,270 @@
+{
+ "cashier": {
+  "shows": "older cashier looks at us with pity",
+  "look": {
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": "dust"
+  }
+ },
+ "declined": {
+  "shows": "hand with a card terminal, red light",
+  "look": {
+   "fx": "redpulse",
+   "words": "top"
+  }
+ },
+ "again": {
+  "shows": "Jay leans over the checkout counter, demanding",
+  "look": {
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": "redpulse shake"
+  }
+ },
+ "crowd": {
+  "shows": "angry shopping line stares at us",
+  "look": {
+   "fx": "dust",
+   "words": "top"
+  }
+ },
+ "payday": {
+  "shows": "Jay happy on payday, sunset street",
+  "look": {
+   "face": true,
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "fx": "embers leak"
+  }
+ },
+ "jay1": {
+  "shows": "Jay close-up, worried, store shelves",
+  "look": {
+   "fx": "redpulse dust"
+  }
+ },
+ "jay2": {
+  "shows": "Jay alone in a store aisle",
+  "look": {
+   "fx": "dust"
+  }
+ },
+ "jay3": {
+  "shows": "Jay extreme close-up, shocked, blue light",
+  "look": {
+   "face": true,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": "dust shake"
+  }
+ },
+ "jay4": {
+  "shows": "Jay walks away alone in the rain at night, from behind",
+  "look": {
+   "fx": "rain",
+   "words": "top"
+  }
+ },
+ "phone": {
+  "shows": "Jay in the rain at night looking at his phone",
+  "look": {
+   "fx": "rain",
+   "words": "top"
+  }
+ },
+ "maya": {
+  "shows": "Maya at her kitchen table, serious, looks at us",
+  "look": {
+   "face": true,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": "embers"
+  }
+ },
+ "rent": {
+  "shows": "tall apartment building in a thunderstorm",
+  "look": {
+   "fx": "rain bolt shake",
+   "words": "top"
+  }
+ },
+ "car": {
+  "shows": "small blue car on a rainy night street",
+  "look": {
+   "fx": "rain bolt",
+   "words": "top"
+  }
+ },
+ "shadow": {
+  "shows": "mystery hooded silhouette in a doorway",
+  "look": {
+   "focus": [
+    0.5,
+    0.12
+   ],
+   "fx": "redpulse embers"
+  }
+ },
+ "both": {
+  "shows": "Jay and Maya in the kitchen with a phone",
+  "look": {
+   "fx": "embers"
+  }
+ },
+ "sleep": {
+  "shows": "Jay in bed at night on his phone",
+  "look": {
+   "fx": "dust"
+  }
+ },
+ "grab": {
+  "shows": "shadow hand on a phone screen",
+  "look": {
+   "fx": "shake embers"
+  }
+ },
+ "wallet": {
+  "shows": "empty brown wallet in a light beam",
+  "look": {
+   "fx": "dust"
+  }
+ },
+ "cart": {
+  "shows": "store aisle full of groceries",
+  "look": {
+   "fx": "dust"
+  }
+ },
+ "jaycall": {
+  "shows": "Jay in the rain at night, shocked, phone in hand",
+  "look": {
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": "rain"
+  }
+ },
+ "mayacall": {
+  "shows": "Maya in her kitchen holding a phone, alert",
+  "look": {
+   "face": true,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": "embers"
+  }
+ },
+ "glow": {
+  "shows": "two hands hold a phone with a blank screen, dark",
+  "look": {
+   "fx": "dust"
+  }
+ },
+ "search": {
+  "shows": "Jay typing on a laptop at night",
+  "look": {
+   "fx": "dust"
+  }
+ },
+ "gym": {
+  "shows": "dusty weights and mat in a forgotten room",
+  "look": {
+   "fx": "dust"
+  }
+ },
+ "ashamed": {
+  "shows": "Jay holds his head in his hands at the kitchen table",
+  "look": {
+   "face": true,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": "dust"
+  }
+ },
+ "agent": {
+  "shows": "older call center woman with a headset, cold look",
+  "look": {
+   "face": true,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": "dust"
+  }
+ },
+ "bill": {
+  "shows": "red marked letters on the floor by a door",
+  "look": {
+   "fx": "redpulse"
+  }
+ },
+ "beg": {
+  "shows": "Jay close-up, pleading on the phone",
+  "look": {
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": "dust shake"
+  }
+ },
+ "hope": {
+  "shows": "Jay amazed and happy, morning light",
+  "look": {
+   "face": true,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": "embers leak"
+  }
+ },
+ "relief": {
+  "shows": "Jay big relieved smile, sunrise window",
+  "look": {
+   "face": true,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": "embers leak"
+  }
+ },
+ "clock": {
+  "shows": "golden alarm clock",
+  "look": {
+   "fx": "embers"
+  }
+ },
+ "ears": {
+  "shows": "Jay side profile, tense, dark blue",
+  "look": {
+   "fx": "dust"
+  }
+ },
+ "morning": {
+  "shows": "Jay carries groceries, golden light",
+  "look": {
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": "embers leak"
+  }
+ }
+}

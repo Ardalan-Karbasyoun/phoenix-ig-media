@@ -1,0 +1,304 @@
+{
+ "id": "d24_story_p2_run_it_again",
+ "topic": "forgotten yearly renewal",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 2,
+  "cliff": "$60 left and a $95 bill tomorrow",
+  "next": "one call moves the due date"
+ },
+ "cover": {
+  "text": "WHO TOOK THE $280?",
+  "gold": "$280?",
+  "art": "jay3"
+ },
+ "caption": "“Freeze my card! Somebody robbed me!” $280, gone to a name Jay didn't know.\n\nSee a charge you don't recognize?\n1. Search the name exactly how it's written.\n2. Check your email for it, old free trials hide there.\n3. Still don't know it? Call the number on the back of your card.\n\nNow Jay has $60 and a $95 bill due tomorrow. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #Budgeting #Payday #Subscriptions #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Freeze my card! Somebody robbed me!” $280, gone to a name Jay didn't know.\n\nSee a charge you don't recognize?\n1. Search the name exactly how it's written.\n2. Check your email for it, old free trials hide there.\n3. Still don't know it? Call the number on the back of your card.\n\nNow Jay has $60 and a $95 bill due tomorrow. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #Budgeting #Payday #Subscriptions #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "jaycall": {
+   "seed": 401,
+   "prompt": "close-up of a panicked {JAY} shouting into a smartphone held to his ear, rainy city street at night, neon light, sweat, dramatic",
+   "look": {
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "fx": "rain"
+   }
+  },
+  "mayacall": {
+   "seed": 402,
+   "prompt": "{MAYA} holding a smartphone to her ear, sharp focused serious look, one hand raised to say wait, warm kitchen at night",
+   "look": {
+    "face": true,
+    "focus": [
+     0.5,
+     0.25
+    ],
+    "fx": "embers"
+   }
+  },
+  "glow": {
+   "seed": 403,
+   "prompt": "extreme close-up of two hands holding a smartphone in the dark, blank bright white glowing screen lighting the fingers, black background, suspense",
+   "look": {
+    "fx": "dust"
+   }
+  },
+  "search": {
+   "seed": 404,
+   "prompt": "over the shoulder view of {JAY} typing on a laptop at a kitchen table at night, bright blank blue screen, tense, dark room",
+   "look": {
+    "fx": "dust"
+   }
+  },
+  "gym": {
+   "seed": 405,
+   "prompt": "a dusty dumbbell and a rolled up yoga mat covered in cobwebs in a dark forgotten corner of a bedroom, single beam of light, dust in the air, no people",
+   "look": {
+    "fx": "dust"
+   }
+  },
+  "ashamed": {
+   "seed": 506,
+   "prompt": "facepalm, {JAY} hiding his face in both hands, head down, elbows on a kitchen table, ashamed, night, warm lamp above",
+   "neg": "looking at viewer",
+   "look": {
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "fx": "dust"
+   }
+  },
+  "bill": {
+   "seed": 408,
+   "prompt": "a single sealed white envelope lying on a dark wooden floor in front of a door, red light coming through under the door, ominous, low angle, no people",
+   "look": {
+    "fx": "redpulse"
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "Freeze my card! Somebody robbed me!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "jaycall",
+     0
+    ],
+    [
+     "grab",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“*FREEZE*|*MY CARD!*”",
+     0
+    ],
+    [
+     "SOMEBODY|*ROBBED ME!*",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Wait. What name is on it?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mayacall",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WAIT. WHAT|*NAME* IS ON IT?”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I don't know! I've never heard of them!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jay3",
+     0
+    ],
+    [
+     "glow",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$280.*|A NAME I DON'T KNOW",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Search it. Exactly how it's written.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "search",
+     0
+    ],
+    [
+     "maya",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "SEARCH THE|*EXACT NAME*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "It's... a workout app?!",
+   "gap": 0.3,
+   "shots": [
+    [
+     "glow",
+     0
+    ],
+    [
+     "gym",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "IT'S A...|*WORKOUT APP?!*",
+     0.4
+    ]
+   ],
+   "quiet": 0.4
+  },
+  {
+   "spk": "N",
+   "say": "One year ago. Two in the morning. Start free trial.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "sleep",
+     0
+    ],
+    [
+     "grab",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "1 YEAR AGO|*2 AM*",
+     0
+    ],
+    [
+     "START|*FREE TRIAL*",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Nobody robbed me. I did this.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "ashamed",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "NOBODY ROBBED ME.|*I DID THIS.*",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "MAYA",
+   "say": "Strange charge? Search the name. Still don't know it? Call your bank.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "maya",
+     0
+    ],
+    [
+     "both",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "STRANGE CHARGE?|*SEARCH THE NAME*",
+     0
+    ],
+    [
+     "STILL DON'T KNOW IT?|*CALL YOUR BANK*",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "But he has sixty dollars. And a ninety five dollar bill, tomorrow.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "wallet",
+     0
+    ],
+    [
+     "bill",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "HE HAS *$60*",
+     0
+    ],
+    [
+     "A *$95* BILL.|TOMORROW.",
+     0.45
+    ]
+   ],
+   "quiet": 0.45
+  },
+  {
+   "spk": "N",
+   "say": "Part three is on our page right now.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "jay4",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}

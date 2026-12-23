@@ -1,0 +1,260 @@
+{
+ "id": "d24_story_p1_run_it_again",
+ "topic": "forgotten yearly renewal",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 1,
+  "cliff": "Who took the $280?",
+  "next": "Jay did: a free trial he forgot"
+ },
+ "cover": {
+  "text": "WHO TOOK THE $280?",
+  "gold": "$280?",
+  "art": "jay3"
+ },
+ "caption": "“Run it again!” Paid $2,000 three days ago. $60 left.\n\nThree charges hit Jay in one night: rent $1,240, car $420, and $280 to a name he's never seen.\n\nTry this tonight:\n1. Open your bank app.\n2. Read your last 5 charges.\n3. Stop at any name you don't know.\n\nWho took the $280? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #Budgeting #Payday #Subscriptions #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Run it again!” Paid $2,000 three days ago. $60 left.\n\nThree charges hit Jay in one night: rent $1,240, car $420, and $280 to a name he's never seen.\n\nTry this tonight:\n1. Open your bank app.\n2. Read your last 5 charges.\n3. Stop at any name you don't know.\n\nWho took the $280? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #Budgeting #Payday #Subscriptions #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {},
+ "lines": [
+  {
+   "spk": "CASHIER",
+   "say": "Sir... it says declined.",
+   "gap": 0.08,
+   "shots": [
+    [
+     "cashier",
+     0
+    ],
+    [
+     "declined",
+     0.58
+    ]
+   ],
+   "text": [
+    [
+     "“IT SAYS|*DECLINED.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "No. Run it again!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "again",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*RUN IT*|*AGAIN!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "CASHIER",
+   "say": "I did. Twice.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "crowd",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I DID.|*TWICE.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "He got paid two thousand dollars, three days ago.",
+   "gap": 0.18,
+   "shots": [
+    [
+     "payday",
+     0
+    ],
+    [
+     "jay1",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "PAID *$2,000*|3 DAYS AGO",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Sixty dollars left?!",
+   "gap": 0.3,
+   "shots": [
+    [
+     "phone",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*$60* LEFT?!",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Three charges hit. In one night.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "maya",
+     0
+    ],
+    [
+     "jay3",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "3 CHARGES|IN *ONE NIGHT*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Rent. Twelve forty.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "rent",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "RENT|*$1,240*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Car. Four twenty.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "car",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "CAR|*$420*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "And two eighty to... who is that?!",
+   "gap": 0.2,
+   "shots": [
+    [
+     "jay3",
+     0
+    ],
+    [
+     "shadow",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "AND *$280* TO...",
+     0
+    ],
+    [
+     "WHO IS|*THAT?!*",
+     0.55
+    ]
+   ],
+   "quiet": 0.55
+  },
+  {
+   "spk": "MAYA",
+   "say": "Read your last five charges tonight. Know every name?",
+   "gap": 0.35,
+   "shots": [
+    [
+     "both",
+     0
+    ],
+    [
+     "maya",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "TONIGHT: READ YOUR|LAST *5 CHARGES*",
+     0
+    ],
+    [
+     "KNOW EVERY|*NAME?*",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Who took the two eighty?!",
+   "gap": 0.22,
+   "shots": [
+    [
+     "shadow",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "WHO TOOK|THE *$280?*",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now. Comment your guess.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "jay4",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ],
+    [
+     "COMMENT|*YOUR GUESS*",
+     0.55
+    ]
+   ]
+  }
+ ]
+}

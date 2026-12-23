@@ -2,6 +2,27 @@ RULE 18 (Ardalan, Dec 14, 2026): 2 Reels a day (12:30 PM and 7:00 PM ET), each 2
 around a famous historical money figure (see README "FAMOUS MONEY FIGURES"), every Reel with a made cover (README "COVER").
 Topics rotate the team's full message, not only saving 10%: spending rules, protecting income, and goals (see PLAYBOOK).
 
+CINEMATIC STORIES (Ardalan approved Dec 22, 2026). Rules 19 to 21 apply to every build from Dec 23, 2026 on and win over any older line here, in README.md
+or in PLAYBOOK.md about 2 Reels a day, the cartoon engine, "beats", the 3-beat hook, music or posting times. Truth, G1, G3 and G3b still win over them.
+RULE 19 ONE STORY A DAY IN 3 REELS, built with engine/cine (read engine/cine/README.md, it has the look, the music, the commands and a full example).
+   a) Parts 1 and 2 end on a cliffhanger that the next part really answers. Each part also makes sense alone and has one useful tip.
+      Last line of part 1: "Part two is on our page right now." Part 2: "Part three is on our page right now."
+   b) Post part 3 at 12:10, part 2 at 12:20, part 1 at 12:30 PM ET, so the next part is already up. If one part can't be scheduled, hold all three.
+   c) Same cover on all three, only the part number changes.
+   d) No offer (CLASS, PLAN, check-up) in parts 1 and 2. Part 3 fixes the problem and carries the day's one call to action and the follow ask.
+   e) The daily famous figure Reel (rule 18) is now an option: a figure's documented habit can be the fix in a story, about once a week.
+      Rule 22 (trainings) and the mindset idea shape the day's story, not a separate Reel.
+   f) Still required in part 1's spec: loop, novelty, hook_id, sticky score and jury. "hook3", "arc" and the build.py HOOK CHECK are replaced by the CINE CHECK.
+RULE 20 OPEN MID-DISASTER, IN DIALOGUE. The first line is a character in a tense moment, 9 words or fewer, with the words on screen from frame 0. A new
+   picture at least every 1.7 s for 6 s. Exaggerate the acting, the faces and the weather, never the money: amounts add up and stay ordinary, no invented
+   statistic. Dire but already happening and fixable: a declined card, a tow truck, rent due tonight. NEVER a prediction about the viewer, death,
+   illness or injury as the shock, or a deadline for the viewer to act.
+RULE 21 FINISHED REEL REVIEW, after rendering and before scheduling, by one fresh opus reviewer who did not write it and sees the --preview sheets of all 3 parts:
+   does the picture match the words, does Jay look like Jay, any broken hands or fake writing in the way, do the amounts add up, does the next part answer
+   the cliffhanger? Then as three people scrolling (average scroller, an Atlanta parent who is tight by the 20th, an ambitious 28 year old): at which second
+   do they swipe, and why? Fix the earliest swipe point, at most 2 rebuilds. Log the guessed seconds in RESEARCH.md next to the real average watch time
+   after 3 days. The guesses ranked our past Reels wrong in a first test (Dec 22), so they are notes, never a reason to hold a Reel back.
+
 # Growth playbook: what the big finance accounts do (Ardalan, Dec 2, 2026)
 
 Ardalan wants the account to grow FAST, like the biggest creators in the niche. The nightly task follows this file together with README.md.
@@ -110,6 +131,8 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
    to one Reel. In the 3-day review set that day's TikTok views next to the Instagram ones and write the difference in the "reel-tiktok" row's perf note. TikTok and Instagram can like different
    stories: a TikTok result never makes an Instagram Reel a HIT or a MISS. Mondays: one report line with TikTok views this week against last week, and the best day with its hooks. After 14 days of TikTok posts,
    if the same kind of hook leads on the best days at least 3 times, add it to NEXT HOOKS marked "TikTok". Reading only: this rule never likes, comments, follows or messages on TikTok.
+   CINEMATIC STORIES (from the Dec 24, 2026 posts on): for story parts use python3 engine/cine/cine.py SPEC media/DATE/ID_tiktok.mp4 --tiktok instead of tiktok_version.py + build.py. It makes
+   the same ending and prints caption_tiktok. Post the parts at the Instagram times (part 3 12:10, part 2 12:20, part 1 12:30 PM ET). Everything else in rule 23 stays.
 Rules 10 to 15 apply to new Reels only. Leave Reels that are already scheduled as they are. Crossposting to Facebook and the pace of 3 Reels a day stay the same.
 
 ## Approved by Ardalan (Dec 2, 2026, 11:36 PM)
