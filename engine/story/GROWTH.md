@@ -95,8 +95,9 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
 23. TIKTOK (Ardalan asked for this himself, Dec 22, 2026: put the Reels on TikTok too, each ending "come follow us on Instagram"). This is the new platform Ardalan asked for, so the task's
    "no new platforms until Ardalan asks" line does not stop it. TikTok Reels only: no Live, no TikTok Stories, no trial Reels.
    SWITCH: at each build, call GoHighLevel get-account. No active account with platform "tiktok": skip this rule silently. It starts by itself on the first build after Ardalan connects TikTok.
-   ACCOUNT CHECK: post only to a connected TikTok account whose username (meta.username or name in get-account) starts with "phoenixfinancial". Ardalan is renaming "mysteriesinformation" (connected
-   Dec 22, 2026) to Phoenix; never post there while it still shows the old name. No connected account matches: add one line to "Ardalan alerts" and skip this rule.
+   ACCOUNT CHECK: post only to GoHighLevel account id 6b2b1895cd1479e146a93b8c_nkdHTu2scGIgI7wxY1CD_000tCWHn9iloiDELtpIw3DZcoh16xHaG2_business (originId 000tCWHn9iloiDELtpIw3DZcoh16xHaG2). It is
+   @phoenixfinancialpartners: Ardalan chose it and it was renamed on TikTok on Dec 22, 2026. GoHighLevel may still show its old name "mysteriesinformation"; that is fine for this id. After a reconnect the
+   id can change: then use the TikTok account with the same originId or a username starting "phoenixfinancial". No match: add one line to "Ardalan alerts" and skip this rule.
    VERSION: for every Reel that passed C5b, run python3 engine/story/tiktok_version.py SPEC /tmp/ID_tiktok.json. It changes only the last spoken line, the end card and the caption
    (saved as "caption_tiktok"). Never write a TikTok ending by hand. The C5b reviewer checks caption_tiktok in the same batch.
    BUILD: python3 engine/story/build.py /tmp/ID_tiktok.json media/DATE/ID_tiktok.mp4 --logo engine/logo_emblem.png, look at the end card, use the Instagram cover JPG, push with C7, wait for HTTP 200.
