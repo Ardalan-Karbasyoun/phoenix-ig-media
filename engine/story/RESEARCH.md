@@ -22,7 +22,7 @@ BASELINE (big model only, all cartoon Reels Dec 1 to Dec 19, 2026, recorded Dec 
   ("Marcus pays for 3 apps he opened once" used Dec 22 in d22_reel1 as "$41 a month for 3 apps", deleted)
 - 2026-12-17, from HIT d15_reel3_cut_first_short_story: "Rose found $45 a month. Gym, phone or TV: which would you drop?" (use from Dec 22)
   (Dec 18: "My $3,400 paycheck paused" used in d19_reel1, deleted; the 2 Dec 12 payday split hooks dropped for the 3 newer split hooks below, cap 15)
-- 2026-12-18, from HIT d16_reel2_before_lunch_story (IG 301): "Maya's $1,450 check lands Friday. Jay's is gone by Monday. Hers is in 3 places." (use from Dec 23, split topic)
+  ("Maya's $1,450 check lands Friday. Jay's is gone by Monday." used Dec 23 in d23_reel1, deleted)
 - 2026-12-18, from HIT d16_reel2_before_lunch_story: "Same $1,450 paycheck. Jay has $40 left Monday. Maya hasn't touched spot 3." (use from Dec 23)
 - 2026-12-18, from HIT d16_reel2_before_lunch_story: "Lily splits her $1,600 check before she opens one app. Takes 4 minutes." (use from Dec 24)
 
@@ -52,6 +52,19 @@ Read-only browsing from the @phoenix_financial_partners login. Notes are in our 
 - CREATOR STUDY: same five accounts (herfirst100k, your.richbff, personalfinanceclub, breakyourbudget, thebudgetmom). The only real outlier in their last 10 is a pick two list (5.2x). The strongest comment getter asks for ONE word (715 comments on 716 likes). TEST this week: idea f, a one word comment ask on a 12:30 Reel (Dec 22 Reel 1).
 - PINS: not done, Instagram on the web shows no pin option. Top 3 of Dec 7 to 20 by IG views would be: Dec 11 "20 days left in 2026" (589), Dec 13 "holiday bonus: $1,000 now or $100 a month" (551), Dec 14 "left town 5 days, 3 bills late" (366).
 - WEEKLY ARCHIVE (week Dec 7 to 13): Facebook page archived the 3 weakest (Rose's confession IG 32, $65 store membership IG 35, Jay "I'll start saving next year" IG 48; 5 copies). Instagram web has no Archive option, listed for Ardalan.
+
+## 2026-12-22 8:13 PM (build for Dec 23, Sonnet worker + Opus reviewer)
+- Source: "Reel research notes" Dec 22 (RESEARCH, AUDIO, MINDSET, INSIGHTS). Outliers: pick-one lists and one-word asks still lead; nothing new usable. AUDIO: our own synthesized beds (rise seed 231, bounce seed 232), no copyrighted tracks.
+- TRIAL OFF 2026-12-22 (8:13 PM recheck): graph.facebook.com still refused (proxy 403). Dec 23 7 PM Reel scheduled the normal way.
+- 3-DAY REVIEW (Reels published Dec 20): d20_reel1 five ideas IG 266 = near line, d20_reel2 Franklin open it IG 131 = MISS; no new HIT hooks.
+- FAMOUS FIGURE SOURCE (Reel 2, John D. Rockefeller, died 1937): Random Reminiscences of Men and Events (1909), chapter II, https://gutenberg.org/cache/epub/17090/pg17090-images.html : from early boyhood he kept a little book he called Ledger A with his receipts and expenditures. He speaks no lines; the Reel opens on Marcus's $600 first, per the Dec 19 lesson.
+- IDEAS USED: (1) NEXT HOOK from the Dec 16 HIT (Maya $1,450), pick-one format, cushion first $145, bills $900, fun $405 (sums to $1,450; $145 x 26 = $3,770). Mindset angle Dec 22 (move the savings transfer to payday) fits it. (2) Marcus $600 spent, $140 named, $460 unknown, week one finds $64, send-to-a-friend ask.
+- training idea Dec 21: decide where the check goes before it lands (win the day before it starts), Reel d23_reel1. 
+- money message: Reel 1 paying yourself first; Reel 2 simple spending rules.
+- Hook bank: Reel 1 H09, Reel 2 H06. Story numbers only; the only outside fact is Rockefeller's, sourced above.
+- REVIEW 2026-12-22 Reels: 8 items, approved round 1: 5 (Reel 2 captions, 3 Stories, covers), round 2: 3 (both specs, Reel 1 captions), round 3: 0, Opus wrote: 0 (fixes applied once, not re-reviewed)
+- Second check 2026-12-22 (Opus reviewer): 11 lines fixed (Reel 1 one CTA only (CLASS), Reel 2 spoken lines cut from about 90 to 68 words, loop and hook3 payoff made accurate), sticky 8/9 and 8/9, jury Reel 1 yes/yes/yes, Reel 2 yes/yes/yes after fixes. Real lengths 24.8 s and 26.7 s, HOOK CHECK OK 6.7 s and 6.4 s.
+- TIKTOK 2026-12-22: account check passed (id matches, active). Both TikTok versions built (25.0 s, 26.9 s, end card checked) and uploaded (HTTP 200), but the create-post calls were blocked by auto mode, so nothing is scheduled on TikTok for Dec 23.
 
 ## 2026-12-21 8:13 PM (build for Dec 22, Sonnet worker + Opus reviewer)
 - Source: the Chrome chores Dec 21 7:23 PM entry (RESEARCH, AUDIO, MINDSET, INSIGHTS, CREATOR STUDY). No new 3x outliers; herfirst100k "pick two" still 5.2x (our words: a pick-one list wins) and a one word comment ask got 715 comments. Test this week: idea f, a one word comment ask on a 12:30 Reel (Reel 1 asks "Which one stays? One word: MUSIC, MOVIES or GYM").
