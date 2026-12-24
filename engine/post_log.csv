@@ -236,3 +236,9 @@ date,slot,type,id,topic,hook_style,hook,ghl_post_id,media_url,category,perf
 2026-12-24,12:10,reel-tiktok,d24_story_p3_run_it_again,forgotten-yearly-renewal,cine-dialogue,Please! I need that money back!,6b2b263cff6221f1bcee859c,media/2026-12-24/d24_story_p3_run_it_again_tiktok.mp4,saving,scheduled,H11
 2026-12-24,12:20,reel-tiktok,d24_story_p2_run_it_again,forgotten-yearly-renewal,cine-dialogue,Freeze my card! Somebody robbed me!,6b2b265086441577e879e0f9,media/2026-12-24/d24_story_p2_run_it_again_tiktok.mp4,saving,scheduled,H11
 2026-12-24,12:30,reel-tiktok,d24_story_p1_run_it_again,forgotten-yearly-renewal,cine-dialogue,Run it again!,6b2b2650cd6ac856daa9d0e4,media/2026-12-24/d24_story_p1_run_it_again_tiktok.mp4,saving,scheduled,H11
+2026-12-24,09:00,story,d24_story1_question,skip-20-dollars,question,"What's one small thing you could skip this week to keep $20?",6b2c721204a5d5e32fcce252,media/2026-12-24/d24_story1_question.jpg,general,scheduled,
+2026-12-24,14:00,story,d24_story2_tip,subscriptions-check,tip,"Check your subscriptions before the new year starts.",6b2c721349024790fc7bfed1,media/2026-12-24/d24_story2_tip.jpg,general,scheduled,
+2026-12-24,20:00,story,d24_story3_cta,calm-look-class,cta,"Want a calm look at where your money goes?",6b2c721307fc61ad3b43c019,media/2026-12-24/d24_story3_cta.jpg,general,scheduled,
+2026-12-24,09:00,story-fb,d24_story1_question,skip-20-dollars,question,"What's one small thing you could skip this week to keep $20?",6b2c72146eac60d58aadbec2,media/2026-12-24/d24_story1_question.jpg,general,scheduled,
+2026-12-24,14:00,story-fb,d24_story2_tip,subscriptions-check,tip,"Check your subscriptions before the new year starts.",6b2c721434c510aa33882f99,media/2026-12-24/d24_story2_tip.jpg,general,scheduled,
+2026-12-24,20:00,story-fb,d24_story3_cta,calm-look-class,cta,"Want a calm look at where your money goes?",6b2c72156eac60d58aadbfe6,media/2026-12-24/d24_story3_cta.jpg,general,scheduled,
