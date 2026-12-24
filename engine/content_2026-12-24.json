@@ -1,0 +1,7 @@
+{
+ "stories": [
+  {"id":"d24_story1_question","category":"growth","tag":"QUICK PICK","tag_color":"orange","text":"What's one small thing you could skip this week to keep $20?","hl":["$20?"],"size":60,"sub":"Reply with your answer."},
+  {"id":"d24_story2_tip","category":"general","tag":"THURSDAY TIP","tag_color":"green","text":"Check your subscriptions before the new year starts.","hl":["subscriptions"],"size":60,"sub":"Cancel one you forgot about."},
+  {"id":"d24_story3_cta","category":"general","tag":"WHEN YOU'RE READY","tag_color":"orange","text":"Want a calm look at where your money goes?","hl":["calm"],"size":60,"sub":"Free seat at our next money class.","cta":"Comment CLASS on today's Reel","logo":true}
+ ]
+}
