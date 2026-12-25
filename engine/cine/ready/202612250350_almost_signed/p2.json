@@ -1,0 +1,360 @@
+{
+ "id": "story_p2_almost_signed",
+ "topic": "second opinion before a big car repair",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 2,
+  "cliff": "What did the second shop find?",
+  "next": "One cracked hose, $310, the engine is fine"
+ },
+ "cover": {
+  "text": "SHE ALMOST SIGNED FOR $4,200",
+  "gold": "$4,200",
+  "art": "lshock"
+ },
+ "loop": {
+  "stakes": "Car dead at night, $4,200 quote, $450 saved, car needed by morning",
+  "question": "Does she sign?",
+  "fake": "The engine sounds dead; it is one hose",
+  "rehook": "The first shop charges $95 for looking"
+ },
+ "novelty": {
+  "reveal": "You can owe a fee just for the diagnosis, so ask first",
+  "contrast": "Most people think the first quote is the price",
+  "clock": "She needs the car by morning",
+  "proof": "FTC auto repair guidance; amounts are story only"
+ },
+ "caption": "“So? Are you signing?” Lily said no to a $4,200 engine repair. Then came a $95 fee just for looking.\n\nAsk these 3 things before anyone opens the hood:\n1. What does it cost to look?\n2. Do I still pay that if I go somewhere else?\n3. Can I have the estimate in writing?\n\nNow a second shop is under the hood, and it has a different answer. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #CarRepair #Budgeting #CarTips #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“So? Are you signing?” Lily said no to a $4,200 engine repair. Then came a $95 fee just for looking.\n\nAsk these 3 things before anyone opens the hood:\n1. What does it cost to look?\n2. Do I still pay that if I go somewhere else?\n3. Can I have the estimate in writing?\n\nNow a second shop is under the hood, and it has a different answer. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #CarRepair #Budgeting #CarTips #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "hood": {
+   "prompt": "thick white smoke pouring out of the front hood of an old small green car on a rainy highway at night, headlights glowing, low angle, no people",
+   "seed": 702,
+   "look": {
+    "fx": "rain bolt",
+    "words": "top"
+   }
+  },
+  "mech1": {
+   "prompt": "close-up of a stocky bald middle aged mechanic with a grey mustache wearing dark grey overalls, arms crossed, stern look down at the viewer, dark garage, one harsh lamp above",
+   "seed": 704,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.15
+    ],
+    "face": true
+   }
+  },
+  "pen": {
+   "prompt": "extreme close-up of a rough hand holding out a pen over a blank sheet of paper on a clipboard, dark garage, one red lamp, suspense, no face",
+   "seed": 705,
+   "look": {
+    "fx": "redpulse"
+   }
+  },
+  "lshock": {
+   "prompt": "extreme close-up of the shocked face of {LILY}, wide eyes, open mouth, cold blue light on one side, dark background",
+   "seed": 706,
+   "look": {
+    "fx": "shake dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "engine": {
+   "prompt": "close-up of a dirty old car engine under a raised green hood, metal parts and pipes, light smoke rising, one hanging work lamp, dark garage, no people",
+   "seed": 743,
+   "look": {
+    "fx": "dust"
+   }
+  },
+  "lcall": {
+   "prompt": "{LILY} whispering into a smartphone held to her ear, worried, looking sideways, dark garage behind her",
+   "seed": 708,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "lfirm": {
+   "prompt": "close-up of {LILY}, brave determined look at the viewer, chin up, dark garage, strong side light",
+   "seed": 709,
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "smile"
+  },
+  "garage1": {
+   "prompt": "dark gloomy car repair garage at night, old green car lifted up on a car lift, one harsh lamp, long shadows, rain outside the open door, no people",
+   "seed": 710,
+   "look": {
+    "fx": "dust rain"
+   }
+  },
+  "tow": {
+   "prompt": "side view of a big yellow flatbed tow truck carrying an old small green car on its back, wet road at stormy dawn, amber lights, no people",
+   "seed": 742,
+   "look": {
+    "fx": "rain",
+    "words": "top"
+   }
+  },
+  "mech2": {
+   "prompt": "close-up of a cheerful young woman mechanic with short red hair wearing a clean navy work jumpsuit zipped up, surprised raised eyebrow, looking at the viewer, bright modern car garage",
+   "seed": 712,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "mech2look": {
+   "prompt": "cheerful young woman mechanic with short red hair wearing a clean navy work jumpsuit zipped up leaning over the open hood of an old green car, pointing down into the engine, bright garage, work lamp",
+   "seed": 713,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "SAM",
+   "say": "Forty two hundred. Are you signing?",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mech1",
+     0
+    ],
+    [
+     "pen",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$4,200*",
+     0
+    ],
+    [
+     "“ARE YOU|*SIGNING?*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "No. I want a second opinion.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lfirm",
+     0
+    ],
+    [
+     "garage1",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“*NO.*”",
+     0
+    ],
+    [
+     "I WANT A|*SECOND OPINION*",
+     0.25
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Then it's ninety five dollars. For looking at it.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "mech1",
+     0
+    ],
+    [
+     "engine",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$95*|FOR LOOKING AT IT",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Nobody told me that!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "NOBODY|*TOLD ME THAT!*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Always ask first. What does it cost to look?",
+   "gap": 0.22,
+   "shots": [
+    [
+     "mayacall",
+     0
+    ],
+    [
+     "lcall",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "ALWAYS ASK FIRST:",
+     0
+    ],
+    [
+     "WHAT DOES IT|*COST TO LOOK?*",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "She pays. A friend with a tow truck takes it to shop two.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "tow",
+     0
+    ],
+    [
+     "mech2look",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "SHE HAS|*$355* LEFT",
+     0
+    ],
+    [
+     "*SHOP NUMBER 2*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Who told you it was the engine?",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mech2",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WHO TOLD YOU IT|WAS THE *ENGINE?*”",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "LILY",
+   "say": "Why? What is it?!",
+   "gap": 0.2,
+   "shots": [
+    [
+     "lshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WHAT|*IS IT?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Two shops. Two different answers. What did shop two find?",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mech1",
+     0
+    ],
+    [
+     "mech2look",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "2 SHOPS.|*2 ANSWERS.*",
+     0
+    ],
+    [
+     "WHAT DID|*SHOP 2 FIND?*",
+     0.6
+    ]
+   ],
+   "quiet": 0.6
+  },
+  {
+   "spk": "N",
+   "say": "Part three is on our page right now.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "hood",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}

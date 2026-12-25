@@ -49,6 +49,9 @@ BASELINE (big model only, all cartoon Reels Dec 1 to Dec 19, 2026, recorded Dec 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
 ## STORY STUDIO LOG (newest first)
+- STUDIO [2026-12-24 10:50 PM ET]: added almost_signed (Lily, second opinion on a $4,200 car repair), shelf 2, review rounds 1 (script) + 1 (viewer), redrawn: hose, tow, engine, road, ldrive; edited: hose (crack and steam painted on), road (car recolored green), mech1 and pen (cropped). Sticky 8/9, Jury [S/S/C]: yes/yes/yes after fixes. Guessed swipe seconds P1 12/21/8, P2 9/23/12, P3 10/22/5.
+  Source: FTC auto repair guidance (second opinion for expensive repairs, ask about a diagnostic charge, written estimate) https://consumer.ftc.gov/node/77132 . Amounts are story only.
+  Studio note: the model can't draw a hand holding a small car part; draw the part alone in the engine instead.
 - STUDIO [2026-12-24 10:45 PM ET]: added you_said_you_paid (Marcus + Lily, a power bill each thought the other had paid, one page bill list with one name per bill), shelf 2, review rounds 1 (script) + 1 (viewer), redrawn: marcusmad, marcuscall, marcusshock, drawer, page; edited: darkhouse, bulb, doornote, fridge, marcuspay, lilymad (lights off), together (Lily's jacket to purple). Sticky 8/9, Jury [S/S/C]: yes/yes/yes. Guessed swipe seconds P1 8/20/14, P2 4/24/12, P3 6/22/15.
   SPACING: only_our_house is also Marcus in a blackout with a call to the power company, so this folder carries a later stamp (202612272359, really made Dec 24) to let newer stories go in between. Next stories: no blackout, no Marcus lead. Amounts are story only: 168 + 12 + 40 = 220, minus 12 = 208, gas 74.
   training idea: none used, the topic was set in the task.

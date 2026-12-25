@@ -1,0 +1,362 @@
+{
+ "id": "story_p3_almost_signed",
+ "topic": "second opinion before a big car repair",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "SHE ALMOST SIGNED FOR $4,200",
+  "gold": "$4,200",
+  "art": "lshock"
+ },
+ "loop": {
+  "stakes": "Car dead at night, $4,200 quote, $450 saved, car needed by morning",
+  "question": "Does she sign?",
+  "fake": "The engine sounds dead; it is one hose",
+  "rehook": "The first shop charges $95 for looking"
+ },
+ "novelty": {
+  "reveal": "You can owe a fee just for the diagnosis, so ask first",
+  "contrast": "Most people think the first quote is the price",
+  "clock": "She needs the car by morning",
+  "proof": "FTC auto repair guidance; amounts are story only"
+ },
+ "caption": "Shop one said $4,200 for an engine. Shop two said $310 for a cracked hose. Same car.\n\nA second opinion isn't always cheaper. It's still worth asking for before a big repair.\n\nHow Lily paid:\n1. $25 a week into a car jar.\n2. 18 weeks is $450.\n3. $95 to look, $310 to fix, and a friend towed it for free. $45 left, and the jar starts filling again.\n\nWhat did your last car repair cost? Comment it, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #CarRepair #Budgeting #CarTips #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "Shop one said $4,200 for an engine. Shop two said $310 for a cracked hose. Same car.\n\nA second opinion isn't always cheaper. It's still worth asking for before a big repair.\n\nHow Lily paid:\n1. $25 a week into a car jar.\n2. 18 weeks is $450.\n3. $95 to look, $310 to fix, and a friend towed it for free. $45 left, and the jar starts filling again.\n\nWhat did your last car repair cost? Comment it, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #CarRepair #Budgeting #CarTips #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "hood": {
+   "prompt": "thick white smoke pouring out of the front hood of an old small green car on a rainy highway at night, headlights glowing, low angle, no people",
+   "seed": 702,
+   "look": {
+    "fx": "rain bolt",
+    "words": "top"
+   }
+  },
+  "mech1": {
+   "prompt": "close-up of a stocky bald middle aged mechanic with a grey mustache wearing dark grey overalls, arms crossed, stern look down at the viewer, dark garage, one harsh lamp above",
+   "seed": 704,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.15
+    ],
+    "face": true
+   }
+  },
+  "lshock": {
+   "prompt": "extreme close-up of the shocked face of {LILY}, wide eyes, open mouth, cold blue light on one side, dark background",
+   "seed": 706,
+   "look": {
+    "fx": "shake dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "garage1": {
+   "prompt": "dark gloomy car repair garage at night, old green car lifted up on a car lift, one harsh lamp, long shadows, rain outside the open door, no people",
+   "seed": 710,
+   "look": {
+    "fx": "dust rain"
+   }
+  },
+  "mech2": {
+   "prompt": "close-up of a cheerful young woman mechanic with short red hair wearing a clean navy work jumpsuit zipped up, surprised raised eyebrow, looking at the viewer, bright modern car garage",
+   "seed": 712,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "mech2look": {
+   "prompt": "cheerful young woman mechanic with short red hair wearing a clean navy work jumpsuit zipped up leaning over the open hood of an old green car, pointing down into the engine, bright garage, work lamp",
+   "seed": 713,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  "hose": {
+   "prompt": "a small broken curved black rubber car radiator hose, short and thick like a bent elbow, with one big crack, lying in the open palm of a work glove, close-up, bright light beam, blurry garage behind",
+   "seed": 741,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.3,
+     0.42
+    ]
+   },
+   "neg": "long pole, stick, bar, face, snake, gun"
+  },
+  "lrelief": {
+   "prompt": "big relieved smile, laughing, close-up of {LILY}, warm golden light, bright garage",
+   "seed": 715,
+   "look": {
+    "fx": "embers leak",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "frown, serious"
+  },
+  "jar": {
+   "prompt": "a clear glass jar with one car key inside standing on a wooden kitchen shelf, warm golden light beam, cozy, no people",
+   "seed": 716,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "coins, money, label"
+  },
+  "lask": {
+   "prompt": "close-up of {LILY}, worried, biting her lip, eyebrows raised, looking at the viewer, bright modern car garage behind her",
+   "seed": 718,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "phone, smile"
+  },
+  "ldrive": {
+   "prompt": "adult woman with long dark hair wearing a purple sweater, close-up seen through the windshield from the front, both hands on top of a steering wheel, happy smile, driving a car at golden sunrise",
+   "seed": 745,
+   "look": {
+    "fx": "embers leak",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "frown, night, rain, side view, child"
+  }
+ },
+ "lines": [
+  {
+   "spk": "LILY",
+   "say": "That's it? That little thing?!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "lshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“THAT|*LITTLE THING?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "One cracked hose. Your engine's fine.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "hose",
+     0
+    ],
+    [
+     "mech2look",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "ONE|*CRACKED HOSE*",
+     0
+    ],
+    [
+     "YOUR ENGINE'S|*FINE*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "How much?",
+   "gap": 0.15,
+   "shots": [
+    [
+     "lask",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“HOW|*MUCH?*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Three ten, all in. Ready this morning.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mech2",
+     0
+    ],
+    [
+     "mech2look",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$310* ALL IN|READY THIS MORNING",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Shop one said forty two hundred. Same car.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "mech1",
+     0
+    ],
+    [
+     "hood",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "SHOP 1 SAID|*$4,200*",
+     0
+    ],
+    [
+     "*SAME CAR*",
+     0.68
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "A second opinion isn't always cheaper. Ask anyway, before you sign.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "mayacall",
+     0
+    ],
+    [
+     "garage1",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "NOT ALWAYS|*CHEAPER*",
+     0
+    ],
+    [
+     "ASK *BEFORE*|*YOU SIGN*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "And I had the money. Twenty five a week, for eighteen weeks.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "jar",
+     0
+    ],
+    [
+     "lrelief",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "MY *CAR JAR*",
+     0
+    ],
+    [
+     "$25 x 18 WEEKS|= *$450*",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Ninety five, plus three ten. Forty five dollars left.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "hose",
+     0
+    ],
+    [
+     "jar",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "$95 + $310|= *$405*",
+     0
+    ],
+    [
+     "*$45* LEFT",
+     0.58
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "What did your last car repair cost? Comment it, and follow for tomorrow's story.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "ldrive",
+     0
+    ],
+    [
+     "lrelief",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "YOUR LAST|*CAR REPAIR?*",
+     0
+    ],
+    [
+     "COMMENT + *FOLLOW*|NEW STORY TOMORROW",
+     0.45
+    ]
+   ]
+  }
+ ]
+}

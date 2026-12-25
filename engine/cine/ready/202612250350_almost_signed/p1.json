@@ -1,0 +1,358 @@
+{
+ "id": "story_p1_almost_signed",
+ "topic": "second opinion before a big car repair",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 1,
+  "cliff": "Does Lily sign for $4,200?",
+  "next": "No, she asks for a second opinion"
+ },
+ "cover": {
+  "text": "SHE ALMOST SIGNED FOR $4,200",
+  "gold": "$4,200",
+  "art": "lshock"
+ },
+ "loop": {
+  "stakes": "Car dead at night, $4,200 quote, $450 saved, car needed by morning",
+  "question": "Does she sign?",
+  "fake": "The engine sounds dead; it is one hose",
+  "rehook": "The first shop charges $95 for looking"
+ },
+ "novelty": {
+  "reveal": "You can owe a fee just for the diagnosis, so ask first",
+  "contrast": "Most people think the first quote is the price",
+  "clock": "She needs the car by morning",
+  "proof": "FTC auto repair guidance; amounts are story only"
+ },
+ "caption": "“There's smoke! The car's dying!” One hour later, a pen and a $4,200 quote.\n\nLily has $450, and she needs the car by morning.\n\nBefore you sign for any repair:\n1. Ask what's broken, and ask to see it.\n2. Get the problem and the price in writing.\n3. Take a minute. Call someone you trust.\n\nDoes she sign? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #CarRepair #Budgeting #CarTips #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“There's smoke! The car's dying!” One hour later, a pen and a $4,200 quote.\n\nLily has $450, and she needs the car by morning.\n\nBefore you sign for any repair:\n1. Ask what's broken, and ask to see it.\n2. Get the problem and the price in writing.\n3. Take a minute. Call someone you trust.\n\nDoes she sign? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #CarRepair #Budgeting #CarTips #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "lsmoke": {
+   "prompt": "{LILY} gripping a steering wheel inside a car at night, terrified wide eyes, grey smoke outside the windshield, rain, dramatic red dashboard light",
+   "seed": 701,
+   "look": {
+    "fx": "rain shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "hood": {
+   "prompt": "thick white smoke pouring out of the front hood of an old small green car on a rainy highway at night, headlights glowing, low angle, no people",
+   "seed": 702,
+   "look": {
+    "fx": "rain bolt",
+    "words": "top"
+   }
+  },
+  "road": {
+   "prompt": "adult woman with long dark hair wearing a purple sweater, long blue jeans and boots, standing in the rain next to an old small green car with its hood open and smoke rising, side of a dark highway at night, seen from behind",
+   "seed": 744,
+   "look": {
+    "fx": "rain",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "words": "top"
+   },
+   "neg": "skirt, bare legs, child, school uniform"
+  },
+  "mech1": {
+   "prompt": "close-up of a stocky bald middle aged mechanic with a grey mustache wearing dark grey overalls, arms crossed, stern look down at the viewer, dark garage, one harsh lamp above",
+   "seed": 704,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.15
+    ],
+    "face": true
+   }
+  },
+  "pen": {
+   "prompt": "extreme close-up of a rough hand holding out a pen over a blank sheet of paper on a clipboard, dark garage, one red lamp, suspense, no face",
+   "seed": 705,
+   "look": {
+    "fx": "redpulse"
+   }
+  },
+  "lshock": {
+   "prompt": "extreme close-up of the shocked face of {LILY}, wide eyes, open mouth, cold blue light on one side, dark background",
+   "seed": 706,
+   "look": {
+    "fx": "shake dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "engine": {
+   "prompt": "close-up of a dirty old car engine under a raised green hood, metal parts and pipes, light smoke rising, one hanging work lamp, dark garage, no people",
+   "seed": 743,
+   "look": {
+    "fx": "dust"
+   }
+  },
+  "lcall": {
+   "prompt": "{LILY} whispering into a smartphone held to her ear, worried, looking sideways, dark garage behind her",
+   "seed": 708,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "lfirm": {
+   "prompt": "close-up of {LILY}, brave determined look at the viewer, chin up, dark garage, strong side light",
+   "seed": 709,
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "smile"
+  },
+  "garage1": {
+   "prompt": "dark gloomy car repair garage at night, old green car lifted up on a car lift, one harsh lamp, long shadows, rain outside the open door, no people",
+   "seed": 710,
+   "look": {
+    "fx": "dust rain"
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "LILY",
+   "say": "There's smoke! The car's dying!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "lsmoke",
+     0
+    ],
+    [
+     "hood",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THERE'S|*SMOKE!*”",
+     0
+    ],
+    [
+     "THE CAR'S|*DYING!*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "It's your engine. Forty two hundred.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mech1",
+     0
+    ],
+    [
+     "engine",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“IT'S YOUR|*ENGINE*”",
+     0
+    ],
+    [
+     "*$4,200*",
+     0.5
+    ]
+   ],
+   "quiet": 0.5
+  },
+  {
+   "spk": "LILY",
+   "say": "Forty two hundred?!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*$4,200?!*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Sign here. I start tonight.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "mech1",
+     0
+    ],
+    [
+     "pen",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "“*SIGN HERE.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "She has four hundred and fifty dollars. And she needs this car by morning.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "road",
+     0
+    ],
+    [
+     "lsmoke",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "SHE HAS|*$450*",
+     0
+    ],
+    [
+     "NEEDS THE CAR|*BY MORNING*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Don't sign yet! Ask him to write down what's broken, and the price.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mayacall",
+     0
+    ],
+    [
+     "lcall",
+     0.38
+    ],
+    [
+     "pen",
+     0.72
+    ]
+   ],
+   "text": [
+    [
+     "DON'T|*SIGN YET!*",
+     0
+    ],
+    [
+     "GET IT|*IN WRITING*",
+     0.38
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Write it down. And show me what's broken.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "lfirm",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WRITE IT DOWN.|*SHOW ME.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "You don't trust me?",
+   "gap": 0.3,
+   "shots": [
+    [
+     "mech1",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU DON'T|*TRUST ME?*”",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Does she sign?",
+   "gap": 0.25,
+   "shots": [
+    [
+     "pen",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "DOES SHE|*SIGN?*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now. Comment your guess.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "garage1",
+     0
+    ],
+    [
+     "lshock",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ],
+    [
+     "COMMENT|*YOUR GUESS*",
+     0.55
+    ]
+   ]
+  }
+ ]
+}
