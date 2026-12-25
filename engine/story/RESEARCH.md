@@ -48,6 +48,11 @@ BASELINE (big model only, all cartoon Reels Dec 1 to Dec 19, 2026, recorded Dec 
 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
+## STORY STUDIO LOG (newest first)
+- STUDIO [2026-12-24 10:05 PM ET]: added only_our_house (Marcus + his mom Rose, autopay stopped after a new card), shelf 1, review rounds 1 (script) + 1 (viewer), redrawn: rosedark, rosetalk, cardhand, letters, mlist, mhappy; edited: street (middle house darkened), mcall, mbeg, mreal, tv (lamps off during the blackout). Sticky 8/9, Jury [S/S/C]: yes/yes/yes. Guessed swipe seconds P1 3/23/15, P2 4/24/15, P3 12/22/12. Instagram check Dec 24: all 3 parts posted.
+  Sources: CFPB consumer advisory "remember to update any automatic payments linked to the card" https://files.consumerfinance.gov/f/201409_cfpb_consumer-advisory_card-security.pdf ; 211 and payment plans https://www.211.org/get-help/utilities-expenses . Amounts are story only.
+  Studio notes: Poppins font was missing on this machine, now in engine/fonts. {ROSE} has no skin tone in draw.py CAST: say it in the prompt when she is Marcus's mom. Story in the dark: check every picture for lit lamps.
+
 ## 2026-12-21 WEEKLY (Monday, W1 and W2, copied from "Reel research notes")
 - CREATOR STUDY: same five accounts (herfirst100k, your.richbff, personalfinanceclub, breakyourbudget, thebudgetmom). The only real outlier in their last 10 is a pick two list (5.2x). The strongest comment getter asks for ONE word (715 comments on 716 likes). TEST this week: idea f, a one word comment ask on a 12:30 Reel (Dec 22 Reel 1).
 - PINS: not done, Instagram on the web shows no pin option. Top 3 of Dec 7 to 20 by IG views would be: Dec 11 "20 days left in 2026" (589), Dec 13 "holiday bonus: $1,000 now or $100 a month" (551), Dec 14 "left town 5 days, 3 bills late" (366).

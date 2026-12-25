@@ -25,8 +25,8 @@ import music  # noqa: E402
 cv2.setNumThreads(1)
 W, H, FPS, SR = 1080, 1920, 30, 24000
 FONT = "/usr/share/fonts/truetype/google-fonts/Poppins-ExtraBold.ttf"
-if not os.path.exists(FONT):
-    FONT = FONT.replace("ExtraBold", "Bold")
+if not os.path.exists(FONT):  # the studio machine has no Poppins, use the copy in the repo
+    FONT = os.path.join(os.path.dirname(HERE), "fonts", "Poppins-ExtraBold.ttf")
 ANTON = os.path.join(os.path.dirname(HERE), "fonts", "Anton-Regular.ttf")
 GOLD, WHITE = (255, 200, 61), (255, 255, 255)
 EXTRA_VOICES = {"CASHIER": ("af_bella", 1.0), "AGENT": ("af_sarah", 1.0)}

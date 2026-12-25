@@ -1,0 +1,379 @@
+{
+ "id": "story_p3_only_our_house",
+ "topic": "autopay stopped after a new card",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "WHY IS ONLY OUR HOUSE DARK?",
+  "gold": "DARK?",
+  "art": "mshock"
+ },
+ "loop": {
+  "stakes": "Power cut off at home, $242 owed",
+  "question": "Who stopped his payments?",
+  "fake": "It sounds like someone did it to him; his own replacement card did",
+  "rehook": "He spent the money that never left, and has $90 of the $272"
+ },
+ "novelty": {
+  "reveal": "Autopay can quietly stop when a lost card is replaced with a new number",
+  "contrast": "Most people think autopay means it's handled",
+  "clock": "The lights are off now",
+  "proof": "CFPB consumer advisory: replacement card with a new number, update automatic payments; 211.org: call 211, companies may offer a payment plan. Amounts are story only"
+ },
+ "caption": "$272 to turn the lights back on. $90 in the account. Autopay had stopped after Marcus replaced a lost card. One question helped: “Can I split it?”\n\n$272 in 4 payments is $68 each, with the first one today.\n\n1. Call and ask for a payment plan. Not every company says yes, but you have to ask.\n2. Still stuck? Call 211. They can point you to local help with bills.\n3. Got a new card? List every bill on the old one and update them all.\n\nWhat's still on your old card? Comment it, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #Autopay #Budgeting #Bills #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "$272 to turn the lights back on. $90 in the account. Autopay had stopped after Marcus replaced a lost card. One question helped: “Can I split it?”\n\n$272 in 4 payments is $68 each, with the first one today.\n\n1. Call and ask for a payment plan. Not every company says yes, but you have to ask.\n2. Still stuck? Call 211. They can point you to local help with bills.\n3. Got a new card? List every bill on the old one and update them all.\n\nWhat's still on your old card? Comment it, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyTips #Autopay #Budgeting #Bills #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "rosedark": {
+   "prompt": "close-up of a frightened elderly Black woman with dark brown skin, short grey hair and round glasses wearing a red cardigan over a high collar white shirt, holding a small candle in a pitch dark living room, stormy window behind, blue shadows",
+   "seed": 631,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "mshock": {
+   "prompt": "extreme close-up of the shocked face of {MARCUS}, wide eyes, open mouth, cold blue light on one side, dark background",
+   "seed": 605,
+   "look": {
+    "fx": "shake dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "meter": {
+   "prompt": "a plain grey electric power meter box on a brick house wall in heavy rain, blank round glass cover, small red warning light glowing, night, low angle, no people",
+   "seed": 607,
+   "look": {
+    "fx": "rain redpulse"
+   },
+   "neg": "numbers, digits"
+  },
+  "rosetalk": {
+   "prompt": "extreme close-up of an elderly Black woman with dark brown skin, big curly grey hair and round glasses wearing a red cardigan over a high collar white shirt, calm serious wise look at the viewer, pitch dark room at night, face lit only by candlelight from below",
+   "seed": 641,
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "face": true
+   },
+   "neg": "lamp, ceiling light, food, plate"
+  },
+  "tv": {
+   "prompt": "a huge brand new flat screen television with a blank glowing blue screen in a dark living room, an open empty cardboard box next to it, low angle, no people",
+   "seed": 612,
+   "look": {
+    "fx": "dust"
+   }
+  },
+  "mbeg": {
+   "prompt": "close-up of {MARCUS} pleading on the phone, smartphone held to his ear, eyebrows raised, desperate eyes, dark kitchen, one candle",
+   "seed": 613,
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "lightson": {
+   "prompt": "Black {ROSE} laughing with joy, looking up, bright warm kitchen with glowing lamps, golden light everywhere",
+   "seed": 614,
+   "look": {
+    "fx": "embers leak",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "frown, serious, dim room"
+  },
+  "mhappy": {
+   "prompt": "extreme close-up of a Black man in his thirties with a short beard wearing a green jacket, big relieved smile, smartphone held to his ear, indoors, dark kitchen at night, face lit by one warm candle",
+   "seed": 642,
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "frown, crowd, outdoors, trees, daylight, lamp"
+  },
+  "mlist": {
+   "prompt": "one single Black man in his thirties with a short beard wearing a green jacket, alone, sitting at a kitchen table and holding a pen over one blank sheet of paper, close-up, focused, warm lamp light, evening",
+   "seed": 635,
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "neg": "two people, second man, crowd"
+  },
+  "mtv": {
+   "prompt": "{MARCUS} smiling, alone, carrying one large plain brown cardboard box out of a front door in both arms, golden morning sunlight",
+   "seed": 617,
+   "look": {
+    "fx": "embers leak",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "houseon": {
+   "prompt": "a cozy suburban house at night after rain, every window glowing bright warm yellow, light spilling on the wet lawn, hopeful, no people",
+   "seed": 618,
+   "look": {
+    "fx": "embers leak",
+    "words": "top"
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "MARCUS",
+   "say": "Please! My mom's sitting in the dark!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mbeg",
+     0
+    ],
+    [
+     "rosedark",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“MY MOM'S SITTING|*IN THE DARK!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "It's two seventy two to reconnect.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "agent",
+     0
+    ],
+    [
+     "meter",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*$272*|TO RECONNECT",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "I only have ninety.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "wallet",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "I ONLY HAVE|*$90*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Ask if you can split it.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "rosetalk",
+     0
+    ],
+    [
+     "glow",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "ASK TO|*SPLIT IT*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Let me look... Four payments. Sixty eight today.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mbeg",
+     0
+    ],
+    [
+     "mhappy",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“LET ME LOOK...”",
+     0
+    ],
+    [
+     "4 PAYMENTS.|*$68* TODAY",
+     0.38
+    ]
+   ],
+   "quiet": 0.38
+  },
+  {
+   "spk": "ROSE",
+   "say": "We have light!",
+   "gap": 0.2,
+   "shots": [
+    [
+     "lightson",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WE HAVE|*LIGHT!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Not every company says yes. Ask anyway. Or call two one one for local help.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "houseon",
+     0
+    ],
+    [
+     "glow",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "NOT ALL SAY YES.|*ASK ANYWAY*",
+     0
+    ],
+    [
+     "OR CALL *211*|FOR LOCAL HELP",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "New card, so I update every bill.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mlist",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "NEW CARD?|UPDATE *EVERY BILL*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "And the TV?",
+   "gap": 0.2,
+   "shots": [
+    [
+     "tv",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“AND THE *TV?*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Going back.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "mtv",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“GOING *BACK.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "What's still on your old card? Comment it, and follow for tomorrow's story.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "houseon",
+     0
+    ],
+    [
+     "mlist",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "WHAT'S STILL ON|*YOUR OLD CARD?*",
+     0
+    ],
+    [
+     "COMMENT + *FOLLOW*|NEW STORY TOMORROW",
+     0.42
+    ]
+   ]
+  }
+ ]
+}
