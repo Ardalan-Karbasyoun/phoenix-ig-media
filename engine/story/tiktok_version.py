@@ -31,6 +31,8 @@ def caption(src, nxt):
     text = "%s\n\n%s\n%s" % (text, " ".join(keep), own)
     if "Educational only" not in text:
         raise SystemExit("caption lost its 'Educational only' line")
+    # shows up in every nightly build, cine.py uses this function too (the Dec 24, 2026 build forgot the step)
+    print("REMINDER: log today's TIKTOK results line in RESEARCH.md (GROWTH.md rule 23, LEARN)", file=sys.stderr)
     return text
 
 
