@@ -1,0 +1,391 @@
+{
+ "id": "story_p3_prove_it",
+ "topic": "security deposit kept, video proof from move-in day",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "SHE KEPT MY $1,200",
+  "gold": "$1,200",
+  "art": "jshout"
+ },
+ "caption": "The hole was in the video. Day one, right behind him.\n\n$1,200 deposit. The hole ($450) came off. The carpet ($600) was two years of normal wear, so that came off too. The dirty kitchen ($150) was on Jay. He got $1,050 back.\n\nJay's story is made up. These Georgia rules are real:\n1. A deposit can't be kept for ordinary wear and tear.\n2. A landlord who keeps part of it for damage has to tell you exactly why, in writing, within 30 days of getting the place back.\n\nSo film every room twice: the day you move in and the day you move out.\n\nNot every landlord gives in this fast. The Georgia Landlord Tenant Handbook is free online and explains the next steps.\n\nSend this to a friend who rents, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "The hole was in the video. Day one, right behind him.\n\n$1,200 deposit. The hole ($450) came off. The carpet ($600) was two years of normal wear, so that came off too. The dirty kitchen ($150) was on Jay. He got $1,050 back.\n\nJay's story is made up. These Georgia rules are real:\n1. A deposit can't be kept for ordinary wear and tear.\n2. A landlord who keeps part of it for damage has to tell you exactly why, in writing, within 30 days of getting the place back.\n\nSo film every room twice: the day you move in and the day you move out.\n\nNot every landlord gives in this fast. The Georgia Landlord Tenant Handbook is free online and explains the next steps.\n\nSend this to a friend who rents, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "clip": {
+   "seed": 1,
+   "prompt": "a phone in two hands, on its screen the day one video",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "face": true
+   }
+  },
+  "mayatalk": {
+   "seed": 1,
+   "prompt": "mayacall cropped so only one phone shows",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "jproof": {
+   "seed": 1113,
+   "prompt": "triumphant {JAY}, bare head, hood down, one arm stretched toward the viewer holding a smartphone, excited open mouth, empty apartment, bright light on his face",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, hood, hat"
+  },
+  "jpoint": {
+   "seed": 1104,
+   "prompt": "angry {JAY}, bare head, hood down, pointing one arm straight to the side at a white wall, empty apartment room, low angle, stormy window light",
+   "look": {
+    "fx": "shake dust",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "neg": "woman, hood, hat, two people"
+  },
+  "ladyshock": {
+   "seed": 1114,
+   "prompt": "extreme close-up of a surprised stern woman in her sixties with short silver hair and pearl earrings wearing a dark green blazer, eyes wide open, mouth slightly open, caught off guard, empty apartment, blue phone light on her face",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, smile, headset"
+  },
+  "carpet": {
+   "seed": 1106,
+   "prompt": "old beige carpet on the floor of an empty apartment room, a faded worn path down the middle, low angle, light from a window, dust in the air, no people",
+   "look": {
+    "fx": "dust",
+    "words": "top"
+   },
+   "neg": "person, furniture, hole"
+  },
+  "kitchen": {
+   "seed": 1115,
+   "prompt": "very dirty kitchen stove covered in grease stains and burnt food, a dirty pan on top, dark kitchen, one beam of light, close-up, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person"
+  },
+  "jwrite": {
+   "seed": 1210,
+   "prompt": "solo close-up of {JAY} writing on a clipboard with a pen, determined look, warm side light, empty room",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, two boys, twins, clone"
+  },
+  "jnew": {
+   "seed": 1116,
+   "prompt": "{JAY}, bare head, hood down, big relieved smile, opening the front door of a bright new apartment, one cardboard box under his arm, golden sunrise light",
+   "look": {
+    "fx": "embers leak",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "neg": "woman, hood, hat"
+  },
+  "filming": {
+   "seed": 1109,
+   "prompt": "close-up of one hand holding up a smartphone with a blank glowing screen in front of an empty apartment room, wooden floor, warm lamp light, no face",
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "face, person, writing"
+  },
+  "keys": {
+   "seed": 1111,
+   "prompt": "extreme close-up of one hand holding up a single silver door key on a ring, bright sunny empty apartment behind, golden light, blurry background, no face",
+   "look": {
+    "fx": "embers leak"
+   },
+   "neg": "face, person"
+  },
+  "jshout": {
+   "seed": 1201,
+   "prompt": "anime close-up of angry {JAY} shouting, mouth wide open, eyebrows down, empty white room, stormy window light",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "woman, realistic, beard, mustache, two people"
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "There! Behind me! The hole!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "clip",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“BEHIND ME!|*THE HOLE!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "And that's the day you moved in!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mayatalk",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "THE DAY YOU|*MOVED IN!*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Here's your proof. Now, my deposit!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jproof",
+     0
+    ],
+    [
+     "jpoint",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“HERE'S YOUR|*PROOF!*”",
+     0
+    ],
+    [
+     "NOW, *MY DEPOSIT!*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Fine. The hole comes off.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "ladyshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "HOLE: *$0*",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "JAY",
+   "say": "And the carpet? That's two years of walking on it.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "carpet",
+     0
+    ],
+    [
+     "jpoint",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "AND THE *CARPET?*",
+     0
+    ],
+    [
+     "*2 YEARS* OF WALKING",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "In Georgia, your deposit can't be kept for normal wear.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "rent",
+     0
+    ],
+    [
+     "carpet",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "IN *GEORGIA*",
+     0
+    ],
+    [
+     "DEPOSIT CAN'T BE KEPT|FOR *NORMAL WEAR*",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Okay, not the carpet. But that dirty kitchen?",
+   "gap": 0.2,
+   "shots": [
+    [
+     "ladyshock",
+     0
+    ],
+    [
+     "kitchen",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "CARPET: *$0*",
+     0
+    ],
+    [
+     "BUT THE|*DIRTY KITCHEN?*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Okay. That one's mine.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jwrite",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "CLEANING: *$150*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "He gets one thousand fifty back.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "jnew",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*$1,050* BACK",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "So film it twice. Moving in, and moving out.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "filming",
+     0
+    ],
+    [
+     "keys",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "*FILM IT TWICE*",
+     0
+    ],
+    [
+     "MOVING IN|*MOVING OUT*",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Send this to a friend who rents, and follow for tomorrow's story.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mayatalk",
+     0
+    ],
+    [
+     "jnew",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "SEND THIS TO A|FRIEND *WHO RENTS*",
+     0
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.55
+    ]
+   ]
+  }
+ ]
+}

@@ -49,6 +49,11 @@ BASELINE (big model only, all cartoon Reels Dec 1 to Dec 19, 2026, recorded Dec 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
 ## STORY STUDIO LOG (newest first)
+- STUDIO [2026-12-25 2:11 AM ET]: added prove_it (Jay, landlord keeps his $1,200 deposit, an old move-in video is the proof), shelf 4, review rounds 1 (script) + 1 (viewer), redrawn: jshout, boxes, jscroll, jwrite, jday1; edited: hole, carpet (worn path), ladyshock (green jacket), filming, jnew, jscroll (cropped), clip (made from jday1 + hole), mayatalk (mayacall cropped). Sticky 8/9, Jury [S/S/C]: yes/yes/yes after fixes. Guessed swipe seconds P1 8/25/17, P2 5/end/12, P3 9/end/21.
+  Sources: O.C.G.A. 44-7-34 (30 days, written reasons, no ordinary wear and tear) https://law.justia.com/codes/georgia/2022/title-44/chapter-7/article-2/section-44-7-34 ; 44-7-33 (move-in list, dispute in writing) https://codes.findlaw.com/ga/title-44-property/ga-code-sect-44-7-33/ ; UGA Extension Circular 1217 (rev. 2023). Amounts are story only: 450 + 600 + 150 = 1,200, minus 150 = 1,050.
+  SPACING: almost_signed also has a paper to sign, so this folder carries a later stamp (202612280000, really made Dec 25) to post after you_said_you_paid. Newer stories go in before it.
+  Studio note: library picture mayacall shows Maya with two phones, crop it (mayatalk) in new stories. "Arms open" and "writing" prompts drew Jay twice: start with "solo close-up".
+  training idea: none fits 2026-12-25 (newest notes are about self improvement and agent work).
 - STUDIO [2026-12-24 10:50 PM ET]: added almost_signed (Lily, second opinion on a $4,200 car repair), shelf 3, review rounds 1 (script) + 1 (viewer), redrawn: hose, tow, engine, road, ldrive; edited: hose (crack and steam painted on), road (car recolored green), mech1 and pen (cropped). Sticky 8/9, Jury [S/S/C]: yes/yes/yes after fixes. Guessed swipe seconds P1 12/21/8, P2 9/23/12, P3 10/22/5.
   Source: FTC auto repair guidance (second opinion for expensive repairs, ask about a diagnostic charge, written estimate) https://consumer.ftc.gov/node/77132 . Amounts are story only.
   Studio note: the model can't draw a hand holding a small car part; draw the part alone in the engine instead.

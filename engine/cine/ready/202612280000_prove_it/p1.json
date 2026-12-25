@@ -1,0 +1,363 @@
+{
+ "id": "story_p1_prove_it",
+ "topic": "security deposit kept, video proof from move-in day",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 1,
+  "cliff": "Can Jay prove the hole was already there?",
+  "next": "Not at first: he has no pictures"
+ },
+ "cover": {
+  "text": "SHE KEPT MY $1,200",
+  "gold": "$1,200",
+  "art": "jshout"
+ },
+ "loop": {
+  "stakes": "$1,200 deposit gone, and Jay needs it for his new place",
+  "question": "Can he prove the hole was already there?",
+  "fake": "It looks like the person with no photos has lost, but the proof was sitting in an old message to a friend",
+  "rehook": "Is the hole in the video? Then: what about the carpet?"
+ },
+ "novelty": {
+  "reveal": "In Georgia a deposit can't be kept for normal wear, and an old video message can be your proof",
+  "contrast": "People think the landlord's list is final; you can disagree item by item in writing",
+  "clock": "Everyone who rents moves out one day, and the video takes a few minutes",
+  "proof": "O.C.G.A. 44-7-33 and 44-7-34; UGA Extension Circular 1217 (revised 2023)"
+ },
+ "sticky": "8/9",
+ "caption": "“You're keeping my whole deposit?!” “There's a hole in the wall.” “It was there when I moved in!” “Prove it.”\n\nJay's landlord wants $450 for the hole, $600 for the carpet and $150 for cleaning. That's his whole $1,200 deposit, and he needs it for his new place.\n\nIf you rent, do this tonight:\n1. Walk through every room with your phone on video.\n2. Get close to anything already broken, stained or scratched.\n3. Send the video to yourself, so it isn't only on one phone.\n\nMoved in long ago? It still shows how the place looks today.\n\nCan he prove it? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“You're keeping my whole deposit?!” “There's a hole in the wall.” “It was there when I moved in!” “Prove it.”\n\nJay's landlord wants $450 for the hole, $600 for the carpet and $150 for cleaning. That's his whole $1,200 deposit, and he needs it for his new place.\n\nIf you rent, do this tonight:\n1. Walk through every room with your phone on video.\n2. Get close to anything already broken, stained or scratched.\n3. Send the video to yourself, so it isn't only on one phone.\n\nMoved in long ago? It still shows how the place looks today.\n\nCan he prove it? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "jshout": {
+   "seed": 1201,
+   "prompt": "anime close-up of angry {JAY} shouting, mouth wide open, eyebrows down, empty white room, stormy window light",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "woman, realistic, beard, mustache, two people"
+  },
+  "ladycold": {
+   "seed": 1102,
+   "prompt": "close-up of a stern woman in her sixties with short silver hair and pearl earrings wearing a dark green blazer, arms crossed, cold unimpressed stare at the viewer, standing in the doorway of an empty apartment, light from behind",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, smile, headset"
+  },
+  "hole": {
+   "seed": 1103,
+   "prompt": "one big jagged broken hole punched through a plain white plaster wall, cracks around it, dark inside, empty apartment room, dramatic side light, close-up, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, window, door, furniture"
+  },
+  "jpoint": {
+   "seed": 1104,
+   "prompt": "angry {JAY}, bare head, hood down, pointing one arm straight to the side at a white wall, empty apartment room, low angle, stormy window light",
+   "look": {
+    "fx": "shake dust",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "neg": "woman, hood, hat, two people"
+  },
+  "carpet": {
+   "seed": 1106,
+   "prompt": "old beige carpet on the floor of an empty apartment room, a faded worn path down the middle, low angle, light from a window, dust in the air, no people",
+   "look": {
+    "fx": "dust",
+    "words": "top"
+   },
+   "neg": "person, furniture, hole"
+  },
+  "kitchen": {
+   "seed": 1115,
+   "prompt": "very dirty kitchen stove covered in grease stains and burnt food, a dirty pan on top, dark kitchen, one beam of light, close-up, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person"
+  },
+  "boxes": {
+   "seed": 1207,
+   "prompt": "sad {JAY} sitting on a curb beside a stack of plain brown cardboard boxes, rain at night, street lamp, apartment building",
+   "look": {
+    "fx": "rain",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "neg": "woman, print on clothes, two people"
+  },
+  "mayatalk": {
+   "seed": 1,
+   "prompt": "mayacall cropped so only one phone shows",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "filming": {
+   "seed": 1109,
+   "prompt": "close-up of one hand holding up a smartphone with a blank glowing screen in front of an empty apartment room, wooden floor, warm lamp light, no face",
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "face, person, writing"
+  },
+  "jscroll": {
+   "seed": 1208,
+   "prompt": "close-up of worried {JAY} looking down at a smartphone in his hand, blue screen light on his face, dark empty room",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "woman, bare chest, two people"
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "You're keeping my whole deposit?!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "jshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU'RE KEEPING MY|*WHOLE DEPOSIT?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "There's a hole in the wall.",
+   "gap": 0.08,
+   "shots": [
+    [
+     "ladycold",
+     0
+    ],
+    [
+     "hole",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "THERE'S *A HOLE*|IN THE WALL",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "It was there when I moved in!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "jpoint",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“IT WAS THERE WHEN|I *MOVED IN!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Prove it.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "ladycold",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*PROVE IT.*”",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "AGENT",
+   "say": "Hole, four fifty. Carpet, six hundred. Cleaning, one fifty.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "hole",
+     0
+    ],
+    [
+     "carpet",
+     0.33
+    ],
+    [
+     "kitchen",
+     0.68
+    ]
+   ],
+   "text": [
+    [
+     "HOLE *$450*",
+     0
+    ],
+    [
+     "CARPET *$600*",
+     0.33
+    ],
+    [
+     "CLEANING *$150*",
+     0.68
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "That's all twelve hundred!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "THAT'S ALL|*$1,200!*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "And he needs that money for his new place.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "boxes",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "HE NEEDS IT FOR|HIS *NEW PLACE*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Do you rent? Film every room tonight. Walls, floors, kitchen.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "mayatalk",
+     0
+    ],
+    [
+     "filming",
+     0.3
+    ],
+    [
+     "carpet",
+     0.75
+    ]
+   ],
+   "text": [
+    [
+     "DO YOU RENT?",
+     0
+    ],
+    [
+     "*FILM EVERY ROOM*|TONIGHT",
+     0.3
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I moved in two years ago. Who still has proof?!",
+   "gap": 0.25,
+   "shots": [
+    [
+     "jscroll",
+     0
+    ],
+    [
+     "jpoint",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*2 YEARS* AGO!",
+     0
+    ],
+    [
+     "WHO STILL|HAS *PROOF?!*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now. Can he prove it?",
+   "gap": 0.25,
+   "shots": [
+    [
+     "ladycold",
+     0
+    ],
+    [
+     "hole",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ],
+    [
+     "CAN HE|*PROVE IT?*",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

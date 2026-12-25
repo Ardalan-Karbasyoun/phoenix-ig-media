@@ -1,0 +1,367 @@
+{
+ "id": "story_p2_prove_it",
+ "topic": "security deposit kept, video proof from move-in day",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 2,
+  "cliff": "Is the hole in the video from move-in day?",
+  "next": "Yes, right behind him"
+ },
+ "cover": {
+  "text": "SHE KEPT MY $1,200",
+  "gold": "$1,200",
+  "art": "jshout"
+ },
+ "caption": "No pictures. No proof. And a list that says Jay did $1,200 in damage.\n\nGot a damage list you don't agree with?\n1. Look for the move-in list. Many Georgia landlords have to give you one before they take a deposit.\n2. Don't agree with an item? Write down which one and why, then sign and date your note. In Georgia, signing the list without that can count as agreeing.\n3. Keep a copy of the list and of your note.\n\nThen Maya remembers something: a video Jay sent her the day he got the keys. Is the hole in it? Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "No pictures. No proof. And a list that says Jay did $1,200 in damage.\n\nGot a damage list you don't agree with?\n1. Look for the move-in list. Many Georgia landlords have to give you one before they take a deposit.\n2. Don't agree with an item? Write down which one and why, then sign and date your note. In Georgia, signing the list without that can count as agreeing.\n3. Keep a copy of the list and of your note.\n\nThen Maya remembers something: a video Jay sent her the day he got the keys. Is the hole in it? Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "ladycold": {
+   "seed": 1102,
+   "prompt": "close-up of a stern woman in her sixties with short silver hair and pearl earrings wearing a dark green blazer, arms crossed, cold unimpressed stare at the viewer, standing in the doorway of an empty apartment, light from behind",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, smile, headset"
+  },
+  "hole": {
+   "seed": 1103,
+   "prompt": "one big jagged broken hole punched through a plain white plaster wall, cracks around it, dark inside, empty apartment room, dramatic side light, close-up, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, window, door, furniture"
+  },
+  "jscroll": {
+   "seed": 1208,
+   "prompt": "close-up of worried {JAY} looking down at a smartphone in his hand, blue screen light on his face, dark empty room",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "woman, bare chest, two people"
+  },
+  "ladypaper": {
+   "seed": 1105,
+   "prompt": "a stern woman in her sixties with short silver hair and pearl earrings wearing a dark green blazer, holding out a wooden clipboard with a blank sheet of paper toward the viewer, serious face, empty apartment, low angle",
+   "look": {
+    "fx": "redpulse",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, smile"
+  },
+  "mayatalk": {
+   "seed": 1,
+   "prompt": "mayacall cropped so only one phone shows",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "jwrite": {
+   "seed": 1210,
+   "prompt": "solo close-up of {JAY} writing on a clipboard with a pen, determined look, warm side light, empty room",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, two boys, twins, clone"
+  },
+  "carpet": {
+   "seed": 1106,
+   "prompt": "old beige carpet on the floor of an empty apartment room, a faded worn path down the middle, low angle, light from a window, dust in the air, no people",
+   "look": {
+    "fx": "dust",
+    "words": "top"
+   },
+   "neg": "person, furniture, hole"
+  },
+  "keys": {
+   "seed": 1111,
+   "prompt": "extreme close-up of one hand holding up a single silver door key on a ring, bright sunny empty apartment behind, golden light, blurry background, no face",
+   "look": {
+    "fx": "embers leak"
+   },
+   "neg": "face, person"
+  },
+  "jshout": {
+   "seed": 1201,
+   "prompt": "anime close-up of angry {JAY} shouting, mouth wide open, eyebrows down, empty white room, stormy window light",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "woman, realistic, beard, mustache, two people"
+  }
+ },
+ "lines": [
+  {
+   "spk": "AGENT",
+   "say": "I'm keeping your deposit. Where's your proof?",
+   "gap": 0.08,
+   "shots": [
+    [
+     "ladycold",
+     0
+    ],
+    [
+     "hole",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I'M KEEPING|*YOUR DEPOSIT*”",
+     0
+    ],
+    [
+     "“WHERE'S YOUR|*PROOF?*”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I can't find one picture. Nothing!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "jscroll",
+     0
+    ],
+    [
+     "glow",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "NOT *ONE* PICTURE",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Then sign this. Twelve hundred in damage.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ladypaper",
+     0
+    ],
+    [
+     "hole",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THEN *SIGN THIS*”",
+     0
+    ],
+    [
+     "*$1,200*|IN DAMAGE",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Don't agree? Write down why. Item by item.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mayatalk",
+     0
+    ],
+    [
+     "jwrite",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "DON'T AGREE?",
+     0
+    ],
+    [
+     "*WRITE DOWN WHY*|ITEM BY ITEM",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "The hole, not mine. The carpet, just old.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "hole",
+     0
+    ],
+    [
+     "carpet",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "HOLE: *NOT MINE*",
+     0
+    ],
+    [
+     "CARPET: *JUST OLD*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Your word against mine.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "ladycold",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOUR WORD|*AGAINST MINE*”",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "MAYA",
+   "say": "Wait. You sent me a video. The day you got the keys!",
+   "gap": 0.3,
+   "shots": [
+    [
+     "mayatalk",
+     0
+    ],
+    [
+     "keys",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "WAIT...",
+     0
+    ],
+    [
+     "YOU SENT ME|*A VIDEO!*",
+     0.2
+    ],
+    [
+     "THE DAY YOU|*GOT THE KEYS!*",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Maya! Send it back! Now!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jscroll",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“SEND IT BACK!|*NOW!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "One minute long. Two years old. He presses play.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "glow",
+     0
+    ],
+    [
+     "keys",
+     0.33
+    ],
+    [
+     "jscroll",
+     0.66
+    ]
+   ],
+   "text": [
+    [
+     "*1 MINUTE* LONG",
+     0
+    ],
+    [
+     "*2 YEARS* OLD",
+     0.33
+    ],
+    [
+     "HE *PRESSES PLAY*",
+     0.66
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Is the hole in it? Part three is on our page right now.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "ladycold",
+     0
+    ],
+    [
+     "hole",
+     0.35
+    ]
+   ],
+   "text": [
+    [
+     "IS THE HOLE|*IN IT?*",
+     0
+    ],
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0.35
+    ]
+   ],
+   "quiet": 0
+  }
+ ]
+}
