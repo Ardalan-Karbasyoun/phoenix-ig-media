@@ -1,0 +1,360 @@
+{
+ "id": "story_p2_you_said_you_paid",
+ "topic": "a bill nobody paid, one page bill list with names",
+ "category": "budgeting",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 2,
+  "cliff": "What else did nobody pay?",
+  "next": "The $74 gas bill, due tomorrow"
+ },
+ "cover": {
+  "text": "YOU SAID YOU PAID IT!",
+  "gold": "PAID IT!",
+  "art": "lilycover"
+ },
+ "caption": "$220 to get the lights back on. The bill was only $168.\n\n$168 bill + $12 late fee + $40 to reconnect = $220. That's $52 extra for a mix up. Marcus asked one question and it became $208.\n\nBehind on a bill?\n1. Call the number printed on your bill.\n2. Ask for the full total, with every fee.\n3. Ask: “Can you drop the late fee?” They can say no. Ask anyway.\n4. Can't pay it all? Ask about a payment plan before the shutoff date.\n\nThen Lily found another envelope. What else did nobody pay? Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "$220 to get the lights back on. The bill was only $168.\n\n$168 bill + $12 late fee + $40 to reconnect = $220. That's $52 extra for a mix up. Marcus asked one question and it became $208.\n\nBehind on a bill?\n1. Call the number printed on your bill.\n2. Ask for the full total, with every fee.\n3. Ask: “Can you drop the late fee?” They can say no. Ask anyway.\n4. Can't pay it all? Ask about a payment plan before the shutoff date.\n\nThen Lily found another envelope. What else did nobody pay? Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "lilymad": {
+   "seed": 601,
+   "prompt": "close-up of angry {LILY} shouting, mouth open, pointing a finger forward, dark kitchen at night lit only by one candle, orange candle light on her face",
+   "look": {
+    "fx": "embers shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "bulb": {
+   "seed": 604,
+   "prompt": "extreme close-up of a single unlit dead glass light bulb hanging from a ceiling cord in a pitch dark room, faint blue moonlight, dust, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "glowing bulb"
+  },
+  "lilyphone": {
+   "seed": 606,
+   "prompt": "close-up of shocked {LILY}, wide eyes, hand over her mouth, holding a smartphone, blue screen light on her face, dark room at night",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "marcuscall": {
+   "seed": 807,
+   "prompt": "extreme close-up of the worried face of a {MARCUS}, dark brown skin, short black hair, talking on the phone, smartphone pressed against his ear, blurry dark room behind him, candle light",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, two men, second face, woman, lamp"
+  },
+  "marcusshock": {
+   "seed": 708,
+   "prompt": "solo, extreme close-up of the shocked face of {MARCUS}, very short cropped black hair, brown eyes wide open, mouth open, cold blue light, dark background",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "face": true
+   },
+   "neg": "woman, long hair, curly hair, blue eyes"
+  },
+  "fridge": {
+   "seed": 609,
+   "prompt": "an open refrigerator with no light inside, full of food and milk, water dripping on the kitchen floor, dark kitchen at night, flashlight beam, no people",
+   "look": {
+    "fx": "dust",
+    "words": "top"
+   }
+  },
+  "drawer": {
+   "seed": 710,
+   "prompt": "one single open wooden kitchen drawer with a messy pile of white mail envelopes inside, flashlight beam, dark kitchen at night, close-up, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "many drawers, boxes, books"
+  },
+  "lilyenvelope": {
+   "seed": 611,
+   "prompt": "scared {LILY} holding one sealed white envelope in both hands, looking down at it, warm kitchen lamp above, dark night window behind her",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "lighton": {
+   "seed": 612,
+   "prompt": "{MARCUS} looking up with a relieved smile, a bright warm ceiling lamp just turned on above him, golden light fills the living room, low angle",
+   "look": {
+    "fx": "embers leak",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "neg": "woman"
+  },
+  "marcuspay": {
+   "seed": 614,
+   "prompt": "{MARCUS} sitting at a kitchen table typing on a smartphone with both hands, focused determined look, soft phone light on his face, dark room at night",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "neg": "woman, lamp"
+  }
+ },
+ "lines": [
+  {
+   "spk": "MARCUS",
+   "say": "Two hundred twenty?! The bill was one sixty eight!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "marcusshock",
+     0
+    ],
+    [
+     "marcuscall",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“*$220?!*”",
+     0
+    ],
+    [
+     "THE BILL|WAS *$168!*",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Plus a twelve dollar late fee. And forty to reconnect the power.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "agent",
+     0
+    ],
+    [
+     "lilyphone",
+     0.33
+    ],
+    [
+     "bulb",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "+ *$12*|LATE FEE",
+     0
+    ],
+    [
+     "+ *$40* TO|RECONNECT POWER",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Fifty two dollars. For a mix up!",
+   "gap": 0.18,
+   "shots": [
+    [
+     "lilymad",
+     0
+    ],
+    [
+     "drawer",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*$52* EXTRA|FOR A MIX UP",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "And the food is getting warm.",
+   "gap": 0.18,
+   "shots": [
+    [
+     "fridge",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "THE FOOD IS|*GETTING WARM*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "It's our first time. Can you drop the late fee?",
+   "gap": 0.22,
+   "shots": [
+    [
+     "marcuscall",
+     0
+    ],
+    [
+     "lilyphone",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“IT'S OUR|*FIRST TIME*”",
+     0
+    ],
+    [
+     "“CAN YOU DROP|*THE LATE FEE?*”",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Let me look... Okay. The late fee is gone.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "agent",
+     0
+    ],
+    [
+     "marcuscall",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“LET ME LOOK...”",
+     0
+    ],
+    [
+     "LATE FEE|*GONE*",
+     0.5
+    ]
+   ],
+   "quiet": 0.5
+  },
+  {
+   "spk": "N",
+   "say": "Two hundred eight dollars, paid. They can say no. Ask anyway.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "marcuspay",
+     0
+    ],
+    [
+     "lighton",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$208* PAID",
+     0
+    ],
+    [
+     "THEY CAN SAY NO.|*ASK ANYWAY*",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Marcus... what's this one?",
+   "gap": 0.35,
+   "shots": [
+    [
+     "lilyenvelope",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WHAT'S|*THIS ONE?*”",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "If nobody paid the power, what else did nobody pay?",
+   "gap": 0.25,
+   "shots": [
+    [
+     "drawer",
+     0
+    ],
+    [
+     "marcusshock",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "NOBODY PAID|THE POWER...",
+     0
+    ],
+    [
+     "*WHAT ELSE*|DID NOBODY PAY?",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Part three is on our page right now.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "lilyenvelope",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}

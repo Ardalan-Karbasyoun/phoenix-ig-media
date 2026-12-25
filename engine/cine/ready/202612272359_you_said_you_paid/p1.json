@@ -1,0 +1,371 @@
+{
+ "id": "story_p1_you_said_you_paid",
+ "topic": "a bill nobody paid, one page bill list with names",
+ "category": "budgeting",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 1,
+  "cliff": "The bill plus two fees: how much to turn the lights back on?",
+  "next": "$220: $168 + $12 late fee + $40 to reconnect"
+ },
+ "cover": {
+  "text": "YOU SAID YOU PAID IT!",
+  "gold": "PAID IT!",
+  "art": "lilycover"
+ },
+ "loop": {
+  "stakes": "The lights are out in only their house",
+  "question": "Who paid the power bill?",
+  "fake": "It looks like one of them lied or they were short on money, but both knew, both had the money and nobody had the job of paying",
+  "rehook": "How much to turn it back on? Then: what else did nobody pay?"
+ },
+ "novelty": {
+  "reveal": "A bill two people know about can get missed because two people know about it",
+  "contrast": "People think missed bills mean no money; here the bill had no name on it",
+  "clock": "Bills come every month and the list takes one evening",
+  "proof": "story only"
+ },
+ "caption": "“You said you paid the power bill!” “No! You said you paid it!”\n\nOne dark house on a street full of lights. The bill was $168, and the warning letters sat unopened in a drawer. Marcus and Lily both knew about the bill, and each one thought the other had it.\n\nTry this at home tonight:\n1. Ask out loud: who has the power bill?\n2. Listen for one name. “We've got it” is not a name.\n3. No clear answer? Look up that bill together right now.\n\nNow they have to pay the bill plus two fees. Guess the total in the comments. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“You said you paid the power bill!” “No! You said you paid it!”\n\nOne dark house on a street full of lights. The bill was $168, and the warning letters sat unopened in a drawer. Marcus and Lily both knew about the bill, and each one thought the other had it.\n\nTry this at home tonight:\n1. Ask out loud: who has the power bill?\n2. Listen for one name. “We've got it” is not a name.\n3. No clear answer? Look up that bill together right now.\n\nNow they have to pay the bill plus two fees. Guess the total in the comments. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "lilymad": {
+   "seed": 601,
+   "prompt": "close-up of angry {LILY} shouting, mouth open, pointing a finger forward, dark kitchen at night lit only by one candle, orange candle light on her face",
+   "look": {
+    "fx": "embers shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "marcusmad": {
+   "seed": 902,
+   "prompt": "extreme close-up of the face of a {MARCUS}, dark brown skin, short black hair, stunned and defensive, eyebrows raised high, mouth open mid sentence, confused worried eyes, inside a dark kitchen, orange candle light on his face",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "woman, street, outdoors, straight hair, angry, rage, frown, teeth"
+  },
+  "darkhouse": {
+   "seed": 603,
+   "prompt": "one small house with completely dark black windows in the middle of a street at night, the neighbor houses on both sides have bright glowing yellow windows, wide shot, storm clouds, no people",
+   "look": {
+    "fx": "rain",
+    "words": "top"
+   }
+  },
+  "bulb": {
+   "seed": 604,
+   "prompt": "extreme close-up of a single unlit dead glass light bulb hanging from a ceiling cord in a pitch dark room, faint blue moonlight, dust, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "glowing bulb"
+  },
+  "doornote": {
+   "seed": 605,
+   "prompt": "a blank sheet of paper taped to the front door of a house at night, lit only by a flashlight beam, dark porch, all lights off, low angle, no people",
+   "look": {
+    "fx": "redpulse"
+   }
+  },
+  "marcuscall": {
+   "seed": 807,
+   "prompt": "extreme close-up of the worried face of a {MARCUS}, dark brown skin, short black hair, talking on the phone, smartphone pressed against his ear, blurry dark room behind him, candle light",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, two men, second face, woman, lamp"
+  },
+  "marcusshock": {
+   "seed": 708,
+   "prompt": "solo, extreme close-up of the shocked face of {MARCUS}, very short cropped black hair, brown eyes wide open, mouth open, cold blue light, dark background",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "face": true
+   },
+   "neg": "woman, long hair, curly hair, blue eyes"
+  },
+  "drawer": {
+   "seed": 710,
+   "prompt": "one single open wooden kitchen drawer with a messy pile of white mail envelopes inside, flashlight beam, dark kitchen at night, close-up, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "many drawers, boxes, books"
+  },
+  "lilywrite": {
+   "seed": 616,
+   "prompt": "{LILY} sitting at a kitchen table writing on a sheet of paper with a pen, calm confident look, soft golden candle light on her face, dark background, evening",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "neg": "lamp, ceiling light"
+  }
+ },
+ "lines": [
+  {
+   "spk": "LILY",
+   "say": "You said you paid the power bill!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "lilymad",
+     0
+    ],
+    [
+     "bulb",
+     0.68
+    ]
+   ],
+   "text": [
+    [
+     "“YOU SAID YOU PAID|THE *POWER BILL!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "No! You said you paid it!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "marcusmad",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“NO! *YOU* SAID|*YOU* PAID IT!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "One dark house. The whole street has lights.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "darkhouse",
+     0
+    ],
+    [
+     "rent",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "*1 DARK* HOUSE",
+     0
+    ],
+    [
+     "THE WHOLE STREET|*HAS LIGHTS*",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "There's a notice on the door!",
+   "gap": 0.18,
+   "shots": [
+    [
+     "doornote",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "A NOTICE|*ON THE DOOR*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "A hundred sixty eight dollars. Not paid.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "marcusshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*$168*|NOT PAID",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "I thought you had it!",
+   "gap": 0.2,
+   "shots": [
+    [
+     "lilymad",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I THOUGHT|*YOU* HAD IT!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "I thought you had it.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "marcusmad",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I THOUGHT|*YOU* HAD IT.”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Two people knew about it. Nobody paid it.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "drawer",
+     0
+    ],
+    [
+     "bulb",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*2 PEOPLE* KNEW",
+     0
+    ],
+    [
+     "*NOBODY* PAID",
+     0.55
+    ]
+   ],
+   "quiet": 0.55
+  },
+  {
+   "spk": "LILY",
+   "say": "Ask at home tonight. Who has the power bill? Listen for one name.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "lilywrite",
+     0
+    ],
+    [
+     "drawer",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "ASK AT HOME: WHO|HAS THE *POWER BILL?*",
+     0
+    ],
+    [
+     "LISTEN FOR|*ONE NAME*",
+     0.66
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "How much to turn it back on?!",
+   "gap": 0.25,
+   "shots": [
+    [
+     "marcuscall",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "HOW MUCH TO TURN|IT *BACK ON?!*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "The bill. Plus two fees.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "agent",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "THE BILL...|*PLUS 2 FEES*",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now. Guess the total.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "darkhouse",
+     0
+    ],
+    [
+     "marcusshock",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ],
+    [
+     "GUESS|*THE TOTAL*",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

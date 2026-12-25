@@ -1,0 +1,375 @@
+{
+ "id": "story_p3_you_said_you_paid",
+ "topic": "a bill nobody paid, one page bill list with names",
+ "category": "budgeting",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "YOU SAID YOU PAID IT!",
+  "gold": "PAID IT!",
+  "art": "lilycover"
+ },
+ "caption": "They had the money. The bill just had no name on it.\n\nMarcus and Lily caught the $74 gas bill one day before it was due. Then they made one page so it doesn't get missed the same way again:\n\n1. Every bill in the house.\n2. The amount.\n3. The due date.\n4. One name next to each. Not “us”. One name.\n\nPut it on the fridge and check it every payday.\n\nSend this to the person you split bills with.\nWant the next one? Then follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "They had the money. The bill just had no name on it.\n\nMarcus and Lily caught the $74 gas bill one day before it was due. Then they made one page so it doesn't get missed the same way again:\n\n1. Every bill in the house.\n2. The amount.\n3. The due date.\n4. One name next to each. Not “us”. One name.\n\nPut it on the fridge and check it every payday.\n\nSend this to the person you split bills with.\nWant the next one? Then follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "lilymad": {
+   "seed": 601,
+   "prompt": "close-up of angry {LILY} shouting, mouth open, pointing a finger forward, dark kitchen at night lit only by one candle, orange candle light on her face",
+   "look": {
+    "fx": "embers shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "lilyphone": {
+   "seed": 606,
+   "prompt": "close-up of shocked {LILY}, wide eyes, hand over her mouth, holding a smartphone, blue screen light on her face, dark room at night",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   }
+  },
+  "marcusshock": {
+   "seed": 708,
+   "prompt": "solo, extreme close-up of the shocked face of {MARCUS}, very short cropped black hair, brown eyes wide open, mouth open, cold blue light, dark background",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "face": true
+   },
+   "neg": "woman, long hair, curly hair, blue eyes"
+  },
+  "drawer": {
+   "seed": 710,
+   "prompt": "one single open wooden kitchen drawer with a messy pile of white mail envelopes inside, flashlight beam, dark kitchen at night, close-up, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "many drawers, boxes, books"
+  },
+  "lilyenvelope": {
+   "seed": 611,
+   "prompt": "scared {LILY} holding one sealed white envelope in both hands, looking down at it, warm kitchen lamp above, dark night window behind her",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "lighton": {
+   "seed": 612,
+   "prompt": "{MARCUS} looking up with a relieved smile, a bright warm ceiling lamp just turned on above him, golden light fills the living room, low angle",
+   "look": {
+    "fx": "embers leak",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "neg": "woman"
+  },
+  "stove": {
+   "seed": 613,
+   "prompt": "extreme close-up of a blue gas flame burning on a kitchen stove burner in the dark, dramatic, no people",
+   "look": {
+    "fx": "embers"
+   }
+  },
+  "marcuspay": {
+   "seed": 614,
+   "prompt": "{MARCUS} sitting at a kitchen table typing on a smartphone with both hands, focused determined look, soft phone light on his face, dark room at night",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "neg": "woman, lamp"
+  },
+  "page": {
+   "seed": 715,
+   "prompt": "close-up of one hand holding one single pen, writing on a blank sheet of white paper on a wooden kitchen table, warm lamp light, high angle",
+   "look": {
+    "fx": "embers"
+   }
+  },
+  "lilywrite": {
+   "seed": 616,
+   "prompt": "{LILY} sitting at a kitchen table writing on a sheet of paper with a pen, calm confident look, soft golden candle light on her face, dark background, evening",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "neg": "lamp, ceiling light"
+  },
+  "fridgepage": {
+   "seed": 617,
+   "prompt": "a single blank white sheet of paper held by a round red magnet on a closed fridge door, bright sunny morning kitchen, golden light, no people",
+   "look": {
+    "fx": "embers leak",
+    "words": "top"
+   }
+  },
+  "together": {
+   "seed": 618,
+   "prompt": "a couple at a sunny kitchen table with coffee cups, on the left {MARCUS}, smiling, on the right {LILY}, smiling, golden morning light",
+   "look": {
+    "fx": "embers leak",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "LILY",
+   "say": "Nobody paid the gas bill either!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "lilyenvelope",
+     0
+    ],
+    [
+     "stove",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“NOBODY PAID|THE *GAS BILL!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "When is it due?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "marcusshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WHEN IS IT|*DUE?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Tomorrow. Seventy four dollars.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lilyphone",
+     0
+    ],
+    [
+     "lilyenvelope",
+     0.42
+    ]
+   ],
+   "text": [
+    [
+     "*TOMORROW*",
+     0
+    ],
+    [
+     "*$74*",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Paying it now. No late fee this time.",
+   "gap": 0.18,
+   "shots": [
+    [
+     "marcuspay",
+     0
+    ],
+    [
+     "stove",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*PAID.*|NO LATE FEE",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "They had the money. They never had a name on the bill.",
+   "gap": 0.28,
+   "shots": [
+    [
+     "marcuspay",
+     0
+    ],
+    [
+     "drawer",
+     0.42
+    ]
+   ],
+   "text": [
+    [
+     "THEY HAD|THE *MONEY*",
+     0
+    ],
+    [
+     "THE BILL HAD|*NO NAME*",
+     0.42
+    ]
+   ],
+   "quiet": 0.42
+  },
+  {
+   "spk": "LILY",
+   "say": "One page. Every bill, the amount, the due date.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "page",
+     0
+    ],
+    [
+     "lilywrite",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "*1 PAGE.*|EVERY BILL",
+     0
+    ],
+    [
+     "AMOUNT +|*DUE DATE*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "And one name next to each.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "page",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "+ *ONE NAME*|NEXT TO EACH",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Power, you. Gas, me.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "lighton",
+     0
+    ],
+    [
+     "stove",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "POWER:|*MARCUS*",
+     0
+    ],
+    [
+     "GAS:|*LILY*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Put it on the fridge. Check it every payday.",
+   "gap": 0.22,
+   "shots": [
+    [
+     "fridgepage",
+     0
+    ],
+    [
+     "lilywrite",
+     0.52
+    ]
+   ],
+   "text": [
+    [
+     "ON THE *FRIDGE*",
+     0
+    ],
+    [
+     "CHECK IT|*EVERY PAYDAY*",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Send this to whoever you split bills with, and follow for tomorrow's story.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "together",
+     0
+    ],
+    [
+     "lighton",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "SEND THIS TO YOUR|*BILL PARTNER*",
+     0
+    ],
+    [
+     "*FOLLOW*|NEW STORY TOMORROW",
+     0.55
+    ]
+   ]
+  }
+ ]
+}
