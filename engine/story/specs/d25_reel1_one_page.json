@@ -1,0 +1,181 @@
+{
+ "id": "d25_reel1_one_page_story",
+ "category": "protection",
+ "topic": "one-page-bill-list-two-people-know",
+ "hook_style": "countdown-two-people",
+ "hook_id": "H07",
+ "music": {
+  "mood": "warm",
+  "seed": 251
+ },
+ "source": "Story numbers only: water $96 + power $142 + internet $65 = $303 a month.",
+ "hook3": {
+  "context": "Lily's water bill is due tomorrow and Marcus has no signal.",
+  "lean": "Marcus is the only one who knows where bills get paid.",
+  "flip": "One page fixes it tonight.",
+  "duh": "Viewers want to know how Lily pays it with Marcus unreachable, and whether their own house has the same gap.",
+  "payoff": "Last scene: 3 bills, $303, one page, two people know."
+ },
+ "novelty": {
+  "reveal": "The risk is not the money, it is that only one person knows where the bills are.",
+  "contrast": "Most couples budget but never write down where each bill is paid.",
+  "clock": "Water bill due tomorrow.",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "A bill due tomorrow and only Marcus knows how to pay it.",
+  "question": "How does Lily pay it?",
+  "fake": "Call Marcus, but no signal.",
+  "rehook": "Marcus: I keep it all in my head."
+ },
+ "arc": {
+  "s70": "Bill due tomorrow on screen from frame 0",
+  "s90": "Marcus admits it is all in his head by about 8 s",
+  "peaks": [
+   3,
+   6,
+   9,
+   14,
+   19,
+   24
+  ]
+ },
+ "caption": "The $96 water bill is due tomorrow. Marcus has no signal for 4 days. 3 bills, $303 a month.\n\n1. List each bill and where it's paid.\n2. Add the amount and due date.\n3. Share the page with one person you trust. Leave passwords off it.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #georgia\n#ArdalanKarbasyoun",
+ "caption_fb": "The $96 water bill is due tomorrow. Marcus has no signal for 4 days. 3 bills, $303 a month.\n\n1. List each bill and where it's paid.\n2. Add the amount and due date.\n3. Share the page with one person you trust. Leave passwords off it.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #georgia\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "LILY",
+   "tag": "DUE TOMORROW",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "$96 water bill. Due tomorrow.",
+     "hl": [
+      "$96"
+     ],
+     "who": "LILY",
+     "mood": "shock",
+     "item": "bill",
+     "bg": "bad"
+    },
+    {
+     "text": "Marcus has no signal for 4 days.",
+     "hl": [
+      "4"
+     ],
+     "who": "MARCUS",
+     "mood": "sad",
+     "item": "phone",
+     "bg": "night"
+    },
+    {
+     "text": "Where does he even pay it?",
+     "hl": [
+      "pay"
+     ],
+     "who": "LILY",
+     "mood": "think",
+     "item": "question",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "Our ninety-six dollar water bill is due tomorrow!"
+    },
+    {
+     "spk": "LILY",
+     "say": "Marcus has no signal for four days."
+    },
+    {
+     "spk": "LILY",
+     "say": "Where does he even pay it?!"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "LILY",
+    "MARCUS"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "4 DAYS LATER",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "Found it on an old bill. Paid!"
+    },
+    {
+     "spk": "MARCUS",
+     "say": "Sorry. It was all in my head."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "LILY",
+   "items": [
+    "bill",
+    "calendar",
+    "phone"
+   ],
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "One. List each bill and where it's paid.",
+     "show": "1. List each bill and where it's paid."
+    },
+    {
+     "spk": "LILY",
+     "say": "Two. Amount and due date.",
+     "show": "2. Add the amount and due date."
+    },
+    {
+     "spk": "LILY",
+     "say": "Three. Share it with one person you trust.",
+     "show": "3. Share it with one person you trust."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "LILY",
+    "MARCUS"
+   ],
+   "moral": [
+    {
+     "text": "3 bills: $96 + $142 + $65 = $303."
+    },
+    {
+     "text": "One page. Two people know.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Who else knows where your bills are?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "Three bills, one page, two people know.",
+     "show": "One page. Two people know."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "$96 due tomorrow. Pay it where?",
+  "gold": "$96",
+  "name": "",
+  "who": "LILY",
+  "mood": "shock"
+ }
+}

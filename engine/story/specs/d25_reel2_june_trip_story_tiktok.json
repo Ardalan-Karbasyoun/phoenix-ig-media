@@ -1,0 +1,182 @@
+{
+ "id": "d25_reel2_june_trip_story_tiktok",
+ "category": "growth",
+ "topic": "goal-trip-20-a-week-26-weeks",
+ "hook_style": "two-people-one-choice",
+ "hook_id": "H09",
+ "music": {
+  "mood": "rise",
+  "seed": 252
+ },
+ "source": "Story numbers only: $20 a week x 26 weeks = $520.",
+ "hook3": {
+  "context": "Rose wants to see her sister in June; the trip is $520.",
+  "lean": "Jay says no way.",
+  "flip": "Rose says it's $20 a week.",
+  "duh": "Viewers want to see how $520 turns into $20 and whether their own goal works the same way.",
+  "payoff": "Last scene: $20 x 26 weeks = $520."
+ },
+ "novelty": {
+  "reveal": "Divide the goal by the weeks left and it shrinks to a number you barely feel.",
+  "contrast": "Most people look at the total and give up before the first Friday.",
+  "clock": "26 weeks until June.",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "A $520 trip Jay says no way to.",
+  "question": "How is it $20 a week?",
+  "fake": "Jay says all at once, no way.",
+  "rehook": "Jay: Twenty times twenty-six... five twenty!"
+ },
+ "arc": {
+  "s70": "Rose, $520 on screen from frame 0",
+  "s90": "Rose says $20 a week by about 8 s",
+  "peaks": [
+   3,
+   6,
+   9,
+   14,
+   19,
+   24
+  ]
+ },
+ "caption": "Rose's trip to see her sister in late June costs $520. Jay says no way. Rose says $20 a week.\n\n1. Name the goal and the price.\n2. Divide it by the Fridays left.\n3. Move that amount every Friday.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #georgia\n#ArdalanKarbasyoun",
+ "caption_fb": "Rose's trip to see her sister in late June costs $520. Jay says no way. Rose says $20 a week.\n\n1. Name the goal and the price.\n2. Divide it by the Fridays left.\n3. Move that amount every Friday.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #georgia\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "ROSE",
+   "tag": "ROSE'S JUNE TRIP",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "$520 to see her sister in June.",
+     "hl": [
+      "$520."
+     ],
+     "who": "ROSE",
+     "mood": "happy",
+     "item": "envelope",
+     "bg": "good"
+    },
+    {
+     "text": "Jay says no way.",
+     "hl": [
+      "no"
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "question",
+     "bg": "bad"
+    },
+    {
+     "text": "Rose says it's $20 a week.",
+     "hl": [
+      "$20"
+     ],
+     "who": "ROSE",
+     "mood": "smug",
+     "item": "envelope",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "Five twenty to see my sister."
+    },
+    {
+     "spk": "JAY",
+     "say": "All at once? No way."
+    },
+    {
+     "spk": "ROSE",
+     "say": "Nope. Twenty a week."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "ROSE"
+   ],
+   "mood": "think",
+   "item": "question",
+   "label": "26 FRIDAYS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "How does twenty get you there?"
+    },
+    {
+     "spk": "ROSE",
+     "say": "Twenty-six Fridays before I go."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "ROSE",
+   "items": [
+    "envelope",
+    "phone",
+    "bill"
+   ],
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "One. Name the goal and the price.",
+     "show": "1. Name the goal and the price."
+    },
+    {
+     "spk": "ROSE",
+     "say": "Two. Divide by the Fridays left.",
+     "show": "2. Divide it by the Fridays left."
+    },
+    {
+     "spk": "ROSE",
+     "say": "Three. Move it every Friday.",
+     "show": "3. Move that amount every Friday."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "ROSE"
+   ],
+   "moral": [
+    {
+     "text": "$20 x 26 Fridays"
+    },
+    {
+     "text": "That's $520.",
+     "hl": true
+    }
+   ],
+   "cta_top": "@phoenix_financial_partners",
+   "cta": "FOLLOW US ON INSTAGRAM",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "Twenty, twenty-six times. Five hundred twenty.",
+     "show": "$20 x 26 Fridays = $520"
+    },
+    {
+     "spk": "N",
+     "say": "Come follow us on Instagram, at Phoenix Financial Partners."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "$520 trip. She saves $20 a week.",
+  "gold": "$20",
+  "name": "",
+  "who": "ROSE",
+  "mood": "happy"
+ },
+ "caption_tiktok": "Rose's trip to see her sister in late June costs $520. Jay says no way. Rose says $20 a week.\n\n1. Name the goal and the price.\n2. Divide it by the Fridays left.\n3. Move that amount every Friday.\n\nNo product talk, just the habit.\nSave this for later.\n\nCome follow us on Instagram: @phoenix_financial_partners\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney\n#ArdalanKarbasyoun"
+}

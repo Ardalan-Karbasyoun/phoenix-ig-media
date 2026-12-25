@@ -1,0 +1,7 @@
+{
+ "stories": [
+  {"id":"d25_story1_question","category":"growth","tag":"QUICK PICK","tag_color":"orange","text":"Where do your bills live: your phone, paper or your head?","hl":["head?"],"size":60,"sub":"Reply with one word."},
+  {"id":"d25_story2_tip","category":"general","tag":"FRIDAY TIP","tag_color":"green","text":"Write your bills on one page and share it with one person you trust.","hl":["one page"],"size":56,"sub":"Start with just three bills."},
+  {"id":"d25_story3_cta","category":"general","tag":"WHEN YOU'RE READY","tag_color":"orange","text":"Want to learn calm money habits for 2027?","hl":["calm"],"size":60,"sub":"Free seat at our next money class.","cta":"Comment CLASS on today's Reel","logo":true}
+ ]
+}
