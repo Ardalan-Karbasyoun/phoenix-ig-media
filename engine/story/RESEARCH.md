@@ -327,3 +327,4 @@ Used in: Dec 3 Reels already set (payday/50 30 20, holiday, snowball). Apply fro
 - training idea: none fits 2026-12-24 (not read, Calendar needs no change). mindset: none used.
 - TIKTOK 2026-12-24 (read 10:03 PM ET, get-statistics): Dec 23: 103 views, 1 like, 0 comments, 0 shares, 0 new followers. Dec 24: not counted yet by GoHighLevel. 5 videos live. (Added by hand, the 8:13 PM build skipped the LEARN step.)
 TRIAL OFF 2026-12-25: graph.facebook.com refused by the cloud proxy (HTTP 403, host not allowed); T1 is paused so no Reel was waiting
+INSTAGRAM 2026-12-25 (2:13 PM check): today's 12:30 PM Reel + 9:00 AM and 2:00 PM Stories live on Instagram and Facebook; 7:00 PM Reel and 8:00 PM Story scheduled. No DMs or comments waiting.
