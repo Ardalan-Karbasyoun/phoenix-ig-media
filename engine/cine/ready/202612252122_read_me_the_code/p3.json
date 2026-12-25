@@ -1,0 +1,433 @@
+{
+ "id": "story_p3_read_me_the_code",
+ "topic": "fake bank call asks for a code, one password everywhere",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H04",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "DON'T READ HIM THE CODE!",
+  "gold": "CODE!",
+  "art": "mcover"
+ },
+ "caption": "A $140 order Maya never made. Her shopping account had the same password as her bank.\n\nShe caught it before it shipped and the store canceled it. It doesn't always go that fast, so look early.\n\nWhat she did next:\n1. New bank and email passwords first. Email can reset the others.\n2. A different password for every account.\n3. Reported the call at ReportFraud.ftc.gov.\n\nAlready read out a code? Call your bank with the number on your card, and change that password.\n\nMaya's story is made up. The advice on calls comes from the FTC.\n\nSend this to someone who picks up every call, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #ScamAlert #MoneyTips #BankSafety #PasswordTips #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "A $140 order Maya never made. Her shopping account had the same password as her bank.\n\nShe caught it before it shipped and the store canceled it. It doesn't always go that fast, so look early.\n\nWhat she did next:\n1. New bank and email passwords first. Email can reset the others.\n2. A different password for every account.\n3. Reported the call at ReportFraud.ftc.gov.\n\nAlready read out a code? Call your bank with the number on your card, and change that password.\n\nMaya's story is made up. The advice on calls comes from the FTC.\n\nSend this to someone who picks up every call, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #ScamAlert #MoneyTips #BankSafety #PasswordTips #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mcall": {
+   "seed": 1401,
+   "prompt": "solo close-up portrait of shocked {MAYA}, pressing a smartphone against her ear with one hand, phone call, wide eyes, open mouth, dark kitchen at night, cold blue light",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, two people, two phones, writing, realistic, pigtails, ponytail, two buns"
+  },
+  "mcover": {
+   "seed": 1302,
+   "prompt": "extreme close-up of the terrified face of {MAYA}, eyes wide open, mouth open, cold blue light on her face, dark background",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, two people, two phones, writing, realistic, phone"
+  },
+  "caller": {
+   "seed": 1303,
+   "prompt": "faceless black silhouette of a man wearing a headset, sitting in a dark room, glowing blue blank computer screens behind him, face hidden in shadow, menacing, low angle",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, face, smile, writing"
+  },
+  "mouth": {
+   "seed": 1304,
+   "prompt": "extreme close-up of the smirking mouth and chin of a man, talking into a thin headset microphone, eyes out of frame, dark room, cold green light",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "neg": "woman, eyes, gore, teeth fangs"
+  },
+  "jtell": {
+   "seed": 1308,
+   "prompt": "solo close-up of serious {JAY}, bare head, hood down, talking, looking straight at the viewer, warm kitchen lamp light, dark background",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "woman, hood, hat, two people, beard"
+  },
+  "card": {
+   "seed": 1411,
+   "prompt": "extreme close-up of two fingers holding one plain solid navy blue plastic card with a small gold chip, empty smooth surface, dark blurry kitchen, warm lamp light, no face",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "face, person, numbers, two cards, stack, logo, brand, printed"
+  },
+  "lock": {
+   "seed": 1313,
+   "prompt": "extreme close-up of one big golden padlock on a dark steel door, one beam of light, sparks, no people",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "person, two locks"
+  },
+  "doors": {
+   "seed": 1314,
+   "prompt": "long dark hallway with many closed doors on both sides, one glowing golden key floating in the middle, mysterious light, no people",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "person"
+  },
+  "mlaptop": {
+   "seed": 1415,
+   "prompt": "solo close-up portrait of shocked {MAYA}, one hand on her cheek, mouth open, bright blue screen light on her face, laptop edge in the foreground, plain dark room at night",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, two people, two phones, writing, realistic, phone, twins, two heads, headband"
+  },
+  "box": {
+   "seed": 1316,
+   "prompt": "one plain brown cardboard box on a warehouse conveyor belt, dark warehouse, one red lamp, dramatic, low angle, no people",
+   "look": {
+    "fx": "redpulse",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "person, label, many boxes"
+  },
+  "mtype": {
+   "seed": 1317,
+   "prompt": "solo close-up of determined {MAYA} typing on a laptop, warm morning light, kitchen",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, two phones, writing, realistic, phone"
+  },
+  "mhappy": {
+   "seed": 1418,
+   "prompt": "solo close-up portrait of {MAYA}, white shirt buttoned to the neck, big relieved smile, bright eyes, golden sunrise light, kitchen window behind",
+   "look": {
+    "fx": "embers leak",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, two people, two phones, writing, realistic, phone, long neck, low neckline"
+  },
+  "mayatalk": {
+   "seed": 1319,
+   "prompt": "mayacall cropped so only one phone shows",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": ""
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "I didn't order this!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mlaptop",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I DIDN'T|*ORDER THIS!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "A hundred forty dollars?!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "box",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*$140?!*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "My shopping account. Same password as my bank!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mcover",
+     0
+    ],
+    [
+     "doors",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "MY SHOPPING ACCOUNT",
+     0
+    ],
+    [
+     "*SAME PASSWORD*|AS MY BANK!",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Please! Can you cancel it?",
+   "gap": 0.15,
+   "shots": [
+    [
+     "mcall",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“CAN YOU|*CANCEL IT?*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "CASHIER",
+   "say": "It hasn't shipped. Okay, canceled.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "box",
+     0
+    ],
+    [
+     "mayatalk",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "HASN'T SHIPPED YET",
+     0
+    ],
+    [
+     "*CANCELED*",
+     0.55
+    ]
+   ],
+   "quiet": 0.5
+  },
+  {
+   "spk": "N",
+   "say": "One password. He tried it on every door.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "caller",
+     0
+    ],
+    [
+     "doors",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "*ONE* PASSWORD",
+     0
+    ],
+    [
+     "HE TRIED IT ON|*EVERY DOOR*",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Change your bank and email first. Email can reset the others.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "jtell",
+     0
+    ],
+    [
+     "lock",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "CHANGE *BANK*|AND *EMAIL* FIRST",
+     0
+    ],
+    [
+     "EMAIL CAN RESET|*THE OTHERS*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "A new one for every account. No repeats.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mtype",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "A NEW ONE FOR|*EVERY ACCOUNT*",
+     0
+    ],
+    [
+     "*NO REPEATS*",
+     0.65
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Her nine hundred? Rent. Paid on time.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mhappy",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*$900* RENT",
+     0
+    ],
+    [
+     "*PAID ON TIME*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "A caller wants your code? Hang up. Call the number on your card.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mouth",
+     0
+    ],
+    [
+     "card",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "A CALLER WANTS|*YOUR CODE?*",
+     0
+    ],
+    [
+     "*HANG UP*",
+     0.3
+    ],
+    [
+     "CALL THE NUMBER|*ON YOUR CARD*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Send this to someone who picks up every call. Follow for tomorrow's story.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mayatalk",
+     0
+    ],
+    [
+     "mhappy",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "SEND THIS TO SOMEONE WHO|*PICKS UP EVERY CALL*",
+     0
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.58
+    ]
+   ]
+  }
+ ]
+}

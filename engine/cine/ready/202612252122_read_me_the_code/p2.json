@@ -1,0 +1,405 @@
+{
+ "id": "story_p2_read_me_the_code",
+ "topic": "fake bank call asks for a code, one password everywhere",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H04",
+ "series": {
+  "part": 2,
+  "cliff": "What else did he open with the same password?",
+  "next": "Her shopping account: a $140 order"
+ },
+ "cover": {
+  "text": "DON'T READ HIM THE CODE!",
+  "gold": "CODE!",
+  "art": "mcover"
+ },
+ "caption": "“Hang up, and you lose it all!” Maya had read him 4 of the 6 numbers, and he still couldn't get in.\n\nShe hung up and called the number on her card. Her $900 was still there.\n\nBut he already had her password. The code was the last lock. Two things to try:\n1. Turn on the extra code for your bank and your email, if it's offered.\n2. Think of the password you use the most. Count how many accounts it opens.\n\nMaya uses hers everywhere. What else did he open? Part 3 is on our page now.\n\nMaya's story is made up. The advice on calls comes from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #ScamAlert #MoneyTips #BankSafety #PasswordTips #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Hang up, and you lose it all!” Maya had read him 4 of the 6 numbers, and he still couldn't get in.\n\nShe hung up and called the number on her card. Her $900 was still there.\n\nBut he already had her password. The code was the last lock. Two things to try:\n1. Turn on the extra code for your bank and your email, if it's offered.\n2. Think of the password you use the most. Count how many accounts it opens.\n\nMaya uses hers everywhere. What else did he open? Part 3 is on our page now.\n\nMaya's story is made up. The advice on calls comes from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #ScamAlert #MoneyTips #BankSafety #PasswordTips #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mcall": {
+   "seed": 1401,
+   "prompt": "solo close-up portrait of shocked {MAYA}, pressing a smartphone against her ear with one hand, phone call, wide eyes, open mouth, dark kitchen at night, cold blue light",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, two people, two phones, writing, realistic, pigtails, ponytail, two buns"
+  },
+  "mcover": {
+   "seed": 1302,
+   "prompt": "extreme close-up of the terrified face of {MAYA}, eyes wide open, mouth open, cold blue light on her face, dark background",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, two people, two phones, writing, realistic, phone"
+  },
+  "caller": {
+   "seed": 1303,
+   "prompt": "faceless black silhouette of a man wearing a headset, sitting in a dark room, glowing blue blank computer screens behind him, face hidden in shadow, menacing, low angle",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, face, smile, writing"
+  },
+  "mouth": {
+   "seed": 1304,
+   "prompt": "extreme close-up of the smirking mouth and chin of a man, talking into a thin headset microphone, eyes out of frame, dark room, cold green light",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "neg": "woman, eyes, gore, teeth fangs"
+  },
+  "mread": {
+   "seed": 1305,
+   "prompt": "close-up of worried {MAYA} looking down at a glowing smartphone in her hand, lips open, reading, dark kitchen at night",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, two people, two phones, writing, realistic"
+  },
+  "jstop": {
+   "seed": 1406,
+   "prompt": "solo close-up of {JAY} with his messy hair fully visible, shouting, open mouth, one open palm stretched toward the viewer, dark kitchen, warm light behind him, dramatic",
+   "look": {
+    "fx": "shake dust",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, hood, hat, two people, beard, hooded, hood up, hood on head"
+  },
+  "jtell": {
+   "seed": 1308,
+   "prompt": "solo close-up of serious {JAY}, bare head, hood down, talking, looking straight at the viewer, warm kitchen lamp light, dark background",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "woman, hood, hat, two people, beard"
+  },
+  "callrage": {
+   "seed": 1310,
+   "prompt": "black silhouette of an angry man with a headset slamming both fists on a desk, glowing red blank computer screens behind him, dark room",
+   "look": {
+    "fx": "redpulse shake",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "neg": "woman, writing, gore"
+  },
+  "card": {
+   "seed": 1411,
+   "prompt": "extreme close-up of two fingers holding one plain solid navy blue plastic card with a small gold chip, empty smooth surface, dark blurry kitchen, warm lamp light, no face",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "face, person, numbers, two cards, stack, logo, brand, printed"
+  },
+  "banklady": {
+   "seed": 1312,
+   "prompt": "close-up of a kind young Asian woman with short black hair and a headset, light grey blazer, calm helpful look, bright modern office at night, warm light",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, writing, two people"
+  },
+  "lock": {
+   "seed": 1313,
+   "prompt": "extreme close-up of one big golden padlock on a dark steel door, one beam of light, sparks, no people",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "person, two locks"
+  },
+  "doors": {
+   "seed": 1314,
+   "prompt": "long dark hallway with many closed doors on both sides, one glowing golden key floating in the middle, mysterious light, no people",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "person"
+  },
+  "mayatalk": {
+   "seed": 1319,
+   "prompt": "mayacall cropped so only one phone shows",
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": ""
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "Don't say another number!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "jstop",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“DON'T SAY|*ANOTHER NUMBER!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Four of the six code numbers. He still can't get in.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mread",
+     0
+    ],
+    [
+     "glow",
+     0.35
+    ],
+    [
+     "caller",
+     0.68
+    ]
+   ],
+   "text": [
+    [
+     "*4 OF 6*|CODE NUMBERS",
+     0
+    ],
+    [
+     "HE STILL|*CAN'T GET IN*",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "CALLER",
+   "say": "Hang up, and you lose it all!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mouth",
+     0
+    ],
+    [
+     "callrage",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“HANG UP, AND YOU|*LOSE IT ALL!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "What if he's really my bank?",
+   "gap": 0.15,
+   "shots": [
+    [
+     "mcall",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "WHAT IF HE'S REALLY|*MY BANK?*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Then hang up, and call the number on your card.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jtell",
+     0
+    ],
+    [
+     "card",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "*HANG UP*",
+     0
+    ],
+    [
+     "CALL THE NUMBER|*ON YOUR CARD*",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "That call wasn't us. Your nine hundred is still here.",
+   "gap": 0.35,
+   "shots": [
+    [
+     "banklady",
+     0
+    ],
+    [
+     "mayatalk",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "THAT CALL|*WASN'T US*",
+     0
+    ],
+    [
+     "YOUR *$900*|IS STILL HERE",
+     0.45
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "AGENT",
+   "say": "But someone just used your password. The code is what stopped them.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "banklady",
+     0
+    ],
+    [
+     "lock",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "SOMEONE USED|*YOUR PASSWORD*",
+     0
+    ],
+    [
+     "THE *CODE*|STOPPED THEM",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "My password? I use that one everywhere!",
+   "gap": 0.15,
+   "shots": [
+    [
+     "mcover",
+     0
+    ],
+    [
+     "doors",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "MY PASSWORD?",
+     0
+    ],
+    [
+     "I USE IT|*EVERYWHERE!*",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "So what else did he open?",
+   "gap": 0.25,
+   "shots": [
+    [
+     "caller",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "WHAT ELSE|DID *HE OPEN?*",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Part three is on our page right now.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "doors",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}

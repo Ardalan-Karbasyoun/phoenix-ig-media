@@ -1,0 +1,372 @@
+{
+ "id": "story_p1_read_me_the_code",
+ "topic": "fake bank call asks for a code, one password everywhere",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H04",
+ "series": {
+  "part": 1,
+  "cliff": "Is it too late after four of six numbers?",
+  "next": "No, four of six doesn't open it, and she hangs up"
+ },
+ "cover": {
+  "text": "DON'T READ HIM THE CODE!",
+  "gold": "CODE!",
+  "art": "mcover"
+ },
+ "loop": {
+  "stakes": "$900, Maya's rent, and a caller who says it is leaving right now",
+  "question": "Is it too late after four of the six numbers?",
+  "fake": "The man saving her money is the one after it; the careful one almost falls for it",
+  "rehook": "He can't get in, but he already has her password: what else did he open?"
+ },
+ "novelty": {
+  "reveal": "The caller already has the password; the code he asks for is the last lock",
+  "contrast": "People think reading the code stops the theft; it is what lets him in",
+  "clock": "The next unknown call; checking takes a minute",
+  "proof": "FTC consumer alert, January 2026 (hang up, keep codes to yourself, call the number on your card or statement); also FTC alerts March and June 2024; the amounts are story only"
+ },
+ "sticky": "8/9",
+ "caption": "“Ma'am, someone's emptying your account!” “Stop them!” “Read me the code I just sent.”\n\nIt's $900, and it's Maya's rent. She has already read him 4 of the 6 numbers.\n\nIf a call like this comes in:\n1. Don't read out a code. The FTC says to keep account verification codes to yourself.\n2. Hang up, even if the number on the screen looks like your bank. Caller ID can be faked.\n3. Call your bank yourself, with the number on your card or your statement.\n\nIs it too late? Comment your guess. Part 2 is on our page now.\n\nMaya's story is made up. The advice on calls comes from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #ScamAlert #MoneyTips #BankSafety #PasswordTips #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Ma'am, someone's emptying your account!” “Stop them!” “Read me the code I just sent.”\n\nIt's $900, and it's Maya's rent. She has already read him 4 of the 6 numbers.\n\nIf a call like this comes in:\n1. Don't read out a code. The FTC says to keep account verification codes to yourself.\n2. Hang up, even if the number on the screen looks like your bank. Caller ID can be faked.\n3. Call your bank yourself, with the number on your card or your statement.\n\nIs it too late? Comment your guess. Part 2 is on our page now.\n\nMaya's story is made up. The advice on calls comes from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #ScamAlert #MoneyTips #BankSafety #PasswordTips #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mcall": {
+   "seed": 1401,
+   "prompt": "solo close-up portrait of shocked {MAYA}, pressing a smartphone against her ear with one hand, phone call, wide eyes, open mouth, dark kitchen at night, cold blue light",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, two people, two phones, writing, realistic, pigtails, ponytail, two buns"
+  },
+  "mcover": {
+   "seed": 1302,
+   "prompt": "extreme close-up of the terrified face of {MAYA}, eyes wide open, mouth open, cold blue light on her face, dark background",
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, two people, two phones, writing, realistic, phone"
+  },
+  "caller": {
+   "seed": 1303,
+   "prompt": "faceless black silhouette of a man wearing a headset, sitting in a dark room, glowing blue blank computer screens behind him, face hidden in shadow, menacing, low angle",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, face, smile, writing"
+  },
+  "mouth": {
+   "seed": 1304,
+   "prompt": "extreme close-up of the smirking mouth and chin of a man, talking into a thin headset microphone, eyes out of frame, dark room, cold green light",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "neg": "woman, eyes, gore, teeth fangs"
+  },
+  "mread": {
+   "seed": 1305,
+   "prompt": "close-up of worried {MAYA} looking down at a glowing smartphone in her hand, lips open, reading, dark kitchen at night",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "man, two people, two phones, writing, realistic"
+  },
+  "jstop": {
+   "seed": 1406,
+   "prompt": "solo close-up of {JAY} with his messy hair fully visible, shouting, open mouth, one open palm stretched toward the viewer, dark kitchen, warm light behind him, dramatic",
+   "look": {
+    "fx": "shake dust",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, hood, hat, two people, beard, hooded, hood up, hood on head"
+  },
+  "jtell": {
+   "seed": 1308,
+   "prompt": "solo close-up of serious {JAY}, bare head, hood down, talking, looking straight at the viewer, warm kitchen lamp light, dark background",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "woman, hood, hat, two people, beard"
+  }
+ },
+ "lines": [
+  {
+   "spk": "CALLER",
+   "say": "Ma'am, someone's emptying your account!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mcall",
+     0
+    ],
+    [
+     "caller",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“SOMEONE'S EMPTYING|*YOUR ACCOUNT!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "What?! Stop them!",
+   "gap": 0.06,
+   "shots": [
+    [
+     "mcover",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*STOP THEM!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "CALLER",
+   "say": "Nine hundred dollars. Leaving right now.",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mouth",
+     0
+    ],
+    [
+     "caller",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*$900*",
+     0
+    ],
+    [
+     "LEAVING|*RIGHT NOW*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "That's my rent!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mcall",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "THAT'S|*MY RENT!*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "CALLER",
+   "say": "I can stop it. Read me the code I just sent.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "caller",
+     0
+    ],
+    [
+     "mouth",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“I CAN *STOP IT*”",
+     0
+    ],
+    [
+     "“READ ME|*THE CODE*”",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Four. Zero. Seven. One.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mread",
+     0
+    ],
+    [
+     "mouth",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*4 0*",
+     0
+    ],
+    [
+     "*4 0 7 1*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Maya, stop! Who is that?!",
+   "gap": 0.05,
+   "shots": [
+    [
+     "jstop",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“MAYA, *STOP!*”",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "MAYA",
+   "say": "My bank!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mcall",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*MY BANK!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Someone calls you and wants a code? That's a scam. Hang up!",
+   "gap": 0.15,
+   "shots": [
+    [
+     "jtell",
+     0
+    ],
+    [
+     "caller",
+     0.42
+    ],
+    [
+     "jstop",
+     0.72
+    ]
+   ],
+   "text": [
+    [
+     "SOMEONE CALLS AND|WANTS *A CODE?*",
+     0
+    ],
+    [
+     "THAT'S *A SCAM*",
+     0.45
+    ],
+    [
+     "*HANG UP!*",
+     0.75
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "She already said four of the six numbers. Is it too late?",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mread",
+     0
+    ],
+    [
+     "glow",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*4 OF 6*|NUMBERS",
+     0
+    ],
+    [
+     "IS IT|*TOO LATE?*",
+     0.62
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now. Comment your guess.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mouth",
+     0
+    ],
+    [
+     "mcover",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ],
+    [
+     "COMMENT|*YOUR GUESS*",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

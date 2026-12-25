@@ -29,7 +29,7 @@ if not os.path.exists(FONT):  # the studio machine has no Poppins, use the copy 
     FONT = os.path.join(os.path.dirname(HERE), "fonts", "Poppins-ExtraBold.ttf")
 ANTON = os.path.join(os.path.dirname(HERE), "fonts", "Anton-Regular.ttf")
 GOLD, WHITE = (255, 200, 61), (255, 255, 255)
-EXTRA_VOICES = {"CASHIER": ("af_bella", 1.0), "AGENT": ("af_sarah", 1.0)}
+EXTRA_VOICES = {"CASHIER": ("af_bella", 1.0), "AGENT": ("af_sarah", 1.0), "CALLER": ("am_adam", 1.05)}
 ZOOM = [(1.3, 1.06), (1.04, 1.24), (1.28, 1.05), (1.05, 1.3), (1.02, 1.2)]
 WORDS = {2: "two", 3: "three"}
 band = lambda x, f, kind, o=2: sosfilt(butter(o, f, kind, fs=SR, output="sos"), x)
