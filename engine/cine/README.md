@@ -17,7 +17,7 @@ Who does what since Dec 24, 2026: STUDIO.md (the studio makes stories ahead, the
 pip install --break-system-packages kokoro-onnx soundfile opencv-python-headless scipy
 nohup python3 engine/cine/draw.py P1.json P2.json P3.json > /tmp/draw.log 2>&1 &     # run in the background, check the log
 ```
-draw.py installs torch and diffusers and downloads the free models the first time (7 GB). A picture takes about 1 to 2 minutes, all are
+draw.py installs torch and diffusers and downloads the free models the first time (7 GB). A picture takes 1 to 3 minutes, depending on the machine, all are
 saved at the end. If it stops, run the same command again, finished pictures are kept. Don't render while it draws.
 Then LOOK at /tmp/cine_art/sheet.jpg. Redraw a picture (new "seed", clearer prompt, --redraw name) when: the wrong person or clothes, a
 weapon, readable fake words in the middle, broken hands or face, two of the same person, or it doesn't show what the line says.

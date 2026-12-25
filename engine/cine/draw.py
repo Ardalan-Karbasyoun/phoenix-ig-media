@@ -5,10 +5,10 @@ python3 engine/cine/draw.py SPEC.json [SPEC2.json ...] [--out /tmp/cine_art] [--
 
 Draws every picture in the specs' "art" that is not in OUT or in the shared library (engine/cine/art). About 1 to 2 minutes a
 picture on 4 CPUs plus the model download (about 7 GB, once per session). Needs huggingface.co and us.aws.cdn.hf.co allowed.
-Pictures already on disk are skipped, so after a crash or timeout just run the same command again.
+Every picture is kept on disk as it is drawn, so after a crash or timeout just run the same command again.
 Models: Lykon/dreamshaper-xl-lightning (openrail++), Depth-Anything-V2-Small (Apache 2.0).
 """
-import argparse, gc, json, os, subprocess, sys, time
+import argparse, gc, hashlib, json, os, subprocess, sys, time
 
 os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
 os.environ.setdefault("HF_HUB_DISABLE_PROGRESS_BARS", "1")
@@ -43,32 +43,67 @@ def prompt(text):
     return PRE + text + POST
 
 
+def number_format():
+    """Cloud machines differ. Without bfloat16 hardware a picture takes 8 minutes in bfloat16 and 2.5 in float32; with it, about 30 seconds."""
+    import torch
+    try:
+        flags = open("/proc/cpuinfo").read()
+    except OSError:
+        flags = ""
+    return torch.bfloat16 if "avx512_bf16" in flags or "amx_bf16" in flags else torch.float32
+
+
+def words(jobs):
+    """The prompts as numbers. Done alone and freed, so the drawing model has the memory to itself."""
+    import torch
+    from diffusers import StableDiffusionXLPipeline
+    p = StableDiffusionXLPipeline.from_pretrained(MODEL, variant="fp16", torch_dtype=torch.bfloat16, unet=None, vae=None)
+    with torch.no_grad():
+        return {name: p.encode_prompt(prompt(a["prompt"]), device="cpu", do_classifier_free_guidance=True,
+                                      negative_prompt=NEG + (", " + a["neg"] if a.get("neg") else "")) for name, a in jobs}
+
+
+def latent(name, a, out):
+    """Half-finished picture on disk, so a stopped run goes on where it was. The key changes when the prompt does."""
+    key = hashlib.sha1(json.dumps([a["prompt"], a.get("neg", ""), a.get("seed", 1)]).encode()).hexdigest()[:10]
+    return os.path.join(out, "%s.%s.pt" % (name, key))
+
+
 def draw(jobs, out):
     import torch
-    from diffusers import DPMSolverMultistepScheduler, StableDiffusionXLPipeline
-    p = StableDiffusionXLPipeline.from_pretrained(MODEL, variant="fp16", torch_dtype=torch.bfloat16)
-    p.scheduler = DPMSolverMultistepScheduler.from_config(p.scheduler.config)
-    p.set_progress_bar_config(disable=True)
-    latents = []
-    for name, a in jobs:
-        t = time.time()
-        latents.append((name, p(prompt(a["prompt"]), negative_prompt=NEG + (", " + a["neg"] if a.get("neg") else ""), width=768, height=1344,
-                                num_inference_steps=5, guidance_scale=2.0, generator=torch.Generator().manual_seed(int(a.get("seed", 1))),
-                                output_type="latent").images.clone()))
-        print("drawn", name, "%ds" % (time.time() - t), flush=True)
-    # The decoder and the drawing model do not fit in memory together, so let the big one go first.
-    vae, ip = p.vae, p.image_processor
-    p.unet = p.text_encoder = p.text_encoder_2 = None
-    del p
-    gc.collect()
-    vae = vae.to(torch.float32)
+    from diffusers import AutoencoderKL, DPMSolverMultistepScheduler, StableDiffusionXLPipeline
+    from diffusers.image_processor import VaeImageProcessor
+    todo = [(n, a) for n, a in jobs if not os.path.exists(latent(n, a, out))]
+    if todo:
+        kind = number_format()
+        emb = words(todo)
+        gc.collect()
+        p = StableDiffusionXLPipeline.from_pretrained(MODEL, variant="fp16", torch_dtype=kind, text_encoder=None, text_encoder_2=None, vae=None)
+        p.scheduler = DPMSolverMultistepScheduler.from_config(p.scheduler.config)
+        p.set_progress_bar_config(disable=True)
+        print("drawing %d pictures in %s" % (len(todo), kind), flush=True)
+        for name, a in todo:
+            t = time.time()
+            e, ne, pe, npe = [x.to(kind) for x in emb[name]]
+            l = p(prompt_embeds=e, negative_prompt_embeds=ne, pooled_prompt_embeds=pe, negative_pooled_prompt_embeds=npe, width=768, height=1344,
+                  num_inference_steps=5, guidance_scale=2.0, generator=torch.Generator().manual_seed(int(a.get("seed", 1))), output_type="latent").images
+            f = latent(name, a, out)
+            torch.save(l.float().clone(), f + ".tmp")
+            os.replace(f + ".tmp", f)
+            print("drawn", name, "%ds" % (time.time() - t), flush=True)
+        del p, emb
+        gc.collect()
+    vae = AutoencoderKL.from_pretrained(MODEL, subfolder="vae", variant="fp16", torch_dtype=torch.float32)
     vae.enable_tiling()
+    ip = VaeImageProcessor(vae_scale_factor=8)
     with torch.no_grad():
-        for name, l in latents:
-            im = vae.decode(l.float() / vae.config.scaling_factor).sample
+        for name, a in jobs:
+            f = latent(name, a, out)
+            im = vae.decode(torch.load(f) / vae.config.scaling_factor).sample
             tmp = os.path.join(out, name + ".tmp.png")
             ip.postprocess(im, output_type="pil")[0].save(tmp)
             os.replace(tmp, os.path.join(out, name + ".png"))
+            os.remove(f)
             print("saved", name, flush=True)
 
 
