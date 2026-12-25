@@ -4,6 +4,8 @@ One story a day, told in 3 Reels. Parts 1 and 2 stop on a cliffhanger that the n
 free on this machine, camera moves in depth, rain and light, character voices, light suspense music. Full example, all 3 parts:
 examples/run_it_again_part1.json to part3.json (posted Dec 24, never post it again).
 
+Who does what since Dec 24, 2026: STUDIO.md (the studio makes stories ahead, the nightly task takes one with shelf.py).
+
 ## What Ardalan wants (his words)
 - "Over exaggerate a little bit", scenarios "more dire" and "more intense", "more visually stimulating".
 - Opening: characters talking in a tense moment. He picked "It says declined." "Run it again!" "I did. Twice." over two narrator hooks.

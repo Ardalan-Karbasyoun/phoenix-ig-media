@@ -133,6 +133,9 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
    if the same kind of hook leads on the best days at least 3 times, add it to NEXT HOOKS marked "TikTok". Reading only: this rule never likes, comments, follows or messages on TikTok.
    CINEMATIC STORIES (from the Dec 24, 2026 posts on): for story parts use python3 engine/cine/cine.py SPEC media/DATE/ID_tiktok.mp4 --tiktok instead of tiktok_version.py + build.py. It makes
    the same ending and prints caption_tiktok. Post the parts at the Instagram times (part 3 12:10, part 2 12:20, part 1 12:30 PM ET). Everything else in rule 23 stays.
+24. THE SHELF (Ardalan, Dec 24, 2026: "you should have it set up in a way that it doesn't fail, and make sure those always get posted to Instagram"): the nightly build no longer writes, draws or builds
+   the 3-part story. The story studio (engine/cine/STUDIO.md) makes finished, reviewed stories ahead of time. The build runs python3 engine/cine/shelf.py take DATE and schedules the 9 posts in /tmp/posts.json.
+   This wins over rules 19 to 21 and 23 wherever they tell the nightly build to make the story or its TikTok versions. Cartoon Reels only when shelf.py says SHELF EMPTY, always with an URGENT "Ardalan alerts" line.
 Rules 10 to 15 apply to new Reels only. Leave Reels that are already scheduled as they are. Crossposting to Facebook and the pace of 3 Reels a day stay the same.
 
 ## Approved by Ardalan (Dec 2, 2026, 11:36 PM)
