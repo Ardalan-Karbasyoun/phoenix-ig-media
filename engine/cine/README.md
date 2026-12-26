@@ -6,9 +6,9 @@ examples/run_it_again_part1.json to part3.json (posted Dec 24, never post it aga
 
 Who does what since Dec 24, 2026: STUDIO.md (the studio makes stories ahead, the nightly task takes one with shelf.py).
 
-## The look
+## The look: realistic photos since Dec 26, 2026
 - CAMERA MOVE (Ardalan, Dec 26, 2026: "when the camera angle shifts, their faces kind of gets eaten up. They get skinnier"): pictures with people zoom and drift as one solid piece. Only a picture whose
-  prompt says "no people" gets the depth move, so write "no people" in every prompt without a person, and never in one with a face or a hand.: realistic photos since Dec 26, 2026
+  prompt says "no people" gets the depth move, so write "no people" in every prompt without a person, and never in one with a face or a hand.
 Ardalan saw realistic samples and said "that looks great", use those for the Reels. Never go back to anime or cartoon pictures in new stories, never write
 "anime", "cartoon" or "illustration" in a prompt, and never mix in the old anime pictures from art/. Stories already on the shelf keep their pictures.
 - The model reads about 77 word pieces and the photo wording and the cast description take half: keep your own part of a prompt under about 25 words, main thing first.
