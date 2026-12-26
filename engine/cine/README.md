@@ -1,10 +1,23 @@
 # Cinematic story Reels (Ardalan approved Dec 22, 2026: "I like the video, the new sound too. You can go ahead and post those.")
 
-One story a day, told in 3 Reels. Parts 1 and 2 stop on a cliffhanger that the next part answers. Detailed anime pictures drawn for
+One story a day, told in 3 Reels. Parts 1 and 2 stop on a cliffhanger that the next part answers. Pictures that look like real photos, drawn for
 free on this machine, camera moves in depth, rain and light, character voices, light suspense music. Full example, all 3 parts:
 examples/run_it_again_part1.json to part3.json (posted Dec 24, never post it again).
 
 Who does what since Dec 24, 2026: STUDIO.md (the studio makes stories ahead, the nightly task takes one with shelf.py).
+
+## The look: realistic photos since Dec 26, 2026
+Ardalan saw realistic samples and said "that looks great", use those for the Reels. Never go back to anime or cartoon pictures in new stories, never write
+"anime", "cartoon" or "illustration" in a prompt, and never mix in the old anime pictures from art/. Stories already on the shelf keep their pictures.
+- The model reads about 77 word pieces and the photo wording and the cast description take half: keep your own part of a prompt under about 25 words, main thing first.
+- LOOK for photo mistakes: rain or steam inside a room (write "rain outside the window"), a lamp or bulb that is lit when the story says the power is out,
+  extra fingers or hands, plastic skin, a person who doesn't match the CAST in draw.py. Redraw those.
+- ONE person per picture. A normal prompt with two people mixes up their clothes, hair and glasses. The "left"/"right" way in draw.py is still being tested: don't use it yet,
+  cut between two single pictures instead.
+- These are made-up people: never copy a real person's face, and never say or hint in a caption that the pictures are real customers.
+- AI LABEL: pictures that could pass for real photos must be disclosed. TikTok accepts a line in the description, Instagram stops recommending realistic AI posts
+  without its own label (since Dec 2, 2026). So "caption" and "caption_fb" both have the line "Made-up story with AI pictures and voices." right above
+  the closing lines; cine.py checks it. Instagram's own label can't be set through GoHighLevel: Ardalan is choosing how, before the first photo story posts.
 
 ## What Ardalan wants (his words)
 - "Over exaggerate a little bit", scenarios "more dire" and "more intense", "more visually stimulating".
@@ -45,6 +58,7 @@ python3 engine/cine/cine.py P1.json media/DATE/ID_tiktok.mp4 --tiktok   # also p
   strong light, a place. Phones and screens: "blank glowing screen". Never ask for words, money, weapons or real people.
 - "look": fx is any mix of dust, embers, rain, bolt, redpulse, leak (warm light), shake. "face": true for close-ups, "focus" = where the face is.
   Words sit low on the picture; "words": "top" moves them up when the important part is low.
-- Reuse the shared pictures in art/ (art/library.json says what each shows): name them in "shots", no prompt needed. At most 18 new ones per story.
+- Shared pictures are in art_real/ (art_real/library.json says what each shows; it starts empty, art/ is the old anime set): name them in "shots", no prompt needed.
+  Every other picture needs its own prompt, also "agent", "glow" or "rent" from older stories. At most 18 new ones per story.
 - 18 to 30 s a part. New picture at least every 1.7 s for the first 6 s, then every 3 s. First line: a character, 9 words or fewer.
 - Say numbers as words, show them as digits. Every amount must add up across the 3 parts.

@@ -130,6 +130,7 @@ def check(spec, S, C, dur):
         cap = spec.get(key, "")
         if not cap.rstrip().endswith("#ArdalanKarbasyoun") or "Educational only" not in cap or "Ardalan Karbasyoun, Phoenix Financial Partners" not in cap:
             bad.append(key + " misses a required last line (G3)")
+        if "AI pictures" not in cap: bad.append(key + ' misses the line "Made-up story with AI pictures and voices." (README.md, The look)')
     print("CINE CHECK: " + ("OK, %.1f s, %d pictures" % (dur, len(S)) if not bad else "FIX: " + "; ".join(bad)))
     return not bad
 

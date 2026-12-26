@@ -18,6 +18,7 @@ Target: 5 on the shelf. One story is used a day.
    at most 3 rounds; then the reviewer writes the final wording. No Agent tool: review as a strict outsider and log "review: self".
 5. DRAW: `nohup python3 engine/cine/draw.py /tmp/story/p1.json /tmp/story/p2.json /tmp/story/p3.json > /tmp/draw.log 2>&1 &`, check the log every few minutes (keep the turn going, never end the
    run while it draws). LOOK at /tmp/cine_art/sheet.jpg and redraw bad pictures.
+   Pictures look like real photos since Dec 26, 2026 (README.md "The look"), with one person per picture. A slow machine needs about 5 minutes a picture, so up to 90 minutes: keep waiting.
 6. BUILD each part with cine.py: --preview (LOOK at it), then /tmp/story/pN.mp4, pN_cover.jpg (--cover), pN_tiktok.mp4 (--tiktok; save what it prints between CAPTION_TIKTOK: and END CAPTION as pN_tiktok.txt).
    LOOK at frames taken from the finished mp4s and at one cover. Then the finished-Reel viewer review (rule 21). Fix real flaws, never the shelf check itself.
 7. `python3 engine/cine/shelf.py add /tmp/story SLUG` must say ADDED. Commit and push (pull --rebase first; if the push is refused, pull --rebase and push again). Add one RESEARCH.md line:
