@@ -23,7 +23,9 @@ Target: 5 on the shelf. One story is used a day.
    LOOK at frames taken from the finished mp4s and at one cover. Then the finished-Reel viewer review (rule 21). Fix real flaws, never the shelf check itself.
 7. `python3 engine/cine/shelf.py add /tmp/story SLUG` must say ADDED. Commit and push (pull --rebase first; if the push is refused, pull --rebase and push again). Add one RESEARCH.md line:
    "STUDIO [date time ET]: added SLUG, shelf N, review rounds R, what was redrawn". Fewer than 3 on the shelf after this and time left: make a second one.
-8. INSTAGRAM BACKUP (afternoon run only, 3 PM to 9 PM ET). `curl -s "https://graph.facebook.com/v21.0/17841475816596730/media?fields=id,caption,timestamp,permalink&limit=15"` (the machine adds the sign-in;
+8. INSTAGRAM BACKUP (afternoon run only, 3 PM to 9 PM ET). First run `python3 engine/cine/ig_direct.py check TODAY` (YYYY-MM-DD). If it lists parts, today's story is a photo story: a MISSING part
+   means run `python3 engine/cine/ig_direct.py post TODAY` (never posts twice, sets Instagram's AI label; again while it says RUN AGAIN), write the result in the RESEARCH.md line and skip the rest of this step.
+   If it says "no realistic story", do the rest of this step: `curl -s "https://graph.facebook.com/v21.0/17841475816596730/media?fields=id,caption,timestamp,permalink&limit=15"` (the machine adds the sign-in;
    never print, ask for or store a token, never put one in a URL). Today's story parts are the "reel" rows for today in engine/post_log.csv with "_story_p" in the id. Compare each spec's caption with
    today's posts. All there: say so in the RESEARCH.md line. One missing: `git pull`, check post_log.csv and (when connected) GoHighLevel get-posts for the same Reel again,
    so nothing is ever posted twice; if it isn't published, publishing or scheduled there, publish it once: POST /17841475816596730/media with media_type=REELS, video_url, cover_url, caption, share_to_feed=true

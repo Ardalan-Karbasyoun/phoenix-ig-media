@@ -12,12 +12,17 @@ Ardalan saw realistic samples and said "that looks great", use those for the Ree
 - The model reads about 77 word pieces and the photo wording and the cast description take half: keep your own part of a prompt under about 25 words, main thing first.
 - LOOK for photo mistakes: rain or steam inside a room (write "rain outside the window"), a lamp or bulb that is lit when the story says the power is out,
   extra fingers or hands, plastic skin, a person who doesn't match the CAST in draw.py. Redraw those.
-- ONE person per picture. A normal prompt with two people mixes up their clothes, hair and glasses. The "left"/"right" way in draw.py is still being tested: don't use it yet,
-  cut between two single pictures instead.
+- ONE person per normal prompt: two people in one prompt mix up their clothes, hair and glasses, and a close-up can come out with the same man twice (start it with
+  "solo portrait of one" and give "neg": "two people, second face").
+- TWO people in one picture: at most 2 such pictures a story, only with the "left"/"right"/"scene" fields explained at the top of draw.py. Tested Dec 26, 2026 with Marcus + Lily, Maya + Rose
+  and Jay + Maya. They stand side by side facing the camera, so use it for calm or together moments. Example:
+  {"left": "{MARCUS}, big smile", "right": "{LILY}, big smile", "scene": "sitting together at a kitchen table, sunny morning window", "neg_left": "woman", "neg_right": "man, beard",
+   "back": "#8d7d66", "window": "#f3e6c4", "table": "#7a5230", "seed": 618}
 - These are made-up people: never copy a real person's face, and never say or hint in a caption that the pictures are real customers.
 - AI LABEL: pictures that could pass for real photos must be disclosed. TikTok accepts a line in the description, Instagram stops recommending realistic AI posts
   without its own label (since Dec 2, 2026). So "caption" and "caption_fb" both have the line "Made-up story with AI pictures and voices." right above
-  the closing lines; cine.py checks it. Instagram's own label can't be set through GoHighLevel: Ardalan is choosing how, before the first photo story posts.
+  the closing lines; cine.py checks it. Instagram's own label can't be set through GoHighLevel,
+  so ig_direct.py posts the Instagram parts of these stories itself (Ardalan's choice, Dec 26, 2026; GROWTH.md rule 25). shelf.py knows a photo story by that caption line.
 
 ## What Ardalan wants (his words)
 - "Over exaggerate a little bit", scenarios "more dire" and "more intense", "more visually stimulating".

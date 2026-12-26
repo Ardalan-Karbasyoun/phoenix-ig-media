@@ -136,6 +136,10 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
 24. THE SHELF (Ardalan, Dec 24, 2026: "you should have it set up in a way that it doesn't fail, and make sure those always get posted to Instagram"): the nightly build no longer writes, draws or builds
    the 3-part story. The story studio (engine/cine/STUDIO.md) makes finished, reviewed stories ahead of time. The build runs python3 engine/cine/shelf.py take DATE and schedules the 9 posts in /tmp/posts.json.
    This wins over rules 19 to 21 and 23 wherever they tell the nightly build to make the story or its TikTok versions. Cartoon Reels only when shelf.py says SHELF EMPTY, always with an URGENT "Ardalan alerts" line.
+25. REALISTIC STORIES ON INSTAGRAM (Ardalan, Dec 26, 2026: chose "Post to Instagram directly, with label"). Instagram stops recommending realistic AI Reels without its own AI label, and GoHighLevel can't set it.
+   So when shelf.py take prints PHOTO STORY, /tmp/posts.json has only the 6 Facebook and TikTok posts, and the scheduled task "Reels | Instagram with AI label" runs engine/cine/ig_direct.py post DATE for Instagram
+   at 12:10, 12:20 and 12:30 PM ET. NEVER create, repost or "fix" those Instagram Reels in GoHighLevel: it would double them without the label. They don't show in GoHighLevel's Social Planner; that is normal.
+   In post_log.csv they are type "reel-ig-direct". This wins over every rule that asks for 9 posts or for 3 of 3 on Instagram in GoHighLevel. Anime and cartoon Reels, and all 3 daily Stories, stay in GoHighLevel.
 Rules 10 to 15 apply to new Reels only. Leave Reels that are already scheduled as they are. Crossposting to Facebook and the pace of 3 Reels a day stay the same.
 
 ## Approved by Ardalan (Dec 2, 2026, 11:36 PM)

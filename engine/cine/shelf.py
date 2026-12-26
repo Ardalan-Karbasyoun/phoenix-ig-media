@@ -21,6 +21,11 @@ SLOT = {3: (12, 10), 2: (12, 20), 1: (12, 30)}
 DATED = r"christmas|new year|holiday|thanksgiving|easter|valentine|january|december|\b20[23]\d\b"
 
 
+def is_photo(spec):
+    """True for stories with realistic pictures (since Dec 26, 2026). Instagram wants its own AI label on them, which only ig_direct.py can set."""
+    return "AI pictures" in spec.get("caption", "")
+
+
 def problems(d):
     bad, specs = [], []
     for n in (1, 2, 3):
@@ -109,12 +114,16 @@ def take(date):
         base = RAW + "media/%s/%s" % (date, i)
         for pf, cap, vid, key in (("instagram", s["caption"], ".mp4", "pfp-"), ("facebook", s["caption_fb"], ".mp4", "pfp-fb-"),
                                   ("tiktok", open(os.path.join(media, i + "_tiktok.txt")).read().strip(), "_tiktok.mp4", "pfp-tt-")):
+            if pf == "instagram" and is_photo(s): continue
             posts.append({"platform": pf, "part": n, "id": i, "scheduleDate": at.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
                           "time_et": at.strftime("%-I:%M %p"), "video": base + vid, "cover": base + "_cover.jpg", "summary": cap,
                           "idempotencyKey": "%s%s-%s" % (key, date, i), "log": {k: s.get(k, "") for k in ("topic", "category", "hook_style", "hook_id")},
                           "hook": s["lines"][0]["say"]})
     json.dump(posts, open("/tmp/posts.json", "w"), ensure_ascii=False, indent=1)
-    print("TAKEN %s for %s, 9 posts in /tmp/posts.json, %d stories left" % (slug, date, len(ready())))
+    print("TAKEN %s for %s, %d posts in /tmp/posts.json, %d stories left" % (slug, date, len(posts), len(ready())))
+    if len(posts) == 6:
+        print("PHOTO STORY: only Facebook and TikTok go in GoHighLevel. NEVER create its Instagram Reels there: the task \"Reels | Instagram with AI label\" posts them "
+              "at 12:10, 12:20 and 12:30 PM ET with Instagram's AI label. In post_log.csv add 3 rows of type \"reel-ig-direct\", perf \"direct, not in GoHighLevel\".")
 
 
 if __name__ == "__main__":
