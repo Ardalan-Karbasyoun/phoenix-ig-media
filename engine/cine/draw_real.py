@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Free anime pictures + depth maps for a cinematic Reel story, drawn on the CPU (no graphics card, no API, no cost).
+"""SAMPLE, NOT LIVE: draw.py with a realistic photo look and a two-person method (Dec 26, 2026).
 
-python3 engine/cine/draw.py SPEC.json [SPEC2.json ...] [--out /tmp/cine_art] [--redraw name,name]
+python3 engine/cine/draw_real.py SPEC.json [SPEC2.json ...] [--out /tmp/cine_art] [--redraw name,name]
 
 Draws every picture in the specs' "art" that is not in OUT or in the shared library (engine/cine/art). About 1 to 2 minutes a
 picture on 4 CPUs plus the model download (about 7 GB, once per session). Needs huggingface.co and us.aws.cdn.hf.co allowed.
 Every picture is kept on disk as it is drawn, so after a crash or timeout just run the same command again.
+Two people in one picture: instead of "prompt" give {"left": "{MARCUS} ...", "right": "{LILY} ...", "scene": "place and light, both people",
+"neg_left": "", "neg_right": "", "split": 0.5,
+"back": "#wall color", "window": "#color", "table": "#color"}. Each half is drawn from its own description over a rough sketch, so clothes, hair and glasses don't mix.
 Models: Lykon/dreamshaper-xl-lightning (openrail++), Depth-Anything-V2-Small (Apache 2.0).
 """
 import argparse, gc, hashlib, json, os, subprocess, sys, time
@@ -24,6 +27,10 @@ CAST = {
     "ANDRE": "young Black man in his twenties with short black twists hair, clean shaven, wearing a yellow jacket",
     "SAM": "middle aged man with glasses and a teal button up shirt",
 }
+# skin, hair, clothes, hair falls below the shoulders: only for the rough layout sketch of a two-person picture
+COLORS = {"JAY": ("#d9a98a", "#2a2220", "#3f66a8", 0), "MAYA": ("#7a4b33", "#1f1715", "#d9772b", 0), "LILY": ("#e3b799", "#3a2822", "#7d4fa0", 1),
+          "MARCUS": ("#6b4430", "#1c1614", "#46543a", 0), "ROSE": ("#7a4b33", "#b5b0aa", "#b3262b", 0), "ANDRE": ("#6b4430", "#1c1614", "#d8ab33", 0),
+          "SAM": ("#d9a98a", "#5b4a40", "#2f8a8a", 0)}
 PRE = "RAW photo, candid documentary photograph, "
 POST = ", 50mm lens, natural light, real skin texture, film grain, sharp focus"
 NEG = ("text, letters, writing, signs, watermark, logo, signature, money, cash, extra fingers, deformed hands, blurry, low quality, "
@@ -60,14 +67,63 @@ def words(jobs):
     import torch
     from diffusers import StableDiffusionXLPipeline
     p = StableDiffusionXLPipeline.from_pretrained(MODEL, variant="fp16", torch_dtype=torch.bfloat16, unet=None, vae=None)
+    enc = lambda text, neg: p.encode_prompt(prompt(text), device="cpu", do_classifier_free_guidance=True, negative_prompt=(neg + ", " if neg else "") + NEG)
     with torch.no_grad():
-        return {name: p.encode_prompt(prompt(a["prompt"]), device="cpu", do_classifier_free_guidance=True,
-                                      negative_prompt=NEG + (", " + a["neg"] if a.get("neg") else "")) for name, a in jobs}
+        return {name: [enc(a["left"] + ", " + a["scene"], a.get("neg_left")), enc(a["right"] + ", " + a["scene"], a.get("neg_right")),
+                       enc("two people side by side, " + a["scene"], "")] if "left" in a else [enc(a["prompt"], a.get("neg"))] for name, a in jobs}
+
+
+def sketch(a):
+    """Two rough colored figures, blurred. Without it the two halves melt into one person in the middle (tried Dec 26)."""
+    import numpy as np
+    from PIL import Image, ImageDraw, ImageFilter
+    im = Image.new("RGB", (768, 1344), a.get("back", "#b9a88c"))
+    d = ImageDraw.Draw(im)
+    if a.get("window"): d.rectangle((250, 60, 520, 620), fill=a["window"])
+    for side, x, y in (("left", 215, a.get("top_left", 430)), ("right", 560, a.get("top_right", 520))):
+        skin, hair, clothes, long = COLORS[a[side].split("{")[1].split("}")[0]]
+        d.ellipse((x - 118, y - 170, x + 118, y + 110), fill=hair)
+        if long: d.rounded_rectangle((x - 124, y - 20, x + 124, y + 400), 70, fill=hair)
+        d.rounded_rectangle((x - 230, y + 235, x + 230, 1500), 130, fill=clothes)
+        d.rectangle((x - 48, y + 80, x + 48, y + 260), fill=skin)
+        d.ellipse((x - 90, y - 115, x + 90, y + 150), fill=skin)
+    if a.get("table"): d.rectangle((0, 1170, 768, 1344), fill=a["table"])
+    # uneven light and soft blotches: a flat sketch gives a flat, plain picture
+    rs = np.random.default_rng(int(a.get("seed", 1)))
+    o = np.asarray(im.filter(ImageFilter.GaussianBlur(9))).astype("float32")
+    for cells, k in ((6, .22), (24, .20), (96, .16)):
+        b = Image.fromarray((rs.random((cells * 7 // 4, cells)) * 255).astype("uint8")).resize((768, 1344), Image.BICUBIC)
+        o *= 1 + k * (np.asarray(b).astype("float32")[..., None] / 127.5 - 1)
+    return Image.fromarray(o.clip(0, 255).astype("uint8"))
+
+
+def two_people(p, emb, a, kind, start):
+    """Starts from the sketch under heavy noise. Each step the left half follows the left description and the right half the right one,
+    with a soft seam between them. The first two steps also listen to the scene, so it stays one place."""
+    import torch
+    (lc, ln, lpc, lpn), (rc, rn, rpc, rpn), (sc, _, spc, _) = [[x.to(kind) for x in e] for e in emb]
+    w, h, s = 768, 1344, p.scheduler
+    s.set_timesteps(5)
+    steps = s.timesteps[1:]
+    s.set_begin_index(1)
+    x = s.add_noise(start.to(kind), torch.randn(start.shape, generator=torch.Generator().manual_seed(int(a.get("seed", 1))), dtype=kind), steps[:1])
+    size = torch.tensor([[h, w, 0, 0, h, w]], dtype=kind)
+    m = ((torch.arange(w // 8) / (w // 8) - a.get("split", .5)) / .08 + .5).clamp(0, 1).view(1, 1, 1, -1).to(kind)
+    with torch.no_grad():
+        for i, t in enumerate(steps):
+            xi = s.scale_model_input(x, t)
+            see = lambda e, pe: p.unet(xi, t, encoder_hidden_states=e, added_cond_kwargs={"text_embeds": pe, "time_ids": size}).sample
+            yes = see(lc, lpc) * (1 - m) + see(rc, rpc) * m
+            if i < 2: yes = .7 * yes + .3 * see(sc, spc)
+            no = see(ln, lpn) * (1 - m) + see(rn, rpn) * m
+            x = s.step(no + 2.0 * (yes - no), t, x).prev_sample
+    s.set_begin_index(None)
+    return x
 
 
 def latent(name, a, out):
     """Half-finished picture on disk, so a stopped run goes on where it was. The key changes when the prompt does."""
-    key = hashlib.sha1(json.dumps([a["prompt"], a.get("neg", ""), a.get("seed", 1)]).encode()).hexdigest()[:10]
+    key = hashlib.sha1(json.dumps({k: v for k, v in a.items() if k != "look"}, sort_keys=True).encode()).hexdigest()[:10]
     return os.path.join(out, "%s.%s.pt" % (name, key))
 
 
@@ -79,6 +135,13 @@ def draw(jobs, out):
     if todo:
         kind = number_format()
         emb = words(todo)
+        starts = {}
+        if any("left" in a for _, a in todo):
+            vae = AutoencoderKL.from_pretrained(MODEL, subfolder="vae", variant="fp16", torch_dtype=torch.float32)
+            with torch.no_grad():
+                starts = {n: vae.encode(VaeImageProcessor(vae_scale_factor=8).preprocess(sketch(a))).latent_dist.mode() * vae.config.scaling_factor
+                          for n, a in todo if "left" in a}
+            del vae
         gc.collect()
         p = StableDiffusionXLPipeline.from_pretrained(MODEL, variant="fp16", torch_dtype=kind, text_encoder=None, text_encoder_2=None, vae=None)
         p.scheduler = DPMSolverMultistepScheduler.from_config(p.scheduler.config)
@@ -86,9 +149,12 @@ def draw(jobs, out):
         print("drawing %d pictures in %s" % (len(todo), kind), flush=True)
         for name, a in todo:
             t = time.time()
-            e, ne, pe, npe = [x.to(kind) for x in emb[name]]
-            l = p(prompt_embeds=e, negative_prompt_embeds=ne, pooled_prompt_embeds=pe, negative_pooled_prompt_embeds=npe, width=768, height=1344,
-                  num_inference_steps=5, guidance_scale=2.0, generator=torch.Generator().manual_seed(int(a.get("seed", 1))), output_type="latent").images
+            if "left" in a:
+                l = two_people(p, emb[name], a, kind, starts[name])
+            else:
+                e, ne, pe, npe = [x.to(kind) for x in emb[name][0]]
+                l = p(prompt_embeds=e, negative_prompt_embeds=ne, pooled_prompt_embeds=pe, negative_pooled_prompt_embeds=npe, width=768, height=1344,
+                      num_inference_steps=5, guidance_scale=2.0, generator=torch.Generator().manual_seed(int(a.get("seed", 1))), output_type="latent").images
             f = latent(name, a, out)
             torch.save(l.float().clone(), f + ".tmp")
             os.replace(f + ".tmp", f)
