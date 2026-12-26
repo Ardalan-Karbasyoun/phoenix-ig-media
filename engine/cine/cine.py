@@ -93,10 +93,11 @@ def timeline(spec, marks):
         cards += [(t, at(i, f)) for t, f in ln.get("text", [])]
     end = marks[-1]
     S, C = [], []
+    empty = {n for n, a in spec.get("art", {}).items() if "no people" in a.get("prompt", "")}
     for i, (n, t) in enumerate(cuts):
         l, side = look.get(n, {}), 45 if i % 2 == 0 else -45
-        S.append(dict(n=n, a=t, b=cuts[i + 1][1] if i + 1 < len(cuts) else end, zoom=(1.02, 1.14) if l.get("face") else ZOOM[i % 5],
-                      pan=(side, -side), focus=l.get("focus", (.5, .45)), fx=l.get("fx", "dust"), y=250 if l.get("words") == "top" else 1230))
+        S.append(dict(n=n, a=t, b=cuts[i + 1][1] if i + 1 < len(cuts) else end, zoom=(1.06, 1.18) if l.get("face") else ZOOM[i % 5],
+                      pan=(side, -side), solid=n not in empty, focus=l.get("focus", (.5, .45)), fx=l.get("fx", "dust"), y=250 if l.get("words") == "top" else 1230))
     for i, (t, a) in enumerate(cards):
         C.append(dict(t=t, a=a, b=cards[i + 1][1] if i + 1 < len(cards) else end))
     return S, C
@@ -201,7 +202,9 @@ def pill(part):
 
 
 class Scene:
-    """Draws any frame: a still picture moves in depth, with rain, dust, light and captions on top."""
+    """Draws any frame of a moving still picture, with rain, dust, light and captions on top.
+    Pictures with people move as one solid piece: the depth move pulls near and far parts apart, which made faces skinnier (Ardalan, Dec 26, 2026).
+    Only pictures whose prompt says "no people" move in depth."""
 
     def __init__(self, spec, S, C, dur, art):
         self.S, self.C, self.dur = S, C, dur
@@ -224,7 +227,7 @@ class Scene:
             raise SystemExit("picture '%s' is missing, run draw.py first" % name)
         im, d = cv2.imread(src), cv2.imread(dp, 0)
         d = cv2.resize(d, (im.shape[1], im.shape[0]))
-        d = cv2.GaussianBlur(cv2.dilate(d, np.ones((13, 13))), (0, 0), 9)
+        d = cv2.GaussianBlur(cv2.dilate(d, np.ones((13, 13))), (0, 0), 16)
         k = max(W / im.shape[1], H / im.shape[0])
         w, h = round(im.shape[1] * k), round(im.shape[0] * k)
         im = cv2.resize(im, (w, h), interpolation=cv2.INTER_LANCZOS4)
@@ -245,9 +248,15 @@ class Scene:
         if "shake" in fx:
             a = 16 * math.exp(-lt * 4) + 3
             sx, sy = a * math.sin(t * 71), a * math.cos(t * 57)
-        zz = z * (1 + .10 * (u - .5) * (d - .5))
         cx, cy = s["focus"][0] * W, s["focus"][1] * H
-        o = cv2.remap(im, (self.xx - cx) / zz + cx - px * (d - .5) + sx, (self.yy - cy) / zz + cy + sy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        if s["solid"]:
+            k = 1 / z  # the drift uses half of the room the zoom leaves, so the picture's edge never shows
+            dx = px / 45 * .5 * min(cx, W - cx) * (1 - k)
+            M = np.float32([[k, 0, cx * (1 - k) - dx + sx], [0, k, cy * (1 - k) + sy]])
+            o = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REFLECT)
+        else:
+            zz = z * (1 + .10 * (u - .5) * (d - .5))
+            o = cv2.remap(im, (self.xx - cx) / zz + cx - px * (d - .5) + sx, (self.yy - cy) / zz + cy + sy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         L = np.zeros((H // 2, W // 2, 3), "u1")
         if "rain" in fx:
             for a, b, c in self.drops:

@@ -22,7 +22,7 @@ Target: 5 on the shelf. One story is used a day.
    run while it draws). LOOK at /tmp/cine_art/sheet.jpg and redraw bad pictures.
    Pictures look like real photos since Dec 26, 2026 (README.md "The look"), with one person per picture. A slow machine needs about 5 minutes a picture, so up to 90 minutes: keep waiting.
 6. BUILD each part with cine.py: --preview (LOOK at it), then /tmp/story/pN.mp4, pN_cover.jpg (--cover), pN_tiktok.mp4 (--tiktok; save what it prints between CAPTION_TIKTOK: and END CAPTION as pN_tiktok.txt).
-   LOOK at frames taken from the finished mp4s and at one cover. Then the finished-Reel viewer review (rule 21). Fix real flaws, never the shelf check itself.
+   LOOK at frames taken from the finished mp4s and at one cover. For 3 shots with faces compare the first and the last frame: the face must keep its shape, never get thinner or lose an ear or cheek. Then the finished-Reel viewer review (rule 21). Fix real flaws, never the shelf check itself.
 7. `python3 engine/cine/shelf.py add /tmp/story SLUG` must say ADDED. Commit and push (pull --rebase first; if the push is refused, pull --rebase and push again). Add one RESEARCH.md line:
    "STUDIO [date time ET]: added SLUG, shelf N, review rounds R, what was redrawn". Fewer than 3 on the shelf after this and time left: make a second one.
 8. INSTAGRAM BACKUP (afternoon run only, 3 PM to 9 PM ET). First run `python3 engine/cine/ig_direct.py check TODAY` (YYYY-MM-DD). If it lists parts, today's story is a photo story: a MISSING part
