@@ -140,6 +140,17 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
    So when shelf.py take prints PHOTO STORY, /tmp/posts.json has only the 6 Facebook and TikTok posts, and the scheduled task "Reels | Instagram with AI label" runs engine/cine/ig_direct.py post DATE for Instagram
    at 12:10, 12:20 and 12:30 PM ET. NEVER create, repost or "fix" those Instagram Reels in GoHighLevel: it would double them without the label. They don't show in GoHighLevel's Social Planner; that is normal.
    In post_log.csv they are type "reel-ig-direct". This wins over every rule that asks for 9 posts or for 3 of 3 on Instagram in GoHighLevel. Anime and cartoon Reels, and all 3 daily Stories, stay in GoHighLevel.
+26. DRAMA FIRST (Ardalan, Dec 26, 2026, after watching two finished stories: "the storylines are kind of boring. Can you make it more exciting and more catching?"). For every new 3-part story. Wins over rules 10, 14, 15, 19a
+   and 20 where they differ; truth, COMPLIANCE and G3b still win. WHAT WAS FLAT: a household chore was the whole plot (who pays which bill, adding up plans), nobody hid anything, a character stopped mid-fight to give a tip,
+   and one polite phone call fixed it. The money problem is the setting now, the story is about people. Each story needs all six:
+   a) A SECRET OR A SUSPECT: someone the viewer sees is hiding something, lying, or wrongly blamed. Two people want opposite things and say so to each other's face.
+   b) A FIRST LINE THAT ACCUSES OR SHOCKS and makes sense alone: "Who is Denise?!", "Mom! I'm in jail!". Never a bill, a plan or a notice as the first line.
+   c) TWO FLIPS: one at the start or middle of part 2, one in part 3. A flip changes who is right or who did it, not just the amount. A viewer who guesses in the comments should usually be wrong.
+   d) A CLIFF THAT IS A NEW SHOCK (a voice on the phone, a second caller, an envelope), never "can they pay it?".
+   e) NO LECTURES: no spoken tip in parts 1 and 2, tips go in the caption. Part 3 has one short useful line that comes out of the plot. The fix costs somebody something.
+   f) A LAST LINE WITH A STING OR A LAUGH before the follow ask.
+   KEEP IT CLEAN: the shock comes from people, never from death, illness, injury, violence, weapons or a threat to the viewer. No cheating as the real answer, no cruelty, no shaming the viewer for debt. Scam stories show how to stop it, never how to do it.
+   In p1.json add "drama": {"secret", "first_line", "flip_1", "flip_2", "cliff_1", "cliff_2", "cost", "last_line"}; shelf.py add refuses a story without it. engine/cine/NEXT_STORIES.md has ready ones.
 Rules 10 to 15 apply to new Reels only. Leave Reels that are already scheduled as they are. Crossposting to Facebook and the pace of 3 Reels a day stay the same.
 
 ## Approved by Ardalan (Dec 2, 2026, 11:36 PM)

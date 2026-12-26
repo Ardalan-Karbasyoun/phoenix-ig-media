@@ -3,8 +3,9 @@
 
 python3 engine/cine/shelf.py status                 # how many stories are ready
 python3 engine/cine/shelf.py add WORKDIR SLUG       # studio: check p1/p2/p3 .json .mp4 _cover.jpg _tiktok.mp4 _tiktok.txt, put them on the shelf
-python3 engine/cine/shelf.py take YYYY-MM-DD        # nightly task: move the oldest story to media/DATE, write its 9 posts to /tmp/posts.json
+python3 engine/cine/shelf.py take YYYY-MM-DD        # nightly task: move the next story to media/DATE, write its 9 posts to /tmp/posts.json
 
+Stories with "drama" in p1.json (GROWTH.md rule 26) are taken before the older ones.
 take gives the same story again if that date already has one, so a repeated run never uses up two.
 """
 import datetime as dt, glob, json, os, re, shutil, subprocess, sys
@@ -61,20 +62,33 @@ def problems(d):
     return bad
 
 
+DRAMA = ("secret", "first_line", "flip_1", "flip_2", "cliff_1", "cliff_2", "cost", "last_line")
+
+
+def drama(d):
+    """True when p1.json has every note of GROWTH.md rule 26 (Ardalan, Dec 26, 2026: the older stories are "kind of boring")."""
+    try:
+        got = json.load(open(os.path.join(d, "p1.json"))).get("drama") or {}
+    except (OSError, ValueError):
+        return False
+    return all(str(got.get(k, "")).strip() for k in DRAMA)
+
+
 def ready():
-    return sorted(d for d in glob.glob(os.path.join(READY, "*")) if os.path.isdir(d))
+    return sorted((d for d in glob.glob(os.path.join(READY, "*")) if os.path.isdir(d)), key=lambda d: (not drama(d), d))
 
 
 def status():
     good = [d for d in ready() if not problems(d)]
-    print("SHELF: %d ready" % len(good))
-    for d in ready(): print(" ", os.path.basename(d), "OK" if d in good else "BROKEN: " + "; ".join(problems(d)))
+    print("SHELF: %d ready, %d of them DRAMA stories (rule 26)" % (len(good), sum(map(drama, good))))
+    for d in ready(): print(" ", os.path.basename(d), ("OK, DRAMA" if drama(d) else "OK, older, backup") if d in good else "BROKEN: " + "; ".join(problems(d)))
     return good
 
 
 def add(work, slug):
     slug = re.sub(r"[^a-z0-9]+", "_", slug.lower()).strip("_")
     bad = problems(work)
+    if not drama(work): bad.append('p1.json needs "drama" with ' + ", ".join(DRAMA) + " (GROWTH.md rule 26)")
     if bad: raise SystemExit("NOT ADDED, fix first:\n  " + "\n  ".join(bad))
     if glob.glob(os.path.join(READY, "*_" + slug)) or glob.glob(os.path.join(SPECS, "*_story_p1_%s.json" % slug)): raise SystemExit("NOT ADDED: %s was already made" % slug)
     d = os.path.join(READY, dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M") + "_" + slug)

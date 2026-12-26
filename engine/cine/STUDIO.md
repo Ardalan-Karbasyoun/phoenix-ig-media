@@ -7,14 +7,16 @@ takes the oldest one with `shelf.py take`, which needs no models. One failed bui
 Target: 5 on the shelf. One story is used a day.
 
 ## Each studio run
-1. `git pull --rebase`, then `python3 engine/cine/shelf.py status`. 5 or more good stories: skip to step 8. Otherwise make ONE story.
-2. READ engine/cine/README.md, GROWTH.md (rules 0 to 0d, 2, 9, 11, 12, 19 to 21, 23), HOOKS.md, the top of RESEARCH.md (NEXT HOOKS, LESSONS, the last 7 days),
+1. `git pull --rebase`, then `python3 engine/cine/shelf.py status`. It says how many stories follow rule 26 (DRAMA FIRST, Ardalan Dec 26, 2026: the older ones are "kind of boring").
+   5 or more DRAMA stories: skip to step 8. Otherwise make ONE story. The older stories stay only as a backup, they are used after every DRAMA story.
+2. READ engine/cine/NEXT_STORIES.md (take the top story that fits, delete it from the list when it's on the shelf), engine/cine/README.md, GROWTH.md (rules 0 to 0d, 2, 9, 11, 12, 19 to 21, 23, and 26, which wins), HOOKS.md, the top of RESEARCH.md (NEXT HOOKS, LESSONS, the last 7 days),
    and the specs of the last 10 stories (engine/story/specs/*_story_p1_*, engine/cine/ready/*/p1.json). A new topic, a new hook, not the same lead character
    twice in a row. If Google Calendar is available, rule 22 (training lessons) applies too.
-3. WRITE p1.json, p2.json, p3.json in /tmp/story (id "story_p1_slug" and so on). The story must work on ANY day: no dates, months, holidays or "this year". Each part must
-   also make sense alone. Amounts add up across the parts. Real-life, legal, fixable trouble; a true, useful step in each part.
+3. LIST EMPTY? Write 5 storylines of two sentences each, throw out every one a stranger would call a chore, and keep the one with the best secret and flips.
+   WRITE p1.json, p2.json, p3.json in /tmp/story (id "story_p1_slug" and so on). The story must work on ANY day: no dates, months, holidays or "this year". Each part must
+   also make sense alone. Amounts add up across the parts. Real-life, fixable trouble with a secret and two flips (rule 26); true, useful steps in every caption, spoken only in part 3.
    Parts 1 and 2 stop on a question; the next part answers it in its first 6 seconds.
-4. REVIEW before drawing: one Agent call, model "opus", with the 3 specs and captions and README.md, GROWTH.md and the COMPLIANCE lines below. Fix, resend only what failed,
+4. REVIEW before drawing: one Agent call, model "opus", with the 3 specs and captions and README.md, GROWTH.md and the COMPLIANCE lines below. The reviewer also answers: is it boring, where would you guess the ending, does each cliff make you open the next part? A "boring" or a guessed ending means rewrite. Fix, resend only what failed,
    at most 3 rounds; then the reviewer writes the final wording. No Agent tool: review as a strict outsider and log "review: self".
 5. DRAW: `nohup python3 engine/cine/draw.py /tmp/story/p1.json /tmp/story/p2.json /tmp/story/p3.json > /tmp/draw.log 2>&1 &`, check the log every few minutes (keep the turn going, never end the
    run while it draws). LOOK at /tmp/cine_art/sheet.jpg and redraw bad pictures.
