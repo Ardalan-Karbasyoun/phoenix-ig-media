@@ -25,9 +25,7 @@ CAST = {
     "SAM": "middle aged man with glasses and a teal button up shirt",
 }
 PRE = "RAW photo, candid documentary photograph, "
-POST = (", shot on a 50mm lens, natural soft light, realistic skin texture with visible pores and fine lines, individual hair strands, "
-        "natural catchlights in the eyes, shallow depth of field, subtle film grain, natural color grading, lived in real place with real textures, "
-        "8k detail, sharp focus")
+POST = ", 50mm lens, natural light, real skin texture, film grain, sharp focus"
 NEG = ("text, letters, writing, signs, watermark, logo, signature, money, cash, extra fingers, deformed hands, blurry, low quality, "
        "nsfw, cleavage, open shirt, hood over head, two heads, blood, weapon, "
        "anime, cartoon, illustration, drawing, painting, 3d render, cgi, plastic skin, airbrushed, waxy skin, doll, oversaturated, distorted face")
