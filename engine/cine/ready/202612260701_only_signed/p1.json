@@ -1,0 +1,344 @@
+{
+ "id": "story_p1_only_signed",
+ "topic": "co-signed a nephew's car loan, he missed two payments",
+ "category": "debt",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 1,
+  "cliff": "What is Andre hiding?",
+  "next": "His hours were cut six weeks ago and he was ashamed to say so"
+ },
+ "cover": {
+  "text": "BUT IT'S NOT MY CAR!",
+  "gold": "NOT MY CAR!",
+  "art": "rshock"
+ },
+ "loop": {
+  "stakes": "$780 from Rose's savings for a car she doesn't own",
+  "question": "What is Andre hiding?",
+  "fake": "She thinks the lender has to ask him first; it can ask her",
+  "rehook": "She can pay it once, but next month it is $390 again"
+ },
+ "novelty": {
+  "reveal": "In many states the lender can ask the co-signer without asking the borrower first",
+  "contrast": "People think a co-signer is only a reference; it is their loan too",
+  "clock": "The next monthly payment",
+  "proof": "FTC, Cosigning a Loan FAQs (modified Dec 2025); CFPB on payoff amounts (reviewed Sep 2023); all amounts are story only"
+ },
+ "sticky": "8/9",
+ "caption": "“Seven eighty?! I don't even own a car!” “Mom. Your name's on this loan.”\n\nRose signed to help her nephew Andre get a car. He missed 2 payments of $390, and now the lender wants $780 from her.\n\nBefore you co-sign for anyone:\n1. Ask yourself: could I pay this alone, every month?\n2. Read the notice they give co-signers. In many states the lender can come to you without asking the borrower first.\n3. Keep your own copy of the papers.\n\nWhat is Andre hiding? Comment your guess. Part 2 is on our page now.\n\nRose's story is made up. The lender tips come from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Seven eighty?! I don't even own a car!” “Mom. Your name's on this loan.”\n\nRose signed to help her nephew Andre get a car. He missed 2 payments of $390, and now the lender wants $780 from her.\n\nBefore you co-sign for anyone:\n1. Ask yourself: could I pay this alone, every month?\n2. Read the notice they give co-signers. In many states the lender can come to you without asking the borrower first.\n3. Keep your own copy of the papers.\n\nWhat is Andre hiding? Comment your guess. Part 2 is on our page now.\n\nRose's story is made up. The lender tips come from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "rshock": {
+   "prompt": "solo extreme close-up of the shocked face of an elderly Black woman with dark brown skin, big curly grey hair and round glasses wearing a red cardigan over a high collar white shirt, wide eyes, open mouth, cold blue light on one side, warm dark kitchen behind",
+   "seed": 1601,
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, man, young, phone"
+  },
+  "letter": {
+   "prompt": "one open torn white envelope with one blank folded white letter sticking out, lying on a dark wooden kitchen table, red warning light, dramatic shadows, close-up, no people",
+   "seed": 1702,
+   "look": {
+    "fx": "redpulse shake",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "face, person, hand, numbers, printed page, book, stamp"
+  },
+  "mtell": {
+   "prompt": "solo close-up of serious {MARCUS}, talking, looking straight at the viewer, dark kitchen at night, warm lamp light from the side",
+   "seed": 1603,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, woman, phone"
+  },
+  "acar": {
+   "prompt": "close-up of the front of one shiny red sedan car, glowing headlights, parked on a wet street at night, rain, one street lamp, very low angle, car fills the frame, no people",
+   "seed": 1704,
+   "look": {
+    "fx": "rain",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "words": "top"
+   },
+   "neg": "person, blue car, license plate letters, two cars, shop signs"
+  },
+  "sign": {
+   "prompt": "extreme close-up of an old dark brown hand holding a black pen over one blank sheet of paper on a desk, harsh spotlight, dark room, no face",
+   "seed": 1605,
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "face, person, printed page"
+  },
+  "rcall": {
+   "prompt": "solo close-up portrait of an angry elderly Black woman with dark brown skin, big curly grey hair and round glasses wearing a red cardigan over a high collar white shirt, one hand holding one black smartphone to her ear, phone call, frowning, mouth open, plain dark background",
+   "seed": 1706,
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, man, young, two phones, bracelet, headset, necklace"
+  },
+  "door": {
+   "prompt": "one closed dark green apartment door at the end of a dark hallway, thin warm light under the door, suspense, low angle, no people",
+   "seed": 1607,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "neg": "person, open door, numbers"
+  }
+ },
+ "lines": [
+  {
+   "spk": "ROSE",
+   "say": "Seven eighty?! I don't even own a car!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "rshock",
+     0
+    ],
+    [
+     "letter",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$780?!*",
+     0
+    ],
+    [
+     "I DON'T EVEN|*OWN A CAR!*",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Mom. Your name's on this loan.",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mtell",
+     0
+    ],
+    [
+     "sign",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*YOUR NAME'S*|ON THIS LOAN",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "That's Andre's car! I only signed for him!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "acar",
+     0
+    ],
+    [
+     "sign",
+     0.42
+    ]
+   ],
+   "text": [
+    [
+     "THAT'S *ANDRE'S* CAR!",
+     0
+    ],
+    [
+     "I ONLY|*SIGNED* FOR HIM!",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Her nephew missed two payments. Three ninety each.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "letter",
+     0
+    ],
+    [
+     "acar",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*2* MISSED PAYMENTS",
+     0
+    ],
+    [
+     "*$390* EACH",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Then go ask him!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "rcall",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“THEN GO|*ASK HIM!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "We can ask you, ma'am. You co-signed.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "agent",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WE CAN|*ASK YOU*”",
+     0
+    ],
+    [
+     "YOU *CO-SIGNED*",
+     0.55
+    ]
+   ],
+   "quiet": 0.5
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Before you co-sign, ask yourself. Could I pay this alone?",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mtell",
+     0
+    ],
+    [
+     "sign",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "BEFORE YOU|*CO-SIGN*",
+     0
+    ],
+    [
+     "COULD I PAY THIS|*ALONE?*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Andre's not picking up.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "rcall",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "ANDRE'S NOT|*PICKING UP*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "What is he hiding?",
+   "gap": 0.2,
+   "shots": [
+    [
+     "door",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "WHAT IS HE|*HIDING?*",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now. Comment your guess.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "acar",
+     0
+    ],
+    [
+     "rshock",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ],
+    [
+     "COMMENT|*YOUR GUESS*",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

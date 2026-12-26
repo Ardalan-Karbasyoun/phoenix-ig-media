@@ -1,0 +1,443 @@
+{
+ "id": "story_p3_only_signed",
+ "topic": "co-signed a nephew's car loan, he missed two payments",
+ "category": "debt",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "BUT IT'S NOT MY CAR!",
+  "gold": "NOT MY CAR!",
+  "art": "rshock"
+ },
+ "caption": "“Sell my car?! No way!” He owed $10,200, late payments included.\n\nFirst offer: $9,700, so $500 short. Second offer: $10,900. The loan is paid off, $700 is left for Andre, and Rose keeps her $900.\n\nCan't keep up with a car loan?\n1. Call the lender first and ask what they can do.\n2. Ask for the payoff amount. It can be different from the balance on your statement.\n3. Get more than one offer for the car.\n4. If the car sells for less than you owe, you still owe the difference. So check early.\n\nOne thing the sale doesn't erase: late payments can still show on both credit reports.\n\nWould you co-sign for family? Comment YES or NO, and follow for tomorrow's story.\n\nRose's story is made up. The advice comes from the FTC and the CFPB.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Sell my car?! No way!” He owed $10,200, late payments included.\n\nFirst offer: $9,700, so $500 short. Second offer: $10,900. The loan is paid off, $700 is left for Andre, and Rose keeps her $900.\n\nCan't keep up with a car loan?\n1. Call the lender first and ask what they can do.\n2. Ask for the payoff amount. It can be different from the balance on your statement.\n3. Get more than one offer for the car.\n4. If the car sells for less than you owe, you still owe the difference. So check early.\n\nOne thing the sale doesn't erase: late payments can still show on both credit reports.\n\nWould you co-sign for family? Comment YES or NO, and follow for tomorrow's story.\n\nRose's story is made up. The advice comes from the FTC and the CFPB.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "rshock": {
+   "prompt": "solo extreme close-up of the shocked face of an elderly Black woman with dark brown skin, big curly grey hair and round glasses wearing a red cardigan over a high collar white shirt, wide eyes, open mouth, cold blue light on one side, warm dark kitchen behind",
+   "seed": 1601,
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, man, young, phone"
+  },
+  "mtell": {
+   "prompt": "solo close-up of serious {MARCUS}, talking, looking straight at the viewer, dark kitchen at night, warm lamp light from the side",
+   "seed": 1603,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, woman, phone"
+  },
+  "acar": {
+   "prompt": "close-up of the front of one shiny red sedan car, glowing headlights, parked on a wet street at night, rain, one street lamp, very low angle, car fills the frame, no people",
+   "seed": 1704,
+   "look": {
+    "fx": "rain",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "words": "top"
+   },
+   "neg": "person, blue car, license plate letters, two cars, shop signs"
+  },
+  "sign": {
+   "prompt": "extreme close-up of an old dark brown hand holding a black pen over one blank sheet of paper on a desk, harsh spotlight, dark room, no face",
+   "seed": 1605,
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "face, person, printed page"
+  },
+  "rcall": {
+   "prompt": "solo close-up portrait of an angry elderly Black woman with dark brown skin, big curly grey hair and round glasses wearing a red cardigan over a high collar white shirt, one hand holding one black smartphone to her ear, phone call, frowning, mouth open, plain dark background",
+   "seed": 1706,
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, man, young, two phones, bracelet, headset, necklace"
+  },
+  "mlap": {
+   "prompt": "solo close-up of focused {MARCUS} looking at a laptop, bright screen light on his face, dark kitchen at night",
+   "seed": 1612,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, woman, phone"
+  },
+  "ano": {
+   "prompt": "solo close-up of upset {ANDRE}, shouting, mouth wide open, eyebrows raised, both palms up, dark kitchen, warm light behind him",
+   "seed": 1613,
+   "look": {
+    "fx": "shake dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true,
+    "words": "top"
+   },
+   "neg": "two people, twins, two heads, writing, realistic, woman, beard, girl"
+  },
+  "key": {
+   "prompt": "extreme close-up of a dark brown hand holding up one black car key on a silver ring, blurry red car behind, orange sunset light, no face",
+   "seed": 1614,
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "neg": "face, many keys, two hands"
+  },
+  "lot": {
+   "prompt": "shiny red sedan car on an empty car dealer lot at golden sunset, long shadows, low angle, no people",
+   "seed": 1615,
+   "look": {
+    "fx": "embers leak",
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   "neg": "person, blue car, sign, letters"
+  },
+  "rhappy": {
+   "prompt": "solo close-up portrait of an elderly Black woman with dark brown skin, big curly grey hair and round glasses wearing a red cardigan over a high collar white shirt, big relieved laugh, bright warm kitchen, golden morning light",
+   "seed": 1616,
+   "look": {
+    "fx": "embers leak",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, man, young, sad"
+  },
+  "bus": {
+   "prompt": "solo close-up of {ANDRE}, small proud smile, sitting by a bus window in the morning, golden light on his face, blurry city outside",
+   "seed": 1617,
+   "look": {
+    "fx": "embers leak",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, woman, beard, girl"
+  },
+  "boffer": {
+   "prompt": "solo close-up of a middle aged man car dealer in a grey suit, raised eyebrow, small smirk, arms crossed, car showroom at evening",
+   "seed": 1618,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, woman, beard"
+  }
+ },
+ "lines": [
+  {
+   "spk": "ANDRE",
+   "say": "Sell my car?! No way!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "ano",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*SELL MY CAR?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "What do you owe on it?",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mtell",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "WHAT DO|*YOU OWE?*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Ten thousand two hundred, late payments included.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "agent",
+     0
+    ],
+    [
+     "acar",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*$10,200*",
+     0
+    ],
+    [
+     "LATE PAYMENTS|*INCLUDED*",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "I'll give you ninety seven hundred.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "boffer",
+     0
+    ],
+    [
+     "acar",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "FIRST OFFER|*$9,700*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "That's five hundred short!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ano",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*$500 SHORT!*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Get another offer.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mtell",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "GET *ANOTHER*|OFFER",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Dealer number two. Ten thousand nine hundred.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "lot",
+     0
+    ],
+    [
+     "key",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "DEALER *#2*",
+     0
+    ],
+    [
+     "*$10,900*",
+     0.45
+    ]
+   ],
+   "quiet": 0.4
+  },
+  {
+   "spk": "ROSE",
+   "say": "I co-signed. What do I owe?",
+   "gap": 0.12,
+   "shots": [
+    [
+     "rcall",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "I CO-SIGNED.|*WHAT DO I OWE?*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Nothing. The loan is paid off.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "agent",
+     0
+    ],
+    [
+     "rhappy",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "*NOTHING*",
+     0
+    ],
+    [
+     "LOAN *PAID OFF*",
+     0.4
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Seven hundred left for Andre. And a bus pass.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "key",
+     0
+    ],
+    [
+     "bus",
+     0.35
+    ]
+   ],
+   "text": [
+    [
+     "*$700* LEFT",
+     0
+    ],
+    [
+     "AND A *BUS PASS*",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "A sale won't always cover it. Ask for the payoff first.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mlap",
+     0
+    ],
+    [
+     "lot",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "WON'T ALWAYS|*COVER THE LOAN*",
+     0
+    ],
+    [
+     "ASK FOR THE|*PAYOFF* FIRST",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Would you co-sign for family? Comment yes or no, and follow for tomorrow's story.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "sign",
+     0
+    ],
+    [
+     "rhappy",
+     0.35
+    ],
+    [
+     "bus",
+     0.7
+    ]
+   ],
+   "text": [
+    [
+     "WOULD YOU|*CO-SIGN?*",
+     0
+    ],
+    [
+     "COMMENT|*YES* OR *NO*",
+     0.35
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.65
+    ]
+   ]
+  }
+ ]
+}

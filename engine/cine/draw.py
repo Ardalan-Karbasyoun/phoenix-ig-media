@@ -21,6 +21,7 @@ CAST = {
     "LILY": "young woman with long dark hair wearing a purple sweater",
     "MARCUS": "Black man in his thirties with a short beard wearing a green jacket",
     "ROSE": "kind older woman with grey hair and round glasses wearing a red cardigan",
+    "ANDRE": "young Black man in his twenties with short black twists hair, clean shaven, wearing a yellow jacket",
     "SAM": "middle aged man with glasses and a teal button up shirt",
 }
 PRE = "anime movie scene, detailed anime illustration, "

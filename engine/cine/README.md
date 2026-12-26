@@ -40,7 +40,7 @@ python3 engine/cine/cine.py P1.json media/DATE/ID_tiktok.mp4 --tiktok   # also p
              "text": [["\u201c*RUN IT*|*AGAIN!*\u201d", 0]],             words on screen: | = new line, *gold*
              "quiet": 0.5}] }                                  optional, only before a reveal: the music dips right before that point
 ```
-- Voices: N (narrator), CASHIER, AGENT (woman on the phone), CALLER (man on the phone), and the cast in ../story/build.py (JAY, MAYA, ROSE, MARCUS, LILY, SAM...).
+- Voices: N (narrator), CASHIER, AGENT (woman on the phone), CALLER (man on the phone), ANDRE (Rose's nephew, twenties, yellow jacket), and the cast in ../story/build.py (JAY, MAYA, ROSE, MARCUS, LILY, SAM...).
 - Prompts: use {JAY}, {MAYA}, {LILY}, {MARCUS}, {ROSE}, {SAM} so people look the same every time. One clear subject, close-up or low angle, a
   strong light, a place. Phones and screens: "blank glowing screen". Never ask for words, money, weapons or real people.
 - "look": fx is any mix of dust, embers, rain, bolt, redpulse, leak (warm light), shake. "face": true for close-ups, "focus" = where the face is.

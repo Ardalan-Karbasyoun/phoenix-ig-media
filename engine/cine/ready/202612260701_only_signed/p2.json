@@ -1,0 +1,372 @@
+{
+ "id": "story_p2_only_signed",
+ "topic": "co-signed a nephew's car loan, he missed two payments",
+ "category": "debt",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 2,
+  "cliff": "What is the way out that Andre will hate?",
+  "next": "Selling the car to pay off the loan"
+ },
+ "cover": {
+  "text": "BUT IT'S NOT MY CAR!",
+  "gold": "NOT MY CAR!",
+  "art": "rshock"
+ },
+ "caption": "“Andre! Open this door!” His hours were cut 6 weeks ago, and he was too ashamed to tell her.\n\nAlready co-signed for someone?\n1. Ask the lender to agree, in writing, to tell you if a payment is missed. Or ask for the monthly statements.\n2. Check in with the person before the due date, not after.\n3. Money getting tight? Call the lender early and ask what they can do.\n\nRose has $900 saved. She can pay the $780, but next month it's $390 again. Would you pay it? Part 3 is on our page now.\n\nRose's story is made up. The lender tips come from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Andre! Open this door!” His hours were cut 6 weeks ago, and he was too ashamed to tell her.\n\nAlready co-signed for someone?\n1. Ask the lender to agree, in writing, to tell you if a payment is missed. Or ask for the monthly statements.\n2. Check in with the person before the due date, not after.\n3. Money getting tight? Call the lender early and ask what they can do.\n\nRose has $900 saved. She can pay the $780, but next month it's $390 again. Would you pay it? Part 3 is on our page now.\n\nRose's story is made up. The lender tips come from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "rshock": {
+   "prompt": "solo extreme close-up of the shocked face of an elderly Black woman with dark brown skin, big curly grey hair and round glasses wearing a red cardigan over a high collar white shirt, wide eyes, open mouth, cold blue light on one side, warm dark kitchen behind",
+   "seed": 1601,
+   "look": {
+    "fx": "dust shake",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, man, young, phone"
+  },
+  "letter": {
+   "prompt": "one open torn white envelope with one blank folded white letter sticking out, lying on a dark wooden kitchen table, red warning light, dramatic shadows, close-up, no people",
+   "seed": 1702,
+   "look": {
+    "fx": "redpulse shake",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "face, person, hand, numbers, printed page, book, stamp"
+  },
+  "mtell": {
+   "prompt": "solo close-up of serious {MARCUS}, talking, looking straight at the viewer, dark kitchen at night, warm lamp light from the side",
+   "seed": 1603,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, woman, phone"
+  },
+  "acar": {
+   "prompt": "close-up of the front of one shiny red sedan car, glowing headlights, parked on a wet street at night, rain, one street lamp, very low angle, car fills the frame, no people",
+   "seed": 1704,
+   "look": {
+    "fx": "rain",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "words": "top"
+   },
+   "neg": "person, blue car, license plate letters, two cars, shop signs"
+  },
+  "sign": {
+   "prompt": "extreme close-up of an old dark brown hand holding a black pen over one blank sheet of paper on a desk, harsh spotlight, dark room, no face",
+   "seed": 1605,
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "face, person, printed page"
+  },
+  "door": {
+   "prompt": "one closed dark green apartment door at the end of a dark hallway, thin warm light under the door, suspense, low angle, no people",
+   "seed": 1607,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "neg": "person, open door, numbers"
+  },
+  "rdoor": {
+   "prompt": "solo close-up of an elderly Black woman with dark brown skin, big curly grey hair and round glasses wearing a red cardigan over a high collar white shirt, shouting, one fist raised knocking at the viewer, dark apartment hallway at night, dramatic side light",
+   "seed": 1608,
+   "look": {
+    "fx": "shake dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, man, young, weapon"
+  },
+  "apeek": {
+   "prompt": "solo close-up of ashamed {ANDRE}, half of his face hidden behind a half open door, dark room, thin strip of light on his face",
+   "seed": 1609,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, woman, beard, girl"
+  },
+  "asad": {
+   "prompt": "solo close-up of {ANDRE}, sad tired eyes looking down, one hand on the back of his neck, dark apartment, cold blue window light",
+   "seed": 1610,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, woman, beard, girl"
+  },
+  "tin": {
+   "prompt": "close-up of one small old closed metal box with a lid and a little lock, alone on a dark wooden shelf, one warm beam of light on it, dust in the air, no people",
+   "seed": 1711,
+   "look": {
+    "fx": "embers",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "neg": "person, cookies, food, coins, many boxes"
+  },
+  "mlap": {
+   "prompt": "solo close-up of focused {MARCUS} looking at a laptop, bright screen light on his face, dark kitchen at night",
+   "seed": 1612,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "face": true
+   },
+   "neg": "two people, twins, two heads, writing, realistic, woman, phone"
+  }
+ },
+ "lines": [
+  {
+   "spk": "ROSE",
+   "say": "Andre! Open this door!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "rdoor",
+     0
+    ],
+    [
+     "door",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“ANDRE!|*OPEN THIS DOOR!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "Auntie. They cut my hours. Six weeks ago.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "apeek",
+     0
+    ],
+    [
+     "asad",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "THEY *CUT*|MY HOURS",
+     0
+    ],
+    [
+     "*6 WEEKS* AGO",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "I owe seven eighty on your car!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "rdoor",
+     0
+    ],
+    [
+     "letter",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "I OWE *$780*|ON YOUR CAR!",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "I was ashamed to tell you.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "asad",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I WAS *ASHAMED*|TO TELL YOU”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Co-signed? Ask the lender to agree, in writing, to tell you about missed payments.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mtell",
+     0
+    ],
+    [
+     "letter",
+     0.35
+    ],
+    [
+     "sign",
+     0.68
+    ]
+   ],
+   "text": [
+    [
+     "*CO-SIGNED?*",
+     0
+    ],
+    [
+     "ASK THE LENDER TO|AGREE *IN WRITING*",
+     0.2
+    ],
+    [
+     "TO TELL YOU ABOUT|*MISSED PAYMENTS*",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "I have nine hundred saved. I'll pay it.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "tin",
+     0
+    ],
+    [
+     "rshock",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*$900* SAVED",
+     0
+    ],
+    [
+     "“I'LL *PAY IT*”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "And next month? It's three ninety again.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mtell",
+     0
+    ],
+    [
+     "acar",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "AND|*NEXT MONTH?*",
+     0
+    ],
+    [
+     "*$390* AGAIN",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "There's a way out. But Andre is going to hate it.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mlap",
+     0
+    ],
+    [
+     "apeek",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "THERE'S *A WAY OUT*",
+     0
+    ],
+    [
+     "ANDRE WILL|*HATE IT*",
+     0.5
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Part three is on our page right now.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "acar",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}
