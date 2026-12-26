@@ -1,0 +1,434 @@
+{
+ "id": "story_p3_you_told_me_two",
+ "topic": "seven pay later plans on one day, rent due the same day",
+ "category": "debt",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H02",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "7 PLANS? YOU SAID 2!",
+  "gold": "7",
+  "art": "jpanic"
+ },
+ "caption": "$150 short on rent, and a $240 speaker still sealed in the box.\n\nJay had paid $120 of it. The store took it back, so he gets the $120 and the last two payments are canceled. Add $30 from Friday's paycheck, and the rent is covered on Friday.\n\nBought something with pay later and want to return it?\n1. Check the store's return rules and keep the receipt.\n2. Tell the plan company too, and ask what happens to the next payments.\n3. Get the refund in writing. It can take days.\n\nShort on rent? Ask before it's late, and get the answer in writing. Your landlord can say no.\n\nHow many plans do you have right now? Comment the number, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "$150 short on rent, and a $240 speaker still sealed in the box.\n\nJay had paid $120 of it. The store took it back, so he gets the $120 and the last two payments are canceled. Add $30 from Friday's paycheck, and the rent is covered on Friday.\n\nBought something with pay later and want to return it?\n1. Check the store's return rules and keep the receipt.\n2. Tell the plan company too, and ask what happens to the next payments.\n3. Get the refund in writing. It can take days.\n\nShort on rent? Ask before it's late, and get the answer in writing. Your landlord can say no.\n\nHow many plans do you have right now? Comment the number, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "jguilty": {
+   "seed": 2102,
+   "prompt": "close-up of guilty {JAY}, awkward nervous half smile, dark kitchen at night, warm side light",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people"
+  },
+  "parcels": {
+   "seed": 2103,
+   "prompt": "tall pile of plain brown cardboard parcels stacked beside an apartment front door at night, low angle, one lamp, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person"
+  },
+  "phone": {
+   "seed": 2104,
+   "prompt": "close-up of one hand holding a smartphone with a blank glowing white screen, dark kitchen background",
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "face, writing, icons"
+  },
+  "jpanic": {
+   "seed": 2105,
+   "prompt": "extreme close-up of {JAY}, terrified wide eyes, open mouth, cold blue light on one side, dark background",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   },
+   "neg": "woman, beard, two people"
+  },
+  "mserious": {
+   "seed": 2106,
+   "prompt": "close-up of serious {MAYA} talking to the viewer, calm steady eyes, dark kitchen, warm lamp light",
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone"
+  },
+  "building": {
+   "seed": 2107,
+   "prompt": "old brick apartment building at night in heavy rain, a few lit windows, low angle, wet street, no people",
+   "look": {
+    "fx": "rain",
+    "words": "top"
+   },
+   "neg": "person, car"
+  },
+  "jdesk": {
+   "seed": 2108,
+   "prompt": "worried {JAY} at a kitchen table at night, both hands on his head, laptop glow on his face",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people"
+  },
+  "landlord": {
+   "seed": 2111,
+   "prompt": "stern {SAM} standing in an apartment doorway, arms crossed, looking at the viewer, dim hallway light",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people"
+  },
+  "box": {
+   "seed": 2303,
+   "prompt": "one plain brown cardboard parcel taped shut standing on the floor beside an apartment closet door at night, low angle, one lamp, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, label, open box, open flaps, empty box"
+  },
+  "jbox": {
+   "seed": 2414,
+   "prompt": "solo close-up portrait of desperate pleading {JAY}, eyebrows raised, mouth open talking, blurred bright store shelves behind him",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two heads, woman, beard, two people, label, long neck, open box, open flaps"
+  },
+  "clerk": {
+   "seed": 2215,
+   "prompt": "head and shoulders portrait of a friendly smiling young woman with short red hair wearing a plain grey sweater, blurred store shelves behind her",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, badge, logo on clothes"
+  },
+  "jrelief": {
+   "seed": 2116,
+   "prompt": "close-up of relieved smiling {JAY}, eyes closed, warm sunlight, bright kitchen",
+   "look": {
+    "fx": "leak embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people"
+  },
+  "page": {
+   "seed": 2117,
+   "prompt": "blank white notebook page and a pen on a wooden kitchen table at night, warm lamp light, coffee mug, no people",
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand"
+  },
+  "mhappy": {
+   "seed": 2118,
+   "prompt": "close-up of proud smiling {MAYA}, warm sunlight, bright kitchen",
+   "look": {
+    "fx": "leak embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   },
+   "neg": "man, two people, phone"
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "Please! Take it back! It's still sealed!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "jbox",
+     0
+    ],
+    [
+     "box",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“*TAKE IT BACK!*”",
+     0
+    ],
+    [
+     "“IT'S STILL|*SEALED!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "CASHIER",
+   "say": "With the receipt? Okay.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "clerk",
+     0
+    ],
+    [
+     "box",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“WITH THE *RECEIPT?*”",
+     0
+    ],
+    [
+     "“*OKAY.*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Bought on pay later. The hundred twenty he paid comes back Friday.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "parcels",
+     0
+    ],
+    [
+     "box",
+     0.36
+    ],
+    [
+     "phone",
+     0.68
+    ]
+   ],
+   "text": [
+    [
+     "SPEAKER BOUGHT ON|*PAY LATER*",
+     0
+    ],
+    [
+     "*$120* BACK|ON *FRIDAY*",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I have ten fifty today. Can I pay the last one fifty Friday?",
+   "gap": 0.2,
+   "shots": [
+    [
+     "jdesk",
+     0
+    ],
+    [
+     "building",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$1,050* TODAY",
+     0
+    ],
+    [
+     "*$150* ON FRIDAY?",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Okay. But put it in writing.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "landlord",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“OKAY. BUT PUT IT|IN *WRITING.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Not every landlord says yes. Ask before it's late.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "building",
+     0
+    ],
+    [
+     "page",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "NOT EVERY LANDLORD|SAYS *YES*",
+     0
+    ],
+    [
+     "ASK *BEFORE*|IT'S LATE",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "The refund, plus thirty from Friday's paycheck. Rent's covered.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mserious",
+     0
+    ],
+    [
+     "mhappy",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*$120* + *$30*",
+     0
+    ],
+    [
+     "RENT'S *COVERED*",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Six plans left. No new ones till they're done.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "jrelief",
+     0
+    ],
+    [
+     "page",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*6 PLANS* LEFT",
+     0
+    ],
+    [
+     "*NO NEW ONES*",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Every plan looked small. The total didn't.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "parcels",
+     0
+    ],
+    [
+     "jguilty",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "EVERY PLAN|LOOKED *SMALL*",
+     0
+    ],
+    [
+     "*THE TOTAL* DIDN'T",
+     0.5
+    ]
+   ],
+   "quiet": 0.5
+  },
+  {
+   "spk": "N",
+   "say": "How many do you have? Comment the number, and follow for tomorrow's story.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mserious",
+     0
+    ],
+    [
+     "phone",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "HOW MANY|DO *YOU* HAVE?",
+     0
+    ],
+    [
+     "*COMMENT* THE NUMBER",
+     0.35
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.65
+    ]
+   ]
+  }
+ ]
+}

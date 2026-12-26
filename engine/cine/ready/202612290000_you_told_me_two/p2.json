@@ -1,0 +1,387 @@
+{
+ "id": "story_p2_you_told_me_two",
+ "topic": "seven pay later plans on one day, rent due the same day",
+ "category": "debt",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H02",
+ "series": {
+  "part": 2,
+  "cliff": "Can one unopened box save the rent?",
+  "next": "Mostly: the return gives $120 back, his paycheck covers the last $30"
+ },
+ "cover": {
+  "text": "7 PLANS? YOU SAID 2!",
+  "gold": "7",
+  "art": "jpanic"
+ },
+ "caption": "All seven pay later plans took their payment before breakfast. $250 gone, $1,050 left, and the $1,200 rent is due today.\n\nAutopay doesn't check what else is due. If a week looks tight:\n1. Ask the plan company to move the date before the payment comes out. Some say no.\n2. Ask if moving it costs a fee.\n3. Paying from your bank account? If the money isn't there, your bank may charge an overdraft fee too.\n\nCan one unopened box save the rent? Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "All seven pay later plans took their payment before breakfast. $250 gone, $1,050 left, and the $1,200 rent is due today.\n\nAutopay doesn't check what else is due. If a week looks tight:\n1. Ask the plan company to move the date before the payment comes out. Some say no.\n2. Ask if moving it costs a fee.\n3. Paying from your bank account? If the money isn't there, your bank may charge an overdraft fee too.\n\nCan one unopened box save the rent? Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "jguilty": {
+   "seed": 2102,
+   "prompt": "close-up of guilty {JAY}, awkward nervous half smile, dark kitchen at night, warm side light",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people"
+  },
+  "parcels": {
+   "seed": 2103,
+   "prompt": "tall pile of plain brown cardboard parcels stacked beside an apartment front door at night, low angle, one lamp, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person"
+  },
+  "phone": {
+   "seed": 2104,
+   "prompt": "close-up of one hand holding a smartphone with a blank glowing white screen, dark kitchen background",
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "face, writing, icons"
+  },
+  "jpanic": {
+   "seed": 2105,
+   "prompt": "extreme close-up of {JAY}, terrified wide eyes, open mouth, cold blue light on one side, dark background",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   },
+   "neg": "woman, beard, two people"
+  },
+  "mserious": {
+   "seed": 2106,
+   "prompt": "close-up of serious {MAYA} talking to the viewer, calm steady eyes, dark kitchen, warm lamp light",
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone"
+  },
+  "building": {
+   "seed": 2107,
+   "prompt": "old brick apartment building at night in heavy rain, a few lit windows, low angle, wet street, no people",
+   "look": {
+    "fx": "rain",
+    "words": "top"
+   },
+   "neg": "person, car"
+  },
+  "jdesk": {
+   "seed": 2108,
+   "prompt": "worried {JAY} at a kitchen table at night, both hands on his head, laptop glow on his face",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people"
+  },
+  "jbed": {
+   "seed": 2109,
+   "prompt": "close-up of horrified {JAY} sitting up in bed at dawn, blue phone light on his face, mouth open",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, bare chest"
+  },
+  "landlord": {
+   "seed": 2111,
+   "prompt": "stern {SAM} standing in an apartment doorway, arms crossed, looking at the viewer, dim hallway light",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people"
+  },
+  "mworry": {
+   "seed": 2112,
+   "prompt": "close-up of worried {MAYA} looking down at a blank sheet of paper, kitchen, grey morning window light",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone"
+  },
+  "box": {
+   "seed": 2303,
+   "prompt": "one plain brown cardboard parcel taped shut standing on the floor beside an apartment closet door at night, low angle, one lamp, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, label, open box, open flaps, empty box"
+  },
+  "page": {
+   "seed": 2117,
+   "prompt": "blank white notebook page and a pen on a wooden kitchen table at night, warm lamp light, coffee mug, no people",
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand"
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "The pay later apps took it! All seven!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "jbed",
+     0
+    ],
+    [
+     "phone",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“PAY LATER APPS|*TOOK IT!*”",
+     0
+    ],
+    [
+     "“ALL *SEVEN!*”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Two hundred fifty dollars, gone.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "parcels",
+     0
+    ],
+    [
+     "jdesk",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$250* GONE",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "That leaves ten fifty. Rent's twelve hundred!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jpanic",
+     0
+    ],
+    [
+     "building",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$1,050* LEFT",
+     0
+    ],
+    [
+     "RENT: *$1,200*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Jay? Rent's due today.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "landlord",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“RENT'S DUE|*TODAY.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "He's a hundred fifty short. Autopay doesn't check what else is due.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "jdesk",
+     0
+    ],
+    [
+     "phone",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$150* SHORT",
+     0
+    ],
+    [
+     "AUTOPAY *DOESN'T CHECK*|WHAT ELSE IS DUE",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "See a tight week coming? Ask the app to move the date. And ask what it costs.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mserious",
+     0
+    ],
+    [
+     "phone",
+     0.35
+    ],
+    [
+     "page",
+     0.72
+    ]
+   ],
+   "text": [
+    [
+     "TIGHT WEEK *COMING?*",
+     0
+    ],
+    [
+     "ASK TO *MOVE|THE DATE*",
+     0.35
+    ],
+    [
+     "ASK *WHAT IT COSTS*",
+     0.7
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "And there's two more payments. On every plan!",
+   "gap": 0.2,
+   "shots": [
+    [
+     "jpanic",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*2 MORE* PAYMENTS|ON EVERY PLAN!",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "That's five hundred more. Wait... what's in that box?",
+   "gap": 0.15,
+   "shots": [
+    [
+     "mworry",
+     0
+    ],
+    [
+     "box",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*$500* MORE",
+     0
+    ],
+    [
+     "WHAT'S IN|*THAT BOX?*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "The speaker. I never opened it.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "jguilty",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I *NEVER*|OPENED IT.”",
+     0
+    ]
+   ],
+   "quiet": 0.5
+  },
+  {
+   "spk": "N",
+   "say": "Can one box save the rent? Part three is on our page right now.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "box",
+     0
+    ],
+    [
+     "landlord",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "CAN *ONE BOX*|SAVE THE RENT?",
+     0
+    ],
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0.45
+    ]
+   ]
+  }
+ ]
+}

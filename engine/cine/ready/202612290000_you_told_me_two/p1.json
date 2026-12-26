@@ -1,0 +1,359 @@
+{
+ "id": "story_p1_you_told_me_two",
+ "topic": "seven pay later plans on one day, rent due the same day",
+ "category": "debt",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H02",
+ "series": {
+  "part": 1,
+  "cliff": "Who gets paid first, the apps or the rent?",
+  "next": "The apps: all seven took their money before breakfast"
+ },
+ "cover": {
+  "text": "7 PLANS? YOU SAID 2!",
+  "gold": "7",
+  "art": "jpanic"
+ },
+ "loop": {
+  "stakes": "$250 of plan payments and $1,200 rent come due on the same day, Jay has $1,300",
+  "question": "Who gets paid first, the apps or the rent?",
+  "fake": "The tiny plans beat the big rent to the money, and the way out is a box he never opened",
+  "rehook": "$150 short, and what's in that box?"
+ },
+ "novelty": {
+  "reveal": "Autopay doesn't check what else is due, and moving a plan's date can cost a fee",
+  "contrast": "People look at each small payment; it's the total on one day that hurts",
+  "clock": "The payments land on the same day as the rent",
+  "proof": "FTC, Buy Now, Pay Later page, updated Nov 25, 2025"
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“Seven payment plans?! You told me two!” “They're tiny!”\n\nTiny, until Maya makes Jay add them up. $250 comes out tomorrow. Rent is $1,200, also tomorrow. He has $1,300.\n\nUse pay later? Do this tonight:\n1. Search your email and your phone for every plan.\n2. Write down the amount and the date of the next payment.\n3. Add them up, and put the total next to your rent and your other bills.\n\nWho gets paid first, the apps or the rent? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Seven payment plans?! You told me two!” “They're tiny!”\n\nTiny, until Maya makes Jay add them up. $250 comes out tomorrow. Rent is $1,200, also tomorrow. He has $1,300.\n\nUse pay later? Do this tonight:\n1. Search your email and your phone for every plan.\n2. Write down the amount and the date of the next payment.\n3. Add them up, and put the total next to your rent and your other bills.\n\nWho gets paid first, the apps or the rent? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshock": {
+   "seed": 2201,
+   "prompt": "extreme close-up face of shocked angry {MAYA}, mouth open mid shout, crew neck, dark kitchen at night, one warm lamp",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline"
+  },
+  "jguilty": {
+   "seed": 2102,
+   "prompt": "close-up of guilty {JAY}, awkward nervous half smile, dark kitchen at night, warm side light",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people"
+  },
+  "parcels": {
+   "seed": 2103,
+   "prompt": "tall pile of plain brown cardboard parcels stacked beside an apartment front door at night, low angle, one lamp, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person"
+  },
+  "phone": {
+   "seed": 2104,
+   "prompt": "close-up of one hand holding a smartphone with a blank glowing white screen, dark kitchen background",
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "face, writing, icons"
+  },
+  "jpanic": {
+   "seed": 2105,
+   "prompt": "extreme close-up of {JAY}, terrified wide eyes, open mouth, cold blue light on one side, dark background",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   },
+   "neg": "woman, beard, two people"
+  },
+  "mserious": {
+   "seed": 2106,
+   "prompt": "close-up of serious {MAYA} talking to the viewer, calm steady eyes, dark kitchen, warm lamp light",
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone"
+  },
+  "building": {
+   "seed": 2107,
+   "prompt": "old brick apartment building at night in heavy rain, a few lit windows, low angle, wet street, no people",
+   "look": {
+    "fx": "rain",
+    "words": "top"
+   },
+   "neg": "person, car"
+  },
+  "jdesk": {
+   "seed": 2108,
+   "prompt": "worried {JAY} at a kitchen table at night, both hands on his head, laptop glow on his face",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people"
+  },
+  "page": {
+   "seed": 2117,
+   "prompt": "blank white notebook page and a pen on a wooden kitchen table at night, warm lamp light, coffee mug, no people",
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand"
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "Seven payment plans?! You told me two!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mshock",
+     0
+    ],
+    [
+     "parcels",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*SEVEN* PLANS?!”",
+     0
+    ],
+    [
+     "“YOU TOLD ME|*TWO!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "They're tiny! Twenty five bucks! Fifteen bucks!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "jguilty",
+     0
+    ],
+    [
+     "phone",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“THEY'RE *TINY!*”",
+     0
+    ],
+    [
+     "*$25!*  *$15!*",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Then add them up.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mserious",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*ADD THEM UP*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Two hundred fifty?!",
+   "gap": 0.2,
+   "shots": [
+    [
+     "jpanic",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*$250?!*”",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "JAY",
+   "say": "And it all comes out tomorrow!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "phone",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "ALL OF IT|*TOMORROW!*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Rent is twelve hundred. Also tomorrow.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "building",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "RENT: *$1,200*",
+     0
+    ],
+    [
+     "ALSO *TOMORROW*",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I only have thirteen hundred!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jdesk",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "I ONLY HAVE|*$1,300!*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Use pay later? Tonight, list every plan. The amount, the date, one total.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mserious",
+     0
+    ],
+    [
+     "page",
+     0.35
+    ],
+    [
+     "phone",
+     0.7
+    ]
+   ],
+   "text": [
+    [
+     "USE *PAY LATER?*",
+     0
+    ],
+    [
+     "*LIST EVERY PLAN*",
+     0.25
+    ],
+    [
+     "AMOUNT, DATE,|*ONE TOTAL*",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "So who gets paid first? The apps, or the rent?",
+   "gap": 0.25,
+   "shots": [
+    [
+     "parcels",
+     0
+    ],
+    [
+     "building",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "WHO GETS|*PAID FIRST?*",
+     0
+    ],
+    [
+     "THE APPS|OR *THE RENT?*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now. Comment your guess.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "jpanic",
+     0
+    ],
+    [
+     "mshock",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ],
+    [
+     "COMMENT|*YOUR GUESS*",
+     0.62
+    ]
+   ]
+  }
+ ]
+}
