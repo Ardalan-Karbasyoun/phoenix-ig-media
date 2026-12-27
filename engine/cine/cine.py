@@ -20,6 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STORY = os.path.join(os.path.dirname(HERE), "story")
 sys.path[:0] = [HERE, STORY]
 import draw as D  # noqa: E402
+import ending as E  # noqa: E402
 import music  # noqa: E402
 
 cv2.setNumThreads(1)
@@ -56,8 +57,14 @@ def tiktok(spec):
         last["say"] = "Come follow us on Instagram, at Phoenix Financial Partners."
         last["text"] = [[follow, 0]]
     spec["id"] += "_tiktok"
+    spec["tiktok"] = True
     print("CAPTION_TIKTOK:\n" + T.caption(spec["caption"], nxt) + "\nEND CAPTION")
     return spec
+
+
+def emojis(spec):
+    """Which emojis pop up at the end (GROWTH.md rule 27). TikTok gets only the heart, its words already send people to Instagram."""
+    return ["like"] if spec.get("tiktok") else ["like", "comment", "follow"] if int(spec["series"]["part"]) == 3 else ["like", "comment"]
 
 
 def voices(spec):
@@ -127,6 +134,9 @@ def check(spec, S, C, dur):
         nxt = part + 1
         if nxt <= 3 and "part " + WORDS[nxt] not in spec["lines"][-1]["say"].lower(): bad.append("last line must point to part " + WORDS[nxt])
         if nxt <= 3 and not spec["series"].get("cliff"): bad.append('no "cliff" note: the question part %d answers' % nxt)
+    if part == 3 and not spec.get("tiktok"):
+        end = " ".join(l["say"] for l in spec["lines"][-2:]).lower()
+        if "comment" not in end or "follow" not in end: bad.append('part 3 must end with a question to comment on and "follow for tomorrow\'s story" (GROWTH.md rule 27)')
     for key in ("caption", "caption_fb"):
         cap = spec.get(key, "")
         if not cap.rstrip().endswith("#ArdalanKarbasyoun") or "Educational only" not in cap or "Ardalan Karbasyoun, Phoenix Financial Partners" not in cap:
@@ -211,6 +221,11 @@ class Scene:
         self.cards = {c["t"]: card(c["t"]) for c in C}
         self.pill = pill(int(spec["series"]["part"]))
         self.art = {n: self.load(n, art) for n in {s["n"] for s in S}}
+        self.row = [E.badge(n) for n in emojis(spec)]
+        # the emojis never sit on the words: they start with the last shot when the words jump between top and bottom
+        jump = any(s["y"] != S[-1]["y"] for s in S if s["b"] > dur - E.SECONDS)
+        self.row_at = max(dur - E.SECONDS, S[-1]["a"] if jump else 0)
+        self.row_y = E.LOW if S[-1]["y"] == 250 else E.TOP
         self.yy, self.xx = np.mgrid[0:H, 0:W].astype("f4")
         v = 1 - .62 * np.clip(np.hypot((self.xx - W / 2) / (W * .78), (self.yy - H / 2) / (H * .66)) - .35, 0, 1)
         self.vig = cv2.merge([(255 * v * (1 - .34 * np.clip(1 - self.yy / 760, 0, 1))).astype("u1")] * 3)
@@ -284,6 +299,7 @@ class Scene:
             if c["a"] <= t < c["b"]: self.caption(o, c, t, s["y"])
         cv2.rectangle(o, (0, 0), (int(W * t / self.dur), 9), (61, 200, 255), -1)
         self.paste(o[120:196, (W - 300) // 2:(W + 300) // 2], self.pill)
+        if t >= self.row_at: self.paste(o[self.row_y:self.row_y + E.ROW_H], np.asarray(E.row(self.row, t - self.row_at)))
         return o
 
     def caption(self, o, c, t, y):

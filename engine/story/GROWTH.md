@@ -151,6 +151,11 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
    f) A LAST LINE WITH A STING OR A LAUGH before the follow ask.
    KEEP IT CLEAN: the shock comes from people, never from death, illness, injury, violence, weapons or a threat to the viewer. No cheating as the real answer, no cruelty, no shaming the viewer for debt. Scam stories show how to stop it, never how to do it.
    In p1.json add "drama": {"secret", "first_line", "flip_1", "flip_2", "cliff_1", "cliff_2", "cost", "last_line"}; shelf.py add refuses a story without it. engine/cine/NEXT_STORIES.md has ready ones.
+27. ENDINGS WITH EMOJIS (Ardalan, Dec 27, 2026: "Follow and like towards the end of it", "Like the emojis"; they said yes to this exact plan). For every 3-part story. Wins over rules 12, 14 and 19a where they differ.
+   a) Parts 1 and 2: stop on the cliffhanger, say "Part two/three is on our page right now." and nothing about following: all 3 parts are up the same day, so the next part is no reason to follow.
+   b) Part 3: one real question about the story that takes one or two words ("Would you tell? Comment yes or no"), then "and follow for tomorrow's story."
+   c) cine.py adds the emoji row to the last 2.6 seconds by itself: like + comment in parts 1 and 2, like + comment + follow in part 3, only like on TikTok, where the words already say "follow us on Instagram".
+   d) Never promise anything for a like, comment or follow.
 Rules 10 to 15 apply to new Reels only. Leave Reels that are already scheduled as they are. Crossposting to Facebook and the pace of 3 Reels a day stay the same.
 
 ## Approved by Ardalan (Dec 2, 2026, 11:36 PM)

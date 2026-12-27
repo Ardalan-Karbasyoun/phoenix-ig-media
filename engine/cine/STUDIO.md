@@ -9,7 +9,7 @@ Target: 5 on the shelf. One story is used a day.
 ## Each studio run
 1. `git pull --rebase`, then `python3 engine/cine/shelf.py status`. It says how many stories follow rule 26 (DRAMA FIRST, Ardalan Dec 26, 2026: the older ones are "kind of boring").
    5 or more DRAMA stories: skip to step 8. Otherwise make ONE story. The older stories stay only as a backup, they are used after every DRAMA story.
-2. READ engine/cine/NEXT_STORIES.md (take the top story that fits, delete it from the list when it's on the shelf), engine/cine/README.md, GROWTH.md (rules 0 to 0d, 2, 9, 11, 12, 19 to 21, 23, and 26, which wins), HOOKS.md, the top of RESEARCH.md (NEXT HOOKS, LESSONS, the last 7 days),
+2. READ engine/cine/NEXT_STORIES.md (take the top story that fits, delete it from the list when it's on the shelf), engine/cine/README.md, GROWTH.md (rules 0 to 0d, 2, 9, 11, 12, 19 to 21, 23, 27 for the endings, and 26, which wins), HOOKS.md, the top of RESEARCH.md (NEXT HOOKS, LESSONS, the last 7 days),
    and the specs of the last 10 stories (engine/story/specs/*_story_p1_*, engine/cine/ready/*/p1.json). A new topic, a new hook, not the same lead character
    twice in a row. If Google Calendar is available, rule 22 (training lessons) applies too.
 3. LIST EMPTY? Write 5 storylines of two sentences each, throw out every one a stranger would call a chore, and keep the one with the best secret and flips.
@@ -22,7 +22,7 @@ Target: 5 on the shelf. One story is used a day.
    run while it draws). LOOK at /tmp/cine_art/sheet.jpg and redraw bad pictures.
    Pictures look like real photos since Dec 26, 2026 (README.md "The look"), with one person per picture. A slow machine needs about 5 minutes a picture, so up to 90 minutes: keep waiting.
 6. BUILD each part with cine.py: --preview (LOOK at it), then /tmp/story/pN.mp4, pN_cover.jpg (--cover), pN_tiktok.mp4 (--tiktok; save what it prints between CAPTION_TIKTOK: and END CAPTION as pN_tiktok.txt).
-   LOOK at frames taken from the finished mp4s and at one cover. For 3 shots with faces compare the first and the last frame: the face must keep its shape, never get thinner or lose an ear or cheek. Then the finished-Reel viewer review (rule 21). Fix real flaws, never the shelf check itself.
+   LOOK at frames taken from the finished mp4s and at one cover. The last 2 seconds must show the emoji row (rule 27) and it must not cover eyes or words. For 3 shots with faces compare the first and the last frame: the face must keep its shape, never get thinner or lose an ear or cheek. Then the finished-Reel viewer review (rule 21). Fix real flaws, never the shelf check itself.
 7. `python3 engine/cine/shelf.py add /tmp/story SLUG` must say ADDED. Commit and push (pull --rebase first; if the push is refused, pull --rebase and push again). Add one RESEARCH.md line:
    "STUDIO [date time ET]: added SLUG, shelf N, review rounds R, what was redrawn". Fewer than 3 on the shelf after this and time left: make a second one.
 8. INSTAGRAM BACKUP (afternoon run only, 3 PM to 9 PM ET). First run `python3 engine/cine/ig_direct.py check TODAY` (YYYY-MM-DD). If it lists parts, today's story is a photo story: a MISSING part

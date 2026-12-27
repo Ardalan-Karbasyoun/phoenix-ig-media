@@ -14,7 +14,7 @@ P2  ROSE: Marcus? Where are you? / MARCUS: Home, Mom. Eating your lasagna. / ROS
     ROSE: What did you break when you were six? / MARCUS (the caller): Mom, there's no time! / MARCUS: Your blue lamp. I blamed the dog. / ROSE: That's my son. /
     N: A computer copied his voice. And she already read him a card. / N: Part three is on our page right now.
 P3  ROSE: Five hundred dollars! I read him the numbers! / MARCUS: Call the card company. Now! / AGENT: A hundred eighty is gone. I froze the rest. / N: Three twenty saved, because she called fast. It doesn't always work. /
-    MARCUS: We need a family password. / ROSE: Blue lamp! / MARCUS: Mom. He heard that one. / N: Pick your word tonight. Out loud, at home, not on the phone. / N: Send this to your mom, and follow for tomorrow's story.
+    MARCUS: We need a family password. / ROSE: Blue lamp! / MARCUS: Mom. He heard that one. / N: Pick your word tonight. Out loud, at home, not on the phone. / N: Does your family have a password? Comment yes or no, and follow for tomorrow's story.
 Sources: FTC, fake emergencies (hang up, call a number you know is right, scammers clone voices with AI) https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money ;
 FTC gift card scams (check what it says about calling the card company before writing the caption).
 
@@ -27,5 +27,5 @@ P2  MAYA: Open the box, Jay! / JAY: Fine! It's your birthday present! / JAY: I s
     AGENT: Not that one. Your other phone. / MAYA: I don't have another... Oh no. / MAYA: I sold it. Last week. / N: Part three is on our page right now.
 P3  MAYA: I never erased it! / JAY: Who has it?! / MAYA: A guy. Cash. He was so nice! / AGENT: It's still signed in to your bank. Locking it out now. / MAYA: And my nine hundred?! / AGENT: You called right away. That helps. /
     N: The bank looks into it. She gets it back. / N: Selling a phone? Sign out, then erase it. / JAY: So you really thought it was me. / MAYA: Get your coat. We're buying back your bike. /
-    N: Send this to someone with an old phone in a drawer, and follow for tomorrow's story.
+    N: Old phone in a drawer? Comment yes or no, and follow for tomorrow's story.
 Sources: FTC, removing your information before you get rid of a phone https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-phone ; check CFPB on reporting a transfer you didn't make.
