@@ -360,3 +360,4 @@ TRIAL OFF 2026-12-26 (6:13 PM): graph.facebook.com blocked earlier today; T1 pau
 REVIEW 2026-12-26 Stories: 3 items, approved round 1: 2, round 2: 1, Opus wrote: 0 (Q1 "passwords" changed to "paperwork", looked like a password ask)
 Second check 2026-12-26: 1 fixed, sticky n/a (stories), jury n/a
 SHELF 2026-12-26: used read_me_the_code, 4 left, Instagram 3 of 3 scheduled (Facebook 3 of 3, TikTok 3 of 3)
+TRIAL OFF 2026-12-27 (8:13 AM): graph.facebook.com refused by cloud proxy (403); T1 paused, nothing waiting. D none (only test account), F no comments IG/FB, P all posts Dec 25 to 27 published, none failed. B1 OK: Dec 27 story parts 3/2/1 (12:10/12:20/12:30 PM) scheduled on IG, FB, TikTok; Stories 9 AM, 2 PM, 8 PM scheduled on IG and FB.
