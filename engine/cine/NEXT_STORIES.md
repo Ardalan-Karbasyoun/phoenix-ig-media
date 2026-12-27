@@ -17,15 +17,3 @@ P3  ROSE: Five hundred dollars! I read him the numbers! / MARCUS: Call the card 
     MARCUS: We need a family password. / ROSE: Blue lamp! / MARCUS: Mom. He heard that one. / N: Pick your word tonight. Out loud, at home, not on the phone. / N: Does your family have a password? Comment yes or no, and follow for tomorrow's story.
 Sources: FTC, fake emergencies (hang up, call a number you know is right, scammers clone voices with AI) https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money ;
 FTC gift card scams (check what it says about calling the card company before writing the caption).
-
-## 2. who_took_my_rent (Maya and Jay)
-Drama: her rent vanished at 2 AM and one of three people did it. Flip 1: Jay's secret is a present for her. Flip 2: the thief used her own old phone, the one she sold.
-Amounts: 900 gone, 900 back.
-P1  MAYA: Nine hundred dollars! Gone! / JAY: What's gone? / MAYA: My rent! Moved at two in the morning! / N: Three people slept here last night. / JAY: Why are you looking at me? / MAYA: You know my password! /
-    JAY: It wasn't me! I swear! / MAYA: Then what are you hiding, Jay? What's in that box?! / N: Part two is on our page right now. Who took it?
-P2  MAYA: Open the box, Jay! / JAY: Fine! It's your birthday present! / JAY: I sold my bike for it. / N: So it wasn't Jay. / AGENT: Ma'am, it was sent from your phone. / MAYA: My phone's right here! /
-    AGENT: Not that one. Your other phone. / MAYA: I don't have another... Oh no. / MAYA: I sold it. Last week. / N: Part three is on our page right now.
-P3  MAYA: I never erased it! / JAY: Who has it?! / MAYA: A guy. Cash. He was so nice! / AGENT: It's still signed in to your bank. Locking it out now. / MAYA: And my nine hundred?! / AGENT: You called right away. That helps. /
-    N: The bank looks into it. She gets it back. / N: Selling a phone? Sign out, then erase it. / JAY: So you really thought it was me. / MAYA: Get your coat. We're buying back your bike. /
-    N: Old phone in a drawer? Comment yes or no, and follow for tomorrow's story.
-Sources: FTC, removing your information before you get rid of a phone https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-phone ; check CFPB on reporting a transfer you didn't make.

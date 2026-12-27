@@ -1,0 +1,397 @@
+{
+ "id": "story_p2_who_took_my_rent",
+ "topic": "a sold phone still signed in to the bank",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 2,
+  "cliff": "Jay sold her old phone. Was it Jay's fault after all?",
+  "next": "No, Maya's own text said it was erased"
+ },
+ "cover": {
+  "text": "WHO TOOK MY RENT?",
+  "gold": "RENT?",
+  "art": "mshout"
+ },
+ "caption": "“Is my rent in that box?!” Jay finally has to open it.\n\nThen Maya calls the bank. The $900 was sent from her other phone. The old one.\n\nTwo things to check tonight:\n1. Open your bank app and look for the list of devices that can sign in. Remove any you don't use. No list? Ask your bank.\n2. Turn on alerts for money going out, so you see it the same day.\n\nWhose fault is it now? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PhoneTips #ScamAwareness #OnlineSafety #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Is my rent in that box?!” Jay finally has to open it.\n\nThen Maya calls the bank. The $900 was sent from her other phone. The old one.\n\nTwo things to check tonight:\n1. Open your bank app and look for the list of devices that can sign in. Remove any you don't use. No list? Ask your bank.\n2. Turn on alerts for money going out, so you see it the same day.\n\nWhose fault is it now? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PhoneTips #ScamAwareness #OnlineSafety #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshout": {
+   "prompt": "extreme close-up face of furious {MAYA}, mouth open mid shout, crew neck, dim apartment, warm lamp",
+   "seed": 4101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline"
+  },
+  "mcold": {
+   "prompt": "extreme close-up face of suspicious angry {MAYA}, narrowed eyes, closed lips, crew neck, dark blue background",
+   "seed": 4203,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline, smile"
+  },
+  "mshock": {
+   "prompt": "extreme close-up face of horrified {MAYA}, wide eyes, mouth open gasping, crew neck, dark blue background",
+   "seed": 4103,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline, calm"
+  },
+  "mshame": {
+   "prompt": "close-up of ashamed {MAYA} looking down, crew neck, dim room, soft window light",
+   "seed": 4104,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline, smile"
+  },
+  "jshock": {
+   "prompt": "extreme close-up of {JAY}, terrified wide eyes, mouth open, dark apartment, cold light",
+   "seed": 4106,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, beard, hood up"
+  },
+  "jplead": {
+   "prompt": "extreme close-up face of desperate pleading {JAY}, eyebrows raised, mouth open talking, messy hair visible, dim apartment",
+   "seed": 4207,
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, beard, hood up, hood on head, hooded, smile"
+  },
+  "jguilty": {
+   "prompt": "close-up of nervous {JAY} looking away to the side, tense jaw, dim apartment",
+   "seed": 4108,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, beard, hood up, smile"
+  },
+  "jhurt": {
+   "prompt": "close-up of hurt angry {JAY}, serious stare, dim apartment, side light",
+   "seed": 4109,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, beard, hood up, smile"
+  },
+  "agent": {
+   "prompt": "solo close-up portrait of one serious call center woman, black hair, grey blazer, thin headset, dark office, blue light",
+   "seed": 4111,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second headset"
+  },
+  "stranger": {
+   "prompt": "one man in a long black coat seen from behind, walking away on a dark wet street at night, street lamps",
+   "seed": 4112,
+   "look": {
+    "fx": "rain"
+   },
+   "neg": "face, two people, umbrella, signs"
+  },
+  "gift": {
+   "prompt": "one small gift box with a big red ribbon bow on a wooden table, warm lamp light, dark room, no people",
+   "seed": 4114,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand, label, second box"
+  },
+  "bike": {
+   "prompt": "one old blue bicycle leaning on a brick wall, evening light, no people",
+   "seed": 4115,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, sign, second bicycle, logo"
+  },
+  "phone": {
+   "prompt": "close-up of one hand holding a smartphone with a blank glowing white screen, dark room background",
+   "seed": 4117,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "face, writing, icons"
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "Is my rent in that box?!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“IS *MY RENT*|IN THAT BOX?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "No! It's your birthday present!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jplead",
+     0
+    ],
+    [
+     "gift",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "“NO! IT'S YOUR|*BIRTHDAY PRESENT!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I sold my bike to buy it.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "bike",
+     0
+    ],
+    [
+     "jhurt",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I *SOLD MY BIKE*|TO BUY IT.”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Oh, Jay. Then who took it? I'm calling the bank!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mshame",
+     0
+    ],
+    [
+     "mcold",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“OH, JAY.”",
+     0
+    ],
+    [
+     "“THEN *WHO*|TOOK IT?”",
+     0.25
+    ],
+    [
+     "“I'M *CALLING|THE BANK!*”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Ma'am, it was sent from your phone.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "agent",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“IT WAS SENT FROM|*YOUR PHONE.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "My phone's right here!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "phone",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“MY PHONE'S|*RIGHT HERE!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Not that one. Your other phone.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "agent",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“NOT *THAT* ONE.”",
+     0
+    ],
+    [
+     "“YOUR *OTHER* PHONE.”",
+     0.45
+    ]
+   ],
+   "quiet": 0.45
+  },
+  {
+   "spk": "MAYA",
+   "say": "My old one? I gave that to Jay.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mshock",
+     0
+    ],
+    [
+     "jguilty",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“MY *OLD* ONE?”",
+     0
+    ],
+    [
+     "“I GAVE THAT|*TO JAY.*”",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Jay. Where's my old phone?",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mcold",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“JAY. *WHERE'S*|MY OLD PHONE?”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I sold it.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "jshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I *SOLD* IT.”",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Part three is on our page right now.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "stranger",
+     0
+    ],
+    [
+     "mshout",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}

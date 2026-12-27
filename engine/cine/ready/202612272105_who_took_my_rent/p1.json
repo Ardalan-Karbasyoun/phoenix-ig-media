@@ -1,0 +1,344 @@
+{
+ "id": "story_p1_who_took_my_rent",
+ "topic": "a sold phone still signed in to the bank",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 1,
+  "cliff": "What is Jay hiding in the box, and who took the rent?",
+  "next": "The box is a birthday present, the money left from Maya's old phone"
+ },
+ "cover": {
+  "text": "WHO TOOK MY RENT?",
+  "gold": "RENT?",
+  "art": "mshout"
+ },
+ "loop": {
+  "stakes": "$900 rent is gone overnight",
+  "question": "Who took it?",
+  "fake": "Jay looks guilty, but the box is a present",
+  "rehook": "What is in the box?"
+ },
+ "novelty": {
+  "reveal": "A sold phone can still be signed in to your bank",
+  "contrast": "People suspect someone in the house; the money left from a phone nobody was watching",
+  "clock": "rent is due",
+  "proof": "FTC, How To Remove Your Personal Information Before You Get Rid of Your Phone (Dec 2024); CFPB Ask 1017 (Nov 2026)"
+ },
+ "drama": {
+  "secret": "Jay hides a box in his room, and Maya told Jay the old phone was erased when it wasn't",
+  "first_line": "You stole my rent!",
+  "flip_1": "The box is Maya's birthday present, Jay sold a bike for it",
+  "flip_2": "Jay sold the phone, but Maya's own text said it was erased: it was Maya's slip",
+  "cliff_1": "Don't open that box!",
+  "cliff_2": "Jay sold her old phone",
+  "cost": "Maya gives up the present to buy back the bike",
+  "last_line": "With what money? My present. It's going back."
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“You stole my rent!” “I didn't touch it!”\n\n$900 left Maya's account at 2 in the morning. Three people slept there that night, and Jay is hiding a box.\n\nMoney gone and you didn't send it? Before you blame anyone:\n1. Call your bank right away, on the number on the back of your card.\n2. Tell them which payment isn't yours.\n3. Ask which device it was sent from, and write down who you spoke to and when.\n\nWho do you think took it? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PhoneTips #ScamAwareness #OnlineSafety #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“You stole my rent!” “I didn't touch it!”\n\n$900 left Maya's account at 2 in the morning. Three people slept there that night, and Jay is hiding a box.\n\nMoney gone and you didn't send it? Before you blame anyone:\n1. Call your bank right away, on the number on the back of your card.\n2. Tell them which payment isn't yours.\n3. Ask which device it was sent from, and write down who you spoke to and when.\n\nWho do you think took it? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PhoneTips #ScamAwareness #OnlineSafety #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshout": {
+   "prompt": "extreme close-up face of furious {MAYA}, mouth open mid shout, crew neck, dim apartment, warm lamp",
+   "seed": 4101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline"
+  },
+  "mcold": {
+   "prompt": "extreme close-up face of suspicious angry {MAYA}, narrowed eyes, closed lips, crew neck, dark blue background",
+   "seed": 4203,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline, smile"
+  },
+  "jshock": {
+   "prompt": "extreme close-up of {JAY}, terrified wide eyes, mouth open, dark apartment, cold light",
+   "seed": 4106,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, beard, hood up"
+  },
+  "jplead": {
+   "prompt": "extreme close-up face of desperate pleading {JAY}, eyebrows raised, mouth open talking, messy hair visible, dim apartment",
+   "seed": 4207,
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, beard, hood up, hood on head, hooded, smile"
+  },
+  "jguilty": {
+   "prompt": "close-up of nervous {JAY} looking away to the side, tense jaw, dim apartment",
+   "seed": 4108,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, beard, hood up, smile"
+  },
+  "lily": {
+   "prompt": "close-up of nervous {LILY} sitting on a couch at night, blanket on shoulders, high neckline",
+   "seed": 4110,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline"
+  },
+  "box": {
+   "prompt": "one closed plain cardboard box hidden under a bed, dark bedroom, thin light beam, no people",
+   "seed": 4113,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, label, open box, logo"
+  },
+  "glow": {
+   "prompt": "one smartphone lying flat on a dark wooden table at night, plain white glowing screen, light spilling on the wood, no people",
+   "seed": 3210,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, icons, apps, writing"
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "You stole my rent!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU STOLE|*MY RENT!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "What?! No! I didn't touch it!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I DIDN'T|*TOUCH IT!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Nine hundred dollars, gone! At two in the morning!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mcold",
+     0
+    ],
+    [
+     "glow",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*$900,* GONE!”",
+     0
+    ],
+    [
+     "“AT *2 IN THE|MORNING!*”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Three people slept here last night.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "lily",
+     0
+    ],
+    [
+     "jguilty",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*3 PEOPLE*|SLEPT HERE",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Lily was here too!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jplead",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*LILY* WAS|HERE TOO!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Lily doesn't know my password. You do.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lily",
+     0
+    ],
+    [
+     "mcold",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“LILY DOESN'T KNOW|MY *PASSWORD.*”",
+     0
+    ],
+    [
+     "“*YOU DO.*”",
+     0.7
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I swear, it wasn't me!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jplead",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“IT *WASN'T ME!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Then what are you hiding in your room?",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mshout",
+     0
+    ],
+    [
+     "box",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“THEN WHAT ARE YOU|*HIDING?*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Don't open that box!",
+   "gap": 0.25,
+   "shots": [
+    [
+     "jshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*DON'T OPEN*|THAT BOX!”",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now. Who took it?",
+   "gap": 0.25,
+   "shots": [
+    [
+     "box",
+     0
+    ],
+    [
+     "mcold",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ],
+    [
+     "*WHO* TOOK IT?",
+     0.65
+    ]
+   ]
+  }
+ ]
+}

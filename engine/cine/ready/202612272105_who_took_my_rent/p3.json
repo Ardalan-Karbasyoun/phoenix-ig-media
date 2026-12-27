@@ -1,0 +1,394 @@
+{
+ "id": "story_p3_who_took_my_rent",
+ "topic": "a sold phone still signed in to the bank",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "WHO TOOK MY RENT?",
+  "gold": "RENT?",
+  "art": "mshout"
+ },
+ "caption": "“You sold my phone with my bank on it?!” “Read your own text!”\n\nMaya's text said “All erased. It's yours now.” It was never erased, and it was still signed in to the bank.\n\nIn this story the $900 came back in 9 days. Real life can take longer, and it doesn't always work out. A bank generally has 10 business days to look into it, sometimes more. Reporting it fast helps protect you.\n\nBefore you sell or give away a phone:\n1. Back it up.\n2. Sign out of your bank, your email and the phone's main account.\n3. Take out the SIM card and any memory card.\n4. Erase it with the factory reset in settings.\n\nAlready gone? Call your bank and change your passwords today.\n\nWould you forgive her? Comment YES or NO, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PhoneTips #ScamAwareness #OnlineSafety #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“You sold my phone with my bank on it?!” “Read your own text!”\n\nMaya's text said “All erased. It's yours now.” It was never erased, and it was still signed in to the bank.\n\nIn this story the $900 came back in 9 days. Real life can take longer, and it doesn't always work out. A bank generally has 10 business days to look into it, sometimes more. Reporting it fast helps protect you.\n\nBefore you sell or give away a phone:\n1. Back it up.\n2. Sign out of your bank, your email and the phone's main account.\n3. Take out the SIM card and any memory card.\n4. Erase it with the factory reset in settings.\n\nAlready gone? Call your bank and change your passwords today.\n\nWould you forgive her? Comment YES or NO, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PhoneTips #ScamAwareness #OnlineSafety #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshout": {
+   "prompt": "extreme close-up face of furious {MAYA}, mouth open mid shout, crew neck, dim apartment, warm lamp",
+   "seed": 4101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline"
+  },
+  "mshock": {
+   "prompt": "extreme close-up face of horrified {MAYA}, wide eyes, mouth open gasping, crew neck, dark blue background",
+   "seed": 4103,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline, calm"
+  },
+  "mshame": {
+   "prompt": "close-up of ashamed {MAYA} looking down, crew neck, dim room, soft window light",
+   "seed": 4104,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline, smile"
+  },
+  "msoft": {
+   "prompt": "close-up of {MAYA}, small warm smile, teary eyes, crew neck, bright morning window",
+   "seed": 4105,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline"
+  },
+  "jguilty": {
+   "prompt": "close-up of nervous {JAY} looking away to the side, tense jaw, dim apartment",
+   "seed": 4108,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, beard, hood up, smile"
+  },
+  "jhurt": {
+   "prompt": "close-up of hurt angry {JAY}, serious stare, dim apartment, side light",
+   "seed": 4109,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, beard, hood up, smile"
+  },
+  "agent": {
+   "prompt": "solo close-up portrait of one serious call center woman, black hair, grey blazer, thin headset, dark office, blue light",
+   "seed": 4111,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second headset"
+  },
+  "stranger": {
+   "prompt": "one man in a long black coat seen from behind, walking away on a dark wet street at night, street lamps",
+   "seed": 4112,
+   "look": {
+    "fx": "rain"
+   },
+   "neg": "face, two people, umbrella, signs"
+  },
+  "gift": {
+   "prompt": "one small gift box with a big red ribbon bow on a wooden table, warm lamp light, dark room, no people",
+   "seed": 4114,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand, label, second box"
+  },
+  "bike": {
+   "prompt": "one old blue bicycle leaning on a brick wall, evening light, no people",
+   "seed": 4115,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, sign, second bicycle, logo"
+  },
+  "glow": {
+   "prompt": "one smartphone lying flat on a dark wooden table at night, plain white glowing screen, light spilling on the wood, no people",
+   "seed": 3210,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, icons, apps, writing"
+  },
+  "phone": {
+   "prompt": "close-up of one hand holding a smartphone with a blank glowing white screen, dark room background",
+   "seed": 4117,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "face, writing, icons"
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "You sold my phone with my bank on it?!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mshout",
+     0
+    ],
+    [
+     "stranger",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“YOU *SOLD*|MY PHONE”",
+     0
+    ],
+    [
+     "“WITH *MY BANK*|ON IT?!”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "You said it was erased! Read your own text!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jhurt",
+     0
+    ],
+    [
+     "phone",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“YOU SAID IT WAS|*ERASED!*”",
+     0
+    ],
+    [
+     "“READ *YOUR* TEXT!”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "All erased. It's yours now. Oh no. That was me.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mshame",
+     0
+    ],
+    [
+     "mshock",
+     0.52
+    ]
+   ],
+   "text": [
+    [
+     "“ALL ERASED.|IT'S YOURS NOW.”",
+     0
+    ],
+    [
+     "“OH NO.|*THAT WAS ME.*”",
+     0.52
+    ]
+   ],
+   "quiet": 0.5
+  },
+  {
+   "spk": "AGENT",
+   "say": "It's still signed in. I'm locking it out.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "agent",
+     0
+    ],
+    [
+     "stranger",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“IT'S *STILL*|SIGNED IN.”",
+     0
+    ],
+    [
+     "“*LOCKING IT OUT.*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "The bank looks into it. Nine days later, her rent's back.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mshame",
+     0
+    ],
+    [
+     "msoft",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "THE BANK|*LOOKS INTO IT*",
+     0
+    ],
+    [
+     "*9 DAYS* LATER,|HER *RENT'S* BACK",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Selling a phone? Sign out, then erase it.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "phone",
+     0
+    ],
+    [
+     "glow",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "SELLING A PHONE?",
+     0
+    ],
+    [
+     "*SIGN OUT,*|THEN *ERASE IT*",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Get your coat. We're getting your bike back.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "msoft",
+     0
+    ],
+    [
+     "bike",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“GET YOUR COAT.”",
+     0
+    ],
+    [
+     "“WE'RE GETTING|*YOUR BIKE* BACK.”",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "With what money?",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jguilty",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WITH *WHAT* MONEY?”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "My present. It's going back.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "gift",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*MY PRESENT.*|IT'S GOING BACK.”",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Would you forgive her? Comment yes or no, and follow for tomorrow's story.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "jhurt",
+     0
+    ],
+    [
+     "mshame",
+     0.33
+    ]
+   ],
+   "text": [
+    [
+     "WOULD *YOU*|FORGIVE HER?",
+     0
+    ],
+    [
+     "COMMENT|*YES* OR *NO*",
+     0.3
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.62
+    ]
+   ]
+  }
+ ]
+}
