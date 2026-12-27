@@ -361,3 +361,4 @@ REVIEW 2026-12-26 Stories: 3 items, approved round 1: 2, round 2: 1, Opus wrote:
 Second check 2026-12-26: 1 fixed, sticky n/a (stories), jury n/a
 SHELF 2026-12-26: used read_me_the_code, 4 left, Instagram 3 of 3 scheduled (Facebook 3 of 3, TikTok 3 of 3)
 TRIAL OFF 2026-12-27 (8:13 AM): graph.facebook.com refused by cloud proxy (403); T1 paused, nothing waiting. D none (only test account), F no comments IG/FB, P all posts Dec 25 to 27 published, none failed. B1 OK: Dec 27 story parts 3/2/1 (12:10/12:20/12:30 PM) scheduled on IG, FB, TikTok; Stories 9 AM, 2 PM, 8 PM scheduled on IG and FB.
+INSTAGRAM 2026-12-27 (2:13 PM): 3 of 3 live (reels DhdbrbaBbFg, Dhdc6BggNCD, DhdeMt2hstH), stories 9:00 and 2:00 published, 8:00 PM story scheduled. D none, F no comments.
