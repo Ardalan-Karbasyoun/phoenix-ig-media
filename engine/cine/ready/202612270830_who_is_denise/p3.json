@@ -1,0 +1,431 @@
+{
+ "id": "story_p3_who_is_denise",
+ "topic": "a couple each hiding a debt from the other",
+ "category": "debt",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "WHO IS DENISE?",
+  "gold": "DENISE?",
+  "art": "lshout"
+ },
+ "caption": "He still owes his old landlord, Denise, $900. She owes $900 on a card. Same house, and nobody said a word.\n\nHe came up short because of the $300 a month. She put the groceries on a card and hid the bill. One secret made the other.\n\nTheir plan is $300 a month, on top of the card's minimum payment: about 3 months for Denise, then about 3 for the card. Interest can make it longer.\n\nDoing this at your own table?\n1. List every debt: who it's owed to, the amount, the interest rate and the next due date.\n2. Keep making at least the minimum payment on every one, on time.\n3. Put anything extra on one debt at a time. Marcus pays Denise first because he promised her.\n\nWould you tell? Comment YES or NO, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyAndMarriage #CouplesAndMoney #DebtPayoff #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "He still owes his old landlord, Denise, $900. She owes $900 on a card. Same house, and nobody said a word.\n\nHe came up short because of the $300 a month. She put the groceries on a card and hid the bill. One secret made the other.\n\nTheir plan is $300 a month, on top of the card's minimum payment: about 3 months for Denise, then about 3 for the card. Interest can make it longer.\n\nDoing this at your own table?\n1. List every debt: who it's owed to, the amount, the interest rate and the next due date.\n2. Keep making at least the minimum payment on every one, on time.\n3. Put anything extra on one debt at a time. Marcus pays Denise first because he promised her.\n\nWould you tell? Comment YES or NO, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyAndMarriage #CouplesAndMoney #DebtPayoff #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "lshout": {
+   "seed": 3101,
+   "prompt": "extreme close-up face of furious {LILY}, mouth open mid shout, high neckline, dark kitchen at night, warm lamp",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline"
+  },
+  "lcold": {
+   "seed": 3102,
+   "prompt": "close-up of suspicious {LILY}, narrowed eyes, arms crossed, high neckline, dark kitchen at night",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, smile, low neckline"
+  },
+  "lfear": {
+   "seed": 3104,
+   "prompt": "close-up of tearful ashamed {LILY} looking down, high neckline, dim kitchen, soft window light",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline"
+  },
+  "mguilty": {
+   "seed": 3105,
+   "prompt": "close-up of worried {MARCUS} looking away, tense jaw, dark kitchen at night, warm side light",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, smile"
+  },
+  "mplead": {
+   "seed": 3106,
+   "prompt": "close-up of desperate pleading {MARCUS}, eyebrows raised, mouth open talking, dark kitchen at night",
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, smile"
+  },
+  "mshock": {
+   "seed": 3107,
+   "prompt": "extreme close-up of {MARCUS}, terrified wide eyes, mouth open, cold blue light on one side, dark background",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people"
+  },
+  "mstern": {
+   "seed": 3105,
+   "prompt": "close-up of worried {MARCUS} looking away, tense jaw, dark kitchen at night, warm side light",
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, smile"
+  },
+  "denise": {
+   "seed": 3211,
+   "prompt": "solo close-up portrait of an annoyed woman in her sixties with short blonde hair, mouth open talking, white blouse, cozy living room at night, warm lamp",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, hands, headset"
+  },
+  "groceries": {
+   "seed": 3115,
+   "prompt": "two brown paper bags full of groceries on a kitchen counter, bread and vegetables, evening light, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, logo, label"
+  },
+  "page": {
+   "seed": 3116,
+   "prompt": "blank white notebook page and a pen on a wooden kitchen table, warm lamp light, two coffee mugs, no people",
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand"
+  },
+  "meatloaf": {
+   "seed": 3117,
+   "prompt": "a burnt dark meatloaf on a white plate on a kitchen table, close-up, warm light, no people",
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand"
+  },
+  "together": {
+   "left": "{MARCUS}, big smile",
+   "right": "{LILY}, big smile",
+   "scene": "sitting together at a kitchen table, sunny morning window",
+   "neg_left": "woman",
+   "neg_right": "man, beard",
+   "back": "#8d7d66",
+   "window": "#f3e6c4",
+   "table": "#7a5230",
+   "seed": 618,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "MARCUS",
+   "say": "Nine hundred dollars?! On a secret card?!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "mshock",
+     0
+    ],
+    [
+     "lfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*$900?!*”",
+     0
+    ],
+    [
+     "“ON A|*SECRET CARD?!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "For groceries! You came up short every month!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lshout",
+     0
+    ],
+    [
+     "groceries",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“FOR *GROCERIES!*”",
+     0
+    ],
+    [
+     "“YOU CAME UP *SHORT*|EVERY MONTH!”",
+     0.38
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "His secret debt made hers.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "denise",
+     0
+    ],
+    [
+     "lcold",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "HIS SECRET DEBT|*MADE HERS*",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "LILY",
+   "say": "I was scared to tell you.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lfear",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I WAS *SCARED*|TO TELL YOU.”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "So was I.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mplead",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*SO WAS I.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "One table. One page. Every debt, out loud.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "page",
+     0
+    ],
+    [
+     "lcold",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "ONE TABLE.|*ONE PAGE.*",
+     0
+    ],
+    [
+     "EVERY DEBT|*OUT LOUD*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Three hundred a month. Denise first, I promised. Then your card.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mstern",
+     0
+    ],
+    [
+     "denise",
+     0.36
+    ],
+    [
+     "page",
+     0.7
+    ]
+   ],
+   "text": [
+    [
+     "*$300* A MONTH",
+     0
+    ],
+    [
+     "*DENISE* FIRST",
+     0.36
+    ],
+    [
+     "THEN *YOUR CARD*",
+     0.72
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Six months, at least. There goes our trip.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lcold",
+     0
+    ],
+    [
+     "mguilty",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*6 MONTHS,*|AT LEAST",
+     0
+    ],
+    [
+     "THERE GOES|*OUR TRIP*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Any more secrets?",
+   "gap": 0.4,
+   "shots": [
+    [
+     "lcold",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“ANY *MORE* SECRETS?”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "One. I hate your meatloaf.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "mguilty",
+     0
+    ],
+    [
+     "meatloaf",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "“ONE.”",
+     0
+    ],
+    [
+     "“I HATE YOUR|*MEATLOAF.*”",
+     0.35
+    ]
+   ],
+   "quiet": 0.35
+  },
+  {
+   "spk": "N",
+   "say": "Would you tell? Comment yes or no, and follow for tomorrow's story.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "lfear",
+     0
+    ],
+    [
+     "together",
+     0.35
+    ]
+   ],
+   "text": [
+    [
+     "WOULD *YOU* TELL?",
+     0
+    ],
+    [
+     "COMMENT|*YES* OR *NO*",
+     0.28
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.62
+    ]
+   ]
+  }
+ ]
+}

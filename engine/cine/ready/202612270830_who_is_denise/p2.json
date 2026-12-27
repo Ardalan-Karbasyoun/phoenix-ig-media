@@ -1,0 +1,386 @@
+{
+ "id": "story_p2_who_is_denise",
+ "topic": "a couple each hiding a debt from the other",
+ "category": "debt",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 2,
+  "cliff": "What is in the envelope Lily hid?",
+  "next": "Her own secret card, $900, the same amount he still owes"
+ },
+ "cover": {
+  "text": "WHO IS DENISE?",
+  "gold": "DENISE?",
+  "art": "lshout"
+ },
+ "caption": "Denise was his old landlord. Marcus broke a lease before he met Lily and owed $2,400. Five payments of $300 are $1,500, so $900 is left. He never told her.\n\nThen an envelope falls out of Lily's coat.\n\nPaying off an old debt?\n1. Check that the amount is right, then ask for the payment plan in writing.\n2. Keep a record of every payment you make.\n3. Write down what is left after each one.\n\nWhat's in the envelope? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyAndMarriage #CouplesAndMoney #DebtPayoff #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "Denise was his old landlord. Marcus broke a lease before he met Lily and owed $2,400. Five payments of $300 are $1,500, so $900 is left. He never told her.\n\nThen an envelope falls out of Lily's coat.\n\nPaying off an old debt?\n1. Check that the amount is right, then ask for the payment plan in writing.\n2. Keep a record of every payment you make.\n3. Write down what is left after each one.\n\nWhat's in the envelope? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyAndMarriage #CouplesAndMoney #DebtPayoff #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "lshout": {
+   "seed": 3101,
+   "prompt": "extreme close-up face of furious {LILY}, mouth open mid shout, high neckline, dark kitchen at night, warm lamp",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline"
+  },
+  "lcold": {
+   "seed": 3102,
+   "prompt": "close-up of suspicious {LILY}, narrowed eyes, arms crossed, high neckline, dark kitchen at night",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, smile, low neckline"
+  },
+  "lshock": {
+   "seed": 3203,
+   "prompt": "extreme close-up face of horrified shocked {LILY}, eyebrows raised high, wide eyes, mouth wide open gasping, crew neck, dark blue background",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, calm, closed mouth, low neckline"
+  },
+  "mguilty": {
+   "seed": 3105,
+   "prompt": "close-up of worried {MARCUS} looking away, tense jaw, dark kitchen at night, warm side light",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, smile"
+  },
+  "mplead": {
+   "seed": 3106,
+   "prompt": "close-up of desperate pleading {MARCUS}, eyebrows raised, mouth open talking, dark kitchen at night",
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, smile"
+  },
+  "mshock": {
+   "seed": 3107,
+   "prompt": "extreme close-up of {MARCUS}, terrified wide eyes, mouth open, cold blue light on one side, dark background",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people"
+  },
+  "mstern": {
+   "seed": 3105,
+   "prompt": "close-up of worried {MARCUS} looking away, tense jaw, dark kitchen at night, warm side light",
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, smile"
+  },
+  "phone": {
+   "seed": 2104,
+   "prompt": "close-up of one hand holding a smartphone with a blank glowing white screen, dark kitchen background",
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "face, writing, icons"
+  },
+  "denise": {
+   "seed": 3211,
+   "prompt": "solo close-up portrait of an annoyed woman in her sixties with short blonde hair, mouth open talking, white blouse, cozy living room at night, warm lamp",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, hands, headset"
+  },
+  "oldapt": {
+   "seed": 3112,
+   "prompt": "empty old apartment room with bare floor and a door standing open, dusty evening light, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, furniture"
+  },
+  "coat": {
+   "seed": 3113,
+   "prompt": "one purple wool coat hanging on a wall hook beside a front door at night, warm lamp, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, face"
+  },
+  "envelope": {
+   "seed": 3214,
+   "prompt": "close-up of one closed white letter envelope with a triangle flap, lying flat on a wooden table at night, warm lamp light, no people",
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand, writing, stamp, crumpled, second envelope, tape, plastic"
+  }
+ },
+ "lines": [
+  {
+   "spk": "LILY",
+   "say": "Tell me what, Denise?!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "lshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“TELL ME *WHAT,*|DENISE?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "He owed me twenty four hundred dollars, honey.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "denise",
+     0
+    ],
+    [
+     "mshock",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“HE OWED ME|*$2,400,* HONEY.”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "She was my landlord! I broke my lease. Before we met.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mplead",
+     0
+    ],
+    [
+     "oldapt",
+     0.4
+    ],
+    [
+     "mguilty",
+     0.72
+    ]
+   ],
+   "text": [
+    [
+     "“SHE WAS MY|*LANDLORD!*”",
+     0
+    ],
+    [
+     "“I *BROKE* MY LEASE.”",
+     0.4
+    ],
+    [
+     "“BEFORE WE MET.”",
+     0.72
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Five months you hid this!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lcold",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*5 MONTHS*|YOU HID THIS!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Fifteen hundred paid. Nine hundred left.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "phone",
+     0
+    ],
+    [
+     "mguilty",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$1,500* PAID",
+     0
+    ],
+    [
+     "*$900* LEFT",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "No more secrets in this house!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*NO MORE SECRETS*|IN THIS HOUSE!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Okay. Then what's this?",
+   "gap": 0.35,
+   "shots": [
+    [
+     "mstern",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“OKAY.”",
+     0
+    ],
+    [
+     "“THEN *WHAT'S THIS?*”",
+     0.35
+    ]
+   ],
+   "quiet": 0.35
+  },
+  {
+   "spk": "N",
+   "say": "An envelope. Her name on it. It fell out of her coat.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "envelope",
+     0
+    ],
+    [
+     "coat",
+     0.42
+    ]
+   ],
+   "text": [
+    [
+     "AN *ENVELOPE*",
+     0
+    ],
+    [
+     "*HER NAME* ON IT",
+     0.28
+    ],
+    [
+     "IT FELL OUT|OF *HER COAT*",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Give me that. Don't open it!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“GIVE ME THAT.”",
+     0
+    ],
+    [
+     "“*DON'T OPEN IT!*”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "He opens it. Part three is on our page right now.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mstern",
+     0
+    ],
+    [
+     "lshock",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "HE *OPENS IT*",
+     0
+    ],
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0.35
+    ]
+   ]
+  }
+ ]
+}

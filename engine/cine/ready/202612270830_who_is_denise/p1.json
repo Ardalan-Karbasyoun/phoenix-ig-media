@@ -1,0 +1,356 @@
+{
+ "id": "story_p1_who_is_denise",
+ "topic": "a couple each hiding a debt from the other",
+ "category": "debt",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 1,
+  "cliff": "What did Marcus never tell his wife, and who is Denise?",
+  "next": "She was his landlord, he owed her $2,400"
+ },
+ "cover": {
+  "text": "WHO IS DENISE?",
+  "gold": "DENISE?",
+  "art": "lshout"
+ },
+ "loop": {
+  "stakes": "$300 a month leaves the house and Lily doesn't know who gets it",
+  "question": "Who is Denise?",
+  "fake": "It looks like another woman; she is an old landlord, and then Lily turns out to hide a debt too",
+  "rehook": "What fell out of her coat?"
+ },
+ "novelty": {
+  "reveal": "His hidden payments left them short, so she hid a card: one secret made the other",
+  "contrast": "People expect one liar; both hid the same amount",
+  "clock": "$300 leaves every month",
+  "proof": "story only; caption steps from FTC, How To Get Out of Debt"
+ },
+ "drama": {
+  "secret": "Marcus hides a debt to his old landlord, Lily hides a card",
+  "first_line": "Who is Denise?!",
+  "flip_1": "Denise is his old landlord, not another woman",
+  "flip_2": "Lily hides $900 too, and his secret payments are why",
+  "cliff_1": "Denise on speaker: did you finally tell your wife?",
+  "cliff_2": "An envelope with Lily's name falls out of her coat and he opens it",
+  "cost": "$300 a month for six months or more, and their trip",
+  "last_line": "One. I hate your meatloaf."
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“Who is Denise?!”\n\nLily found the payments. $300 a month, to a woman she never heard of. Marcus says it's not what she thinks. So she makes him call.\n\nMoney secrets come out at the worst time. If you share bills with someone, try this tonight:\n1. Pick one calm half hour, phones down.\n2. Each of you names one payment the other may not know about.\n3. No blame until both of you are done.\n\nWho do you think Denise is? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyAndMarriage #CouplesAndMoney #DebtPayoff #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Who is Denise?!”\n\nLily found the payments. $300 a month, to a woman she never heard of. Marcus says it's not what she thinks. So she makes him call.\n\nMoney secrets come out at the worst time. If you share bills with someone, try this tonight:\n1. Pick one calm half hour, phones down.\n2. Each of you names one payment the other may not know about.\n3. No blame until both of you are done.\n\nWho do you think Denise is? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #MoneyAndMarriage #CouplesAndMoney #DebtPayoff #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "lshout": {
+   "seed": 3101,
+   "prompt": "extreme close-up face of furious {LILY}, mouth open mid shout, high neckline, dark kitchen at night, warm lamp",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, low neckline"
+  },
+  "lcold": {
+   "seed": 3102,
+   "prompt": "close-up of suspicious {LILY}, narrowed eyes, arms crossed, high neckline, dark kitchen at night",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, smile, low neckline"
+  },
+  "lshock": {
+   "seed": 3203,
+   "prompt": "extreme close-up face of horrified shocked {LILY}, eyebrows raised high, wide eyes, mouth wide open gasping, crew neck, dark blue background",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, phone, calm, closed mouth, low neckline"
+  },
+  "mguilty": {
+   "seed": 3105,
+   "prompt": "close-up of worried {MARCUS} looking away, tense jaw, dark kitchen at night, warm side light",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, smile"
+  },
+  "mplead": {
+   "seed": 3106,
+   "prompt": "close-up of desperate pleading {MARCUS}, eyebrows raised, mouth open talking, dark kitchen at night",
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, smile"
+  },
+  "mshock": {
+   "seed": 3107,
+   "prompt": "extreme close-up of {MARCUS}, terrified wide eyes, mouth open, cold blue light on one side, dark background",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people"
+  },
+  "phone": {
+   "seed": 2104,
+   "prompt": "close-up of one hand holding a smartphone with a blank glowing white screen, dark kitchen background",
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "face, writing, icons"
+  },
+  "ptable": {
+   "seed": 3210,
+   "prompt": "one smartphone lying flat on a dark wooden kitchen table at night, plain white glowing screen, light spilling on the wood, no people",
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, writing, icons, apps, buttons"
+  }
+ },
+ "lines": [
+  {
+   "spk": "LILY",
+   "say": "Who is Denise?!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "lshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WHO IS|*DENISE?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Where did you hear that name?",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WHERE DID YOU HEAR|*THAT NAME?*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Three hundred dollars! Every month!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "phone",
+     0
+    ],
+    [
+     "lcold",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*$300!*”",
+     0
+    ],
+    [
+     "“EVERY *MONTH!*”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "It's not what you think.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mguilty",
+     0
+    ],
+    [
+     "lcold",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“IT'S *NOT*|WHAT YOU THINK.”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Then call her. Right now.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lshout",
+     0
+    ],
+    [
+     "ptable",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THEN *CALL HER.*”",
+     0
+    ],
+    [
+     "“*RIGHT NOW.*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Lily, don't. Please.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mplead",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“LILY, *DON'T.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "It rings. A woman picks up.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "ptable",
+     0
+    ],
+    [
+     "lcold",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "IT *RINGS*",
+     0
+    ],
+    [
+     "A WOMAN|*PICKS UP*",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Marcus? Did you finally tell your wife?",
+   "gap": 0.3,
+   "shots": [
+    [
+     "phone",
+     0
+    ],
+    [
+     "mshock",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“MARCUS?”",
+     0
+    ],
+    [
+     "“DID YOU FINALLY|*TELL YOUR WIFE?*”",
+     0.3
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "LILY",
+   "say": "Tell me what?!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“TELL ME *WHAT?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now. Comment your guess.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "mguilty",
+     0
+    ],
+    [
+     "lshout",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ],
+    [
+     "COMMENT|*YOUR GUESS*",
+     0.62
+    ]
+   ]
+  }
+ ]
+}
