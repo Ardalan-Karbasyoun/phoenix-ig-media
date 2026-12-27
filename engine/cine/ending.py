@@ -46,9 +46,9 @@ def add(src, dst, names, low=False, seconds=SECONDS):
     probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=duration", "-of", "json", src], capture_output=True, text=True, check=True)
     start = float(json.loads(probe.stdout)["streams"][0]["duration"]) - seconds
     bs = [badge(n) for n in names]
-    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-itsoffset", "%.3f" % start, "-f", "rawvideo", "-pix_fmt", "rgba", "-s", "%dx%d" % (W, ROW_H),
-                          "-r", str(FPS), "-i", "-", "-filter_complex", "[0:v][1:v]overlay=0:%d:eof_action=repeat[v]" % (LOW if low else TOP), "-map", "[v]", "-map", "0:a",
-                          "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", dst], stdin=subprocess.PIPE)
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-f", "rawvideo", "-pix_fmt", "rgba", "-s", "%dx%d" % (W, ROW_H),
+                          "-r", str(FPS), "-i", "-", "-filter_complex", "[1:v]setpts=PTS+%.3f/TB[r];[0:v][r]overlay=0:%d:eof_action=repeat:enable='gte(t,%.3f)'[v]" % (start, LOW if low else TOP, start), "-map", "[v]", "-map", "0:a",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", dst], stdin=subprocess.PIPE)
     for i in range(int(seconds * FPS) + 2): p.stdin.write(np.asarray(row(bs, i / FPS)).tobytes())
     p.stdin.close()
     if p.wait(): raise SystemExit("ffmpeg failed on " + src)
