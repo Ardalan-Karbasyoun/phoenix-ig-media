@@ -1,0 +1,7 @@
+{
+ "stories": [
+  {"id":"d27_story1_question","category":"growth","tag":"QUICK PICK","tag_color":"orange","text":"Which money chore do you keep putting off: bills, budget or paperwork?","hl":["putting off"],"size":56,"sub":"Reply with one word."},
+  {"id":"d27_story2_tip","category":"general","tag":"SUNDAY TIP","tag_color":"green","text":"Pick one money chore and give it 10 minutes today.","hl":["10 minutes"],"size":58,"sub":"Small and done beats big and never."},
+  {"id":"d27_story3_cta","category":"general","tag":"WHEN YOU'RE READY","tag_color":"orange","text":"Want a calmer start to 2027? Let's get your money habits ready.","hl":["2027"],"size":56,"sub":"Free seat at our next money class.","cta":"Comment CLASS on today's Reel","logo":true}
+ ]
+}
