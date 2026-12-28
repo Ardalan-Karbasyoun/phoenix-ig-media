@@ -27,11 +27,12 @@ CAST = {
     "ROSE": "kind older Black woman with short grey hair and round glasses wearing a red cardigan",
     "ANDRE": "young Black man in his twenties with short black twists hair, clean shaven, wearing a yellow jacket",
     "SAM": "middle aged man with glasses and a teal button up shirt",
+    "BEN": "young man with short curly red hair and freckles wearing a mustard yellow t-shirt",
 }
 # skin, hair, clothes, hair falls below the shoulders: only for the rough layout sketch of a two-person picture
 COLORS = {"JAY": ("#d9a98a", "#2a2220", "#3f66a8", 0), "MAYA": ("#7a4b33", "#1f1715", "#d9772b", 0), "LILY": ("#e3b799", "#3a2822", "#7d4fa0", 1),
           "MARCUS": ("#6b4430", "#1c1614", "#46543a", 0), "ROSE": ("#7a4b33", "#b5b0aa", "#b3262b", 0), "ANDRE": ("#6b4430", "#1c1614", "#d8ab33", 0),
-          "SAM": ("#d9a98a", "#5b4a40", "#2f8a8a", 0)}
+          "SAM": ("#d9a98a", "#5b4a40", "#2f8a8a", 0), "BEN": ("#e3b799", "#a5481f", "#c9982e", 0)}
 PRE = "RAW photo, candid documentary photograph, "
 POST = ", 50mm lens, natural light, real skin texture, film grain, sharp focus"
 NEG = ("text, letters, writing, signs, watermark, logo, signature, money, cash, extra fingers, deformed hands, blurry, low quality, "

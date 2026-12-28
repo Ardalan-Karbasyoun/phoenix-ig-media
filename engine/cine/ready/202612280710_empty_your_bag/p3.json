@@ -1,0 +1,389 @@
+{
+ "id": "story_p3_empty_your_bag",
+ "topic": "hiding unpaid bills from family, and a loan nobody wrote down",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "EMPTY YOUR BAG!",
+  "gold": "BAG!",
+  "art": "sshout"
+ },
+ "caption": "“I found the letters, Dad.”\n\nSam was two months behind on the shop rent, $1,200 each, and told no one. Lily paid it with Ben's $2,400. Ben has $600 back, so $1,800 is still owed. Sam is selling his motorcycle to pay it.\n\nBehind on a bill?\n1. Open the letter the day it comes.\n2. Call the people you owe. Don't wait.\n3. Ask for a payment plan you can really manage, and get it in writing.\n4. Tell one person at home.\n\nWho was more wrong? Comment SAM or LILY, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #SmallBusiness #MoneyTips #BudgetTips #HonestMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“I found the letters, Dad.”\n\nSam was two months behind on the shop rent, $1,200 each, and told no one. Lily paid it with Ben's $2,400. Ben has $600 back, so $1,800 is still owed. Sam is selling his motorcycle to pay it.\n\nBehind on a bill?\n1. Open the letter the day it comes.\n2. Call the people you owe. Don't wait.\n3. Ask for a payment plan you can really manage, and get it in writing.\n4. Tell one person at home.\n\nWho was more wrong? Comment SAM or LILY, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #SmallBusiness #MoneyTips #BudgetTips #HonestMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "sshout": {
+   "prompt": "extreme close-up face of furious {SAM}, mouth open mid shout, dark hardware shop at night, warm lamp",
+   "seed": 5101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, two people"
+  },
+  "sshock": {
+   "prompt": "extreme close-up face of shocked {SAM}, brown hair, black glasses, eyebrows raised, mouth open, dark hardware shop at night, warm lamp",
+   "seed": 5303,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, mustache, moustache, wire glasses, grey hair, two people"
+  },
+  "sshame": {
+   "prompt": "close-up of ashamed {SAM} looking down, sad, dim shop, soft side light",
+   "seed": 5104,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, two people"
+  },
+  "sgrin": {
+   "prompt": "extreme close-up face of {SAM}, thick brown hair, small amused smile, inside a hardware shop, warm light",
+   "seed": 5205,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, bald, street, two people"
+  },
+  "bdown": {
+   "prompt": "close-up of sad tired {BEN} looking down, closed lips, dim storage room",
+   "seed": 5113,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, beanie, two people"
+  },
+  "bgrin": {
+   "prompt": "close-up of {BEN}, small smile, one eyebrow raised, bright morning shop window",
+   "seed": 5114,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, beanie, two people"
+  },
+  "lcry": {
+   "prompt": "extreme close-up face of {LILY}, tears in her eyes, mouth open talking, high neckline, dark shop",
+   "seed": 5121,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, smile, phone, low neckline, two people"
+  },
+  "letters": {
+   "prompt": "small stack of white letter envelopes tied with string inside an open wooden desk drawer, warm lamp, no people",
+   "seed": 5235,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, stamp, address, pen"
+  },
+  "moto": {
+   "prompt": "one old red motorcycle parked in a garage, evening light through the door, no people",
+   "seed": 5136,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand, logo, second motorcycle"
+  },
+  "mouse": {
+   "prompt": "one tiny cute brown mouse sitting on a wooden shelf, warm lamp, close-up, no people",
+   "seed": 5137,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, cheese, text"
+  }
+ },
+ "lines": [
+  {
+   "spk": "SAM",
+   "say": "You spent Ben's money on me?!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "sshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU SPENT|*BEN'S MONEY* ON ME?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "I paid your shop rent, Dad. I found the letters.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lcry",
+     0
+    ],
+    [
+     "letters",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I PAID YOUR|*SHOP RENT,* DAD.”",
+     0
+    ],
+    [
+     "“I FOUND|*THE LETTERS.*”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Two months behind. Twelve hundred each. He told no one.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "sshame",
+     0
+    ],
+    [
+     "letters",
+     0.42
+    ],
+    [
+     "sshock",
+     0.72
+    ]
+   ],
+   "text": [
+    [
+     "*2 MONTHS*|BEHIND",
+     0
+    ],
+    [
+     "*$1,200* EACH",
+     0.4
+    ],
+    [
+     "HE TOLD *NO ONE*",
+     0.72
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "I didn't want you to worry.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "sshame",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I DIDN'T WANT|YOU TO *WORRY.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "The man Sam called a thief had saved his shop.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "bdown",
+     0
+    ],
+    [
+     "sshock",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "THE MAN SAM CALLED|*A THIEF*",
+     0
+    ],
+    [
+     "*SAVED HIS SHOP*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Keep the six hundred, Ben. I'm selling my motorcycle for the other eighteen hundred.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "sshame",
+     0
+    ],
+    [
+     "moto",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "“KEEP THE *$600,* BEN.”",
+     0
+    ],
+    [
+     "“I'M SELLING|*MY MOTORCYCLE*”",
+     0.36
+    ],
+    [
+     "“FOR THE OTHER|*$1,800.*”",
+     0.68
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "And from now on, we open the mail together.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lcry",
+     0
+    ],
+    [
+     "letters",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“WE OPEN THE MAIL|*TOGETHER.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "One more thing. There's a mouse in the back room.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "bgrin",
+     0
+    ],
+    [
+     "mouse",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“ONE MORE THING.”",
+     0
+    ],
+    [
+     "“THERE'S A *MOUSE.*”",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "That's Gerald. He's behind on rent too.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "sgrin",
+     0
+    ],
+    [
+     "mouse",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S *GERALD.*”",
+     0
+    ],
+    [
+     "“HE'S *BEHIND*|ON RENT TOO.”",
+     0.4
+    ]
+   ],
+   "quiet": 0.3
+  },
+  {
+   "spk": "N",
+   "say": "Who was more wrong? Comment Sam or Lily, and follow for tomorrow's story.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "sshame",
+     0
+    ],
+    [
+     "lcry",
+     0.3
+    ],
+    [
+     "bgrin",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "WHO WAS|*MORE WRONG?*",
+     0
+    ],
+    [
+     "COMMENT|*SAM* OR *LILY*",
+     0.3
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

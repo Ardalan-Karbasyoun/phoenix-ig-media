@@ -1,0 +1,353 @@
+{
+ "id": "story_p2_empty_your_bag",
+ "topic": "hiding unpaid bills from family, and a loan nobody wrote down",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 2,
+  "cliff": "Lily says she spent the $2,400 on her dad. On what?",
+  "next": "On the two months of shop rent he hid"
+ },
+ "cover": {
+  "text": "EMPTY YOUR BAG!",
+  "gold": "BAG!",
+  "art": "sshout"
+ },
+ "caption": "“You robbed your own father?!”\n\nBen lent Lily $2,400. It was the money for his new apartment. She took $600 from the safe to start paying him back.\n\nOwe money to a friend and you're running late?\n1. Tell them before the date, not after.\n2. Say what you can really pay, and when.\n3. Never fix one secret with another one.\n\nWhat did she spend it on? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #SmallBusiness #MoneyTips #BudgetTips #HonestMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“You robbed your own father?!”\n\nBen lent Lily $2,400. It was the money for his new apartment. She took $600 from the safe to start paying him back.\n\nOwe money to a friend and you're running late?\n1. Tell them before the date, not after.\n2. Say what you can really pay, and when.\n3. Never fix one secret with another one.\n\nWhat did she spend it on? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #SmallBusiness #MoneyTips #BudgetTips #HonestMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "sshout": {
+   "prompt": "extreme close-up face of furious {SAM}, mouth open mid shout, dark hardware shop at night, warm lamp",
+   "seed": 5101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, two people"
+  },
+  "sshock": {
+   "prompt": "extreme close-up face of shocked {SAM}, brown hair, black glasses, eyebrows raised, mouth open, dark hardware shop at night, warm lamp",
+   "seed": 5303,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, mustache, moustache, wire glasses, grey hair, two people"
+  },
+  "bplead": {
+   "prompt": "close-up of desperate pleading {BEN}, eyebrows raised, mouth open talking, dark shop, warm lamp",
+   "seed": 5112,
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, beanie, two people"
+  },
+  "bdown": {
+   "prompt": "close-up of sad tired {BEN} looking down, closed lips, dim storage room",
+   "seed": 5113,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, beanie, two people"
+  },
+  "lcry": {
+   "prompt": "extreme close-up face of {LILY}, tears in her eyes, mouth open talking, high neckline, dark shop",
+   "seed": 5121,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, smile, phone, low neckline, two people"
+  },
+  "lshout": {
+   "prompt": "extreme close-up face of angry {LILY}, mouth open mid shout, high neckline, dark shop, warm lamp",
+   "seed": 5122,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, smile, phone, low neckline, two people"
+  },
+  "safe": {
+   "prompt": "one small steel cube safe with its thick door open, empty inside, on a wooden desk, dark office at night, no people",
+   "seed": 5231,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, keypad letters, gun"
+  },
+  "cot": {
+   "prompt": "thin sleeping mat with a grey blanket on the floor between storage shelves, dark back room, one bulb, no people",
+   "seed": 5133,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, window"
+  },
+  "envelope": {
+   "prompt": "close-up of one closed white letter envelope with a triangle flap, lying flat on a dark wooden table at night, warm lamp light, no people",
+   "seed": 5234,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand, stamp, address, second envelope, torn paper, folded paper"
+  },
+  "letters": {
+   "prompt": "small stack of white letter envelopes tied with string inside an open wooden desk drawer, warm lamp, no people",
+   "seed": 5235,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, stamp, address, pen"
+  }
+ },
+ "lines": [
+  {
+   "spk": "SAM",
+   "say": "Why is my daughter paying you?!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "sshout",
+     0
+    ],
+    [
+     "envelope",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“WHY IS *MY DAUGHTER*|PAYING YOU?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "I promised not to tell.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "bplead",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I PROMISED|*NOT TO TELL.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Dad, stop! He didn't take your money. I did.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lshout",
+     0
+    ],
+    [
+     "safe",
+     0.42
+    ],
+    [
+     "lcry",
+     0.7
+    ]
+   ],
+   "text": [
+    [
+     "“DAD, *STOP!*”",
+     0
+    ],
+    [
+     "“HE *DIDN'T*|TAKE IT.”",
+     0.3
+    ],
+    [
+     "“*I DID.*”",
+     0.72
+    ]
+   ],
+   "quiet": 0.7
+  },
+  {
+   "spk": "SAM",
+   "say": "You robbed your own father?!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "sshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU ROBBED|*YOUR OWN FATHER?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "I had to pay Ben back! He lent me twenty four hundred.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lcry",
+     0
+    ],
+    [
+     "bdown",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“I HAD TO|*PAY BEN BACK!*”",
+     0
+    ],
+    [
+     "“HE LENT ME|*$2,400.*”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "It was for my new apartment.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "cot",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“IT WAS FOR MY|*NEW APARTMENT.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "She said she'd pay me in a week.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "bdown",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“SHE SAID|*ONE WEEK.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "He's sleeping on my floor! What did you spend it on?!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "sshout",
+     0
+    ],
+    [
+     "lcry",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“HE'S SLEEPING|*ON MY FLOOR!*”",
+     0
+    ],
+    [
+     "“WHAT DID YOU|*SPEND IT ON?!*”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "You, Dad. I spent it on you.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "lshout",
+     0
+    ],
+    [
+     "sshock",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“*YOU,* DAD.”",
+     0
+    ],
+    [
+     "“I SPENT IT|*ON YOU.*”",
+     0.45
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Part three is on our page right now.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "letters",
+     0
+    ],
+    [
+     "sshout",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}

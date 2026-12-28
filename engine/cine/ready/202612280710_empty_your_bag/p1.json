@@ -1,0 +1,392 @@
+{
+ "id": "story_p1_empty_your_bag",
+ "topic": "hiding unpaid bills from family, and a loan nobody wrote down",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 1,
+  "cliff": "Why is Sam's own daughter writing to Ben, and what must Sam not know?",
+  "next": "Lily took the money, not Ben, to pay Ben back"
+ },
+ "cover": {
+  "text": "EMPTY YOUR BAG!",
+  "gold": "BAG!",
+  "art": "sshout"
+ },
+ "loop": {
+  "stakes": "$600 is gone from the safe and a worker is about to be thrown out",
+  "question": "Who took it?",
+  "fake": "Ben has the envelope, but he is not the thief",
+  "rehook": "What is Lily hiding from her dad?"
+ },
+ "novelty": {
+  "reveal": "The hidden bill cost the person who had the least",
+  "contrast": "Sam thinks he protects his daughter by hiding the letters; hiding them is what costs everyone",
+  "clock": "rent letters that keep coming",
+  "proof": "FTC How To Get Out of Debt (modified Apr 27, 2026): behind on bills, call, don't wait, get agreements in writing; the rest is story only"
+ },
+ "drama": {
+  "secret": "Ben sleeps in the shop, Lily took the money, and Sam hides two months of unpaid shop rent",
+  "first_line": "Empty your bag, Ben! Now!",
+  "flip_1": "Lily took the $600, not Ben, to pay back what he lent her",
+  "flip_2": "Every dollar went to Sam's own hidden rent: the man he called a thief saved his shop",
+  "cliff_1": "A note in Ben's bag: Don't tell my dad. Lily.",
+  "cliff_2": "Lily: I spent it on you, Dad.",
+  "cost": "Sam sells his motorcycle to pay Ben back",
+  "last_line": "That's Gerald. He's behind on rent too."
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“Empty your bag, Ben! Now!”\n\n$600 is gone from Sam's safe. Ben has a pillow, a toothbrush and an envelope in his bag. And a note from Sam's grown daughter.\n\nLending money to someone you know? The question to ask first: could I still pay my own bills if it comes back late, or not at all?\n1. Work that out before you say yes.\n2. Agree on the amount and the date it comes back.\n3. Write it down, both of you.\n\nWhat is Lily hiding? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #SmallBusiness #MoneyTips #BudgetTips #HonestMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Empty your bag, Ben! Now!”\n\n$600 is gone from Sam's safe. Ben has a pillow, a toothbrush and an envelope in his bag. And a note from Sam's grown daughter.\n\nLending money to someone you know? The question to ask first: could I still pay my own bills if it comes back late, or not at all?\n1. Work that out before you say yes.\n2. Agree on the amount and the date it comes back.\n3. Write it down, both of you.\n\nWhat is Lily hiding? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #SmallBusiness #MoneyTips #BudgetTips #HonestMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "sshout": {
+   "prompt": "extreme close-up face of furious {SAM}, mouth open mid shout, dark hardware shop at night, warm lamp",
+   "seed": 5101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, two people"
+  },
+  "scold": {
+   "prompt": "close-up of suspicious {SAM}, narrowed eyes, closed lips, dark hardware shop at night",
+   "seed": 5102,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, two people"
+  },
+  "sshock": {
+   "prompt": "extreme close-up face of shocked {SAM}, brown hair, black glasses, eyebrows raised, mouth open, dark hardware shop at night, warm lamp",
+   "seed": 5303,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, mustache, moustache, wire glasses, grey hair, two people"
+  },
+  "bshock": {
+   "prompt": "extreme close-up face of terrified {BEN}, wide eyes, mouth open, dark shop, cold light",
+   "seed": 5111,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, beanie, two people"
+  },
+  "bplead": {
+   "prompt": "close-up of desperate pleading {BEN}, eyebrows raised, mouth open talking, dark shop, warm lamp",
+   "seed": 5112,
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, beanie, two people"
+  },
+  "bdown": {
+   "prompt": "close-up of sad tired {BEN} looking down, closed lips, dim storage room",
+   "seed": 5113,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, smile, beanie, two people"
+  },
+  "lcry": {
+   "prompt": "extreme close-up face of {LILY}, tears in her eyes, mouth open talking, high neckline, dark shop",
+   "seed": 5121,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, smile, phone, low neckline, two people"
+  },
+  "safe": {
+   "prompt": "one small steel cube safe with its thick door open, empty inside, on a wooden desk, dark office at night, no people",
+   "seed": 5231,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, keypad letters, gun"
+  },
+  "bag": {
+   "prompt": "one old brown canvas backpack on a wooden shop counter at night, single warm lamp, no people",
+   "seed": 5132,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, logo, label, second bag"
+  },
+  "cot": {
+   "prompt": "thin sleeping mat with a grey blanket on the floor between storage shelves, dark back room, one bulb, no people",
+   "seed": 5133,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, window"
+  },
+  "envelope": {
+   "prompt": "close-up of one closed white letter envelope with a triangle flap, lying flat on a dark wooden table at night, warm lamp light, no people",
+   "seed": 5234,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand, stamp, address, second envelope, torn paper, folded paper"
+  }
+ },
+ "lines": [
+  {
+   "spk": "SAM",
+   "say": "Empty your bag, Ben! Now!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "sshout",
+     0
+    ],
+    [
+     "bag",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“*EMPTY*|YOUR BAG!”",
+     0
+    ],
+    [
+     "“*NOW!*”",
+     0.7
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "I didn't steal anything!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "bshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I DIDN'T|*STEAL* ANYTHING!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Six hundred dollars! Gone from my safe!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "safe",
+     0
+    ],
+    [
+     "scold",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*$600!*”",
+     0
+    ],
+    [
+     "“GONE FROM|*MY SAFE!*”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Please. Don't open that bag.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "bplead",
+     0
+    ],
+    [
+     "bag",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*DON'T OPEN*|THAT BAG.”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "A pillow? A toothbrush? You're sleeping here?",
+   "gap": 0.12,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "cot",
+     0.62
+    ]
+   ],
+   "text": [
+    [
+     "“A *PILLOW?*”",
+     0
+    ],
+    [
+     "“A *TOOTHBRUSH?*”",
+     0.25
+    ],
+    [
+     "“YOU'RE *SLEEPING*|HERE?”",
+     0.58
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "I lost my apartment. I was scared to say.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "bdown",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I *LOST*|MY APARTMENT.”",
+     0
+    ],
+    [
+     "“I WAS *SCARED*|TO SAY.”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Then an envelope falls out. Six hundred dollars.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "envelope",
+     0
+    ],
+    [
+     "bshock",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "AN *ENVELOPE*|FALLS OUT",
+     0
+    ],
+    [
+     "*$600*",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "There's a note. Don't tell my dad. Signed, Lily.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "envelope",
+     0.28
+    ],
+    [
+     "sshock",
+     0.62
+    ]
+   ],
+   "text": [
+    [
+     "“THERE'S A *NOTE.*”",
+     0
+    ],
+    [
+     "“DON'T TELL|*MY DAD.*”",
+     0.28
+    ],
+    [
+     "“SIGNED, *LILY.*”",
+     0.65
+    ]
+   ],
+   "quiet": 0.6
+  },
+  {
+   "spk": "N",
+   "say": "Lily. Sam's grown daughter. Part two is on our page right now.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "lcry",
+     0
+    ],
+    [
+     "bdown",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "LILY. SAM'S|*GROWN DAUGHTER*",
+     0
+    ],
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0.42
+    ]
+   ]
+  }
+ ]
+}
