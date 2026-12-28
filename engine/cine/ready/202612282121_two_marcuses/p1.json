@@ -1,0 +1,345 @@
+{
+ "id": "story_p1_two_marcuses",
+ "topic": "a copied voice asks for gift cards, and a family word",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 1,
+  "cliff": "Two calls, both sound like Marcus. Which one is her son?",
+  "next": "The one on the couch, eating her lasagna"
+ },
+ "cover": {
+  "text": "MOM! I'M IN JAIL!",
+  "gold": "JAIL!",
+  "art": "jail"
+ },
+ "loop": {
+  "stakes": "$2,000 tonight, and she must keep it secret",
+  "question": "Which Marcus is real?",
+  "fake": "The son she is helping is a copied voice, and the real one is at home",
+  "rehook": "He already has one card"
+ },
+ "novelty": {
+  "reveal": "The first secret word is burned because the scammer heard it",
+  "contrast": "People trust a voice they know; the voice is the part that can be copied",
+  "clock": "a caller who says tonight",
+  "proof": "FTC fake emergencies (modified Aug 13, 2026) and FTC gift card scams (modified Jun 9, 2026); the rest is story only"
+ },
+ "drama": {
+  "secret": "The caller hides behind her son's voice; the real Marcus hides what he did to her car, and Rose hides that she knows",
+  "first_line": "Mom! I'm in jail!",
+  "flip_1": "Marcus is at home; the voice in jail is a copy",
+  "flip_2": "The word that proved her son is useless, the scammer heard it; and Rose has known Marcus's secret all along",
+  "cliff_1": "Her other phone rings: it says Marcus",
+  "cliff_2": "The fake, still in her son's voice: Cute lamp, Mom. Thanks for the five hundred dollar gift card",
+  "cost": "$180 is gone for good",
+  "last_line": "You knew about that?!"
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“Mom! I'm in jail!”\n\nIt's her son's voice. He crashed a car, he needs $2,000 tonight, and nobody can know. Rose buys four gift cards, $500 each, and reads him the first one. Then her other phone rings.\n\nWhich one is her son? Comment FIRST or SECOND.\n\nA call like this one?\n1. Hang up. You can always call back.\n2. Call the person on a number you know is right.\n3. No answer? Call someone else close to them, even if you were told to keep it secret.\n4. Anyone who tells you to pay with gift card numbers is a scammer.\n\nPart 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #ScamAlert #FamilyMoney #GiftCardScam #MoneyTips #ScamAwareness #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Mom! I'm in jail!”\n\nIt's her son's voice. He crashed a car, he needs $2,000 tonight, and nobody can know. Rose buys four gift cards, $500 each, and reads him the first one. Then her other phone rings.\n\nWhich one is her son? Comment FIRST or SECOND.\n\nA call like this one?\n1. Hang up. You can always call back.\n2. Call the person on a number you know is right.\n3. No answer? Call someone else close to them, even if you were told to keep it secret.\n4. Anyone who tells you to pay with gift card numbers is a scammer.\n\nPart 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #ScamAlert #FamilyMoney #GiftCardScam #MoneyTips #ScamAwareness #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "jail": {
+   "prompt": "extreme close-up face of terrified {MARCUS}, mouth open crying out, dark concrete room, shadows of bars on the wall",
+   "seed": 6101,
+   "look": {
+    "fx": "shake",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, glasses, smile"
+  },
+  "jail2": {
+   "prompt": "extreme close-up face of one desperate {MARCUS}, eyebrows raised, pleading, mouth open, dark concrete room, cold light",
+   "seed": 6202,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, glasses, smile, second face, cap, hat"
+  },
+  "cell": {
+   "prompt": "empty dark concrete jail cell with steel bars, cold light from a small high window, no people",
+   "seed": 6103,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, text"
+  },
+  "rshock": {
+   "prompt": "extreme close-up face of horrified {ROSE}, wide eyes, mouth open, dark kitchen at night, warm lamp",
+   "seed": 6111,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, young, smile"
+  },
+  "rfear": {
+   "prompt": "close-up of worried {ROSE}, tense, closed lips, dark kitchen at night, warm lamp",
+   "seed": 6112,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, young, smile"
+  },
+  "cards": {
+   "prompt": "four plain red plastic cards in a neat row on a dark wooden table at night, warm lamp light, top view, minimal, no people",
+   "seed": 6221,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand, text, numbers, logo, letters, pile, stack, many cards, paper"
+  },
+  "phone": {
+   "prompt": "one modern smartphone lying flat on a smooth dark wooden table at night, bright plain white glowing screen, light spilling on the wood, close-up, no people",
+   "seed": 6222,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, icons, text, home button, second phone, broken wood"
+  },
+  "twophones": {
+   "prompt": "two modern smartphones side by side on a smooth dark table at night, both with bright plain white glowing screens, close-up, no people",
+   "seed": 6223,
+   "look": {
+    "fx": "redpulse"
+   },
+   "neg": "person, hand, icons, text, home button, third phone, four phones, cable"
+  }
+ },
+ "lines": [
+  {
+   "spk": "MARCUS",
+   "say": "Mom! I'm in jail!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "jail",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“MOM!|I'M IN *JAIL!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Marcus?! What happened?!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "rshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“MARCUS?!|*WHAT HAPPENED?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "I crashed a car! I need two thousand dollars. Tonight!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jail2",
+     0
+    ],
+    [
+     "cell",
+     0.35
+    ],
+    [
+     "jail",
+     0.7
+    ]
+   ],
+   "text": [
+    [
+     "“I *CRASHED*|A CAR!”",
+     0
+    ],
+    [
+     "“I NEED *$2,000*”",
+     0.35
+    ],
+    [
+     "“*TONIGHT!*”",
+     0.78
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Don't tell my wife. Swear it!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jail2",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“DON'T TELL|*MY WIFE.*”",
+     0
+    ],
+    [
+     "“*SWEAR IT!*”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "He wants gift cards. So she buys four. Five hundred each.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "cards",
+     0
+    ],
+    [
+     "rfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "HE WANTS|*GIFT CARDS*",
+     0
+    ],
+    [
+     "SHE BUYS *FOUR*",
+     0.4
+    ],
+    [
+     "*$500* EACH",
+     0.7
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Read me the first one, Mom! Hurry!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jail",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“READ ME|*THE FIRST ONE!*”",
+     0
+    ],
+    [
+     "“*HURRY!*”",
+     0.72
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "She reads him the first card. Then her other phone rings.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "cards",
+     0
+    ],
+    [
+     "phone",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "SHE READS HIM|*THE FIRST CARD*",
+     0
+    ],
+    [
+     "HER *OTHER PHONE*|RINGS",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "It says Marcus. But I'm talking to Marcus!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "rfear",
+     0
+    ],
+    [
+     "rshock",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“IT SAYS|*MARCUS.*”",
+     0
+    ],
+    [
+     "“BUT I'M *TALKING*|TO MARCUS!”",
+     0.42
+    ]
+   ],
+   "quiet": 0.4
+  },
+  {
+   "spk": "N",
+   "say": "Which one is her son? Part two is on our page right now.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "twophones",
+     0
+    ],
+    [
+     "rfear",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "WHICH ONE|IS *HER SON?*",
+     0
+    ],
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0.42
+    ]
+   ]
+  }
+ ]
+}

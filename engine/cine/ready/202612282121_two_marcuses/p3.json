@@ -1,0 +1,412 @@
+{
+ "id": "story_p3_two_marcuses",
+ "topic": "a copied voice asks for gift cards, and a family word",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "MOM! I'M IN JAIL!",
+  "gold": "JAIL!",
+  "art": "jail"
+ },
+ "caption": "“He stole my son's voice!”\n\nRose read out one $500 card. $180 was gone before she called. The other $320 was frozen, and the other three cards were never read out.\n\nAlready read someone a gift card number?\n1. Contact the gift card company right away, even if it was a while ago. Ask for your money back. There is no promise.\n2. Keep the card and the store receipt.\n3. Report it at ReportFraud.ftc.gov.\n4. Then pick a secret family word, in person, not over the phone.\n\nDoes your family have one? Comment yes or no, never the word itself, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #ScamAlert #FamilyMoney #GiftCardScam #MoneyTips #ScamAwareness #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“He stole my son's voice!”\n\nRose read out one $500 card. $180 was gone before she called. The other $320 was frozen, and the other three cards were never read out.\n\nAlready read someone a gift card number?\n1. Contact the gift card company right away, even if it was a while ago. Ask for your money back. There is no promise.\n2. Keep the card and the store receipt.\n3. Report it at ReportFraud.ftc.gov.\n4. Then pick a secret family word, in person, not over the phone.\n\nDoes your family have one? Comment yes or no, never the word itself, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #ScamAlert #FamilyMoney #GiftCardScam #MoneyTips #ScamAwareness #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "jail": {
+   "prompt": "extreme close-up face of terrified {MARCUS}, mouth open crying out, dark concrete room, shadows of bars on the wall",
+   "seed": 6101,
+   "look": {
+    "fx": "shake",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, glasses, smile"
+  },
+  "rfear": {
+   "prompt": "close-up of worried {ROSE}, tense, closed lips, dark kitchen at night, warm lamp",
+   "seed": 6112,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, young, smile"
+  },
+  "rcry": {
+   "prompt": "extreme close-up face of upset {ROSE}, tears in her eyes, mouth open talking, dark kitchen at night, warm lamp",
+   "seed": 6114,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, young, smile"
+  },
+  "rsly": {
+   "prompt": "close-up of {ROSE}, one eyebrow raised, small knowing smile, kitchen in warm evening light",
+   "seed": 6115,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, young"
+  },
+  "cards": {
+   "prompt": "four plain red plastic cards in a neat row on a dark wooden table at night, warm lamp light, top view, minimal, no people",
+   "seed": 6221,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand, text, numbers, logo, letters, pile, stack, many cards, paper"
+  },
+  "phone": {
+   "prompt": "one modern smartphone lying flat on a smooth dark wooden table at night, bright plain white glowing screen, light spilling on the wood, close-up, no people",
+   "seed": 6222,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, icons, text, home button, second phone, broken wood"
+  },
+  "twophones": {
+   "prompt": "two modern smartphones side by side on a smooth dark table at night, both with bright plain white glowing screens, close-up, no people",
+   "seed": 6223,
+   "look": {
+    "fx": "redpulse"
+   },
+   "neg": "person, hand, icons, text, home button, third phone, four phones, cable"
+  },
+  "mhome": {
+   "prompt": "close-up of relaxed {MARCUS} on a living room couch at night, mouth open talking, warm lamp",
+   "seed": 6131,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, glasses, smile"
+  },
+  "malarm": {
+   "prompt": "extreme close-up face of shocked shouting {MARCUS}, eyebrows raised high, wide eyes, mouth wide open, living room at night, warm lamp",
+   "seed": 6232,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, glasses, smile"
+  },
+  "mcaught": {
+   "prompt": "extreme close-up face of {MARCUS}, embarrassed shocked, eyebrows raised, mouth open, living room, warm lamp",
+   "seed": 6133,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, glasses, smile"
+  },
+  "shadow": {
+   "prompt": "black silhouette of one unknown man in a dark room, face hidden in shadow, blue computer light behind him",
+   "seed": 6141,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, visible face, bright room"
+  },
+  "lamp": {
+   "prompt": "one old blue ceramic table lamp, glowing, on a small wooden side table, dark cozy living room, no people",
+   "seed": 6151,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand, second lamp"
+  },
+  "agent": {
+   "prompt": "solo close-up portrait of one friendly woman in her forties with a headset, blonde ponytail, grey turtleneck sweater, mouth open talking, plain dark office",
+   "seed": 6261,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, text, neckline"
+  },
+  "rsly2": {
+   "prompt": "close-up of {ROSE}, one eyebrow raised, small knowing smile, kitchen in warm evening light",
+   "seed": 6115,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, young"
+  }
+ },
+ "lines": [
+  {
+   "spk": "ROSE",
+   "say": "He stole my son's voice!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "rcry",
+     0
+    ],
+    [
+     "shadow",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“HE STOLE|*MY SON'S VOICE!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Mom, call the gift card company! Now!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "malarm",
+     0
+    ],
+    [
+     "cards",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“CALL THE|*GIFT CARD COMPANY!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "A hundred eighty is gone. I froze the rest.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "agent",
+     0
+    ],
+    [
+     "rfear",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“*$180* IS GONE.”",
+     0
+    ],
+    [
+     "“I *FROZE*|THE REST.”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Three twenty, frozen in time. That doesn't always work.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "cards",
+     0
+    ],
+    [
+     "phone",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*$320* FROZEN|IN TIME",
+     0
+    ],
+    [
+     "THAT DOESN'T|*ALWAYS WORK*",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "A computer copied my voice. We need a secret family word.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mhome",
+     0
+    ],
+    [
+     "twophones",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“A *COMPUTER*|COPIED MY VOICE.”",
+     0
+    ],
+    [
+     "“WE NEED A|*SECRET FAMILY WORD.*”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Blue lamp!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lamp",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*BLUE LAMP!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Mom. He heard that one.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "malarm",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“MOM. HE *HEARD*|THAT ONE.”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Fine. Then it's what you did to my car.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "rsly",
+     0
+    ],
+    [
+     "rsly2",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“THEN IT'S|*WHAT YOU DID*”",
+     0
+    ],
+    [
+     "“*TO MY CAR.*”",
+     0.62
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "You knew about that?!",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mcaught",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU *KNEW*|ABOUT THAT?!”",
+     0
+    ]
+   ],
+   "quiet": 0.1
+  },
+  {
+   "spk": "N",
+   "say": "Does your family have a secret word? Comment yes or no, and follow for tomorrow's story.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "rsly",
+     0
+    ],
+    [
+     "lamp",
+     0.35
+    ],
+    [
+     "mhome",
+     0.66
+    ]
+   ],
+   "text": [
+    [
+     "DOES YOUR FAMILY|HAVE *A SECRET WORD?*",
+     0
+    ],
+    [
+     "COMMENT|*YES* OR *NO*",
+     0.38
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.62
+    ]
+   ]
+  }
+ ]
+}

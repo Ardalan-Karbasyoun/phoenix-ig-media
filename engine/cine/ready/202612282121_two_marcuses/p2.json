@@ -1,0 +1,382 @@
+{
+ "id": "story_p2_two_marcuses",
+ "topic": "a copied voice asks for gift cards, and a family word",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 2,
+  "cliff": "The fake Marcus still has her $500 card. What can she save?",
+  "next": "She calls the card company: $180 gone, $320 frozen"
+ },
+ "cover": {
+  "text": "MOM! I'M IN JAIL!",
+  "gold": "JAIL!",
+  "art": "jail"
+ },
+ "caption": "“Then who is on my other phone?!”\n\nTwo calls, one voice. So Rose asks a question only her real son can answer.\n\nNot sure who is calling?\n1. Ask something only the real person knows, and nothing they ever posted online.\n2. “There's no time” is a reason to slow down.\n3. A voice can be copied. Hang up and call a number you know is right.\n\nWould you have believed the first call? Comment yes or no. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #ScamAlert #FamilyMoney #GiftCardScam #MoneyTips #ScamAwareness #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Then who is on my other phone?!”\n\nTwo calls, one voice. So Rose asks a question only her real son can answer.\n\nNot sure who is calling?\n1. Ask something only the real person knows, and nothing they ever posted online.\n2. “There's no time” is a reason to slow down.\n3. A voice can be copied. Hang up and call a number you know is right.\n\nWould you have believed the first call? Comment yes or no. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #ScamAlert #FamilyMoney #GiftCardScam #MoneyTips #ScamAwareness #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "jail": {
+   "prompt": "extreme close-up face of terrified {MARCUS}, mouth open crying out, dark concrete room, shadows of bars on the wall",
+   "seed": 6101,
+   "look": {
+    "fx": "shake",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, glasses, smile"
+  },
+  "jail2": {
+   "prompt": "extreme close-up face of one desperate {MARCUS}, eyebrows raised, pleading, mouth open, dark concrete room, cold light",
+   "seed": 6202,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, glasses, smile, second face, cap, hat"
+  },
+  "rshock": {
+   "prompt": "extreme close-up face of horrified {ROSE}, wide eyes, mouth open, dark kitchen at night, warm lamp",
+   "seed": 6111,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, young, smile"
+  },
+  "rask": {
+   "prompt": "close-up of worried {ROSE}, tense, closed lips, dark kitchen at night, warm lamp",
+   "seed": 6112,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, young, smile"
+  },
+  "rcry": {
+   "prompt": "extreme close-up face of upset {ROSE}, tears in her eyes, mouth open talking, dark kitchen at night, warm lamp",
+   "seed": 6114,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, young, smile"
+  },
+  "phone": {
+   "prompt": "one modern smartphone lying flat on a smooth dark wooden table at night, bright plain white glowing screen, light spilling on the wood, close-up, no people",
+   "seed": 6222,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, icons, text, home button, second phone, broken wood"
+  },
+  "twophones": {
+   "prompt": "two modern smartphones side by side on a smooth dark table at night, both with bright plain white glowing screens, close-up, no people",
+   "seed": 6223,
+   "look": {
+    "fx": "redpulse"
+   },
+   "neg": "person, hand, icons, text, home button, third phone, four phones, cable"
+  },
+  "mhome": {
+   "prompt": "close-up of relaxed {MARCUS} on a living room couch at night, mouth open talking, warm lamp",
+   "seed": 6131,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, glasses, smile"
+  },
+  "lasagna": {
+   "prompt": "one big slice of lasagna on a plate on a living room coffee table, warm lamp light, close-up, no people",
+   "seed": 6134,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand, text"
+  },
+  "shadow": {
+   "prompt": "black silhouette of one unknown man in a dark room, face hidden in shadow, blue computer light behind him",
+   "seed": 6141,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, visible face, bright room"
+  },
+  "lamp": {
+   "prompt": "one old blue ceramic table lamp, glowing, on a small wooden side table, dark cozy living room, no people",
+   "seed": 6151,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand, second lamp"
+  }
+ },
+ "lines": [
+  {
+   "spk": "ROSE",
+   "say": "Marcus?! Where are you?!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "rshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“MARCUS?!|*WHERE ARE YOU?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "On my couch, Mom. Eating your lasagna.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "mhome",
+     0
+    ],
+    [
+     "lasagna",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“ON *MY COUCH,*|MOM.”",
+     0
+    ],
+    [
+     "“EATING YOUR|*LASAGNA.*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Then who is on my other phone?!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "rask",
+     0
+    ],
+    [
+     "phone",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“THEN WHO IS ON|MY *OTHER PHONE?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Mom, hang up! He wants your money!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jail",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“HANG UP! HE WANTS|*YOUR MONEY!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Same voice. Twice.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "twophones",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "SAME *VOICE.*|*TWICE.*",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "What did you break when you were six?",
+   "gap": 0.12,
+   "shots": [
+    [
+     "rask",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WHAT DID YOU|*BREAK*”",
+     0
+    ],
+    [
+     "“WHEN YOU|WERE *SIX?*”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Mom, there's no time for this!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jail2",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“THERE'S|*NO TIME* FOR THIS!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "And you?",
+   "gap": 0.12,
+   "shots": [
+    [
+     "rask",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*AND YOU?*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Your blue lamp. I blamed the dog.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mhome",
+     0
+    ],
+    [
+     "lamp",
+     0.35
+    ]
+   ],
+   "text": [
+    [
+     "“YOUR|*BLUE LAMP.*”",
+     0
+    ],
+    [
+     "“I BLAMED|*THE DOG.*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "That's my son.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "rcry",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*THAT'S*|*MY SON.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Cute lamp, Mom. Thanks for the five hundred dollar gift card.",
+   "gap": 0.45,
+   "shots": [
+    [
+     "shadow",
+     0
+    ],
+    [
+     "twophones",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“*CUTE LAMP,*|MOM.”",
+     0
+    ],
+    [
+     "“THANKS FOR THE|*$500* GIFT CARD.”",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Part three is on our page right now.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "rshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}
