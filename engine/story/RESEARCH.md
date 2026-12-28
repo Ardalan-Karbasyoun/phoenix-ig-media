@@ -377,3 +377,4 @@ SHELF 2026-12-27: used who_is_denise (for Dec 28), 5 left, Instagram direct with
 REVIEW 2026-12-27 Stories: 3 items, approved round 1: 2, round 2: 0, round 3: 0, Opus wrote: 1 (Story 3 text changed to "New year, simple money habits. Start with one small step.", reviewer flagged promised result)
 Second check 2026-12-27: 1 fixed, sticky n/a (stories), jury n/a
 TRIAL OFF 2026-12-27 (8:13 PM): graph.facebook.com refused by cloud proxy; T1 paused, nothing to publish. D none (only test account), F no comments IG/FB, P all posts Dec 25 to 27 published, none failed.
+TRIAL OFF 2026-12-28 (8:13 AM): graph.facebook.com refused by cloud proxy (403); T1 paused, nothing waiting. D none (only test account), F no comments IG/FB, P all posts Dec 26 to 28 published or scheduled, none failed. B1 OK: Dec 28 story parts 3/2/1 scheduled on FB and TikTok (Instagram direct, 12:10/12:20/12:30 PM); Stories 9 AM, 2 PM, 8 PM scheduled on IG and FB.
