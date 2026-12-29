@@ -1,0 +1,385 @@
+{
+ "id": "story_p1_wrong_chris",
+ "topic": "rent sent to the wrong person in a payment app, and roommates who didn't talk",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 1,
+  "cliff": "Why did Andre's best friend Jay pose as the landlord and rent out the room?",
+  "next": "Jay found an eviction notice and needed rent money, because Andre's rent never arrived"
+ },
+ "cover": {
+  "text": "GET OUT OF MY APARTMENT!",
+  "gold": "APARTMENT!",
+  "art": "ashout"
+ },
+ "loop": {
+  "stakes": "Two strangers with a key to the same home",
+  "question": "Who rented it to her?",
+  "fake": "The fake landlord is no stranger, he is Andre's best friend",
+  "rehook": "Why would Jay do that?"
+ },
+ "novelty": {
+  "reveal": "Nobody stole the rent: it went to a stranger with the same first name",
+  "contrast": "Everyone looks for a thief or a scam, it was one tap on the wrong name",
+  "clock": "rent comes every month",
+  "proof": "FTC Rental Listing Scams (Aug 13, 2026) and FTC/CFPB payment app pages; the rest is story only"
+ },
+ "drama": {
+  "secret": "Jay posed as the landlord and hid an unpaid rent notice; Andre doesn't know his rent never arrived",
+  "first_line": "Get out of my apartment!",
+  "flip_1": "Jay rented the room to save the home, and Andre, the accuser, is now the suspect",
+  "flip_2": "Nobody stole anything: Andre paid the wrong Chris, a stranger with a fish",
+  "cliff_1": "The fake landlord in the picture is Andre's best friend",
+  "cliff_2": "The real landlord: Andre never sent me a dollar",
+  "cost": "Andre sells his car, Jay loses his room and sleeps on the couch",
+  "last_line": "Hey, it's Chris with the fish. When's the next one coming?"
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“Get out of my apartment!”\n\nAndre comes home. A stranger is on the couch, eating his cereal. Lily has a key. They both say they live here.\n\nRenting a room or an apartment? Before you pay:\n1. Look up the address together with the owner's name.\n2. Check the city or county tax records. Who owns it?\n3. Ask for ID, and see the place before you sign or pay.\n4. Somebody rushes you? Walk away.\n\nWho gave her that key? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #RoommateLife #RentTips #MoneyTips #BudgetTips #HonestMoney #RentersOfAtlanta #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Get out of my apartment!”\n\nAndre comes home. A stranger is on the couch, eating his cereal. Lily has a key. They both say they live here.\n\nRenting a room or an apartment? Before you pay:\n1. Look up the address together with the owner's name.\n2. Check the city or county tax records. Who owns it?\n3. Ask for ID, and see the place before you sign or pay.\n4. Somebody rushes you? Walk away.\n\nWho gave her that key? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #RoommateLife #RentTips #MoneyTips #BudgetTips #HonestMoney #RentersOfAtlanta #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "ashout": {
+   "prompt": "extreme close-up face of furious {ANDRE}, mouth open mid shout, dim apartment living room at night, warm lamp",
+   "seed": 6101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile"
+  },
+  "ashock": {
+   "prompt": "extreme close-up face of shocked {ANDRE}, raised eyebrows, open mouth, smooth chin, dim apartment, warm lamp",
+   "seed": 6202,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile, scar, wound, earring"
+  },
+  "lshout": {
+   "prompt": "extreme close-up face of angry {LILY}, mouth open mid shout, high neckline, dim living room, warm lamp",
+   "seed": 6111,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, low neckline, two people, smile"
+  },
+  "lcold": {
+   "prompt": "close-up of {LILY}, suspicious, raised eyebrow, closed lips, high neckline, dim living room, warm lamp",
+   "seed": 6112,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, low neckline, two people, smile"
+  },
+  "jselfie": {
+   "prompt": "extreme close-up face of happy {JAY}, big friendly smile, hood down, plain apartment wall, warm lamp",
+   "seed": 6202,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, two heads, hood up, hooded, stubble, grey hoodie"
+  },
+  "cereal": {
+   "prompt": "one bowl of cereal with milk on a wooden coffee table by a couch, lamp light at night, no people",
+   "seed": 6151,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, box, text"
+  },
+  "key": {
+   "prompt": "one ordinary modern silver house key lying on a wooden table, macro photo, warm lamp, no people",
+   "seed": 6252,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand, antique key, ornate, keyring, second key, label"
+  },
+  "phonejay": {
+   "prompt": "one modern smartphone lying on a dark wooden table, bright screen, no people (screen filled in by hand: jselfie)",
+   "seed": 6253,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, icons, two phones"
+  },
+  "door": {
+   "prompt": "apartment front door slightly open to a dark hallway at night, light spilling in, no people",
+   "seed": 6154,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, number, sign"
+  },
+  "couch": {
+   "prompt": "old couch with a messy blanket and one pillow, small apartment living room, morning light, no people",
+   "seed": 6156,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand, dog, cat"
+  }
+ },
+ "lines": [
+  {
+   "spk": "ANDRE",
+   "say": "Get out of my apartment!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "ashout",
+     0
+    ],
+    [
+     "lcold",
+     0.62
+    ]
+   ],
+   "text": [
+    [
+     "“*GET OUT* OF|MY APARTMENT!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Your apartment? I live here!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "lshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOUR APARTMENT?|*I LIVE HERE!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "That's my couch! That's my cereal!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ashock",
+     0
+    ],
+    [
+     "cereal",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S *MY COUCH!*”",
+     0
+    ],
+    [
+     "“THAT'S *MY CEREAL!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "I'm calling the police!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ashout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I'M CALLING|*THE POLICE!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Good! I paid seven hundred dollars for that room!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lcold",
+     0
+    ],
+    [
+     "couch",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*GOOD!*”",
+     0
+    ],
+    [
+     "“I PAID *$700*|FOR THAT ROOM!”",
+     0.2
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "Paid who?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ashout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“PAID *WHO?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "The landlord. He gave me the key.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lcold",
+     0
+    ],
+    [
+     "key",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“THE *LANDLORD.*”",
+     0
+    ],
+    [
+     "“HE GAVE ME|*THE KEY.*”",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "He? My landlord is a woman.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "ashock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*HE?*|MY LANDLORD”",
+     0
+    ],
+    [
+     "“IS A *WOMAN.*”",
+     0.55
+    ]
+   ],
+   "quiet": 0.55
+  },
+  {
+   "spk": "LILY",
+   "say": "Then who is this?",
+   "gap": 0.15,
+   "shots": [
+    [
+     "phonejay",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“THEN *WHO*|IS THIS?”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "That's not the landlord. That's my best friend.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "jselfie",
+     0
+    ],
+    [
+     "ashock",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S *NOT*|THE LANDLORD.”",
+     0
+    ],
+    [
+     "“THAT'S MY|*BEST FRIEND.*”",
+     0.5
+    ]
+   ],
+   "quiet": 0.5
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "jselfie",
+     0
+    ],
+    [
+     "door",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}

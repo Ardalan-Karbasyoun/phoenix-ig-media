@@ -1,0 +1,428 @@
+{
+ "id": "story_p3_wrong_chris",
+ "topic": "rent sent to the wrong person in a payment app, and roommates who didn't talk",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "GET OUT OF MY APARTMENT!",
+  "gold": "APARTMENT!",
+  "art": "ashout"
+ },
+ "caption": "“That's not me. That's a man with a fish.”\n\nAndre sent the rent to the wrong Chris. $1,400, two times. That's $2,800. The stranger sends $1,400 back, and Andre sells his car to pay the landlord the other $1,400. Lily's $700 goes to the landlord for her first month, and the landlord puts her on the lease.\n\nPaying someone new in an app?\n1. Check the name, the phone number or email, and the picture.\n2. Send $1 first. Then call the person and ask if it came.\n3. Sent it to the wrong person? Ask for it back and contact the app right away. You may not get it back.\n4. Keep the receipt.\n\nWould you give it back? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #RoommateLife #RentTips #MoneyTips #BudgetTips #HonestMoney #RentersOfAtlanta #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“That's not me. That's a man with a fish.”\n\nAndre sent the rent to the wrong Chris. $1,400, two times. That's $2,800. The stranger sends $1,400 back, and Andre sells his car to pay the landlord the other $1,400. Lily's $700 goes to the landlord for her first month, and the landlord puts her on the lease.\n\nPaying someone new in an app?\n1. Check the name, the phone number or email, and the picture.\n2. Send $1 first. Then call the person and ask if it came.\n3. Sent it to the wrong person? Ask for it back and contact the app right away. You may not get it back.\n4. Keep the receipt.\n\nWould you give it back? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #RoommateLife #RentTips #MoneyTips #BudgetTips #HonestMoney #RentersOfAtlanta #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "ashout": {
+   "prompt": "extreme close-up face of furious {ANDRE}, mouth open mid shout, dim apartment living room at night, warm lamp",
+   "seed": 6101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile"
+  },
+  "ashock": {
+   "prompt": "extreme close-up face of shocked {ANDRE}, raised eyebrows, open mouth, smooth chin, dim apartment, warm lamp",
+   "seed": 6202,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile, scar, wound, earring"
+  },
+  "aplead": {
+   "prompt": "extreme close-up face of desperate {ANDRE}, begging, eyebrows raised, mouth open talking, dim apartment, warm lamp",
+   "seed": 6203,
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile, bare chest"
+  },
+  "adown": {
+   "prompt": "extreme close-up face of ashamed sad {ANDRE}, eyes looking down, closed lips, white shirt, bomber jacket, dim apartment",
+   "seed": 6202,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile, scar, earring, black shirt, long hair, hood"
+  },
+  "lgrin": {
+   "prompt": "close-up of {LILY}, small proud smile, high neckline, bright morning living room",
+   "seed": 6113,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, low neckline, two people"
+  },
+  "jguilt": {
+   "prompt": "close-up of worried guilty {JAY}, eyebrows raised, mouth open talking, plain apartment wall, warm lamp light",
+   "seed": 6323,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile, hood up, hooded, stubble"
+  },
+  "jshout": {
+   "prompt": "extreme close-up face of angry {JAY}, mouth open mid shout, dim hallway, warm lamp",
+   "seed": 6123,
+   "look": {
+    "fx": "shake embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile"
+  },
+  "csern": {
+   "prompt": "close-up of a stern white woman in her fifties with short blonde hair wearing a grey wool coat, dark apartment hallway at night",
+   "seed": 6131,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, smile, glasses, two people"
+  },
+  "fish": {
+   "prompt": "smiling chubby middle aged man in a red cap holding one big fish at a sunny lake",
+   "seed": 6141,
+   "look": {
+    "fx": "leak dust",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "words": "top"
+   },
+   "neg": "woman, second fish, two people, logo"
+  },
+  "phonefish": {
+   "prompt": "one modern smartphone lying on a dark wooden table, bright screen, no people (screen filled in by hand: fish)",
+   "seed": 6253,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, icons, two phones"
+  },
+  "phonesent": {
+   "prompt": "one modern smartphone lying on a dark wooden table, bright screen, no people (screen filled in by hand: Sent to Chris $1,400)",
+   "seed": 6253,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, icons, two phones"
+  },
+  "phoneone": {
+   "prompt": "one modern smartphone lying on a dark wooden table, bright screen, no people (screen filled in by hand: Sent to Chris $1)",
+   "seed": 6253,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, icons, two phones"
+  },
+  "couch": {
+   "prompt": "old couch with a messy blanket and one pillow, small apartment living room, morning light, no people",
+   "seed": 6156,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand, dog, cat"
+  }
+ },
+ "lines": [
+  {
+   "spk": "ANDRE",
+   "say": "I paid the rent! Look! Sent to Chris!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "aplead",
+     0
+    ],
+    [
+     "phonesent",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“I *PAID* THE RENT!”",
+     0
+    ],
+    [
+     "“SENT TO|*CHRIS!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "That's not me. That's a man with a fish.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "csern",
+     0
+    ],
+    [
+     "fish",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S *NOT ME.*”",
+     0
+    ],
+    [
+     "“THAT'S A MAN|*WITH A FISH.*”",
+     0.4
+    ]
+   ],
+   "quiet": 0.4
+  },
+  {
+   "spk": "JAY",
+   "say": "You paid the wrong Chris?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU PAID THE|*WRONG CHRIS?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "Twice. Fourteen hundred each.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "adown",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*TWICE.*”",
+     0
+    ],
+    [
+     "“*$1,400* EACH.”",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I thought you stole it. So I hid the notice.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jguilt",
+     0
+    ],
+    [
+     "adown",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“I THOUGHT YOU|*STOLE* IT.”",
+     0
+    ],
+    [
+     "“SO I *HID*|THE NOTICE.”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "The stranger sends half back. The rest is spent. So Andre sells his car.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "fish",
+     0
+    ],
+    [
+     "ashock",
+     0.33
+    ],
+    [
+     "aplead",
+     0.66
+    ]
+   ],
+   "text": [
+    [
+     "HE SENDS *HALF* BACK",
+     0
+    ],
+    [
+     "THE REST IS *SPENT*",
+     0.33
+    ],
+    [
+     "ANDRE SELLS|*HIS CAR*",
+     0.66
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Next time, send one dollar. Then call and ask if I got it.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "csern",
+     0
+    ],
+    [
+     "phoneone",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“SEND *$1* FIRST.”",
+     0
+    ],
+    [
+     "“THEN *CALL*|AND ASK.”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "And I'm keeping the room. Jay gets the couch.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "lgrin",
+     0
+    ],
+    [
+     "couch",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I'M KEEPING|*THE ROOM.*”",
+     0
+    ],
+    [
+     "“JAY GETS|*THE COUCH.*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "CALLER",
+   "say": "Hey, it's Chris with the fish. When's the next one coming?",
+   "gap": 0.2,
+   "shots": [
+    [
+     "phonefish",
+     0
+    ],
+    [
+     "fish",
+     0.35
+    ]
+   ],
+   "text": [
+    [
+     "“IT'S CHRIS|*WITH THE FISH.*”",
+     0
+    ],
+    [
+     "“WHEN'S THE|*NEXT ONE* COMING?”",
+     0.52
+    ]
+   ],
+   "quiet": 0.5
+  },
+  {
+   "spk": "N",
+   "say": "Would you give it back? Comment yes or no, and follow for tomorrow's story.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "aplead",
+     0
+    ],
+    [
+     "fish",
+     0.33
+    ],
+    [
+     "lgrin",
+     0.62
+    ]
+   ],
+   "text": [
+    [
+     "WOULD YOU|*GIVE IT BACK?*",
+     0
+    ],
+    [
+     "COMMENT|*YES* OR *NO*",
+     0.33
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.62
+    ]
+   ]
+  }
+ ]
+}

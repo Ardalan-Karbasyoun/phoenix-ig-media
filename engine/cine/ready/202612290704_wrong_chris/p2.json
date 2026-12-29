@@ -1,0 +1,417 @@
+{
+ "id": "story_p2_wrong_chris",
+ "topic": "rent sent to the wrong person in a payment app, and roommates who didn't talk",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 2,
+  "cliff": "Andre swears he paid Chris, Chris says never a dollar: who is lying?",
+  "next": "Nobody. Andre sent it to the wrong Chris, a stranger with a fish"
+ },
+ "cover": {
+  "text": "GET OUT OF MY APARTMENT!",
+  "gold": "APARTMENT!",
+  "art": "ashout"
+ },
+ "caption": "“You rented out our apartment, Jay?!”\n\nJay found a notice on the door and hid it. Two months of rent, never paid, ever since the landlord switched to a payment app. She only reached Jay, and he kept quiet. He gave Andre his half both times. Andre swears he paid.\n\nSharing rent with someone?\n1. The one who pays sends the others the receipt. Every month.\n2. A notice on the door? Show everyone the same day.\n3. Want to rent out your room? Ask the landlord first, and get the yes in writing.\n\nWho's lying? Comment ANDRE, JAY or CHRIS. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #RoommateLife #RentTips #MoneyTips #BudgetTips #HonestMoney #RentersOfAtlanta #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“You rented out our apartment, Jay?!”\n\nJay found a notice on the door and hid it. Two months of rent, never paid, ever since the landlord switched to a payment app. She only reached Jay, and he kept quiet. He gave Andre his half both times. Andre swears he paid.\n\nSharing rent with someone?\n1. The one who pays sends the others the receipt. Every month.\n2. A notice on the door? Show everyone the same day.\n3. Want to rent out your room? Ask the landlord first, and get the yes in writing.\n\nWho's lying? Comment ANDRE, JAY or CHRIS. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #RoommateLife #RentTips #MoneyTips #BudgetTips #HonestMoney #RentersOfAtlanta #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "ashout": {
+   "prompt": "extreme close-up face of furious {ANDRE}, mouth open mid shout, dim apartment living room at night, warm lamp",
+   "seed": 6101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile"
+  },
+  "ashock": {
+   "prompt": "extreme close-up face of shocked {ANDRE}, raised eyebrows, open mouth, smooth chin, dim apartment, warm lamp",
+   "seed": 6202,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile, scar, wound, earring"
+  },
+  "aplead": {
+   "prompt": "extreme close-up face of desperate {ANDRE}, begging, eyebrows raised, mouth open talking, dim apartment, warm lamp",
+   "seed": 6203,
+   "look": {
+    "fx": "embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile, bare chest"
+  },
+  "adown": {
+   "prompt": "extreme close-up face of ashamed sad {ANDRE}, eyes looking down, closed lips, white shirt, bomber jacket, dim apartment",
+   "seed": 6202,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile, scar, earring, black shirt, long hair, hood"
+  },
+  "lshout": {
+   "prompt": "extreme close-up face of angry {LILY}, mouth open mid shout, high neckline, dim living room, warm lamp",
+   "seed": 6111,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, low neckline, two people, smile"
+  },
+  "lcold": {
+   "prompt": "close-up of {LILY}, suspicious, raised eyebrow, closed lips, high neckline, dim living room, warm lamp",
+   "seed": 6112,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, low neckline, two people, smile"
+  },
+  "jguilt": {
+   "prompt": "close-up of worried guilty {JAY}, eyebrows raised, mouth open talking, plain apartment wall, warm lamp light",
+   "seed": 6323,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile, hood up, hooded, stubble"
+  },
+  "jshout": {
+   "prompt": "extreme close-up face of angry {JAY}, mouth open mid shout, dim hallway, warm lamp",
+   "seed": 6123,
+   "look": {
+    "fx": "shake embers",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, beard, two people, smile"
+  },
+  "csern": {
+   "prompt": "close-up of a stern white woman in her fifties with short blonde hair wearing a grey wool coat, dark apartment hallway at night",
+   "seed": 6131,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, smile, glasses, two people"
+  },
+  "door": {
+   "prompt": "apartment front door slightly open to a dark hallway at night, light spilling in, no people",
+   "seed": 6154,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, number, sign"
+  },
+  "notice": {
+   "prompt": "one large white sheet of paper stuck on a wooden apartment front door at eye level, hallway light, no people",
+   "seed": 6255,
+   "look": {
+    "fx": "redpulse"
+   },
+   "neg": "person, hand, words, small notes, cards, several papers"
+  },
+  "couch": {
+   "prompt": "old couch with a messy blanket and one pillow, small apartment living room, morning light, no people",
+   "seed": 6156,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand, dog, cat"
+  }
+ },
+ "lines": [
+  {
+   "spk": "ANDRE",
+   "say": "You rented out our apartment, Jay?!",
+   "gap": 0.08,
+   "shots": [
+    [
+     "ashout",
+     0
+    ],
+    [
+     "lcold",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“YOU *RENTED OUT*|OUR APARTMENT?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I needed rent money! We're getting thrown out!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jshout",
+     0
+    ],
+    [
+     "notice",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“I NEEDED|*RENT MONEY!*”",
+     0
+    ],
+    [
+     "“WE'RE GETTING|*THROWN OUT!*”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "You said you were the landlord!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "lshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU SAID YOU WERE|*THE LANDLORD!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Just for my room! I'll sleep on the couch!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jguilt",
+     0
+    ],
+    [
+     "couch",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“JUST FOR *MY ROOM!*”",
+     0
+    ],
+    [
+     "“I'LL SLEEP|ON *THE COUCH!*”",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "This was on our door. Two months of rent. Never paid.",
+   "gap": 0.12,
+   "shots": [
+    [
+     "notice",
+     0
+    ],
+    [
+     "ashock",
+     0.4
+    ],
+    [
+     "jguilt",
+     0.7
+    ]
+   ],
+   "text": [
+    [
+     "“THIS WAS ON|*OUR DOOR.*”",
+     0
+    ],
+    [
+     "“*2 MONTHS*|OF RENT.”",
+     0.4
+    ],
+    [
+     "“*NEVER PAID.*”",
+     0.72
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "That's impossible!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ashock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S|*IMPOSSIBLE!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I gave you my half, Andre. Both times. Where is it?",
+   "gap": 0.12,
+   "shots": [
+    [
+     "jshout",
+     0
+    ],
+    [
+     "adown",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I GAVE YOU|*MY HALF.*”",
+     0
+    ],
+    [
+     "“*WHERE IS IT?*”",
+     0.65
+    ]
+   ],
+   "quiet": 0.62
+  },
+  {
+   "spk": "ANDRE",
+   "say": "I paid it! I swear! Both times!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "aplead",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I *PAID* IT!|I SWEAR!”",
+     0
+    ],
+    [
+     "“*BOTH TIMES!*”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Then, a knock. It's Chris. The real landlord.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "door",
+     0
+    ],
+    [
+     "csern",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "THEN, *A KNOCK*",
+     0
+    ],
+    [
+     "CHRIS. THE *REAL*|LANDLORD",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "AGENT",
+   "say": "Andre never sent me a dollar.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "aplead",
+     0.7
+    ]
+   ],
+   "text": [
+    [
+     "“ANDRE NEVER SENT ME|*A DOLLAR.*”",
+     0
+    ]
+   ],
+   "quiet": 0
+  },
+  {
+   "spk": "N",
+   "say": "Who's lying? Part three is on our page right now.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "adown",
+     0
+    ],
+    [
+     "csern",
+     0.35
+    ]
+   ],
+   "text": [
+    [
+     "*WHO'S LYING?*",
+     0
+    ],
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0.35
+    ]
+   ]
+  }
+ ]
+}
