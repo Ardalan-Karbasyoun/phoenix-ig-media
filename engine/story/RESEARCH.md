@@ -387,3 +387,6 @@ TRIAL OFF 2026-12-28 (8:13 AM): graph.facebook.com refused by cloud proxy (403);
 RUN 2026-12-28 (12:13 PM): D none (only test account), F no comments IG/FB, P Dec 26 to 28 posts published or scheduled, none failed (FB Reel 12:10 live; 12:20/12:30 and 2 PM story pending). R none (Bryce and Erica belong to Social outreach). X2 no opt-outs, no replies to the four subjects.
 IG DIRECT 2026-12-28: 3 of 3 live, AI label ON
 INSTAGRAM 2026-12-28 (2:13 PM): Stories 9:00 and 2:00 published on Instagram and Facebook, 8:00 PM scheduled. Facebook 3 of 3 and TikTok 3 of 3 Reels published; Instagram Reels direct with label, post_log shows all 3 posted 12:10 to 12:30 PM. D none (only test account), F no comments IG/FB, P nothing failed or missing.
+
+SHELF 2026-12-28: used who_took_my_rent (for 2026-12-29), 6 left, Instagram direct, Facebook 3 of 3 scheduled
+REVIEW 2026-12-28 Stories: 3 items, approved round 1: 2, round 2: 1, Opus wrote: 0

@@ -308,3 +308,12 @@ date,slot,type,id,topic,hook_style,hook,ghl_post_id,media_url,category,perf
 2026-12-28,14:00,story-fb,d28_story2_tip,bills and due dates,tip,Put every due date on one calendar tonight.,6b31b87d6605805ea049f5f0,media/2026-12-28/d28_story2_tip.jpg,general,scheduled,
 2026-12-28,20:00,story,d28_story3_cta,bills and due dates,cta,"New year, simple money habits. Start with one small step.",6b31b87e495164a00ccbd6b1,media/2026-12-28/d28_story3_cta.jpg,general,scheduled,
 2026-12-28,20:00,story-fb,d28_story3_cta,bills and due dates,cta,"New year, simple money habits. Start with one small step.",6b31b87fc99073e4c1727e65,media/2026-12-28/d28_story3_cta.jpg,general,scheduled,
+2026-12-29,12:10 PM,reel-fb,d29_story_p3_who_took_my_rent,a sold phone still signed in to the bank,cine-dialogue,You sold my phone with my bank on it?!,pending,,saving,scheduled,H11
+2026-12-29,12:10 PM,reel-tiktok,d29_story_p3_who_took_my_rent,a sold phone still signed in to the bank,cine-dialogue,You sold my phone with my bank on it?!,pending,,saving,scheduled,H11
+2026-12-29,12:20 PM,reel-fb,d29_story_p2_who_took_my_rent,a sold phone still signed in to the bank,cine-dialogue,Is my rent in that box?!,pending,,saving,scheduled,H11
+2026-12-29,12:20 PM,reel-tiktok,d29_story_p2_who_took_my_rent,a sold phone still signed in to the bank,cine-dialogue,Is my rent in that box?!,pending,,saving,scheduled,H11
+2026-12-29,12:30 PM,reel-fb,d29_story_p1_who_took_my_rent,a sold phone still signed in to the bank,cine-dialogue,You stole my rent!,pending,,saving,scheduled,H11
+2026-12-29,12:30 PM,reel-tiktok,d29_story_p1_who_took_my_rent,a sold phone still signed in to the bank,cine-dialogue,You stole my rent!,pending,,saving,scheduled,H11
+2026-12-29,12:10 PM,reel-ig-direct,d29_story_p3_who_took_my_rent,a sold phone still signed in to the bank,cine-dialogue,You sold my phone with my bank on it?!,,,saving,"direct, not in GoHighLevel",H11
+2026-12-29,12:20 PM,reel-ig-direct,d29_story_p2_who_took_my_rent,a sold phone still signed in to the bank,cine-dialogue,Is my rent in that box?!,,,saving,"direct, not in GoHighLevel",H11
+2026-12-29,12:30 PM,reel-ig-direct,d29_story_p1_who_took_my_rent,a sold phone still signed in to the bank,cine-dialogue,You stole my rent!,,,saving,"direct, not in GoHighLevel",H11
