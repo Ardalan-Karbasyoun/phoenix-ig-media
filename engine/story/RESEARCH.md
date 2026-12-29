@@ -390,3 +390,14 @@ INSTAGRAM 2026-12-28 (2:13 PM): Stories 9:00 and 2:00 published on Instagram and
 
 SHELF 2026-12-28: used who_took_my_rent (for 2026-12-29), 6 left, Instagram direct, Facebook 3 of 3 scheduled
 REVIEW 2026-12-28 Stories: 3 items, approved round 1: 2, round 2: 1, Opus wrote: 0
+
+## 2026-12-28 (Mon) 8:13 PM run notes
+CREATOR STUDY (from Reel research notes, Dec 28): beats usual by 3x or more: a pick list ("which two are you picking?", 6.9x), one savings number shown month by month (4.5x), a one word comment ask (3.3x), family money opinions (3.4x). Idea to test: 4 money goals, "Pick two. Comment the numbers." (for the studio's next story or a 14:00 tip Story).
+PINS: top 3 on Instagram Dec 14 to 27: Dec 14 "I left town for 5 days. 3 bills went late." (366), Dec 25 "Nobody stopped Marcus's payments" (344), Dec 15 "I need $70 a month for January" (316). No pin option on the web, listed for Ardalan.
+WEEKLY ARCHIVE: 0 of 3 archived (no Archive on Instagram web); weakest of Dec 14 to 20: Dec 17 "Jay spent $212 this week" (14), Dec 18 "Jay's group chat sent 40 money texts" (20), Dec 19 "$0 saved. Jay's 2027 goal" (39).
+C4 PERFORMANCE (Business Suite about 7:30 PM): Dec 28 Denise story IG 27, 13, 5 views, FB 61, 26, 12 (FB holds 3 to 5 s avg); Dec 27 Maya story IG 25, 17, 28, FB 15, 12, 6. Single money number Reels Dec 23 to 26 reached about 240 on IG. Two story days in a row stayed under 30 IG views. Dec 26 part 2 (IG 244, 58 three-second views) is the best story part. 0 comments, shares, saves and follows everywhere. Winning: a plain money number first (Dec 25 Marcus 344, Dec 26 shop one $4,200 vs shop two $310, 242). Test next: a story whose first line is a number, and a pick-list question Story.
+Part 1 to parts 2 and 3 carry-over (Dec 28 IG): 27 to 13 to 5.
+SHELF 2026-12-28: used who_took_my_rent (for Dec 29), 6 left, Instagram direct, Facebook 3 of 3 scheduled. TikTok 3 of 3 scheduled. Stories 3 of 3 on Instagram and Facebook scheduled.
+REVIEW 2026-12-28 Stories: 3 items, approved round 1: 2, round 2: 1, Opus wrote: 0
+INSTAGRAM 2026-12-28: Stories 3 of 3 live (9:00, 2:00 PM, 8:00 PM published). Reels went direct (reel-ig-direct).
+TRIAL: T1 paused, nothing to publish, T0 not needed tonight.
