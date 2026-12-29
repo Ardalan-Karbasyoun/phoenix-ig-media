@@ -1,0 +1,410 @@
+{
+ "id": "story_p3_two_rings",
+ "topic": "a pawned family ring, a copy in the drawer, and what the receipt says",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "TAKE OFF THAT RING!",
+  "gold": "RING!",
+  "art": "mshout"
+ },
+ "caption": "“The diamond is glass!”\n\nRose sold the real diamond years ago to pay for Maya's school, and never told anyone. Then Maya pawned the ring for $400, and Marcus bought it for $900. His receipt says diamond, and this shop agrees to give him $500 back. Maya pays him the other $400.\n\nBought something that isn't what the seller said?\n1. Go back with the receipt and ask for your money back. There is no promise, but having it in writing can help.\n2. Said no? Write down what happened and send a complaint to the store.\n3. Money trouble at home? Tell one person before you sell or pawn something the family shares.\n\nWould you still wear the ring? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #BudgetTips #HonestMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“The diamond is glass!”\n\nRose sold the real diamond years ago to pay for Maya's school, and never told anyone. Then Maya pawned the ring for $400, and Marcus bought it for $900. His receipt says diamond, and this shop agrees to give him $500 back. Maya pays him the other $400.\n\nBought something that isn't what the seller said?\n1. Go back with the receipt and ask for your money back. There is no promise, but having it in writing can help.\n2. Said no? Write down what happened and send a complaint to the store.\n3. Money trouble at home? Tell one person before you sell or pawn something the family shares.\n\nWould you still wear the ring? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #BudgetTips #HonestMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshout": {
+   "prompt": "extreme close-up face of furious {MAYA}, mouth open mid shout, dim dining room at night, warm lamp",
+   "seed": 7101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, smile"
+  },
+  "mnerv": {
+   "prompt": "extreme close-up face of nervous {MAYA}, wide eyes looking sideways, tight lips, dim dining room at night, warm lamp",
+   "seed": 7102,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, big smile"
+  },
+  "mguilt": {
+   "prompt": "close-up of ashamed {MAYA}, looking down, sad eyes, dim dining room at night, warm lamp",
+   "seed": 7103,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, smile"
+  },
+  "lcold": {
+   "prompt": "close-up of {LILY}, suspicious, one raised eyebrow, closed lips, high neckline, dim dining room at night, warm lamp",
+   "seed": 7112,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, low neckline, two people, smile"
+  },
+  "lgrin": {
+   "prompt": "extreme close-up face of happy {LILY}, big cheeky grin, high neckline, dim dining room at night, warm lamp",
+   "seed": 7113,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, low neckline, two people, sad"
+  },
+  "rafraid": {
+   "prompt": "extreme close-up face of frightened {ROSE}, buttoned up, black glasses, wide eyes, open mouth, dim dining room at night, warm lamp",
+   "seed": 7222,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, smile, young, low neckline, silver glasses, long curly hair"
+  },
+  "rsad": {
+   "prompt": "extreme close-up face of {ROSE}, buttoned up, black glasses, sad gentle eyes, closed lips, dim dining room at night, warm lamp",
+   "seed": 7223,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, big smile, young, low neckline, grey cardigan"
+  },
+  "cshout": {
+   "prompt": "extreme close-up face of shocked angry {MARCUS}, mouth open mid shout, dim dining room at night, warm lamp",
+   "seed": 7131,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, second face, glasses, smile, logo"
+  },
+  "ccold": {
+   "prompt": "close-up of serious {MARCUS}, stern suspicious look, closed lips, dim dining room at night, warm lamp",
+   "seed": 7132,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, second face, glasses, smile, logo"
+  },
+  "hand": {
+   "prompt": "one single hand with gold diamond ring on ring finger, resting flat on dark wooden table, purple sweater sleeve, macro photo",
+   "seed": 7241,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "man, face, two hands, second hand, extra fingers, second ring, blue stone"
+  },
+  "ring": {
+   "prompt": "macro photo of one gold ring with one round clear sparkling stone standing on black velvet, no people",
+   "seed": 7143,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand, second ring, chain"
+  },
+  "pawn": {
+   "prompt": "small second hand jewelry shop window at night, gold rings and watches on display trays, wet street glow, no people",
+   "seed": 7145,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, readable sign"
+  },
+  "receipt": {
+   "prompt": "one blank white paper receipt lying on a dark wooden table, warm lamp, close-up, no people",
+   "seed": 7146,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, pen, envelope"
+  },
+  "guitar": {
+   "prompt": "acoustic guitar leaning against a wall in a small living room, warm light, no people",
+   "seed": 7147,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand, two guitars"
+  }
+ },
+ "lines": [
+  {
+   "spk": "ROSE",
+   "say": "No jeweler! The diamond is glass!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rafraid",
+     0
+    ],
+    [
+     "ring",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“NO *JEWELER!*”",
+     0
+    ],
+    [
+     "“THE DIAMOND|IS *GLASS!*”",
+     0.38
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "I paid nine hundred dollars for glass?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "cshout",
+     0
+    ],
+    [
+     "receipt",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“I PAID *$900*|FOR GLASS?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "I sold the real diamond years ago. For your school, Maya.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "rsad",
+     0
+    ],
+    [
+     "hand",
+     0.3
+    ],
+    [
+     "mnerv",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“I SOLD THE|*REAL DIAMOND*”",
+     0
+    ],
+    [
+     "“FOR *YOUR SCHOOL,*|MAYA.”",
+     0.55
+    ]
+   ],
+   "quiet": 0.55
+  },
+  {
+   "spk": "MAYA",
+   "say": "You sold the stone. I pawned the ring.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rsad",
+     0
+    ],
+    [
+     "mguilt",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“YOU *SOLD*|THE STONE.”",
+     0
+    ],
+    [
+     "“I *PAWNED*|THE RING.”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "But his receipt says diamond. This shop gives five hundred back.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "receipt",
+     0
+    ],
+    [
+     "ccold",
+     0.38
+    ],
+    [
+     "pawn",
+     0.68
+    ]
+   ],
+   "text": [
+    [
+     "HIS RECEIPT SAYS|*“DIAMOND”*",
+     0
+    ],
+    [
+     "THIS SHOP GIVES|*$500 BACK*",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "I owe you the other four hundred. I'm selling my guitar.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mnerv",
+     0
+    ],
+    [
+     "guitar",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I OWE YOU|THE OTHER *$400*”",
+     0
+    ],
+    [
+     "“I'M SELLING|*MY GUITAR.*”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "I'm keeping the glass ring.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "lcold",
+     0
+    ],
+    [
+     "hand",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“I'M *KEEPING*|THE GLASS RING.”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Nobody in this family will ever pawn it again.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "lgrin",
+     0
+    ],
+    [
+     "mnerv",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“NOBODY WILL EVER|*PAWN IT AGAIN.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Would you still wear it? Comment yes or no, and follow for tomorrow's story.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "hand",
+     0
+    ],
+    [
+     "rsad",
+     0.33
+    ],
+    [
+     "lgrin",
+     0.64
+    ]
+   ],
+   "text": [
+    [
+     "WOULD *YOU*|STILL WEAR IT?",
+     0
+    ],
+    [
+     "*COMMENT*|YES OR NO",
+     0.33
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.64
+    ]
+   ]
+  }
+ ]
+}

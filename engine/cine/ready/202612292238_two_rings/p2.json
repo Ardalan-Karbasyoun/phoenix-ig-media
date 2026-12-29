@@ -1,0 +1,427 @@
+{
+ "id": "story_p2_two_rings",
+ "topic": "a pawned family ring, a copy in the drawer, and what the receipt says",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 2,
+  "cliff": "Why is Rose so afraid of a jeweler?",
+  "next": "She sold the real diamond years ago, the stone is glass"
+ },
+ "cover": {
+  "text": "TAKE OFF THAT RING!",
+  "gold": "RING!",
+  "art": "mshout"
+ },
+ "caption": "“Two rings?! Which one is fake?!”\n\nMaya was behind on her car payment. She pawned Grandma's ring for $400, put a copy in the drawer and planned to get the ring back. She missed the date, and the shop sold it.\n\nBehind on a car payment?\n1. Contact the lender as soon as you can. Ask about a payment plan, a new due date or a pause.\n2. Thinking about a pawn loan? If you don't pay it back in time, the shop can sell your item.\n3. A pawn loan is usually well below what the item sells for.\n\nWhat is Rose hiding? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #BudgetTips #HonestMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Two rings?! Which one is fake?!”\n\nMaya was behind on her car payment. She pawned Grandma's ring for $400, put a copy in the drawer and planned to get the ring back. She missed the date, and the shop sold it.\n\nBehind on a car payment?\n1. Contact the lender as soon as you can. Ask about a payment plan, a new due date or a pause.\n2. Thinking about a pawn loan? If you don't pay it back in time, the shop can sell your item.\n3. A pawn loan is usually well below what the item sells for.\n\nWhat is Rose hiding? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #BudgetTips #HonestMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshout": {
+   "prompt": "extreme close-up face of furious {MAYA}, mouth open mid shout, dim dining room at night, warm lamp",
+   "seed": 7101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, smile"
+  },
+  "mnerv": {
+   "prompt": "extreme close-up face of nervous {MAYA}, wide eyes looking sideways, tight lips, dim dining room at night, warm lamp",
+   "seed": 7102,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, big smile"
+  },
+  "mguilt": {
+   "prompt": "close-up of ashamed {MAYA}, looking down, sad eyes, dim dining room at night, warm lamp",
+   "seed": 7103,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, smile"
+  },
+  "lshout": {
+   "prompt": "extreme close-up face of shocked {LILY}, open mouth, raised eyebrows, high neckline, dim dining room at night, warm lamp",
+   "seed": 7111,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, low neckline, two people, smile"
+  },
+  "lcold": {
+   "prompt": "close-up of {LILY}, suspicious, one raised eyebrow, closed lips, high neckline, dim dining room at night, warm lamp",
+   "seed": 7112,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, low neckline, two people, smile"
+  },
+  "rshout": {
+   "prompt": "extreme close-up face of angry {ROSE}, mouth open mid shout, dim dining room at night, warm lamp",
+   "seed": 7121,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, smile, young"
+  },
+  "rafraid": {
+   "prompt": "extreme close-up face of frightened {ROSE}, buttoned up, black glasses, wide eyes, open mouth, dim dining room at night, warm lamp",
+   "seed": 7222,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, smile, young, low neckline, silver glasses, long curly hair"
+  },
+  "cshout": {
+   "prompt": "extreme close-up face of shocked angry {MARCUS}, mouth open mid shout, dim dining room at night, warm lamp",
+   "seed": 7131,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, second face, glasses, smile, logo"
+  },
+  "ccold": {
+   "prompt": "close-up of serious {MARCUS}, stern suspicious look, closed lips, dim dining room at night, warm lamp",
+   "seed": 7132,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, second face, glasses, smile, logo"
+  },
+  "drawer": {
+   "prompt": "looking down into one open wooden drawer, small open ring box holding one gold diamond ring, folded white cloth, no people",
+   "seed": 7242,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand, second ring, necklace, wall, cabinet"
+  },
+  "ring": {
+   "prompt": "macro photo of one gold ring with one round clear sparkling stone standing on black velvet, no people",
+   "seed": 7143,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand, second ring, chain"
+  },
+  "tworings": {
+   "prompt": "two identical gold rings with round clear stones side by side on black velvet, no people (made by hand from ring)",
+   "seed": 7144,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand"
+  },
+  "pawn": {
+   "prompt": "small second hand jewelry shop window at night, gold rings and watches on display trays, wet street glow, no people",
+   "seed": 7145,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, readable sign"
+  }
+ },
+ "lines": [
+  {
+   "spk": "LILY",
+   "say": "Two rings?! Which one is fake?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "tworings",
+     0
+    ],
+    [
+     "lshout",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“*TWO* RINGS?!”",
+     0
+    ],
+    [
+     "“WHICH ONE|IS *FAKE?!*”",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Mine is a copy! Somebody switched it!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rshout",
+     0
+    ],
+    [
+     "drawer",
+     0.35
+    ],
+    [
+     "ccold",
+     0.68
+    ]
+   ],
+   "text": [
+    [
+     "“*MINE* IS A COPY!”",
+     0
+    ],
+    [
+     "“SOMEBODY|*SWITCHED* IT!”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Not me! The shop said a young woman brought it in. In an orange sweater.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "cshout",
+     0
+    ],
+    [
+     "pawn",
+     0.3
+    ],
+    [
+     "ccold",
+     0.65
+    ]
+   ],
+   "text": [
+    [
+     "“*NOT ME!*”",
+     0
+    ],
+    [
+     "“THE SHOP SAID|*A YOUNG WOMAN*”",
+     0.2
+    ],
+    [
+     "“IN AN *ORANGE*|SWEATER.”",
+     0.65
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Maya. What color is your sweater?",
+   "gap": 0.25,
+   "shots": [
+    [
+     "lcold",
+     0
+    ],
+    [
+     "mnerv",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*MAYA.*”",
+     0
+    ],
+    [
+     "“WHAT COLOR IS|*YOUR SWEATER?*”",
+     0.25
+    ]
+   ],
+   "quiet": 0.25
+  },
+  {
+   "spk": "MAYA",
+   "say": "Okay! It was me! I was behind on my car!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshout",
+     0
+    ],
+    [
+     "mguilt",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“OKAY!|*IT WAS ME!*”",
+     0
+    ],
+    [
+     "“I WAS *BEHIND*|ON MY CAR!”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "They lent me four hundred dollars. I was going to get it back!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "pawn",
+     0
+    ],
+    [
+     "mguilt",
+     0.35
+    ],
+    [
+     "mnerv",
+     0.7
+    ]
+   ],
+   "text": [
+    [
+     "“THEY LENT ME|*$400*”",
+     0
+    ],
+    [
+     "“I WAS GOING TO|*GET IT BACK!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "And you put a fake in my drawer?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rshout",
+     0
+    ],
+    [
+     "drawer",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“YOU PUT *A FAKE*|IN MY DRAWER?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "So mine is real. I'm taking it to a jeweler.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ccold",
+     0
+    ],
+    [
+     "ring",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“SO *MINE IS REAL.*”",
+     0
+    ],
+    [
+     "“I'M TAKING IT|TO *A JEWELER.*”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "No! Marcus! Don't do that!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "rafraid",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*NO!* MARCUS!|DON'T!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "What is Rose hiding? Part three is on our page right now.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "ccold",
+     0
+    ],
+    [
+     "rafraid",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "WHAT IS|*ROSE* HIDING?",
+     0
+    ],
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0.4
+    ]
+   ]
+  }
+ ]
+}

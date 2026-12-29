@@ -1,0 +1,380 @@
+{
+ "id": "story_p1_two_rings",
+ "topic": "a pawned family ring, a copy in the drawer, and what the receipt says",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 1,
+  "cliff": "The ring is on Lily's finger and also in Rose's locked drawer: which one is real, and who made a copy?",
+  "next": "Maya, the one who shouted first, pawned the real one and put a copy in the drawer"
+ },
+ "cover": {
+  "text": "TAKE OFF THAT RING!",
+  "gold": "RING!",
+  "art": "mshout"
+ },
+ "loop": {
+  "stakes": "An engagement and a family ring",
+  "question": "How can the same ring be in two places?",
+  "fake": "It looks like Marcus stole it, but the ring is still in the drawer",
+  "rehook": "Then what is on Lily's finger?"
+ },
+ "novelty": {
+  "reveal": "What the receipt says decides whether you can get money back",
+  "contrast": "Everyone looks for a thief, but two people who love each other each hid money trouble",
+  "clock": "a car payment comes every month",
+  "proof": "FTC Buying Gemstones, Diamonds, and Pearls (Dec 9, 2025), CFPB Ask 849 (Nov 20, 2026), NerdWallet pawnshop loans (Jun 22, 2026); the rest is story only"
+ },
+ "drama": {
+  "secret": "Maya pawned the ring and put a copy in the drawer; Rose sold the real diamond years ago",
+  "first_line": "Take off that ring!",
+  "flip_1": "The one who shouted first, Maya, did it",
+  "flip_2": "Rose, the one who was robbed, sold the real diamond years ago for Maya's school",
+  "cliff_1": "The ring is still in the drawer, so what is on Lily's finger?",
+  "cliff_2": "Rose panics when Marcus wants a jeweler",
+  "cost": "Maya sells her guitar, the family diamond is gone for good",
+  "last_line": "Nobody in this family will ever pawn it again."
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“Take off that ring!”\n\nMarcus just proposed to Lily. His sister Maya sees the ring and panics. It looks exactly like Grandma's ring, the one their mom Rose keeps in a locked drawer. Marcus has hardly ever seen it.\n\nBuying used jewelry?\n1. Get everything the seller tells you about it on the receipt.\n2. Get the return policy in writing before you pay.\n3. Have a jeweler you choose look at it while you can still return it.\n\nTwo rings. Who did it? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #BudgetTips #HonestMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Take off that ring!”\n\nMarcus just proposed to Lily. His sister Maya sees the ring and panics. It looks exactly like Grandma's ring, the one their mom Rose keeps in a locked drawer. Marcus has hardly ever seen it.\n\nBuying used jewelry?\n1. Get everything the seller tells you about it on the receipt.\n2. Get the return policy in writing before you pay.\n3. Have a jeweler you choose look at it while you can still return it.\n\nTwo rings. Who did it? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #BudgetTips #HonestMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshout": {
+   "prompt": "extreme close-up face of furious {MAYA}, mouth open mid shout, dim dining room at night, warm lamp",
+   "seed": 7101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, smile"
+  },
+  "lshout": {
+   "prompt": "extreme close-up face of shocked {LILY}, open mouth, raised eyebrows, high neckline, dim dining room at night, warm lamp",
+   "seed": 7111,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, low neckline, two people, smile"
+  },
+  "rshout": {
+   "prompt": "extreme close-up face of angry {ROSE}, mouth open mid shout, dim dining room at night, warm lamp",
+   "seed": 7121,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, smile, young"
+  },
+  "rafraid": {
+   "prompt": "extreme close-up face of frightened {ROSE}, buttoned up, black glasses, wide eyes, open mouth, dim dining room at night, warm lamp",
+   "seed": 7222,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, smile, young, low neckline, silver glasses, long curly hair"
+  },
+  "cshout": {
+   "prompt": "extreme close-up face of shocked angry {MARCUS}, mouth open mid shout, dim dining room at night, warm lamp",
+   "seed": 7131,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, second face, glasses, smile, logo"
+  },
+  "ccold": {
+   "prompt": "close-up of serious {MARCUS}, stern suspicious look, closed lips, dim dining room at night, warm lamp",
+   "seed": 7132,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "woman, two people, second face, glasses, smile, logo"
+  },
+  "hand": {
+   "prompt": "one single hand with gold diamond ring on ring finger, resting flat on dark wooden table, purple sweater sleeve, macro photo",
+   "seed": 7241,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "man, face, two hands, second hand, extra fingers, second ring, blue stone"
+  },
+  "drawer": {
+   "prompt": "looking down into one open wooden drawer, small open ring box holding one gold diamond ring, folded white cloth, no people",
+   "seed": 7242,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand, second ring, necklace, wall, cabinet"
+  },
+  "tworings": {
+   "prompt": "two identical gold rings with round clear stones side by side on black velvet, no people (made by hand from ring)",
+   "seed": 7144,
+   "look": {
+    "fx": "embers"
+   },
+   "neg": "person, hand"
+  },
+  "pawn": {
+   "prompt": "small second hand jewelry shop window at night, gold rings and watches on display trays, wet street glow, no people",
+   "seed": 7145,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, readable sign"
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "Take off that ring!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*TAKE OFF*|THAT RING!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "My engagement ring?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "hand",
+     0
+    ],
+    [
+     "lshout",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“MY *ENGAGEMENT*|RING?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "That's my grandmother's ring! Hide it before Mom sees!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshout",
+     0
+    ],
+    [
+     "hand",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S *GRANDMA'S*|RING!”",
+     0
+    ],
+    [
+     "“HIDE IT BEFORE|*MOM SEES!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Why is she wearing my mother's ring?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rshout",
+     0
+    ],
+    [
+     "hand",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“WHY IS *SHE*|WEARING IT?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Marcus! You stole it from me!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "cshout",
+     0
+    ],
+    [
+     "rshout",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "“MARCUS!|*YOU STOLE IT!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "I bought it! Nine hundred dollars! At a pawn shop!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "cshout",
+     0
+    ],
+    [
+     "pawn",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I *BOUGHT* IT!”",
+     0
+    ],
+    [
+     "“*$900*|AT A PAWN SHOP!”",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Impossible! I locked it in my drawer!",
+   "gap": 0.12,
+   "shots": [
+    [
+     "rshout",
+     0
+    ],
+    [
+     "ccold",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“*IMPOSSIBLE!*”",
+     0
+    ],
+    [
+     "“I LOCKED IT IN|*MY DRAWER!*”",
+     0.38
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "She opens the drawer. The ring is still there.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "drawer",
+     0
+    ],
+    [
+     "rafraid",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "SHE OPENS|*THE DRAWER*",
+     0
+    ],
+    [
+     "THE RING IS|*STILL THERE*",
+     0.5
+    ]
+   ],
+   "quiet": 0.5
+  },
+  {
+   "spk": "LILY",
+   "say": "Then what is on my finger?!",
+   "gap": 0.15,
+   "shots": [
+    [
+     "lshout",
+     0
+    ],
+    [
+     "hand",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THEN WHAT'S ON|*MY FINGER?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "tworings",
+     0
+    ],
+    [
+     "drawer",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}
