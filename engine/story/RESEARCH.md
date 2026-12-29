@@ -407,3 +407,4 @@ REVIEW 2026-12-28 Stories: 3 items, approved round 1: 2, round 2: 1, Opus wrote:
 INSTAGRAM 2026-12-28: Stories 3 of 3 live (9:00, 2:00 PM, 8:00 PM published). Reels went direct (reel-ig-direct).
 TRIAL: T1 paused, nothing to publish, T0 not needed tonight.
 TRIAL OFF 2026-12-29 (8:13 AM): graph.facebook.com refused by cloud proxy (403); T1 paused, nothing waiting. D none (only test account), F no comments IG/FB, P all posts Dec 27 to 29 published or scheduled, none failed. B1 OK: Dec 29 story parts 3/2/1 scheduled on FB and TikTok (Instagram direct), Stories 9 AM, 2 PM, 8 PM scheduled on IG and FB.
+IG DIRECT 2026-12-29: 3 of 3 live, AI label ON
