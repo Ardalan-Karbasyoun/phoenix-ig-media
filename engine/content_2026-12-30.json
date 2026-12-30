@@ -1,0 +1,7 @@
+{
+ "stories": [
+  {"id":"d30_story1_question","category":"growth","tag":"QUICK PICK","tag_color":"orange","text":"Ever lent money to someone you love?","hl":["lent money"],"size":58,"sub":"Reply YES or NO."},
+  {"id":"d30_story2_tip","category":"general","tag":"WEDNESDAY TIP","tag_color":"green","text":"Before you lend money, ask: could I still pay my bills if it comes back late?","hl":["pay my bills"],"size":52,"sub":"Agree on the amount and the date, and write it down."},
+  {"id":"d30_story3_cta","category":"general","tag":"WHEN YOU'RE READY","tag_color":"orange","text":"New year, simple money habits. Start with one small step.","hl":["simple money habits"],"size":54,"sub":"Free seat at our next money class.","cta":"Comment CLASS on today's Reel","logo":true}
+ ]
+}
