@@ -426,3 +426,4 @@ REVIEW 2026-12-29 Reels: 0 items (shelf story already reviewed by the studio).
 REVIEW 2026-12-29 Stories: 3 items, approved round 1: 3, round 2: 0, round 3: 0, Opus wrote: 0
 Second check 2026-12-29: 0 fixed (Stories only). Opus noted the tip says "late" and leaves out never repaid; kept as approved.
 8:13 PM run 2026-12-29: D none (only test account), F no comments IG/FB, P all posts Dec 27 to 29 published, none failed.
+IG DIRECT 2026-12-30: 3 of 3 live, AI label ON
