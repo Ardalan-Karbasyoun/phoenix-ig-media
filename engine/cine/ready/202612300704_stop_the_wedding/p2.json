@@ -1,0 +1,364 @@
+{
+ "id": "story_p2_stop_the_wedding",
+ "topic": "an old credit card still shared with an ex, and divorce papers nobody sent",
+ "category": "debt",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 2,
+  "cliff": "Who signed for the cake, and why does Ben want to hide it?",
+  "next": "Lily's dad Sam signed; he was broke, and he never mailed the divorce papers either"
+ },
+ "cover": {
+  "text": "STOP THE WEDDING!",
+  "gold": "WEDDING!",
+  "art": "jshout"
+ },
+ "caption": "“This wedding is on my credit card!”\n\nFlowers $700, cake $500, band $1,300. That's $2,500 on an old card with two names on it: Lily's and Jay's. Lily swears it wasn't her.\n\nStill share a card with an ex?\n1. On a joint card, the company can ask either person for the full balance.\n2. Call and ask about your options. You may have to close the account to stop new charges.\n3. See a charge nobody approved? Tell the card company right away.\n\nWho signed? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #CreditCardTips #WeddingDrama #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“This wedding is on my credit card!”\n\nFlowers $700, cake $500, band $1,300. That's $2,500 on an old card with two names on it: Lily's and Jay's. Lily swears it wasn't her.\n\nStill share a card with an ex?\n1. On a joint card, the company can ask either person for the full balance.\n2. Call and ask about your options. You may have to close the account to stop new charges.\n3. See a charge nobody approved? Tell the card company right away.\n\nWho signed? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #CreditCardTips #WeddingDrama #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "jshout": {
+   "prompt": "extreme close-up face of furious {JAY}, mouth open mid shout, wedding hall, warm string lights behind",
+   "seed": 8101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, suit"
+  },
+  "jcold": {
+   "prompt": "close-up of serious {JAY}, stern stare, closed lips, wedding hall, warm string lights behind",
+   "seed": 8102,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, suit"
+  },
+  "lshout": {
+   "prompt": "extreme close-up face of shocked young woman with long dark hair and white veil wearing a high neck lace wedding dress, mouth open, wedding hall, warm string lights behind",
+   "seed": 8111,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile, low neckline"
+  },
+  "lsad": {
+   "prompt": "extreme close-up face of hurt young woman with long dark hair and white veil wearing a high neck lace wedding dress, sad eyes, lips closed, wedding hall, warm string lights behind",
+   "seed": 8111,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile, low neckline"
+  },
+  "bshout": {
+   "prompt": "extreme close-up face of shocked young man with short curly red hair and freckles wearing a dark grey suit and mustard yellow tie, mouth open, wedding hall, warm string lights behind",
+   "seed": 8121,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "bfear": {
+   "prompt": "close-up of pale frightened young man with short curly red hair and freckles wearing a dark grey suit and mustard yellow tie, wide eyes looking down, wedding hall, warm string lights behind",
+   "seed": 8122,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "page": {
+   "prompt": "one single empty white sheet of paper lying flat on dark wooden table, view from directly above, one white rose beside it, dramatic light, no people",
+   "seed": 8243,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, pen, envelope, card, printing"
+  },
+  "cake": {
+   "prompt": "tall white three tier wedding cake with roses on a table, warm string lights, close-up, no people",
+   "seed": 8144,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand"
+  },
+  "flowers": {
+   "prompt": "big arrangement of white and pink roses in a wedding hall, close-up, warm light, no people",
+   "seed": 8145,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  },
+  "band": {
+   "prompt": "drum kit, guitar and microphone on a small stage, warm string lights, no people",
+   "seed": 8146,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "This wedding is on my credit card!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jshout",
+     0
+    ],
+    [
+     "cake",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“THIS WEDDING IS|ON *MY* CARD!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "That's a lie! This wedding is paid for!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "lshout",
+     0
+    ],
+    [
+     "bfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S A *LIE!*”",
+     0
+    ],
+    [
+     "“THIS WEDDING|IS *PAID FOR!*”",
+     0.38
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "You're still my wife, Lily. Our old card. Both our names.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jcold",
+     0
+    ],
+    [
+     "lsad",
+     0.42
+    ]
+   ],
+   "text": [
+    [
+     "“YOU'RE *STILL*|MY WIFE.”",
+     0
+    ],
+    [
+     "“OUR *OLD CARD.*|BOTH OUR NAMES.”",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Flowers, seven hundred. Cake, five hundred. The band, thirteen hundred.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "flowers",
+     0
+    ],
+    [
+     "cake",
+     0.33
+    ],
+    [
+     "band",
+     0.63
+    ]
+   ],
+   "text": [
+    [
+     "“FLOWERS, *$700*”",
+     0
+    ],
+    [
+     "“CAKE, *$500*”",
+     0.33
+    ],
+    [
+     "“THE BAND, *$1,300*”",
+     0.63
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Twenty five hundred dollars! And they want it from me!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jshout",
+     0
+    ],
+    [
+     "bshout",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“*$2,500!*”",
+     0
+    ],
+    [
+     "“AND THEY WANT IT|FROM *ME!*”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "I swear, I never touched that card!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "lshout",
+     0
+    ],
+    [
+     "jcold",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“I *NEVER* TOUCHED|THAT CARD!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Here's the cake receipt. Look who signed it.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "cake",
+     0
+    ],
+    [
+     "page",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THE CAKE|*RECEIPT.*”",
+     0
+    ],
+    [
+     "“LOOK *WHO*|SIGNED IT.”",
+     0.58
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Lily. Don't read this.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "bfear",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“LILY. *DON'T*|READ THIS.”",
+     0
+    ]
+   ],
+   "quiet": 0.1
+  },
+  {
+   "spk": "LILY",
+   "say": "Ben! What did you do?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "lshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“BEN! WHAT DID|*YOU DO?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Part three is on our page right now.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "jcold",
+     0
+    ],
+    [
+     "bfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}

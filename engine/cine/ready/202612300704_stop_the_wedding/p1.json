@@ -1,0 +1,385 @@
+{
+ "id": "story_p1_stop_the_wedding",
+ "topic": "an old credit card still shared with an ex, and divorce papers nobody sent",
+ "category": "debt",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 1,
+  "cliff": "Is Lily still married, and what is in the envelope?",
+  "next": "The bill: the whole wedding is on the old card Jay and Lily share"
+ },
+ "cover": {
+  "text": "STOP THE WEDDING!",
+  "gold": "WEDDING!",
+  "art": "jshout"
+ },
+ "loop": {
+  "stakes": "A wedding about to happen",
+  "question": "Is Lily still married to Jay?",
+  "fake": "Jay looks like a jealous ex, but he came because he got the bill",
+  "rehook": "What is in the envelope?"
+ },
+ "novelty": {
+  "reveal": "A card shared with an ex can still bill both people",
+  "contrast": "People think a breakup or signed papers end shared money",
+  "clock": "a wedding is happening right now",
+  "proof": "CFPB Ask 88 (reviewed Jan 22, 2024), O.C.G.A. 19-5-12; the rest is story only"
+ },
+ "drama": {
+  "secret": "Sam was broke, put the wedding on his daughter's old joint card and never mailed the divorce papers",
+  "first_line": "Stop the wedding!",
+  "flip_1": "Jay isn't a jealous ex: the wedding is being billed to him",
+  "flip_2": "It wasn't Ben: Lily's own dad signed, and he kept them married because he liked Jay",
+  "cliff_1": "Jay hands over an envelope that is worse than the marriage",
+  "cliff_2": "The groom reads the name and tells Lily not to look",
+  "cost": "Sam sells his boat, the wedding is off for now",
+  "last_line": "Can I at least have some cake? It's on my card."
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“Stop the wedding!”\n\nLily is about to marry Ben. Then Jay walks in and says he's still her husband. They signed the divorce papers three years ago. The court never got them.\n\nSplitting up?\n1. Signing the papers isn't the last step. In Georgia, a judge has to sign the final order.\n2. Ask the court clerk for a copy of the final order and keep it.\n3. Make a list of every account that still has both names on it.\nGeneral information, not legal advice.\n\nWhat's in the envelope? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #CreditCardTips #WeddingDrama #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Stop the wedding!”\n\nLily is about to marry Ben. Then Jay walks in and says he's still her husband. They signed the divorce papers three years ago. The court never got them.\n\nSplitting up?\n1. Signing the papers isn't the last step. In Georgia, a judge has to sign the final order.\n2. Ask the court clerk for a copy of the final order and keep it.\n3. Make a list of every account that still has both names on it.\nGeneral information, not legal advice.\n\nWhat's in the envelope? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #CreditCardTips #WeddingDrama #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "jshout": {
+   "prompt": "extreme close-up face of furious {JAY}, mouth open mid shout, wedding hall, warm string lights behind",
+   "seed": 8101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, suit"
+  },
+  "jcold": {
+   "prompt": "close-up of serious {JAY}, stern stare, closed lips, wedding hall, warm string lights behind",
+   "seed": 8102,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, suit"
+  },
+  "lshout": {
+   "prompt": "extreme close-up face of shocked young woman with long dark hair and white veil wearing a high neck lace wedding dress, mouth open, wedding hall, warm string lights behind",
+   "seed": 8111,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile, low neckline"
+  },
+  "lsad": {
+   "prompt": "extreme close-up face of hurt young woman with long dark hair and white veil wearing a high neck lace wedding dress, sad eyes, lips closed, wedding hall, warm string lights behind",
+   "seed": 8111,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile, low neckline"
+  },
+  "bshout": {
+   "prompt": "extreme close-up face of shocked young man with short curly red hair and freckles wearing a dark grey suit and mustard yellow tie, mouth open, wedding hall, warm string lights behind",
+   "seed": 8121,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "bfear": {
+   "prompt": "close-up of pale frightened young man with short curly red hair and freckles wearing a dark grey suit and mustard yellow tie, wide eyes looking down, wedding hall, warm string lights behind",
+   "seed": 8122,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "sshout": {
+   "prompt": "extreme close-up face of furious middle aged man with glasses wearing a teal button up shirt and dark suit jacket, mouth open mid shout, wedding hall, warm string lights behind",
+   "seed": 8131,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile"
+  },
+  "aisle": {
+   "prompt": "wedding hall aisle with white chairs and flowers, wide open doors at the end, bright light, low angle, no people",
+   "seed": 8141,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand"
+  },
+  "envelope": {
+   "prompt": "one plain white sealed envelope on a white tablecloth, wedding flowers behind, close-up, dramatic light, no people",
+   "seed": 8142,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, stamp, pen"
+  },
+  "cake": {
+   "prompt": "tall white three tier wedding cake with roses on a table, warm string lights, close-up, no people",
+   "seed": 8144,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand"
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "Stop the wedding!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*STOP*|THE WEDDING!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Who are you?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "bshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WHO ARE *YOU?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I'm her husband!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jcold",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I'M HER|*HUSBAND!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Ex husband! We got divorced!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "lshout",
+     0
+    ],
+    [
+     "jcold",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“*EX* HUSBAND!”",
+     0
+    ],
+    [
+     "“WE GOT *DIVORCED!*”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "We signed the papers, Lily. The court never got them.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jshout",
+     0
+    ],
+    [
+     "lsad",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“WE *SIGNED*|THE PAPERS.”",
+     0
+    ],
+    [
+     "“THE COURT|*NEVER GOT THEM.*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "That's impossible! They were mailed three years ago!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "lshout",
+     0
+    ],
+    [
+     "aisle",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*IMPOSSIBLE!*”",
+     0
+    ],
+    [
+     "“MAILED|*3 YEARS* AGO!”",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "I paid for this wedding! Throw him out!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "sshout",
+     0
+    ],
+    [
+     "cake",
+     0.35
+    ],
+    [
+     "sshout",
+     0.65
+    ]
+   ],
+   "text": [
+    [
+     "“*I PAID* FOR|THIS WEDDING!”",
+     0
+    ],
+    [
+     "“THROW HIM *OUT!*”",
+     0.58
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Lily. Are you still married?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "bfear",
+     0
+    ],
+    [
+     "lsad",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“LILY. ARE YOU|*STILL MARRIED?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "It gets worse. Open this.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "jcold",
+     0
+    ],
+    [
+     "envelope",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“IT GETS *WORSE.*”",
+     0
+    ],
+    [
+     "“*OPEN* THIS.”",
+     0.55
+    ]
+   ],
+   "quiet": 0.5
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "bfear",
+     0
+    ],
+    [
+     "envelope",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}

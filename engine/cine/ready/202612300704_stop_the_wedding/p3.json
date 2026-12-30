@@ -1,0 +1,440 @@
+{
+ "id": "story_p3_stop_the_wedding",
+ "topic": "an old credit card still shared with an ex, and divorce papers nobody sent",
+ "category": "debt",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "STOP THE WEDDING!",
+  "gold": "WEDDING!",
+  "art": "jshout"
+ },
+ "caption": "“Your dad used Jay's card!”\n\nSam, Lily's dad, told everyone he was paying for the wedding. He was broke. A replacement for Lily and Jay's old shared card came to his house, and he put $2,500 on it. The divorce papers never left his desk either. Now the boat gets sold, and the card gets paid off.\n\nAfter a split:\n1. Ask to close shared cards. What's already owed on them still has to be paid.\n2. Give every bank and card company your new address.\n3. Can't afford the party? Say the real number early. A smaller wedding is still a wedding.\n\nDoes Jay get cake? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #CreditCardTips #WeddingDrama #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Your dad used Jay's card!”\n\nSam, Lily's dad, told everyone he was paying for the wedding. He was broke. A replacement for Lily and Jay's old shared card came to his house, and he put $2,500 on it. The divorce papers never left his desk either. Now the boat gets sold, and the card gets paid off.\n\nAfter a split:\n1. Ask to close shared cards. What's already owed on them still has to be paid.\n2. Give every bank and card company your new address.\n3. Can't afford the party? Say the real number early. A smaller wedding is still a wedding.\n\nDoes Jay get cake? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #CreditCardTips #WeddingDrama #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "jshout": {
+   "prompt": "extreme close-up face of furious {JAY}, mouth open mid shout, wedding hall, warm string lights behind",
+   "seed": 8101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, suit"
+  },
+  "jcold": {
+   "prompt": "close-up of serious {JAY}, stern stare, closed lips, wedding hall, warm string lights behind",
+   "seed": 8102,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, suit"
+  },
+  "jgrin": {
+   "prompt": "close-up of {JAY}, hopeful cheeky grin, raised eyebrows, wedding hall, warm string lights behind",
+   "seed": 8103,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, suit, sad"
+  },
+  "lshout": {
+   "prompt": "extreme close-up face of shocked young woman with long dark hair and white veil wearing a high neck lace wedding dress, mouth open, wedding hall, warm string lights behind",
+   "seed": 8111,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile, low neckline"
+  },
+  "lsad": {
+   "prompt": "extreme close-up face of hurt young woman with long dark hair and white veil wearing a high neck lace wedding dress, sad eyes, lips closed, wedding hall, warm string lights behind",
+   "seed": 8111,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile, low neckline"
+  },
+  "bshout": {
+   "prompt": "extreme close-up face of shocked young man with short curly red hair and freckles wearing a dark grey suit and mustard yellow tie, mouth open, wedding hall, warm string lights behind",
+   "seed": 8121,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "bfear": {
+   "prompt": "close-up of pale frightened young man with short curly red hair and freckles wearing a dark grey suit and mustard yellow tie, wide eyes looking down, wedding hall, warm string lights behind",
+   "seed": 8122,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "sshout": {
+   "prompt": "extreme close-up face of furious middle aged man with glasses wearing a teal button up shirt and dark suit jacket, mouth open mid shout, wedding hall, warm string lights behind",
+   "seed": 8131,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile"
+  },
+  "sguilt": {
+   "prompt": "extreme close-up face of sad guilty middle aged man with glasses wearing a teal button up shirt and dark suit jacket and dark patterned tie, lips closed, wedding hall, warm string lights behind",
+   "seed": 8131,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard, goatee, open mouth, open collar"
+  },
+  "cake": {
+   "prompt": "tall white three tier wedding cake with roses on a table, warm string lights, close-up, no people",
+   "seed": 8144,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand"
+  },
+  "desk": {
+   "prompt": "one thick plain manila envelope lying on an old wooden desk beside a lit desk lamp, dark room at night, close-up, no people",
+   "seed": 8247,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, pen, cardboard box, printing, stamp"
+  },
+  "boat": {
+   "prompt": "small white fishing boat on a trailer in a driveway, golden evening light, no people",
+   "seed": 8148,
+   "look": {
+    "fx": "leak dust"
+   },
+   "neg": "person, hand"
+  }
+ },
+ "lines": [
+  {
+   "spk": "BEN",
+   "say": "It wasn't me! Your dad used Jay's card!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "bshout",
+     0
+    ],
+    [
+     "sguilt",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“IT WASN'T *ME!*”",
+     0
+    ],
+    [
+     "“*YOUR DAD* USED|JAY'S CARD!”",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Dad?! You said you paid!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "lshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“DAD?! YOU SAID|*YOU PAID!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "I was broke. The bank mailed that card to my house.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "sguilt",
+     0
+    ],
+    [
+     "lsad",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“I WAS *BROKE.*”",
+     0
+    ],
+    [
+     "“THE BANK MAILED IT|TO *MY HOUSE.*”",
+     0.38
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "And the divorce papers?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jcold",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“AND THE|*DIVORCE PAPERS?*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "In my desk. I never mailed them.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "desk",
+     0
+    ],
+    [
+     "sguilt",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“IN *MY DESK.*”",
+     0
+    ],
+    [
+     "“I *NEVER*|MAILED THEM.”",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "Why, Dad?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "lsad",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*WHY,* DAD?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "I liked Jay!",
+   "gap": 0.15,
+   "shots": [
+    [
+     "sshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I *LIKED* JAY!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Splitting up? Close the cards you share.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "lsad",
+     0
+    ],
+    [
+     "jcold",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "SPLITTING UP?",
+     0
+    ],
+    [
+     "*CLOSE* THE CARDS|YOU SHARE",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "I'm selling my boat, Jay. I'll pay off that card.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "boat",
+     0
+    ],
+    [
+     "sguilt",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I'M SELLING|*MY BOAT.*”",
+     0
+    ],
+    [
+     "“I'LL PAY OFF|*THAT CARD.*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "LILY",
+   "say": "And no wedding today. First, a real divorce.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "lsad",
+     0
+    ],
+    [
+     "bfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*NO WEDDING*|TODAY.”",
+     0
+    ],
+    [
+     "“FIRST, A|*REAL DIVORCE.*”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Can I at least have some cake? It's on my card.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "jgrin",
+     0
+    ],
+    [
+     "cake",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“CAN I AT LEAST|HAVE *CAKE?*”",
+     0
+    ],
+    [
+     "“IT'S ON|*MY CARD.*”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Does Jay get cake? Comment yes or no, and follow for tomorrow's story.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "jgrin",
+     0
+    ],
+    [
+     "sguilt",
+     0.33
+    ],
+    [
+     "cake",
+     0.64
+    ]
+   ],
+   "text": [
+    [
+     "DOES JAY|GET *CAKE?*",
+     0
+    ],
+    [
+     "*COMMENT*|YES OR NO",
+     0.3
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.62
+    ]
+   ]
+  }
+ ]
+}
