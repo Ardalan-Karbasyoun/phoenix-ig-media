@@ -414,3 +414,9 @@ TRIAL: T1 paused, nothing to publish, T0 not needed tonight.
 TRIAL OFF 2026-12-29 (8:13 AM): graph.facebook.com refused by cloud proxy (403); T1 paused, nothing waiting. D none (only test account), F no comments IG/FB, P all posts Dec 27 to 29 published or scheduled, none failed. B1 OK: Dec 29 story parts 3/2/1 scheduled on FB and TikTok (Instagram direct), Stories 9 AM, 2 PM, 8 PM scheduled on IG and FB.
 IG DIRECT 2026-12-29: 3 of 3 live, AI label ON
 INSTAGRAM 2026-12-29: 3 of 3 Reels live (direct, AI label), Stories 9:00 and 14:00 published, 20:00 scheduled; Facebook Reels 3 of 3 published; no DMs or comments to answer (2:13 PM run)
+TRIAL OFF 2026-12-29 (8:13 PM): graph.facebook.com still refused by cloud proxy (403); T1 paused, nothing waiting.
+SHELF 2026-12-29: used empty_your_bag (for Dec 30), 7 left, Instagram direct, Facebook 3 of 3 scheduled, TikTok 3 of 3 scheduled. Stories 3 of 3 on Instagram and Facebook scheduled.
+REVIEW 2026-12-29 Reels: 0 items (shelf story already reviewed by the studio).
+REVIEW 2026-12-29 Stories: 3 items, approved round 1: 3, round 2: 0, round 3: 0, Opus wrote: 0
+Second check 2026-12-29: 0 fixed (Stories only). Opus noted the tip says "late" and leaves out never repaid; kept as approved.
+8:13 PM run 2026-12-29: D none (only test account), F no comments IG/FB, P all posts Dec 27 to 29 published, none failed.
