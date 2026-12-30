@@ -1,0 +1,413 @@
+{
+ "id": "story_p3_begging_online",
+ "topic": "unpaid property taxes on a paid off house, and an aunt who secretly kept a family business alive",
+ "category": "family",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "YOU'RE STEALING WITH MY FACE!",
+  "gold": "MY FACE!",
+  "art": "rshout"
+ },
+ "caption": "“That's my hot sauce! All of it!”\n\n300 bottles at $10 each. That's the $3,000 Rose should have paid in property taxes. She gave it to her bingo friends so Andre's little business would look busy. Sam's fundraiser paid the tax bill, and Andre works nights to pay every donor back. Sam still says he can't stand her.\n\nThree things to steal from this story:\n1. Tax money gets its own spot. It isn't for helping, even when helping feels good.\n2. Georgia has property tax breaks for some older homeowners. You have to apply, and the rules depend on your county, age and income.\n3. Got a small business? Count the customers who aren't family.\n\nWould you taste Andre's sauce? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“That's my hot sauce! All of it!”\n\n300 bottles at $10 each. That's the $3,000 Rose should have paid in property taxes. She gave it to her bingo friends so Andre's little business would look busy. Sam's fundraiser paid the tax bill, and Andre works nights to pay every donor back. Sam still says he can't stand her.\n\nThree things to steal from this story:\n1. Tax money gets its own spot. It isn't for helping, even when helping feels good.\n2. Georgia has property tax breaks for some older homeowners. You have to apply, and the rules depend on your county, age and income.\n3. Got a small business? Count the customers who aren't family.\n\nWould you taste Andre's sauce? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "rshout": {
+   "prompt": "extreme close-up face of furious {ROSE}, mouth open mid shout, front porch at night, warm porch light behind",
+   "seed": 9101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile"
+  },
+  "rsad": {
+   "prompt": "extreme close-up face of guilty sad {ROSE}, lips closed, eyes looking down, front porch at night, warm porch light behind",
+   "seed": 9101,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile"
+  },
+  "rgrin": {
+   "prompt": "extreme close-up face of {ROSE}, awkward sorry smile, raised eyebrows, front porch at night, warm porch light behind",
+   "seed": 9101,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, angry"
+  },
+  "ashout": {
+   "prompt": "extreme close-up face of shocked {ANDRE}, mouth open mid shout, front porch at night, warm porch light behind",
+   "seed": 9111,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "adown": {
+   "prompt": "extreme close-up face of heartbroken {ANDRE}, sad eyes, lips closed, front porch at night, warm porch light behind",
+   "seed": 9111,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "ahope": {
+   "prompt": "extreme close-up face of {ANDRE}, hopeful nervous smile, raised eyebrows, front porch at night, warm porch light behind",
+   "seed": 9111,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, sad, beard"
+  },
+  "scold": {
+   "prompt": "extreme close-up face of grumpy stern {SAM}, brown hair, black glasses, lips closed, hard stare, front porch at night, warm porch light behind",
+   "seed": 9121,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard, mustache, moustache, wire glasses, grey hair"
+  },
+  "house": {
+   "prompt": "small old brick house with a front porch and white picket fence at dusk, one lit window, no people",
+   "seed": 9132,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, sign, number"
+  },
+  "boxes": {
+   "prompt": "tall stack of plain brown cardboard boxes in the corner of a dim garage, one bare bulb, no people",
+   "seed": 9135,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, printing, label, car"
+  },
+  "bottles": {
+   "prompt": "rows of small plain glass bottles filled with bright red sauce on garage shelves, close-up, no people",
+   "seed": 9136,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, label, printing, wine"
+  },
+  "sink": {
+   "prompt": "shiny clean white kitchen sink with one small glass bottle of red sauce beside the faucet, close-up, morning light, no people",
+   "seed": 9137,
+   "look": {
+    "fx": "leak"
+   },
+   "neg": "person, hand, label, printing, dishes"
+  }
+ },
+ "lines": [
+  {
+   "spk": "ANDRE",
+   "say": "That's my hot sauce! All of it!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ashout",
+     0
+    ],
+    [
+     "bottles",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S MY|*HOT SAUCE!*”",
+     0
+    ],
+    [
+     "“*ALL* OF IT!”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Three hundred bottles. She's your only customer.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "boxes",
+     0
+    ],
+    [
+     "scold",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*300* BOTTLES.”",
+     0
+    ],
+    [
+     "“SHE'S YOUR|*ONLY CUSTOMER.*”",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "No! Those orders were from strangers!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ashout",
+     0
+    ],
+    [
+     "bottles",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“THOSE ORDERS WERE|FROM *STRANGERS!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "My bingo friends. With my money.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rsad",
+     0
+    ],
+    [
+     "boxes",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“MY *BINGO*|FRIENDS.”",
+     0
+    ],
+    [
+     "“WITH|*MY MONEY.*”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "Your tax money. Auntie, why?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "adown",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOUR *TAX* MONEY.”",
+     0
+    ],
+    [
+     "“AUNTIE, *WHY?!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "You were so happy. I couldn't stop.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rsad",
+     0
+    ],
+    [
+     "bottles",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“YOU WERE *SO HAPPY.*”",
+     0
+    ],
+    [
+     "“I COULDN'T *STOP.*”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Sam's fundraiser pays her taxes. Andre works nights to pay it back.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "house",
+     0
+    ],
+    [
+     "adown",
+     0.42
+    ]
+   ],
+   "text": [
+    [
+     "SAM'S FUNDRAISER|*PAYS HER TAXES*",
+     0
+    ],
+    [
+     "ANDRE *WORKS NIGHTS*|TO PAY IT BACK",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Next time, call the county. Ask about senior tax breaks.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "rsad",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“NEXT TIME,|*CALL THE COUNTY.*”",
+     0
+    ],
+    [
+     "“ASK ABOUT|*SENIOR* TAX BREAKS.”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "But the sauce is good, right?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ahope",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“BUT THE SAUCE|IS *GOOD,* RIGHT?”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Baby. I clean my sink with it.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "rgrin",
+     0
+    ],
+    [
+     "sink",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“BABY.”",
+     0
+    ],
+    [
+     "“I *CLEAN MY SINK*|WITH IT.”",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Would you taste it? Comment yes or no, and follow for tomorrow's story.",
+   "gap": 0.15,
+   "shots": [
+    [
+     "ahope",
+     0
+    ],
+    [
+     "sink",
+     0.35
+    ],
+    [
+     "rgrin",
+     0.65
+    ]
+   ],
+   "text": [
+    [
+     "WOULD *YOU*|TASTE IT?",
+     0
+    ],
+    [
+     "*COMMENT*|YES OR NO",
+     0.3
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.62
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "id": "story_p2_begging_online",
+ "topic": "unpaid property taxes on a paid off house, and an aunt who secretly kept a family business alive",
+ "category": "family",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 2,
+  "cliff": "What is in the garage, and where did the tax money go?",
+  "next": "300 bottles of Andre's own hot sauce: she was his only customer"
+ },
+ "cover": {
+  "text": "YOU'RE STEALING WITH MY FACE!",
+  "gold": "MY FACE!",
+  "art": "rshout"
+ },
+ "caption": "“She could lose her house, kid!”\n\nRose's house is paid off. Her property taxes aren't. She owes $3,000, and she told nobody.\n\nBehind on property taxes in Georgia?\n1. A paid off house still gets a tax bill every year. Left unpaid long enough, the county can sell the house for it.\n2. Call your county tax commissioner early and ask what you owe and how you can pay it.\n3. Tell one person you trust. It's easier to fix with two.\n\nWhat's in the garage? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“She could lose her house, kid!”\n\nRose's house is paid off. Her property taxes aren't. She owes $3,000, and she told nobody.\n\nBehind on property taxes in Georgia?\n1. A paid off house still gets a tax bill every year. Left unpaid long enough, the county can sell the house for it.\n2. Call your county tax commissioner early and ask what you owe and how you can pay it.\n3. Tell one person you trust. It's easier to fix with two.\n\nWhat's in the garage? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "rshout": {
+   "prompt": "extreme close-up face of furious {ROSE}, mouth open mid shout, front porch at night, warm porch light behind",
+   "seed": 9101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile"
+  },
+  "rshock": {
+   "prompt": "extreme close-up face of shocked {ROSE}, wide eyes, mouth open, front porch at night, warm porch light behind",
+   "seed": 9101,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile"
+  },
+  "rsad": {
+   "prompt": "extreme close-up face of guilty sad {ROSE}, lips closed, eyes looking down, front porch at night, warm porch light behind",
+   "seed": 9101,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile"
+  },
+  "ashout": {
+   "prompt": "extreme close-up face of shocked {ANDRE}, mouth open mid shout, front porch at night, warm porch light behind",
+   "seed": 9111,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "afear": {
+   "prompt": "extreme close-up face of worried {ANDRE}, lips closed, wide eyes, front porch at night, warm porch light behind",
+   "seed": 9111,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "adown": {
+   "prompt": "extreme close-up face of heartbroken {ANDRE}, sad eyes, lips closed, front porch at night, warm porch light behind",
+   "seed": 9111,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "sshout": {
+   "prompt": "extreme close-up face of angry {SAM}, brown hair, black glasses, mouth open mid shout, front porch at night, warm porch light behind",
+   "seed": 9121,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard, mustache, moustache, wire glasses, grey hair"
+  },
+  "scold": {
+   "prompt": "extreme close-up face of grumpy stern {SAM}, brown hair, black glasses, lips closed, hard stare, front porch at night, warm porch light behind",
+   "seed": 9121,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard, mustache, moustache, wire glasses, grey hair"
+  },
+  "house": {
+   "prompt": "small old brick house with a front porch and white picket fence at dusk, one lit window, no people",
+   "seed": 9132,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, sign, number"
+  },
+  "letters": {
+   "prompt": "pile of plain white envelopes spilling out of an open wooden drawer, warm lamp, dark room, close-up, no people",
+   "seed": 9133,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, stamp, address, printing"
+  },
+  "gdoor": {
+   "prompt": "closed white garage door of a small brick house at night, one bright lamp above it, low angle, no people",
+   "seed": 9134,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, car, sign"
+  }
+ },
+ "lines": [
+  {
+   "spk": "SAM",
+   "say": "She could lose her house, kid!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "sshout",
+     0
+    ],
+    [
+     "house",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“SHE COULD *LOSE*|HER HOUSE, KID!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "That's a lie! It's paid off!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ashout",
+     0
+    ],
+    [
+     "rsad",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S A *LIE!*”",
+     0
+    ],
+    [
+     "“IT'S *PAID OFF!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "The house is. The taxes aren't. Three thousand dollars!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "letters",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“THE HOUSE IS.|THE *TAXES* AREN'T.”",
+     0
+    ],
+    [
+     "“*$3,000!*”",
+     0.58
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "You read my mail?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU READ|*MY MAIL?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "You left it on my porch! They could sell your house for this!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "sshout",
+     0
+    ],
+    [
+     "rsad",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“YOU LEFT IT|*ON MY PORCH!*”",
+     0
+    ],
+    [
+     "“THEY *COULD SELL*|YOUR HOUSE!”",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "Auntie. You showed me that tax money. Where did it go?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "afear",
+     0
+    ],
+    [
+     "rsad",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“YOU *SHOWED ME*|THAT TAX MONEY.”",
+     0
+    ],
+    [
+     "“WHERE DID|*IT GO?*”",
+     0.62
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "I can't tell you, baby. Anybody but you.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rshock",
+     0
+    ],
+    [
+     "adown",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I CAN'T TELL YOU.”",
+     0
+    ],
+    [
+     "“ANYBODY|*BUT YOU.*”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Then look in her garage.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "gdoor",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“LOOK IN|HER *GARAGE.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "No! Andre! Don't open that door!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rshout",
+     0
+    ],
+    [
+     "afear",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“*DON'T OPEN*|THAT DOOR!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "He opens it. Part three is on our page right now.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "gdoor",
+     0
+    ],
+    [
+     "ashout",
+     0.3
+    ],
+    [
+     "rshock",
+     0.65
+    ]
+   ],
+   "text": [
+    [
+     "HE *OPENS* IT.",
+     0
+    ],
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0.35
+    ]
+   ],
+   "quiet": 0.02
+  }
+ ]
+}

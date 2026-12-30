@@ -6,4 +6,5 @@ Any note from Ardalan about a story here wins over the draft.
 
 (Empty since Dec 28, 2026: write a new one, STUDIO.md step 3. Not a scam call, two_marcuses posts about Dec 31. Not about rent and not led by Andre, wrong_chris posts about Jan 1.
 Not led by Maya and not about a missing or secretly sold object, two_rings posts about Jan 2. Not a wedding, a divorce or a shared card, and not led by Jay, Lily or Sam, stop_the_wedding posts about Jan 3.
-Better next: Ben, Rose, Andre or Marcus in the lead, and nobody's own parent as the one who did it.)
+Not led by Rose, Andre or Sam, not a house, taxes, a fundraiser or "I spent it on you", begging_online posts about Jan 4.
+Better next: Ben, Marcus or Maya in the lead, nobody's own parent as the one who did it, and a secret that is not a sacrifice for family.)

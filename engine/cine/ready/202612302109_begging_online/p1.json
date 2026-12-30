@@ -1,0 +1,376 @@
+{
+ "id": "story_p1_begging_online",
+ "topic": "unpaid property taxes on a paid off house, and an aunt who secretly kept a family business alive",
+ "category": "family",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 1,
+  "cliff": "Rose is the one lying: what is she hiding from Andre?",
+  "next": "She owes $3,000 in property taxes and could lose the house"
+ },
+ "cover": {
+  "text": "YOU'RE STEALING WITH MY FACE!",
+  "gold": "MY FACE!",
+  "art": "rshout"
+ },
+ "loop": {
+  "stakes": "Rose's face is on a fundraiser she never made",
+  "question": "Who made it and why?",
+  "fake": "The mean neighbor looks like a thief, but the page is true",
+  "rehook": "Who's lying, Rose or Sam?"
+ },
+ "novelty": {
+  "reveal": "A paid off house can still be lost over property taxes",
+  "contrast": "People think a paid off house can't be taken",
+  "clock": "past due notice already came",
+  "proof": "Georgia DOR homestead exemptions (2025 figures), FTC crowdfunding (Sep 2025), DeKalb tax sales page; the rest is story only"
+ },
+ "drama": {
+  "secret": "Rose spent her tax money secretly buying her nephew's hot sauce through her bingo friends",
+  "first_line": "Auntie! Why are you begging online?!",
+  "flip_1": "The hated neighbor isn't stealing: the page is true and Rose is the one lying",
+  "flip_2": "Andre, who demands to know where the money went, is where it went",
+  "cliff_1": "Sam says Rose is the liar and gives her one chance to tell",
+  "cliff_2": "Rose begs Andre not to open the garage, and he opens it",
+  "cost": "Andre works nights to pay the donors back",
+  "last_line": "Baby. I clean my sink with it."
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“Auntie! Why are you begging online?!”\n\nSomeone put Rose's face on a fundraiser. “Help Rose save her house.” It already has $3,000, and she never asked for a dollar. The money goes to Sam, the neighbor who can't stand her.\n\nSee a fundraiser for someone you know?\n1. Call that person before you give. Ask if it's real.\n2. Check who started it and who gets the money.\n3. Something's off? Report it to the site first.\n\nSo who's lying, Rose or Sam? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Auntie! Why are you begging online?!”\n\nSomeone put Rose's face on a fundraiser. “Help Rose save her house.” It already has $3,000, and she never asked for a dollar. The money goes to Sam, the neighbor who can't stand her.\n\nSee a fundraiser for someone you know?\n1. Call that person before you give. Ask if it's real.\n2. Check who started it and who gets the money.\n3. Something's off? Report it to the site first.\n\nSo who's lying, Rose or Sam? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "rshout": {
+   "prompt": "extreme close-up face of furious {ROSE}, mouth open mid shout, front porch at night, warm porch light behind",
+   "seed": 9101,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile"
+  },
+  "rshock": {
+   "prompt": "extreme close-up face of shocked {ROSE}, wide eyes, mouth open, front porch at night, warm porch light behind",
+   "seed": 9101,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile"
+  },
+  "rsad": {
+   "prompt": "extreme close-up face of guilty sad {ROSE}, lips closed, eyes looking down, front porch at night, warm porch light behind",
+   "seed": 9101,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, man, smile"
+  },
+  "ashout": {
+   "prompt": "extreme close-up face of shocked {ANDRE}, mouth open mid shout, front porch at night, warm porch light behind",
+   "seed": 9111,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "afear": {
+   "prompt": "extreme close-up face of worried {ANDRE}, lips closed, wide eyes, front porch at night, warm porch light behind",
+   "seed": 9111,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard"
+  },
+  "sshout": {
+   "prompt": "extreme close-up face of angry {SAM}, brown hair, black glasses, mouth open mid shout, front porch at night, warm porch light behind",
+   "seed": 9121,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard, mustache, moustache, wire glasses, grey hair"
+  },
+  "scold": {
+   "prompt": "extreme close-up face of grumpy stern {SAM}, brown hair, black glasses, lips closed, hard stare, front porch at night, warm porch light behind",
+   "seed": 9121,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, smile, beard, mustache, moustache, wire glasses, grey hair"
+  },
+  "phone": {
+   "prompt": "close-up of one black smartphone lying on a dark wooden table, night. The fundraiser page on its screen was added by hand",
+   "seed": 9231,
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "neg": "person, hand"
+  },
+  "house": {
+   "prompt": "small old brick house with a front porch and white picket fence at dusk, one lit window, no people",
+   "seed": 9132,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, sign, number"
+  }
+ },
+ "lines": [
+  {
+   "spk": "ANDRE",
+   "say": "Auntie! Why are you begging online?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ashout",
+     0
+    ],
+    [
+     "phone",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“AUNTIE! WHY ARE YOU|*BEGGING* ONLINE?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Begging?! I never asked for a dollar!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rshock",
+     0
+    ],
+    [
+     "afear",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“*BEGGING?!*”",
+     0
+    ],
+    [
+     "“I NEVER ASKED|FOR *A DOLLAR!*”",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "It's your face! Help Rose save her house!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "phone",
+     0
+    ],
+    [
+     "house",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“IT'S *YOUR FACE!*”",
+     0
+    ],
+    [
+     "“HELP ROSE|*SAVE HER HOUSE!*”",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "My house is paid off! Who did this?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rshout",
+     0
+    ],
+    [
+     "afear",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“MY HOUSE IS|*PAID OFF!*”",
+     0
+    ],
+    [
+     "“*WHO* DID THIS?!”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "ANDRE",
+   "say": "It already has three thousand dollars! And it all goes to Sam!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "phone",
+     0
+    ],
+    [
+     "ashout",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“IT ALREADY HAS|*$3,000!*”",
+     0
+    ],
+    [
+     "“AND IT ALL|GOES TO *SAM!*”",
+     0.58
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Sam next door?! That man hates me!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rshock",
+     0
+    ],
+    [
+     "scold",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“SAM|NEXT DOOR?!”",
+     0
+    ],
+    [
+     "“THAT MAN|*HATES ME!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "ROSE",
+   "say": "Sam! You're stealing with my face!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "rshout",
+     0
+    ],
+    [
+     "scold",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“YOU'RE STEALING|WITH *MY FACE!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "I'm not the one lying, Rose. Tell him. Or I will.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "sshout",
+     0
+    ],
+    [
+     "rsad",
+     0.4
+    ],
+    [
+     "scold",
+     0.7
+    ]
+   ],
+   "text": [
+    [
+     "“I'M NOT THE ONE|*LYING,* ROSE.”",
+     0
+    ],
+    [
+     "“TELL HIM.|*OR I WILL.*”",
+     0.58
+    ]
+   ],
+   "quiet": 0.55
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "afear",
+     0
+    ],
+    [
+     "rsad",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}
