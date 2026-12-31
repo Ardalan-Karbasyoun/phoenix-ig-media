@@ -443,3 +443,4 @@ REVIEW 2026-12-30 Stories: 3 items, approved round 1: 2, round 2: 1, round 3: 0,
 Second check 2026-12-30: 1 fixed (tip line clarified), Stories only.
 TRIAL OFF 2026-12-30 (8:13 PM): graph.facebook.com refused by cloud proxy (403); T1 paused, nothing waiting.
 8:13 PM run 2026-12-30: D none (only test account), F no comments IG/FB, P all posts Dec 29 to 30 published, none failed. Dec 31 PROVE IT: 12 of 12 posts scheduled in GoHighLevel (FB 3 reels, TikTok 3 reels, Stories 3 IG + 3 FB). Instagram Reels go direct (12:10, 12:20, 12:30 PM).
+IG DIRECT 2026-12-31: 3 of 3 live, AI label ON
