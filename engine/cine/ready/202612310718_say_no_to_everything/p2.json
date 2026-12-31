@@ -1,0 +1,377 @@
+{
+ "id": "story_p2_say_no_to_everything",
+ "topic": "a raise turned down from her own phone, and a worker who never asked for one",
+ "category": "income",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 2,
+  "cliff": "What is Maya hiding, and why did Ben have her phone?",
+  "next": "She called in sick and was at a water park"
+ },
+ "cover": {
+  "text": "YOU MAKE MORE THAN ME?!",
+  "gold": "MORE",
+  "art": "mshout"
+ },
+ "caption": "“Here's your text. No thanks. Leave me alone.”\n\nSomeone turned down Maya's raise from her own phone. $3 more an hour, 40 hours a week, for 8 weeks. That's $960 before taxes.\n\nThree small habits that protect your pay:\n1. Put a lock on your phone, and don't let anyone answer work messages for you.\n2. See a raise as a yearly number. $3 an hour, full time, is about $6,240 a year before taxes.\n3. Big news about your job? Ask for it in person, then get it in writing.\n\nWhat is Maya hiding? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayRaise #WorkStory #MoneyTips #Coworkers #Paycheck #AskForARaise #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Here's your text. No thanks. Leave me alone.”\n\nSomeone turned down Maya's raise from her own phone. $3 more an hour, 40 hours a week, for 8 weeks. That's $960 before taxes.\n\nThree small habits that protect your pay:\n1. Put a lock on your phone, and don't let anyone answer work messages for you.\n2. See a raise as a yearly number. $3 an hour, full time, is about $6,240 a year before taxes.\n3. Big news about your job? Ask for it in person, then get it in writing.\n\nWhat is Maya hiding? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayRaise #WorkStory #MoneyTips #Coworkers #Paycheck #AskForARaise #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshout": {
+   "prompt": "extreme close-up face of screaming with rage, angry frown, bared teeth, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, mouth wide open, busy diner kitchen, warm lamps behind",
+   "seed": 9501,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, white woman, low neckline"
+  },
+  "mshock": {
+   "prompt": "extreme close-up face of shocked, wide eyes, mouth open, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, busy diner kitchen, warm lamps behind",
+   "seed": 9501,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, white woman, low neckline"
+  },
+  "mnerv": {
+   "prompt": "extreme close-up face of caught lying, panicked grimace, clenched teeth, wide eyes looking sideways, {MAYA}, hunched, busy diner kitchen, warm lamps behind",
+   "seed": 9501,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face"
+  },
+  "bshout": {
+   "prompt": "extreme close-up face of panicked {BEN}, mouth open mid shout, busy diner kitchen, warm lamps behind",
+   "seed": 9511,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, hat"
+  },
+  "bfear": {
+   "prompt": "extreme close-up face of scared {BEN}, wide eyes, tight lips, busy diner kitchen, warm lamps behind",
+   "seed": 9511,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, hat"
+  },
+  "scold": {
+   "prompt": "extreme close-up face of stern suspicious {SAM}, brown hair, black glasses, lips closed, hard stare, busy diner kitchen, warm lamps behind",
+   "seed": 9121,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair"
+  },
+  "slip": {
+   "prompt": "one blank white sheet of paper lying on a steel kitchen counter, warm lamp, close-up from above, no people",
+   "seed": 9521,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  },
+  "phone": {
+   "prompt": "one black smartphone lying flat on a steel kitchen counter, blank dark screen, warm lamp, close-up from above, no people",
+   "seed": 9522,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "I never said no to that raise! Somebody's lying!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshout",
+     0
+    ],
+    [
+     "scold",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I *NEVER* SAID NO|TO THAT RAISE!”",
+     0
+    ],
+    [
+     "“SOMEBODY'S|*LYING!*”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Here's your text. No thanks. Leave me alone.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "phone",
+     0
+    ],
+    [
+     "scold",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“HERE'S *YOUR TEXT.*”",
+     0
+    ],
+    [
+     "“NO THANKS.|*LEAVE ME ALONE.*”",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "That's my number. But I didn't write that!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshock",
+     0
+    ],
+    [
+     "phone",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S MY NUMBER.”",
+     0
+    ],
+    [
+     "“BUT I DIDN'T|*WRITE THAT!*”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "That was eight weeks ago.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*8 WEEKS* AGO.”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Eight weeks?! That's nine hundred sixty dollars!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshout",
+     0
+    ],
+    [
+     "slip",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“$3 x 40 HOURS|x *8 WEEKS?!*”",
+     0
+    ],
+    [
+     "“THAT'S *$960!*”",
+     0.4
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Wait. Ben. You had my phone that day.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mnerv",
+     0
+    ],
+    [
+     "bfear",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“WAIT. *BEN.*”",
+     0
+    ],
+    [
+     "“YOU HAD|*MY PHONE* THAT DAY.”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Okay! I sent it! Then I deleted it!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "bshout",
+     0
+    ],
+    [
+     "phone",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“OKAY!|*I SENT IT!*”",
+     0
+    ],
+    [
+     "“THEN I|*DELETED IT!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "You stole my job!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU *STOLE*|MY JOB!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Then tell him why I had your phone, Maya.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "bshout",
+     0
+    ],
+    [
+     "scold",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THEN *TELL HIM*”",
+     0
+    ],
+    [
+     "“*WHY* I HAD|YOUR PHONE.”",
+     0.32
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Ben. Don't you dare.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mnerv",
+     0
+    ],
+    [
+     "scold",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“DON'T|*YOU DARE.*”",
+     0
+    ]
+   ],
+   "quiet": 0.02
+  },
+  {
+   "spk": "N",
+   "say": "What is Maya hiding? Part three is on our page right now.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "bfear",
+     0
+    ],
+    [
+     "scold",
+     0.35
+    ],
+    [
+     "mshock",
+     0.68
+    ]
+   ],
+   "text": [
+    [
+     "WHAT IS|*MAYA* HIDING?",
+     0
+    ],
+    [
+     "*PART 3* IS ON|OUR PAGE NOW",
+     0.42
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "id": "story_p1_say_no_to_everything",
+ "topic": "a raise turned down from her own phone, and a worker who never asked for one",
+ "category": "income",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 1,
+  "cliff": "Who turned down Maya's raise in writing?",
+  "next": "Ben sent the no from Maya's own phone"
+ },
+ "cover": {
+  "text": "YOU MAKE MORE THAN ME?!",
+  "gold": "MORE",
+  "art": "mshout"
+ },
+ "loop": {
+  "stakes": "Maya trained Ben and he makes $3 an hour more",
+  "question": "Why does he make more, and what did he do?",
+  "fake": "The boss looks unfair, but he offered Maya the job first and she said no in writing",
+  "rehook": "Then who said no?"
+ },
+ "novelty": {
+  "reveal": "Most private sector workers may talk about pay with each other",
+  "contrast": "People think comparing pay is against the rules",
+  "clock": "payday, she just saw his pay slip",
+  "proof": "NLRB, Your Right to Discuss Wages; the rest is story only"
+ },
+ "drama": {
+  "secret": "Maya called in sick, went to a water park, and told Ben to answer no to every text from Sam",
+  "first_line": "Ben! You make more than me?!",
+  "flip_1": "Sam looks like the liar, but he was fair: the no came from Maya's own phone, and Ben sent it",
+  "flip_2": "Ben did what Maya told him to; she was the one lying to Sam",
+  "cliff_1": "Sam says Maya turned the job down in writing",
+  "cliff_2": "Ben dares Maya to say why he had her phone",
+  "cost": "Ben loses the better pay, Maya's $960 is gone for good and she's caught",
+  "last_line": "I was sick that day too."
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“Ben! You make more than me?!”\n\nMaya trained Ben. She makes $18 an hour. Three months in, he makes $21. And he begs her not to ask the boss why.\n\nFound out a coworker makes more?\n1. Breathe first. Find out if it's the same job, the same hours and the same shift.\n2. Most private company workers in the U.S. have a legal right to talk about pay with each other. Supervisors and some other jobs aren't covered.\n3. Ask your boss one calm question: “What would it take for me to earn that?”\n\nWho's lying? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayRaise #WorkStory #MoneyTips #Coworkers #Paycheck #AskForARaise #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Ben! You make more than me?!”\n\nMaya trained Ben. She makes $18 an hour. Three months in, he makes $21. And he begs her not to ask the boss why.\n\nFound out a coworker makes more?\n1. Breathe first. Find out if it's the same job, the same hours and the same shift.\n2. Most private company workers in the U.S. have a legal right to talk about pay with each other. Supervisors and some other jobs aren't covered.\n3. Ask your boss one calm question: “What would it take for me to earn that?”\n\nWho's lying? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayRaise #WorkStory #MoneyTips #Coworkers #Paycheck #AskForARaise #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshout": {
+   "prompt": "extreme close-up face of screaming with rage, angry frown, bared teeth, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, mouth wide open, busy diner kitchen, warm lamps behind",
+   "seed": 9501,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, white woman, low neckline"
+  },
+  "mshock": {
+   "prompt": "extreme close-up face of shocked, wide eyes, mouth open, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, busy diner kitchen, warm lamps behind",
+   "seed": 9501,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, white woman, low neckline"
+  },
+  "bshout": {
+   "prompt": "extreme close-up face of panicked {BEN}, mouth open mid shout, busy diner kitchen, warm lamps behind",
+   "seed": 9511,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, hat"
+  },
+  "bfear": {
+   "prompt": "extreme close-up face of scared {BEN}, wide eyes, tight lips, busy diner kitchen, warm lamps behind",
+   "seed": 9511,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, hat"
+  },
+  "scold": {
+   "prompt": "extreme close-up face of stern suspicious {SAM}, brown hair, black glasses, lips closed, hard stare, busy diner kitchen, warm lamps behind",
+   "seed": 9121,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair"
+  },
+  "slip": {
+   "prompt": "one blank white sheet of paper lying on a steel kitchen counter, warm lamp, close-up from above, no people",
+   "seed": 9521,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  },
+  "phone": {
+   "prompt": "one black smartphone lying flat on a steel kitchen counter, blank dark screen, warm lamp, close-up from above, no people",
+   "seed": 9522,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  },
+  "kitchen": {
+   "prompt": "empty diner kitchen late at night, steel counters, stacks of dirty plates, one warm lamp, low angle, no people",
+   "seed": 9523,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, sign"
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "Ben! You make more than me?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshout",
+     0
+    ],
+    [
+     "slip",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“BEN! YOU MAKE|*MORE THAN ME?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Give me that! That's my pay slip!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "bshout",
+     0
+    ],
+    [
+     "mshock",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“GIVE ME *THAT!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Twenty one an hour?! I trained you! I make eighteen!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "slip",
+     0
+    ],
+    [
+     "mshout",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“*$21* AN HOUR?!”",
+     0
+    ],
+    [
+     "“I *TRAINED* YOU!|I MAKE *$18!*”",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Maya, please. Don't ask Sam about this.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "bfear",
+     0
+    ],
+    [
+     "mshock",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“MAYA, *PLEASE.*”",
+     0
+    ],
+    [
+     "“DON'T *ASK SAM*|ABOUT THIS.”",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Why? What's Sam hiding?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WHAT'S SAM|*HIDING?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Sam! Six years I've worked here! He's been here three months!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "mshout",
+     0.25
+    ],
+    [
+     "bfear",
+     0.65
+    ]
+   ],
+   "text": [
+    [
+     "“*SIX YEARS* I'VE|WORKED HERE!”",
+     0
+    ],
+    [
+     "“HE'S BEEN HERE|*3 MONTHS!*”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "He runs the night shift now. It pays three dollars more.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "kitchen",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“HE RUNS THE|*NIGHT SHIFT* NOW.”",
+     0
+    ],
+    [
+     "“IT PAYS|*$3 MORE.*”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "You never offered it to me!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshout",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU *NEVER*|OFFERED IT TO ME!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "I offered it to you first. You said no. In writing.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "phone",
+     0.42
+    ],
+    [
+     "mshock",
+     0.7
+    ]
+   ],
+   "text": [
+    [
+     "“I OFFERED IT|TO *YOU FIRST.*”",
+     0
+    ],
+    [
+     "“YOU SAID *NO.*|IN WRITING.”",
+     0.45
+    ]
+   ],
+   "quiet": 0.42
+  },
+  {
+   "spk": "N",
+   "say": "Part two is on our page right now.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "mshock",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* IS ON|OUR PAGE NOW",
+     0
+    ]
+   ]
+  }
+ ]
+}

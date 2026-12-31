@@ -1,0 +1,487 @@
+{
+ "id": "story_p3_say_no_to_everything",
+ "topic": "a raise turned down from her own phone, and a worker who never asked for one",
+ "category": "income",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "YOU MAKE MORE THAN ME?!",
+  "gold": "MORE",
+  "art": "mshout"
+ },
+ "caption": "“She wasn't sick! She was at a water park!”\n\nMaya told Ben to say no if Sam texted. He said no to her raise. She gets the job now, but the $960 is gone. In six years, she had never asked for a raise.\n\nWant to ask for one?\n1. Write down three things you do now that you didn't do when you started.\n2. Pick one number and say it out loud. “I'd like to go from $18 to $21.”\n3. If it's a no, ask what would make it a yes, and when you can talk again.\n\nA yes isn't promised. But your boss may not know you want it.\n\nWho was worst? Comment Maya, Ben or Sam, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayRaise #WorkStory #MoneyTips #Coworkers #Paycheck #AskForARaise #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“She wasn't sick! She was at a water park!”\n\nMaya told Ben to say no if Sam texted. He said no to her raise. She gets the job now, but the $960 is gone. In six years, she had never asked for a raise.\n\nWant to ask for one?\n1. Write down three things you do now that you didn't do when you started.\n2. Pick one number and say it out loud. “I'd like to go from $18 to $21.”\n3. If it's a no, ask what would make it a yes, and when you can talk again.\n\nA yes isn't promised. But your boss may not know you want it.\n\nWho was worst? Comment Maya, Ben or Sam, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayRaise #WorkStory #MoneyTips #Coworkers #Paycheck #AskForARaise #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshout": {
+   "prompt": "extreme close-up face of screaming with rage, angry frown, bared teeth, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, mouth wide open, busy diner kitchen, warm lamps behind",
+   "seed": 9501,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, white woman, low neckline"
+  },
+  "mshock": {
+   "prompt": "extreme close-up face of shocked, wide eyes, mouth open, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, busy diner kitchen, warm lamps behind",
+   "seed": 9501,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, white woman, low neckline"
+  },
+  "mnerv": {
+   "prompt": "extreme close-up face of caught lying, panicked grimace, clenched teeth, wide eyes looking sideways, {MAYA}, hunched, busy diner kitchen, warm lamps behind",
+   "seed": 9501,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face"
+  },
+  "mhope": {
+   "prompt": "extreme close-up face of big embarrassed toothy smile, raised eyebrows, {MAYA}, sorry look, busy diner kitchen, warm lamps behind",
+   "seed": 9501,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face"
+  },
+  "bshout": {
+   "prompt": "extreme close-up face of panicked {BEN}, mouth open mid shout, busy diner kitchen, warm lamps behind",
+   "seed": 9511,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, hat"
+  },
+  "bfear": {
+   "prompt": "extreme close-up face of scared {BEN}, wide eyes, tight lips, busy diner kitchen, warm lamps behind",
+   "seed": 9511,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, hat"
+  },
+  "bsad": {
+   "prompt": "extreme close-up face of guilty sad {BEN}, lips closed, eyes looking down, busy diner kitchen, warm lamps behind",
+   "seed": 9511,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, hat"
+  },
+  "sshout": {
+   "prompt": "extreme close-up face of angry {SAM}, brown hair, black glasses, mouth open mid shout, busy diner kitchen, warm lamps behind",
+   "seed": 9121,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair"
+  },
+  "scold": {
+   "prompt": "extreme close-up face of stern suspicious {SAM}, brown hair, black glasses, lips closed, hard stare, busy diner kitchen, warm lamps behind",
+   "seed": 9121,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair"
+  },
+  "sshy": {
+   "prompt": "extreme close-up face of big embarrassed toothy grin, raised eyebrows, {SAM}, brown hair, black glasses, sheepish, busy diner kitchen, warm lamps behind",
+   "seed": 9121,
+   "look": {
+    "fx": "leak dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair"
+  },
+  "slip": {
+   "prompt": "one blank white sheet of paper lying on a steel kitchen counter, warm lamp, close-up from above, no people",
+   "seed": 9521,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  },
+  "phone": {
+   "prompt": "one black smartphone lying flat on a steel kitchen counter, blank dark screen, warm lamp, close-up from above, no people",
+   "seed": 9522,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  },
+  "kitchen": {
+   "prompt": "empty diner kitchen late at night, steel counters, stacks of dirty plates, one warm lamp, low angle, no people",
+   "seed": 9523,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, sign"
+  },
+  "slide": {
+   "prompt": "giant twisting blue tube water slide with two tiny far away riders, water rushing down, inside an indoor water park, low angle",
+   "seed": 9534,
+   "look": {
+    "fx": "leak"
+   },
+   "neg": "person, people, rider, hand, sign"
+  },
+  "mslide": {
+   "prompt": "extreme close-up face of screaming with joy, wet face, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange life vest, splashing water, blue water slide behind",
+   "seed": 9501,
+   "look": {
+    "fx": "shake",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "man, two people, second face, white woman, low neckline, bare shoulders, braids, swimsuit, trees"
+  }
+ },
+ "lines": [
+  {
+   "spk": "BEN",
+   "say": "She wasn't sick! She was at a water park!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "bshout",
+     0
+    ],
+    [
+     "slide",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“SHE *WASN'T SICK!*”",
+     0
+    ],
+    [
+     "“SHE WAS AT A|*WATER PARK!*”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Maya! You called in sick!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "sshout",
+     0
+    ],
+    [
+     "mnerv",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“MAYA! YOU CALLED|*IN SICK!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "One day off in six years! My phone couldn't get wet!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshock",
+     0
+    ],
+    [
+     "mslide",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*ONE DAY OFF*|IN 6 YEARS!”",
+     0
+    ],
+    [
+     "“MY PHONE|COULDN'T *GET WET!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "So I kept it. She said, if Sam texts, say no!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "bshout",
+     0
+    ],
+    [
+     "phone",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“SHE SAID,|IF *SAM TEXTS*...”",
+     0
+    ],
+    [
+     "“*SAY NO!*”",
+     0.7
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Not to a raise! Why didn't you tell me?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshout",
+     0
+    ],
+    [
+     "bfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“NOT TO|*A RAISE!*”",
+     0
+    ],
+    [
+     "“WHY DIDN'T|YOU *TELL ME?!*”",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "I was going to. Then he gave the job to me.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "bsad",
+     0
+    ],
+    [
+     "slip",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I WAS|*GOING TO.*”",
+     0
+    ],
+    [
+     "“THEN HE GAVE|THE JOB *TO ME.*”",
+     0.38
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Ben gives her the job. Nine sixty in pay is gone.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "bsad",
+     0
+    ],
+    [
+     "kitchen",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "BEN GIVES|*HER THE JOB*",
+     0
+    ],
+    [
+     "*$960* IN PAY|IS GONE",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Six years, Maya. You never asked me for a raise.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "mnerv",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“SIX YEARS, MAYA.”",
+     0
+    ],
+    [
+     "“YOU *NEVER ASKED*|FOR A RAISE.”",
+     0.42
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Wait. That was you, screaming on the big slide?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "mslide",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“WAIT.|THAT WAS *YOU?*”",
+     0
+    ],
+    [
+     "“*SCREAMING* ON|THE BIG SLIDE?”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "How do you know?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshock",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“HOW DO|*YOU KNOW?*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "I was sick that day too.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "sshy",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“I WAS *SICK*|THAT DAY TOO.”",
+     0
+    ]
+   ],
+   "quiet": 0.02
+  },
+  {
+   "spk": "N",
+   "say": "Who was worst? Comment Maya, Ben or Sam, and follow for tomorrow's story.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "mhope",
+     0
+    ],
+    [
+     "bsad",
+     0.3
+    ],
+    [
+     "sshy",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "*WHO* WAS|WORST?",
+     0
+    ],
+    [
+     "*COMMENT* MAYA,|BEN OR SAM",
+     0.22
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.62
+    ]
+   ]
+  }
+ ]
+}
