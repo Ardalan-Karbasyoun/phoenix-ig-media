@@ -1,6 +1,6 @@
 # Cinematic story Reels (Ardalan approved Dec 22, 2026: "I like the video, the new sound too. You can go ahead and post those.")
 
-One story a day, told in 3 Reels. Parts 1 and 2 stop on a cliffhanger that the next part answers. Pictures that look like real photos, drawn for
+One story told in 3 Reels, one part a day from Jan 4, 2027 (GROWTH.md rule 28), led by Jay and Maya (rule 29). Parts 1 and 2 stop on a cliffhanger that the next day's part answers. Pictures that look like real photos, drawn for
 free on this machine, camera moves in depth, rain and light, character voices, light suspense music. Full example, all 3 parts:
 examples/run_it_again_part1.json to part3.json (posted Dec 24, never post it again).
 
@@ -51,7 +51,7 @@ python3 engine/cine/cine.py P1.json media/DATE/ID_tiktok.mp4 --tiktok   # also p
 ## Spec
 ```
 { "id": "d25_story_p1_slug", "topic", "category", "hook_style", "hook_id" (HOOKS.md),
-  "series": {"part": 1, "cliff": "the question left open", "next": "how part 2 answers it"},
+  "series": {"part": 1, "ending": "tomorrow", "cliff": "the question left open", "next": "how part 2 answers it"},
   "cover": {"text": "3 to 6 words, ALL CAPS", "gold": "the number or twist", "art": "a picture with one big face"},   same in all 3 parts
   "caption", "caption_fb",
   "art": {"name": {"prompt": "close-up of {JAY} ...", "seed": 501, "look": {"fx": "rain", "focus": [0.5, 0.3], "face": true}}},

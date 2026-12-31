@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Posts a realistic ("photo") story's 3 Reels straight to Instagram with Instagram's own AI label on. GoHighLevel can't set that label.
+"""Posts a realistic ("photo") story's Reels of the day straight to Instagram with Instagram's own AI label on. GoHighLevel can't set that label.
 Ardalan chose this on Dec 26, 2026. The machine adds the Instagram sign-in to graph.facebook.com by itself: never print, ask for or store a token.
 
 python3 engine/cine/ig_direct.py check DATE    # what is and isn't on Instagram, changes nothing
-python3 engine/cine/ig_direct.py post DATE     # part 3 at 12:10, part 2 at 12:20, part 1 at 12:30 PM ET; late parts go right away, in order
+python3 engine/cine/ig_direct.py post DATE     # one part a day (from Jan 4, 2027): 12:30 PM ET. A story with old endings: part 3 12:10, part 2 12:20, part 1 12:30. Late parts go right away
 
-A part whose caption is already on Instagram is never posted again, so running this twice is safe. Exit code: 0 all 3 live with the label or
+A part whose caption is already on Instagram is never posted again, so running this twice is safe. Exit code: 0 all of the day's parts live with the label or
 nothing to do, 1 something is missing, 2 live but Instagram doesn't show the label.
 Runs up to 9 minutes, then says RUN AGAIN: run the same command again until it says DONE.
 """
@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
-from shelf import RAW, SLOT, SPECS, is_photo  # noqa: E402
+from shelf import DAILY, RAW, SLOT, SPECS, is_photo  # noqa: E402
 
 API, USER, ET = "https://graph.facebook.com/v26.0/", "17841475816596730", ZoneInfo("America/New_York")
 LIMIT = time.time() + 9 * 60
@@ -49,7 +49,8 @@ def parts(date):
             i = os.path.basename(f)[:-len("_cover.jpg")]
             s = json.load(open(os.path.join(SPECS, i + ".json")))
             if is_photo(s):
-                out.append(dict(n=n, id=i, caption=s["caption"], at=dt.datetime(day.year, day.month, day.day, *SLOT[n], tzinfo=ET), url=RAW + "media/%s/%s" % (date, i)))
+                daily = bool(s.get("one_a_day"))
+                out.append(dict(n=n, id=i, daily=daily, caption=s["caption"], at=dt.datetime(day.year, day.month, day.day, *(DAILY if daily else SLOT[n]), tzinfo=ET), url=RAW + "media/%s/%s" % (date, i)))
     return out
 
 
@@ -81,7 +82,8 @@ def post(date):
     if not ps:
         print("DONE: today's story has no realistic pictures, GoHighLevel posts it")
         return 0
-    if len(ps) != 3: raise SystemExit("STOP, found %d of 3 parts" % len(ps))
+    want = 1 if ps[0]["daily"] else 3
+    if len(ps) != want: raise SystemExit("STOP, found %d of %d parts" % (len(ps), want))
     for p in ps:
         if key(p["caption"]) in live(): continue
         c = upload(p)

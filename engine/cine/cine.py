@@ -51,8 +51,9 @@ def tiktok(spec):
     follow = "FOLLOW US ON|*INSTAGRAM*|" + T.HANDLE
     last = spec["lines"][-1]
     if nxt:
-        last["say"] = "Part %s is on our page. And come follow us on Instagram." % WORDS[nxt]
-        last["text"] = [["*PART %d* IS ON|OUR PAGE NOW" % nxt, 0], [follow, .42]]
+        day = spec["series"].get("ending") == "tomorrow"  # one part a day, GROWTH.md rule 28
+        last["say"] = ("Part %s comes tomorrow. And come follow us on Instagram." if day else "Part %s is on our page. And come follow us on Instagram.") % WORDS[nxt]
+        last["text"] = [[("*PART %d* COMES|TOMORROW" if day else "*PART %d* IS ON|OUR PAGE NOW") % nxt, 0], [follow, .42]]
     else:
         last["say"] = "Come follow us on Instagram, at Phoenix Financial Partners."
         last["text"] = [[follow, 0]]
@@ -64,7 +65,8 @@ def tiktok(spec):
 
 def emojis(spec):
     """Which emojis pop up at the end (GROWTH.md rule 27). TikTok gets only the heart, its words already send people to Instagram."""
-    return ["like"] if spec.get("tiktok") else ["like", "comment", "follow"] if int(spec["series"]["part"]) == 3 else ["like", "comment"]
+    if spec.get("tiktok"): return ["like"]
+    return ["like", "comment", "follow"] if int(spec["series"]["part"]) == 3 or spec["series"].get("ending") == "tomorrow" else ["like", "comment"]
 
 
 def voices(spec):
@@ -134,6 +136,8 @@ def check(spec, S, C, dur):
         nxt = part + 1
         if nxt <= 3 and "part " + WORDS[nxt] not in spec["lines"][-1]["say"].lower(): bad.append("last line must point to part " + WORDS[nxt])
         if nxt <= 3 and not spec["series"].get("cliff"): bad.append('no "cliff" note: the question part %d answers' % nxt)
+    if part in (1, 2) and spec["series"].get("ending") == "tomorrow" and "tomorrow" not in spec["lines"][-1]["say"].lower():
+        bad.append("last line must say part " + WORDS[part + 1] + " comes tomorrow (GROWTH.md rule 28)")
     if part == 3 and not spec.get("tiktok"):
         end = " ".join(l["say"] for l in spec["lines"][-2:]).lower()
         if "comment" not in end or "follow" not in end: bad.append('part 3 must end with a question to comment on and "follow for tomorrow\'s story" (GROWTH.md rule 27)')

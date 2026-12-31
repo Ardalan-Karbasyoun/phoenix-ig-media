@@ -7,7 +7,7 @@ Customer side only (never recruiting). Educate first; never pitch specific produ
 Every slide/story carries the logo header and "Educational only. Not financial advice." (renderer does this).
 
 ## Schedule (America/New_York)
-Reels 08:00, 12:30, 19:00 · Stories 09:00, 14:00, 20:00 (Stories: no caption, text lives on the image; no stickers).
+From Jan 4, 2027: story part 12:30, money number Reel 19:00 (GROWTH.md rule 28) · Stories 09:00, 14:00, 20:00 (Stories: no caption, text lives on the image; no stickers).
 
 ## Keep every day looking different (Ardalan's rule)
 - Each TOPIC CATEGORY has its own fixed background theme (Ardalan's rule — the page should read like series). Set "category" on every reel/story; the renderer picks the theme:

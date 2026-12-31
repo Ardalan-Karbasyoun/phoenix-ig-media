@@ -156,7 +156,18 @@ Ardalan wants the account to grow FAST, like the biggest creators in the niche. 
    b) Part 3: one real question about the story that takes one or two words ("Would you tell? Comment yes or no"), then "and follow for tomorrow's story."
    c) cine.py adds the emoji row to the last 2.6 seconds by itself: like + comment in parts 1 and 2, like + comment + follow in part 3, only like on TikTok, where the words already say "follow us on Instagram".
    d) Never promise anything for a like, comment or follow.
-Rules 10 to 15 apply to new Reels only. Leave Reels that are already scheduled as they are. Crossposting to Facebook and the pace of 3 Reels a day stay the same.
+28. ONE STORY PART A DAY AND ONE MONEY NUMBER REEL (Ardalan, Dec 31, 2026: his yes). For posts from Monday, Jan 4, 2027 on. Wins over rules 18, 19 (a, b, e), 23 (times), 24, 25 and 27a where they differ.
+   a) 12:30 PM ET: one story part. Part 1, the next day part 2, the day after part 3, then the next story. shelf.py take DATE picks it. Instagram parts with realistic pictures still go out only through ig_direct.py (rule 25).
+   b) Parts 1 and 2 end on the cliffhanger, then "Part two comes tomorrow. Follow so you don't miss it." (part 2: "Part three comes tomorrow. Follow so you don't miss it."). That is true now, so following has a real reason.
+      Captions: "Part 2 goes up tomorrow at 12:30." Never say a part is on the page before it is. Part 3 keeps rule 27b. The spec has "ending": "tomorrow" in "series" of all 3 parts.
+   c) A story whose parts still say "right now" goes out the old way, all 3 on one day (shelf.py does this by itself), and that day has no money number Reel.
+   d) 7:00 PM ET: one money number Reel, one short story in one Reel, built the evening before by the nightly Instagram and Reels task with engine/story/build.py. The hook is a character saying one plain dollar amount or a pick between 2 or 3 things,
+      with the number on screen from frame 0. Jay or Maya is in it. No part 2. The famous figure Reel (rule 18) is optional, at most one a week.
+   e) CHECK on Mon Jan 18: median Instagram views of story parts and of number Reels, each against the BASELINE line in RESEARCH.md, and how many viewers of part 1 came back for parts 2 and 3. One line in the Monday report.
+29. TWO LEADS (Ardalan, Dec 31, 2026: "Keep the two main characters. Keep those as two main characters."). Jay and Maya lead every new story, so people recognize them. Both are in all 3 parts, and one of them says the first line of part 1.
+   Rose, Marcus, Lily and Sam are side characters. Stories already made stay as they are. With the same two people every time, the topic, the hook, the secret and the place must be new: none may repeat one from the last 10 stories,
+   and Jay and Maya take turns being the one who hides something. Neither is always the fool or always right.
+Rules 10 to 15 apply to new Reels only. Leave Reels that are already scheduled as they are. Crossposting to Facebook stays the same.
 
 ## Approved by Ardalan (Dec 2, 2026, 11:36 PM)
 - Every Reel is also posted to the Phoenix Financial Partners Facebook page (same video, same time).
