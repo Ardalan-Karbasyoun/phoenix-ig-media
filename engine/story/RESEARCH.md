@@ -432,3 +432,9 @@ REVIEW 2026-12-29 Stories: 3 items, approved round 1: 3, round 2: 0, round 3: 0,
 Second check 2026-12-29: 0 fixed (Stories only). Opus noted the tip says "late" and leaves out never repaid; kept as approved.
 8:13 PM run 2026-12-29: D none (only test account), F no comments IG/FB, P all posts Dec 27 to 29 published, none failed.
 IG DIRECT 2026-12-30: 3 of 3 live, AI label ON
+SHELF 2026-12-30: used two_marcuses (for Dec 31), 8 left, Instagram direct, Facebook 3 of 3 scheduled, TikTok 3 of 3 scheduled. Stories 3 of 3 on Instagram and Facebook scheduled.
+REVIEW 2026-12-30 Reels: 0 items (shelf story already reviewed by the studio).
+REVIEW 2026-12-30 Stories: 3 items, approved round 1: 2, round 2: 1, round 3: 0, Opus wrote: 0
+Second check 2026-12-30: 1 fixed (tip line clarified), Stories only.
+TRIAL OFF 2026-12-30 (8:13 PM): graph.facebook.com refused by cloud proxy (403); T1 paused, nothing waiting.
+8:13 PM run 2026-12-30: D none (only test account), F no comments IG/FB, P all posts Dec 29 to 30 published, none failed. Dec 31 PROVE IT: 12 of 12 posts scheduled in GoHighLevel (FB 3 reels, TikTok 3 reels, Stories 3 IG + 3 FB). Instagram Reels go direct (12:10, 12:20, 12:30 PM).
