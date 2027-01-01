@@ -1,0 +1,182 @@
+{
+ "id": "d16_reel2_couch_weekend_story",
+ "category": "saving",
+ "topic": "weekend-spending-number",
+ "hook_style": "fast-confession",
+ "hook_id": "H06",
+ "music": {
+  "mood": "drive",
+  "seed": 416
+ },
+ "source": "Story numbers only: $46 food + $32 games + $40 shoes = $118.",
+ "hook3": {
+  "context": "I spent $118 today. I never left my couch.",
+  "lean": "Food, a game and one shoe sale.",
+  "flip": "My whole weekend is $60.",
+  "duh": "You can lose money lying down",
+  "payoff": "Pick it before Saturday."
+ },
+ "novelty": {
+  "reveal": "A weekend needs its own number",
+  "contrast": "People think staying in is free",
+  "clock": "It's Saturday",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$118 by dinner",
+  "question": "How is Maya's weekend $60?",
+  "fake": "Staying home wasn't cheap",
+  "rehook": "Sixty? And you have fun?"
+ },
+ "arc": {
+  "s70": "I spent $118 today. I never left my couch.",
+  "s90": "My whole weekend is $60.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$118 FROM THE COUCH",
+  "gold": "$118",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ },
+ "caption": "I spent $118 today and never left my couch.\n\n1. On Friday, pick one number for the whole weekend.\n2. Put it on its own card or account so you can watch it go down.\n3. Spend it on the one thing you'll remember Monday.\n\nWhat's your weekend number?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #weekendbudget\n#ArdalanKarbasyoun",
+ "caption_fb": "I spent $118 today and never left my couch.\n\n1. On Friday, pick one number for the whole weekend.\n2. Put it on its own card or account so you can watch it go down.\n3. Spend it on the one thing you'll remember Monday.\n\nWhat's your weekend number?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #weekendbudget\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "SATURDAY",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I spent $118 today. I never left my couch.",
+     "hl": [
+      "$118"
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "tv",
+     "bg": "bad"
+    },
+    {
+     "text": "Food, a game and one shoe sale.",
+     "hl": [
+      "shoe",
+      "sale."
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "phone",
+     "bg": "night"
+    },
+    {
+     "text": "My whole weekend is $60.",
+     "hl": [
+      "$60."
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "envelope",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "A hundred eighteen dollars today. From my couch."
+    },
+    {
+     "spk": "JAY",
+     "say": "Food, a game, and a shoe sale."
+    },
+    {
+     "spk": "MAYA",
+     "say": "My whole weekend is sixty dollars."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "envelope",
+   "label": "THAT'S IT?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Sixty? And you have fun?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "I pick one fun thing. Not nine."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "envelope",
+    "calendar",
+    "phone"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Pick your weekend number on Friday.",
+     "show": "1. Pick your weekend number on Friday."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Move it to its own card.",
+     "show": "2. Move it to its own card."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. When it's empty, the couch is free.",
+     "show": "3. When it's empty, the couch is free."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Weekends need a number too."
+    },
+    {
+     "text": "Pick it before Saturday.",
+     "hl": true
+    }
+   ],
+   "cta_top": "What's your weekend number?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "The couch was supposed to be free.",
+     "show": "The couch was supposed to be free."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

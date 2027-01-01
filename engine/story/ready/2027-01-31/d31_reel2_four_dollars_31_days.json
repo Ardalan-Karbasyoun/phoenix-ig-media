@@ -1,0 +1,182 @@
+{
+ "id": "d31_reel2_four_dollars_31_days_story",
+ "category": "saving",
+ "topic": "small-daily-habit-for-a-month",
+ "hook_style": "fast-before-after",
+ "hook_id": "H05",
+ "music": {
+  "mood": "rise",
+  "seed": 431
+ },
+ "source": "Story numbers only: $4 x 31 = $124.",
+ "hook3": {
+  "context": "My January goal was $500. I saved $0.",
+  "lean": "Mine was $4.",
+  "flip": "Four?! For the month?",
+  "duh": "Most January goals ended like Jay's",
+  "payoff": "February starts tomorrow."
+ },
+ "novelty": {
+  "reveal": "A small daily number beat the big goal",
+  "contrast": "People set one big monthly goal",
+  "clock": "January ends tonight",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$0 after 31 days",
+  "question": "How did $4 win?",
+  "fake": "Her goal was smaller",
+  "rehook": "A day. Thirty one days."
+ },
+ "arc": {
+  "s70": "My January goal was $500. I saved $0.",
+  "s90": "Four?! For the month?",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "MAYA $124. ME $0.",
+  "gold": "$0.",
+  "name": "",
+  "who": "JAY",
+  "mood": "sad"
+ },
+ "caption": "Maya saved $124 in January. I saved $0. My goal was $500. Hers was $4 a day.\n\n1. Pick a daily number so small it's almost silly.\n2. Move it at the same time every day, like right after breakfast.\n3. Missed one? Start again the next day, don't double up.\n\nWhat's your February number? Comment it.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #februarygoals\n#ArdalanKarbasyoun",
+ "caption_fb": "Maya saved $124 in January. I saved $0. My goal was $500. Hers was $4 a day.\n\n1. Pick a daily number so small it's almost silly.\n2. Move it at the same time every day, like right after breakfast.\n3. Missed one? Start again the next day, don't double up.\n\nWhat's your February number? Comment it.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #februarygoals\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "JANUARY 31",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "January: Maya saved $124. I saved $0.",
+     "hl": [
+      "$124.",
+      "$0."
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "piggy",
+     "bg": "bad"
+    },
+    {
+     "text": "My goal was $500!",
+     "hl": [
+      "$500!"
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "coffee",
+     "bg": "good"
+    },
+    {
+     "text": "Mine was $4.",
+     "hl": [
+      "$4."
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "question",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Maya saved a hundred twenty four. I saved zero."
+    },
+    {
+     "spk": "JAY",
+     "say": "My goal was five hundred!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Mine was four dollars."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "question",
+   "label": "FOUR?!",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "A day. Thirty one days."
+    },
+    {
+     "spk": "JAY",
+     "say": "Hold on. I need a calculator."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "phone",
+    "piggy"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Pick a small daily number.",
+     "show": "1. Pick a small daily number."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Move it at the same time each day.",
+     "show": "2. Move it at the same time each day."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Missed a day? Just start again.",
+     "show": "3. Missed a day? Just start again."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "$4 x 31 days = $124."
+    },
+    {
+     "text": "February starts tomorrow.",
+     "hl": true
+    }
+   ],
+   "cta_top": "What's your February number?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I'm doing five!",
+     "show": "I'm doing $5!"
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

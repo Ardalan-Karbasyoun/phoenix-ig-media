@@ -1,0 +1,186 @@
+{
+ "id": "d30_reel2_four_goals_pick_two_story",
+ "category": "growth",
+ "topic": "choosing-two-money-goals",
+ "hook_style": "fast-pick-one",
+ "hook_id": "H13",
+ "music": {
+  "mood": "lift",
+  "seed": 430
+ },
+ "source": "Story numbers only: $120 a month, $60 per goal. Format idea from the Dec 28 creator study, own words.",
+ "hook3": {
+  "context": "$120 a month. You can only pick 2.",
+  "lean": "Trip, couch, card, cushion.",
+  "flip": "All 4! Thirty dollars each!",
+  "duh": "Everyone picks a different two",
+  "payoff": "The rest go on a list."
+ },
+ "novelty": {
+  "reveal": "Fewer goals move faster",
+  "contrast": "People start every goal at once",
+  "clock": "The next month starts Monday",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$120 and four wishes",
+  "question": "Which two?",
+  "fake": "Doing all four is the slow way",
+  "rehook": "Then the couch takes three years."
+ },
+ "arc": {
+  "s70": "$120 a month. You can only pick 2.",
+  "s90": "All 4! Thirty dollars each!",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "4 GOALS. PICK 2.",
+  "gold": "2.",
+  "name": "",
+  "who": "MAYA",
+  "mood": "think"
+ },
+ "caption": "Four goals. $120 a month. Pick two: trip, couch, card or cushion.\n\n1. Pick one that gets worse if it waits, like a card balance.\n2. Pick one that makes you happy, so you keep going.\n3. Split the money between those two. Write the others down for later.\n\nFour goals at $30 each all move slowly.\n\nWhich 2 are you picking?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #moneygoals\n#ArdalanKarbasyoun",
+ "caption_fb": "Four goals. $120 a month. Pick two: trip, couch, card or cushion.\n\n1. Pick one that gets worse if it waits, like a card balance.\n2. Pick one that makes you happy, so you keep going.\n3. Split the money between those two. Write the others down for later.\n\nFour goals at $30 each all move slowly.\n\nWhich 2 are you picking?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #moneygoals\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MAYA",
+   "tag": "PICK TWO",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "$120 a month. You can only pick 2.",
+     "hl": [
+      "$120",
+      "2."
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "question",
+     "bg": "bad"
+    },
+    {
+     "text": "Trip, couch, card, cushion.",
+     "hl": [
+      "Trip,",
+      "couch,",
+      "card,",
+      "cushion."
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "house",
+     "bg": "good"
+    },
+    {
+     "text": "All 4! Thirty dollars each!",
+     "hl": [
+      "All",
+      "4!"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "piggy",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "You have a hundred twenty a month. Pick two."
+    },
+    {
+     "spk": "JAY",
+     "say": "Trip, couch, card, cushion."
+    },
+    {
+     "spk": "JAY",
+     "say": "All four! Thirty dollars each!"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "piggy",
+   "label": "ALL 4?",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "Then the couch takes three years."
+    },
+    {
+     "spk": "JAY",
+     "say": "I'll be too old to sit!"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "question",
+    "calendar",
+    "piggy"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Which one gets worse if it waits?",
+     "show": "1. Which one gets worse if it waits?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Which one makes you happy?",
+     "show": "2. Which one makes you happy?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Sixty dollars each. The others wait.",
+     "show": "3. $60 each. The others wait."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "One you need. One you want."
+    },
+    {
+     "text": "The rest go on a list.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Which 2 are you picking?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Card and couch. Final answer.",
+     "show": "Card and couch. Final answer."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

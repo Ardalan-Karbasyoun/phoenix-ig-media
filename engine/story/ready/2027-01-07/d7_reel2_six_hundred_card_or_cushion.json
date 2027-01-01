@@ -1,0 +1,184 @@
+{
+ "id": "d7_reel2_six_hundred_card_or_cushion_story",
+ "category": "debt",
+ "topic": "extra-money-card-or-cushion",
+ "hook_style": "fast-pick-one",
+ "hook_id": "H13",
+ "music": {
+  "mood": "rise",
+  "seed": 404
+ },
+ "source": "Story numbers only: $600 = $300 + $300.",
+ "hook3": {
+  "context": "Jay got $600 extra",
+  "lean": "He wants it all on the card",
+  "flip": "One car repair puts it right back",
+  "duh": "People really disagree on this",
+  "payoff": "Some of both"
+ },
+ "novelty": {
+  "reveal": "Paying it all down can send you back to the card",
+  "contrast": "Most advice picks one side",
+  "clock": "The next card bill",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$600 that can only be used once",
+  "question": "Card or cushion?",
+  "fake": "The smart move backfires",
+  "rehook": "So I keep all of it?"
+ },
+ "arc": {
+  "s70": "I got $600. Card or cushion?",
+  "s90": "Then the car breaks. Back on the card.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$600. CARD OR CUSHION?",
+  "gold": "$600.",
+  "name": "",
+  "who": "JAY",
+  "mood": "think"
+ },
+ "caption": "I got $600. Pay the card, or keep it?\n\n1. Nothing saved? Keep part of it, so the next surprise doesn't go back on the card.\n2. Send the rest to the card. Interest keeps adding up until it's paid.\n3. Cushion already there? Then more of it can go to the card.\n\nJay did $300 and $300. Your split can be different.\n\nCard or cushion? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #creditcarddebt\n#ArdalanKarbasyoun",
+ "caption_fb": "I got $600. Pay the card, or keep it?\n\n1. Nothing saved? Keep part of it, so the next surprise doesn't go back on the card.\n2. Send the rest to the card. Interest keeps adding up until it's paid.\n3. Cushion already there? Then more of it can go to the card.\n\nJay did $300 and $300. Your split can be different.\n\nCard or cushion? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #creditcarddebt\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "CARD OR CUSHION?",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I got $600. Card or cushion?",
+     "hl": [
+      "$600."
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "envelope",
+     "bg": "good"
+    },
+    {
+     "text": "All of it on the card!",
+     "hl": [
+      "All"
+     ],
+     "who": "JAY",
+     "mood": "think",
+     "item": "card",
+     "bg": "night"
+    },
+    {
+     "text": "Then the car breaks. Back on the card.",
+     "hl": [
+      "Back",
+      "on",
+      "the",
+      "card."
+     ],
+     "who": "MAYA",
+     "mood": "shock",
+     "item": "car",
+     "bg": "bad"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I got six hundred dollars. Card or cushion?"
+    },
+    {
+     "spk": "JAY",
+     "say": "All of it on the card! Done!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Then the car breaks. Back on the card."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "question",
+   "label": "SO WHICH?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "So I keep all of it?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Nope. The card keeps charging you."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "piggy",
+    "card",
+    "calendar"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Half stays as a small cushion.",
+     "show": "1. Half stays: a $300 cushion."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Half goes on the card.",
+     "show": "2. Half goes on the card: $300."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Keep paying the card every month.",
+     "show": "3. Keep paying the card every month."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Card or cushion?"
+    },
+    {
+     "text": "A little of both.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Card or cushion? One word.",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "So nobody wins?",
+     "show": "So nobody wins?"
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

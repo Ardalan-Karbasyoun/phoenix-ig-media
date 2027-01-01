@@ -1,0 +1,183 @@
+{
+ "id": "d10_reel2_one_page_ready_story",
+ "category": "protection",
+ "topic": "bare-bones-month-one-page",
+ "hook_style": "fast-confession",
+ "hook_id": "H06",
+ "music": {
+  "mood": "warm",
+  "seed": 407
+ },
+ "source": "Story numbers only: $1,250 rent + $380 food + $170 lights and phone + $150 gas = $1,950.",
+ "hook3": {
+  "context": "Jay has no paycheck for 30 days",
+  "lean": "He thinks he needs $3,400",
+  "flip": "Rose says the real number is $1,950",
+  "duh": "What is my own number?",
+  "payoff": "A bare bones month costs less than a normal one"
+ },
+ "novelty": {
+  "reveal": "A bad month has a smaller number",
+  "contrast": "People plan with their normal spending",
+  "clock": "Bills still come",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "30 days without pay",
+  "question": "How much does he really need?",
+  "fake": "The number is smaller than he fears",
+  "rehook": "Before the bad month?!"
+ },
+ "arc": {
+  "s70": "No paycheck for 30 days. I need... $3,400?",
+  "s90": "How do you know my number?!",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "30 DAYS. NO PAYCHECK.",
+  "gold": "30 DAYS.",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ },
+ "caption": "No paycheck for 30 days. Jay thought he needed $3,400. His real number was $1,950.\n\n1. Write only what keeps you going: a place to live, food, lights, phone, getting to work.\n2. Cross out everything that can stop for a month.\n3. Next to each bill, write who to call if it's going to be late.\n\nKeep the page where someone you trust can find it.\n\nDo you know your number? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #emergencyfund\n#ArdalanKarbasyoun",
+ "caption_fb": "No paycheck for 30 days. Jay thought he needed $3,400. His real number was $1,950.\n\n1. Write only what keeps you going: a place to live, food, lights, phone, getting to work.\n2. Cross out everything that can stop for a month.\n3. Next to each bill, write who to call if it's going to be late.\n\nKeep the page where someone you trust can find it.\n\nDo you know your number? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #emergencyfund\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "30 DAYS, NO PAYCHECK",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "No paycheck for 30 days. I need... $3,400?",
+     "hl": [
+      "30",
+      "days."
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "envelope",
+     "bg": "bad"
+    },
+    {
+     "text": "No. You need $1,950.",
+     "hl": [
+      "$1,950."
+     ],
+     "who": "ROSE",
+     "mood": "think",
+     "item": "bill",
+     "bg": "night"
+    },
+    {
+     "text": "How do you know my number?!",
+     "hl": [
+      "my",
+      "number?!"
+     ],
+     "who": "JAY",
+     "mood": "think",
+     "item": "question",
+     "bg": "bad"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "No pay for a month! I need thirty four hundred!"
+    },
+    {
+     "spk": "ROSE",
+     "say": "No, honey. Nineteen fifty."
+    },
+    {
+     "spk": "JAY",
+     "say": "How do you know my number?!"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "ROSE"
+   ],
+   "mood": "think",
+   "item": "bill",
+   "label": "ONE PAGE",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "I wrote you a page, honey. For a bad month."
+    },
+    {
+     "spk": "JAY",
+     "say": "Before the bad month?!"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "ROSE",
+   "items": [
+    "house",
+    "food",
+    "phone"
+   ],
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "One. Write only what keeps you going.",
+     "show": "1. Only what keeps you going: $1,950."
+    },
+    {
+     "spk": "ROSE",
+     "say": "Two. Cross out what can stop.",
+     "show": "2. Cross out what can stop."
+    },
+    {
+     "spk": "ROSE",
+     "say": "Three. Write who to call about each bill.",
+     "show": "3. Write who to call about each bill."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "ROSE"
+   ],
+   "moral": [
+    {
+     "text": "A bad month has its own number."
+    },
+    {
+     "text": "Write it on a good day.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Do you know your number?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "It takes one page.",
+     "show": "It takes one page."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

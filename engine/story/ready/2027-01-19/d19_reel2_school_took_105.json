@@ -1,0 +1,181 @@
+{
+ "id": "d19_reel2_school_took_105_story",
+ "category": "general",
+ "topic": "school-costs-in-one-week",
+ "hook_style": "fast-mid-moment",
+ "hook_id": "H01",
+ "music": {
+  "mood": "drive",
+  "seed": 419
+ },
+ "source": "Story numbers only: $25 + $32 + $48 = $105.",
+ "hook3": {
+  "context": "School took $105 from me this week!",
+  "lean": "Field trip, photos, cleats.",
+  "flip": "And it's only Tuesday.",
+  "duh": "Every parent knows the backpack paper",
+  "payoff": "Ask what's coming."
+ },
+ "novelty": {
+  "reveal": "You can ask in advance",
+  "contrast": "Parents think it can't be planned",
+  "clock": "This week",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$105 by Tuesday",
+  "question": "How do you get ahead of it?",
+  "fake": "It isn't a surprise to the school",
+  "rehook": "Every time, I find out the night before!"
+ },
+ "arc": {
+  "s70": "School took $105 from me this week!",
+  "s90": "And it's only Tuesday.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "SCHOOL TOOK $105",
+  "gold": "$105",
+  "name": "",
+  "who": "LILY",
+  "mood": "shock"
+ },
+ "caption": "School took $105 in one week. Field trip $25, photos $32, cleats $48.\n\n1. Ask the teacher or office what's coming in the next few months.\n2. Put every cost and date on one list.\n3. Set a little aside each payday. Money's tight? Ask the school, some can help with fees.\n\nSend this to a parent who checks the backpack at 9 PM.\n\nWhat was the last surprise? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #parents\n#ArdalanKarbasyoun",
+ "caption_fb": "School took $105 in one week. Field trip $25, photos $32, cleats $48.\n\n1. Ask the teacher or office what's coming in the next few months.\n2. Put every cost and date on one list.\n3. Set a little aside each payday. Money's tight? Ask the school, some can help with fees.\n\nSend this to a parent who checks the backpack at 9 PM.\n\nWhat was the last surprise? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #parents\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "LILY",
+   "tag": "ONE WEEK",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "School took $105 from me this week!",
+     "hl": [
+      "$105"
+     ],
+     "who": "LILY",
+     "mood": "shock",
+     "item": "envelope",
+     "bg": "bad"
+    },
+    {
+     "text": "Field trip, photos, cleats.",
+     "hl": [
+      "cleats."
+     ],
+     "who": "LILY",
+     "mood": "sad",
+     "item": "bill",
+     "bg": "night"
+    },
+    {
+     "text": "And it's only Tuesday.",
+     "hl": [
+      "Tuesday."
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "calendar",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "School took a hundred five dollars from me this week!"
+    },
+    {
+     "spk": "LILY",
+     "say": "Field trip, photos, cleats."
+    },
+    {
+     "spk": "MAYA",
+     "say": "And it's only Tuesday."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "MAYA",
+    "LILY"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "THE BACKPACK",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "Every time, I find out the night before!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "So stop finding out. Ask first."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "bill",
+    "piggy"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Ask the school what's coming.",
+     "show": "1. Ask the school what's coming."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Put every cost on one list.",
+     "show": "2. Put every cost on one list."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Add a little each payday.",
+     "show": "3. Add a little each payday."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "MAYA",
+    "LILY"
+   ],
+   "moral": [
+    {
+     "text": "The paper in the backpack isn't the plan."
+    },
+    {
+     "text": "Ask what's coming.",
+     "hl": true
+    }
+   ],
+   "cta_top": "What was the last surprise?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "LILY",
+     "say": "There's another paper in here.",
+     "show": "There's another paper in here."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

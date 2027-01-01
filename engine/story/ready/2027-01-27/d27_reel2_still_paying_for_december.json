@@ -1,0 +1,181 @@
+{
+ "id": "d27_reel2_still_paying_for_december_story",
+ "category": "debt",
+ "topic": "paying-off-the-holidays",
+ "hook_style": "fast-confession",
+ "hook_id": "H07",
+ "music": {
+  "mood": "drive",
+  "seed": 427
+ },
+ "source": "Story numbers only: $540 / 3 = $180; $80 x 7 = $560.",
+ "hook3": {
+  "context": "I still owe $540 for December.",
+  "lean": "For what?",
+  "flip": "I don't remember!",
+  "duh": "Many people see that card bill now",
+  "payoff": "$80 x 7 = $560 for next time."
+ },
+ "novelty": {
+  "reveal": "An end date plus a small monthly number",
+  "contrast": "People just pay the minimum and hope",
+  "clock": "The January card bill",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$540 left",
+  "question": "How does he get out?",
+  "fake": "He can't even remember the gifts",
+  "rehook": "So let's finish December in April."
+ },
+ "arc": {
+  "s70": "I still owe $540 for December.",
+  "s90": "I don't remember!",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "STILL PAYING FOR DECEMBER",
+  "gold": "DECEMBER",
+  "name": "",
+  "who": "JAY",
+  "mood": "sad"
+ },
+ "caption": "It's January 27, and I still owe $540 for December.\n\n1. Stop using that card while you pay it down.\n2. Pick an end date. Three payments of $180, plus the interest, and never less than the minimum.\n3. Then May through November, move $80 a month to its own spot. That's $560.\n\nIs your December paid off? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #holidaydebt\n#ArdalanKarbasyoun",
+ "caption_fb": "It's January 27, and I still owe $540 for December.\n\n1. Stop using that card while you pay it down.\n2. Pick an end date. Three payments of $180, plus the interest, and never less than the minimum.\n3. Then May through November, move $80 a month to its own spot. That's $560.\n\nIs your December paid off? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #holidaydebt\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "JANUARY 27",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I still owe $540 for December.",
+     "hl": [
+      "$540"
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "card",
+     "bg": "bad"
+    },
+    {
+     "text": "For what?",
+     "hl": [
+      "what?"
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "gift",
+     "bg": "night"
+    },
+    {
+     "text": "I don't remember!",
+     "hl": [
+      "remember!"
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "question",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I still owe five hundred forty dollars for December."
+    },
+    {
+     "spk": "MAYA",
+     "say": "For what?"
+    },
+    {
+     "spk": "JAY",
+     "say": "I don't remember!"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "question",
+   "label": "SAD BUT TRUE",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "So let's finish December in April."
+    },
+    {
+     "spk": "JAY",
+     "say": "That's the saddest sentence."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "card",
+    "calendar",
+    "piggy"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Stop adding to that card.",
+     "show": "1. Stop adding to that card."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Three payments. One eighty each, plus interest.",
+     "show": "2. 3 payments: $180 each, plus interest."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. May to November, save eighty a month.",
+     "show": "3. May to November: save $80 a month."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "$540 on a card keeps growing."
+    },
+    {
+     "text": "$80 x 7 = $560 for next time.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Is December paid off yet?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Next year, everybody gets a hug.",
+     "show": "Next year, everybody gets a hug."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

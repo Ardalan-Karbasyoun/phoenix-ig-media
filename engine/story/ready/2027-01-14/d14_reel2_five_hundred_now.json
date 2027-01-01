@@ -1,0 +1,182 @@
+{
+ "id": "d14_reel2_five_hundred_now_story",
+ "category": "growth",
+ "topic": "money-now-or-monthly",
+ "hook_style": "fast-pick-one",
+ "hook_id": "H13",
+ "music": {
+  "mood": "rise",
+  "seed": 414
+ },
+ "source": "Story numbers only: $50 x 12 = $600.",
+ "hook3": {
+  "context": "$500 now, or $50 a month for a year?",
+  "lean": "Now! Give it to me now!",
+  "flip": "How long did your last $500 last?",
+  "duh": "People disagree right away",
+  "payoff": "No job? It's gone in 4 days."
+ },
+ "novelty": {
+  "reveal": "The answer depends on the job of the money",
+  "contrast": "People argue more or faster",
+  "clock": "A real choice with any extra money",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$500 or $600",
+  "question": "Which is right?",
+  "fake": "Neither is always right",
+  "rehook": "Four days. Maybe three."
+ },
+ "arc": {
+  "s70": "$500 now, or $50 a month for a year?",
+  "s90": "How long did your last $500 last?",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$500 NOW OR $50 A MONTH?",
+  "gold": "$500",
+  "name": "",
+  "who": "JAY",
+  "mood": "think"
+ },
+ "caption": "$500 now, or $50 a month for a year?\n\n1. Behind on a bill? Money now can stop the next late fee.\n2. All caught up? $50 x 12 is $600, and it comes in pieces that are harder to blow.\n3. Either way, write down what it's for.\n\nWhich one? Comment NOW or MONTHLY.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #wouldyourather\n#ArdalanKarbasyoun",
+ "caption_fb": "$500 now, or $50 a month for a year?\n\n1. Behind on a bill? Money now can stop the next late fee.\n2. All caught up? $50 x 12 is $600, and it comes in pieces that are harder to blow.\n3. Either way, write down what it's for.\n\nWhich one? Comment NOW or MONTHLY.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #wouldyourather\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "PICK ONE",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "$500 now, or $50 a month for a year?",
+     "hl": [
+      "$500",
+      "$50"
+     ],
+     "who": "JAY",
+     "mood": "think",
+     "item": "question",
+     "bg": "bad"
+    },
+    {
+     "text": "Now! Give it to me now!",
+     "hl": [
+      "Now!"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "envelope",
+     "bg": "good"
+    },
+    {
+     "text": "How long did your last $500 last?",
+     "hl": [
+      "$500"
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "calendar",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Five hundred now, or fifty a month for a year?"
+    },
+    {
+     "spk": "JAY",
+     "say": "Now! Give it to me now!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "How long did your last five hundred last?"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "WHICH ONE?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Four days. Maybe three."
+    },
+    {
+     "spk": "MAYA",
+     "say": "So what's the money for?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "bill",
+    "piggy",
+    "calendar"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Late on a bill? Five hundred now.",
+     "show": "1. Late on a bill? $500 now."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. All caught up? Fifty a month is six hundred.",
+     "show": "2. Caught up? $50 x 12 = $600."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Either way, write what it's for.",
+     "show": "3. Either way, write what it's for."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "The right answer depends on the job."
+    },
+    {
+     "text": "No job? It's gone in 4 days.",
+     "hl": true
+    }
+   ],
+   "cta_top": "$500 now, or $50 a month?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "It was a very good four days.",
+     "show": "It was a very good 4 days."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

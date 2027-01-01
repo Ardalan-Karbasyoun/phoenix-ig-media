@@ -1,0 +1,183 @@
+{
+ "id": "d28_reel2_cousin_needs_300_story",
+ "category": "general",
+ "topic": "when-family-asks-for-money",
+ "hook_style": "fast-mid-moment",
+ "hook_id": "H01",
+ "music": {
+  "mood": "warm",
+  "seed": 428
+ },
+ "source": "Story numbers only.",
+ "hook3": {
+  "context": "My cousin needs $300. I have $340.",
+  "lean": "You can't say no to family!",
+  "flip": "You can say a smaller number.",
+  "duh": "Everyone has had this text",
+  "payoff": "That's still a yes."
+ },
+ "novelty": {
+  "reveal": "A smaller yes is an option",
+  "contrast": "People think it's yes or no",
+  "clock": "The text needs an answer",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$40 left if he says yes",
+  "question": "What should he say?",
+  "fake": "No isn't the answer either",
+  "rehook": "Like what?"
+ },
+ "arc": {
+  "s70": "My cousin needs $300. I have $340.",
+  "s90": "You can say a smaller number.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "HE NEEDS $300. I HAVE $340.",
+  "gold": "$300.",
+  "name": "",
+  "who": "JAY",
+  "mood": "think"
+ },
+ "caption": "My cousin needs $300. I have $340.\n\n1. Check what's due before your next paycheck.\n2. Pick an amount you'd be okay never getting back.\n3. Say it simply. \"I can't do $300. I can do $40.\"\n\nYou can also help another way: a ride, a meal, an hour looking at the bill together.\n\nWould you give the $300? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #family\n#ArdalanKarbasyoun",
+ "caption_fb": "My cousin needs $300. I have $340.\n\n1. Check what's due before your next paycheck.\n2. Pick an amount you'd be okay never getting back.\n3. Say it simply. \"I can't do $300. I can do $40.\"\n\nYou can also help another way: a ride, a meal, an hour looking at the bill together.\n\nWould you give the $300? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #family\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "THE TEXT",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "My cousin needs $300. I have $340.",
+     "hl": [
+      "$300.",
+      "$340."
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "phone",
+     "bg": "bad"
+    },
+    {
+     "text": "You can't say no to family!",
+     "hl": [
+      "family!"
+     ],
+     "who": "JAY",
+     "mood": "think",
+     "item": "question",
+     "bg": "night"
+    },
+    {
+     "text": "You can say a smaller number.",
+     "hl": [
+      "smaller",
+      "number."
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "envelope",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "My cousin needs three hundred dollars. I have three forty."
+    },
+    {
+     "spk": "JAY",
+     "say": "You can't say no to family!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "You can say a smaller number."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "envelope",
+   "label": "LIKE WHAT?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Like what?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Like one you'd be okay never seeing again."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "question",
+    "envelope",
+    "phone"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. What's due before payday?",
+     "show": "1. What's due before payday?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. What can I lose and still be okay?",
+     "show": "2. What can I lose and still be okay?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Offer that. Say it kindly.",
+     "show": "3. Offer that. Say it kindly."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "\"I can't do $300. I can do $40.\""
+    },
+    {
+     "text": "That's still a yes.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Would you give the $300?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "He said thank you!",
+     "show": "He said thank you!"
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

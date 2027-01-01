@@ -1,0 +1,182 @@
+{
+ "id": "d9_reel2_money_in_my_closet_story",
+ "category": "saving",
+ "topic": "selling-things-you-dont-use",
+ "hook_style": "fast-number",
+ "hook_id": "H06",
+ "music": {
+  "mood": "bounce",
+  "seed": 423
+ },
+ "source": "Story numbers only: 4 things x $60 = $240.",
+ "hook3": {
+  "context": "There's $240 in my closet.",
+  "lean": "Cash?!",
+  "flip": "No. 4 things I never use.",
+  "duh": "Everyone starts looking at their closet",
+  "payoff": "Start with 1 thing today."
+ },
+ "novelty": {
+  "reveal": "The money is already in the house",
+  "contrast": "People look for extra money outside",
+  "clock": "A free Saturday",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$240 sitting still",
+  "question": "Where's the cash?",
+  "fake": "It isn't cash",
+  "rehook": "I might need my drum set."
+ },
+ "arc": {
+  "s70": "There's $240 in my closet.",
+  "s90": "No. 4 things I never use.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$240 IN MY CLOSET",
+  "gold": "$240",
+  "name": "",
+  "who": "MAYA",
+  "mood": "happy"
+ },
+ "caption": "There's $240 in my closet. Four things I never use, about $60 each.\n\n1. Pick four things you haven't touched in a year.\n2. Take clear photos, say what's wrong with each one, and check what similar ones sell for.\n3. Meet in a busy public place, and decide what the money is for before you list it.\n\nYours may bring more or less.\n\nWhat would you sell first? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #declutter\n#ArdalanKarbasyoun",
+ "caption_fb": "There's $240 in my closet. Four things I never use, about $60 each.\n\n1. Pick four things you haven't touched in a year.\n2. Take clear photos, say what's wrong with each one, and check what similar ones sell for.\n3. Meet in a busy public place, and decide what the money is for before you list it.\n\nYours may bring more or less.\n\nWhat would you sell first? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #declutter\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MAYA",
+   "tag": "SATURDAY",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "There's $240 in my closet.",
+     "hl": [
+      "$240"
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "bag",
+     "bg": "good"
+    },
+    {
+     "text": "Cash?!",
+     "hl": [
+      "Cash?!"
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "question",
+     "bg": "night"
+    },
+    {
+     "text": "No. 4 things I never use.",
+     "hl": [
+      "4",
+      "things"
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "bag",
+     "bg": "bad"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "There's two hundred forty dollars in my closet."
+    },
+    {
+     "spk": "JAY",
+     "say": "Cash?!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "No. Four things I never use."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "bag",
+   "label": "THE DRUMS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I might need my drum set."
+    },
+    {
+     "spk": "MAYA",
+     "say": "You sold the drumsticks, Jay."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "bag",
+    "phone",
+    "piggy"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Find four things you haven't used in a year.",
+     "show": "1. 4 things you haven't used in a year."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Clear photo. Honest price.",
+     "show": "2. Clear photo. Honest price."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Meet in a busy public place.",
+     "show": "3. Meet in a busy public place."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "It's only worth something if you sell it."
+    },
+    {
+     "text": "Start with 1 thing today.",
+     "hl": true
+    }
+   ],
+   "cta_top": "What would you sell first?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Goodbye, drums.",
+     "show": "Goodbye, drums."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

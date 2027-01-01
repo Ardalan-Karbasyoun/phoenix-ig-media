@@ -1,0 +1,183 @@
+{
+ "id": "d29_reel2_three_paychecks_story",
+ "category": "growth",
+ "topic": "months-with-three-paychecks",
+ "hook_style": "fast-paycheck",
+ "hook_id": "H03",
+ "music": {
+  "mood": "rise",
+  "seed": 429
+ },
+ "source": "Story arithmetic: paid every other Friday, paydays Jan 1, 15 and 29, 2027 = 3 checks; 27 such Fridays in 2027. Check $1,450.",
+ "hook3": {
+  "context": "I got paid 3 times this month.",
+  "lean": "You got a second job?!",
+  "flip": "No. January has 3 of my paydays.",
+  "duh": "People check their own calendar",
+  "payoff": "Give the 3rd one a job."
+ },
+ "novelty": {
+  "reveal": "Every other week pay gives two 3 check months",
+  "contrast": "People think every month has two",
+  "clock": "Payday is today",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "A third $1,450 check",
+  "question": "Where did it come from?",
+  "fake": "No second job",
+  "rehook": "Wait. I get paid every two weeks too!"
+ },
+ "arc": {
+  "s70": "I got paid 3 times this month.",
+  "s90": "No. January has 3 of my paydays.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "PAID 3 TIMES THIS MONTH",
+  "gold": "3",
+  "name": "",
+  "who": "MAYA",
+  "mood": "happy"
+ },
+ "caption": "I got paid 3 times this month. Same job, same pay.\n\n1. Paid every two weeks? Mark each payday on a calendar.\n2. Most years, two months have three paydays. If your paydays are January 1, 15 and 29, this is one, even if the first check came early for the holiday.\n3. If your bills are built around two checks, decide what the third one does before it lands.\n\nDid you get 3 this month? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #payday\n#ArdalanKarbasyoun",
+ "caption_fb": "I got paid 3 times this month. Same job, same pay.\n\n1. Paid every two weeks? Mark each payday on a calendar.\n2. Most years, two months have three paydays. If your paydays are January 1, 15 and 29, this is one, even if the first check came early for the holiday.\n3. If your bills are built around two checks, decide what the third one does before it lands.\n\nDid you get 3 this month? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #payday\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MAYA",
+   "tag": "PAYDAY FRIDAY",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I got paid 3 times this month.",
+     "hl": [
+      "3",
+      "times"
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "envelope",
+     "bg": "good"
+    },
+    {
+     "text": "You got a second job?!",
+     "hl": [
+      "second",
+      "job?!"
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "question",
+     "bg": "night"
+    },
+    {
+     "text": "No. January has 3 of my paydays.",
+     "hl": [
+      "3"
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "calendar",
+     "bg": "bad"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "I got paid three times this month."
+    },
+    {
+     "spk": "JAY",
+     "say": "You got a second job?!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "No. January has three of my paydays."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "WAIT",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Wait. I get paid every two weeks too!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "So where's your third check, Jay?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "bill",
+    "piggy"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Mark every payday for the year.",
+     "show": "1. Mark every payday for the year."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Find the months with three.",
+     "show": "2. Find the months with 3."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Write what the third one is for.",
+     "show": "3. Write what the 3rd one is for."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Same pay. 2 checks cover the month."
+    },
+    {
+     "text": "Give the 3rd one a job.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Did you get 3 this month?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Mine had a job. Tacos.",
+     "show": "Mine had a job. Tacos."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

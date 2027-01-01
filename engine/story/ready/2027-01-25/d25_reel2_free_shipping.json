@@ -1,0 +1,181 @@
+{
+ "id": "d25_reel2_free_shipping_story",
+ "category": "saving",
+ "topic": "spending-more-for-free-shipping",
+ "hook_style": "fast-wrong-way",
+ "hook_id": "H04",
+ "music": {
+  "mood": "bounce",
+  "seed": 425
+ },
+ "source": "Story numbers only: needed $28, shipping $7, added $32 to reach $60; $28 + $7 = $35; $60 - $35 = $25.",
+ "hook3": {
+  "context": "I spent $60 to get free shipping.",
+  "lean": "How much was shipping?",
+  "flip": "$7.",
+  "duh": "Everybody has done this",
+  "payoff": "Pay the $7."
+ },
+ "novelty": {
+  "reveal": "Paying shipping can be the cheap choice",
+  "contrast": "People treat shipping as wasted money",
+  "clock": "The next online order",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$25 more for free",
+  "question": "Was it free?",
+  "fake": "Free cost more",
+  "rehook": "You needed one thing. Twenty eight dollars."
+ },
+ "arc": {
+  "s70": "I spent $60 to get free shipping.",
+  "s90": "$7.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$60 FOR FREE SHIPPING",
+  "gold": "$60",
+  "name": "",
+  "who": "JAY",
+  "mood": "happy"
+ },
+ "caption": "I spent $60 to get free shipping. Shipping was $7.\n\n1. Add up what you need plus shipping. $28 + $7 is $35.\n2. Look at what you'd have to spend to make shipping free. Here it was $60.\n3. Pay the smaller one, unless you were going to buy the extra things anyway.\n\nSend this to the friend with the candles.\n\nWould you pay the $7? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #shoppingtips\n#ArdalanKarbasyoun",
+ "caption_fb": "I spent $60 to get free shipping. Shipping was $7.\n\n1. Add up what you need plus shipping. $28 + $7 is $35.\n2. Look at what you'd have to spend to make shipping free. Here it was $60.\n3. Pay the smaller one, unless you were going to buy the extra things anyway.\n\nSend this to the friend with the candles.\n\nWould you pay the $7? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #shoppingtips\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "JAY'S MONEY MISTAKES",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I spent $60 to get free shipping.",
+     "hl": [
+      "$60"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "bag",
+     "bg": "good"
+    },
+    {
+     "text": "How much was shipping?",
+     "hl": [
+      "shipping?"
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "question",
+     "bg": "night"
+    },
+    {
+     "text": "$7.",
+     "hl": [
+      "$7."
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "bill",
+     "bg": "bad"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I spent sixty dollars to get free shipping."
+    },
+    {
+     "spk": "MAYA",
+     "say": "How much was shipping?"
+    },
+    {
+     "spk": "JAY",
+     "say": "Seven dollars."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "bill",
+   "label": "CANDLES?",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "You needed one thing. Twenty eight dollars."
+    },
+    {
+     "spk": "JAY",
+     "say": "Now I own candles."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "bag",
+    "question",
+    "bill"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. What you need, plus shipping. Thirty five.",
+     "show": "1. Need + shipping: $28 + $7 = $35."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. What you'd spend for free. Sixty.",
+     "show": "2. Spend for \"free\": $60."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Pay the smaller one.",
+     "show": "3. Pay the smaller one."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Free shipping cost Jay $25 more."
+    },
+    {
+     "text": "Pay the $7.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Would you pay the $7?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Want a candle?",
+     "show": "Want a candle?"
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

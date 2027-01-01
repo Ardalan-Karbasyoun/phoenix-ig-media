@@ -1,0 +1,182 @@
+{
+ "id": "d13_reel2_birthdays_surprised_me_story",
+ "category": "saving",
+ "topic": "birthdays-and-gifts-fund",
+ "hook_style": "fast-confession",
+ "hook_id": "H04",
+ "music": {
+  "mood": "lift",
+  "seed": 413
+ },
+ "source": "Story numbers only: $420 / 12 = $35.",
+ "hook3": {
+  "context": "Birthdays cost me $420 last year.",
+  "lean": "Every single one surprised me.",
+  "flip": "Jay. They're on the same day every year.",
+  "duh": "Same day every year, still a shock",
+  "payoff": "$35 a month is a plan."
+ },
+ "novelty": {
+  "reveal": "Yearly costs become small monthly ones",
+  "contrast": "People call them surprises",
+  "clock": "The next birthday",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$420 in surprises",
+  "question": "How is Maya never surprised?",
+  "fake": "The surprise isn't a surprise",
+  "rehook": "So you just know?"
+ },
+ "arc": {
+  "s70": "Birthdays cost me $420 last year.",
+  "s90": "Jay. They're on the same day every year.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$420. SURPRISED EVERY TIME",
+  "gold": "$420.",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ },
+ "caption": "Birthdays cost me $420 last year, and every one surprised me.\n\n1. List every birthday and gift for the year.\n2. Add up what you'd like to spend, then divide by 12. $420 is $35 a month.\n3. Move that amount every month to its own spot.\n\nWhose birthday is next?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #birthdaygifts\n#ArdalanKarbasyoun",
+ "caption_fb": "Birthdays cost me $420 last year, and every one surprised me.\n\n1. List every birthday and gift for the year.\n2. Add up what you'd like to spend, then divide by 12. $420 is $35 a month.\n3. Move that amount every month to its own spot.\n\nWhose birthday is next?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #birthdaygifts\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "EVERY YEAR",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "Birthdays cost me $420 last year.",
+     "hl": [
+      "$420"
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "gift",
+     "bg": "bad"
+    },
+    {
+     "text": "Every single one surprised me.",
+     "hl": [
+      "surprised"
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "calendar",
+     "bg": "night"
+    },
+    {
+     "text": "Jay. They're on the same day every year.",
+     "hl": [
+      "same",
+      "day"
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "calendar",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Birthdays cost me four hundred twenty dollars last year."
+    },
+    {
+     "spk": "JAY",
+     "say": "Every single one surprised me."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Jay. They're on the same day every year."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "YOU JUST KNOW?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "So you just know?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "I have a list. And thirty five dollars a month."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "gift",
+    "piggy"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. List every birthday and gift.",
+     "show": "1. List every birthday and gift."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Add them up. Divide by twelve.",
+     "show": "2. Add them up. Divide by 12."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Move that much every month.",
+     "show": "3. Move that much every month."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "$420 once is a surprise."
+    },
+    {
+     "text": "$35 a month is a plan.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Who's next on your list?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "When's your birthday?",
+     "show": "When's your birthday?"
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

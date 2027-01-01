@@ -1,0 +1,182 @@
+{
+ "id": "d18_reel2_ten_dollars_story",
+ "category": "saving",
+ "topic": "start-small-every-paycheck",
+ "hook_style": "fast-before-after",
+ "hook_id": "H05",
+ "music": {
+  "mood": "lift",
+  "seed": 418
+ },
+ "source": "Story numbers only: $10 x 26 checks = $260.",
+ "hook3": {
+  "context": "I wanted to save $200 a check. I saved $0.",
+  "lean": "I picked $10.",
+  "flip": "Ten?! That's nothing!",
+  "duh": "Most big savings plans end at zero",
+  "payoff": "$10 you keep is $260 a year."
+ },
+ "novelty": {
+  "reveal": "The small number that happens beats the big one",
+  "contrast": "People start with a big number",
+  "clock": "The next payday",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$0 saved",
+  "question": "Why does $10 win?",
+  "fake": "The small one is bigger",
+  "rehook": "In a year, that's two sixty more than yours."
+ },
+ "arc": {
+  "s70": "I wanted to save $200 a check. I saved $0.",
+  "s90": "Ten?! That's nothing!",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$200 OR $10?",
+  "gold": "$10?",
+  "name": "",
+  "who": "JAY",
+  "mood": "sad"
+ },
+ "caption": "I wanted to save $200 a check. I saved $0.\n\n1. Pick a number so small you can't argue with it. Even $10.\n2. Set it to move by itself on payday.\n3. After three paychecks that didn't hurt, raise it a little.\n\nPaid every two weeks, $10 a check is $260 in a year.\n\nWhat's your number? Comment it.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #savingmoney\n#ArdalanKarbasyoun",
+ "caption_fb": "I wanted to save $200 a check. I saved $0.\n\n1. Pick a number so small you can't argue with it. Even $10.\n2. Set it to move by itself on payday.\n3. After three paychecks that didn't hurt, raise it a little.\n\nPaid every two weeks, $10 a check is $260 in a year.\n\nWhat's your number? Comment it.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #savingmoney\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "SAME PAYCHECK",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I wanted to save $200 a check. I saved $0.",
+     "hl": [
+      "$200",
+      "$0."
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "piggy",
+     "bg": "bad"
+    },
+    {
+     "text": "I picked $10.",
+     "hl": [
+      "$10."
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "envelope",
+     "bg": "good"
+    },
+    {
+     "text": "Ten?! That's nothing!",
+     "hl": [
+      "nothing!"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "question",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I wanted to save two hundred a check. I saved zero."
+    },
+    {
+     "spk": "MAYA",
+     "say": "I picked ten dollars."
+    },
+    {
+     "spk": "JAY",
+     "say": "Ten?! That's nothing!"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "question",
+   "label": "WAIT",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "In a year, that's two sixty more than yours."
+    },
+    {
+     "spk": "JAY",
+     "say": "Ouch."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "envelope",
+    "calendar",
+    "piggy"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Pick a number you can't say no to.",
+     "show": "1. Pick a number you can't say no to."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Make it move by itself on payday.",
+     "show": "2. Make it move by itself on payday."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Raise it after three checks.",
+     "show": "3. Raise it after 3 checks."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "$200 you skip is $0."
+    },
+    {
+     "text": "$10 you keep is $260 a year.",
+     "hl": true
+    }
+   ],
+   "cta_top": "What's your number?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Okay. Ten. No, twelve.",
+     "show": "Okay. $10. No, $12."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "d5_reel2_nineteen_lunches_story",
+ "category": "saving",
+ "topic": "buying-lunch-at-work",
+ "hook_style": "fast-confession",
+ "hook_id": "H02",
+ "music": {
+  "mood": "drive",
+  "seed": 402
+ },
+ "source": "Story numbers only: 19 x $14 = $266; 3 x $14 = $42 a week.",
+ "hook3": {
+  "context": "Jay added up his lunches",
+  "lean": "He remembers two of nineteen",
+  "flip": "Maya eats out too, and remembers all of it",
+  "duh": "Everybody has a number like this and hasn't looked",
+  "payoff": "Keep the two you'll remember"
+ },
+ "novelty": {
+  "reveal": "You don't have to quit eating out",
+  "contrast": "Advice usually says never buy lunch",
+  "clock": "A work week",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$266 gone in a month",
+  "question": "How does Maya eat out for $98?",
+  "fake": "Maya isn't the one who never eats out",
+  "rehook": "You still eat out?"
+ },
+ "arc": {
+  "s70": "I spent $266 on lunch last month.",
+  "s90": "I spent $98. I remember all 7.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$266 ON LUNCH?!",
+  "gold": "$266",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ },
+ "caption": "I spent $266 on lunch last month. 19 lunches. I remember 2.\n\n1. Pick two days a week you really want to eat out.\n2. Pack something easy the other three.\n3. Three $14 lunches is $42. Take out what packing cost and move the rest to savings every Friday.\n\nWhich two days would you keep?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #lunchbreak\n#ArdalanKarbasyoun",
+ "caption_fb": "I spent $266 on lunch last month. 19 lunches. I remember 2.\n\n1. Pick two days a week you really want to eat out.\n2. Pack something easy the other three.\n3. Three $14 lunches is $42. Take out what packing cost and move the rest to savings every Friday.\n\nWhich two days would you keep?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #lunchbreak\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "JAY'S MONEY MISTAKES",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I spent $266 on lunch last month.",
+     "hl": [
+      "$266"
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "food",
+     "bg": "bad"
+    },
+    {
+     "text": "19 lunches. I remember 2.",
+     "hl": [
+      "2."
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "calendar",
+     "bg": "night"
+    },
+    {
+     "text": "I spent $98. I remember all 7.",
+     "hl": [
+      "$98.",
+      "7."
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "food",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I spent two sixty six on lunch last month."
+    },
+    {
+     "spk": "JAY",
+     "say": "Nineteen lunches. I remember two."
+    },
+    {
+     "spk": "MAYA",
+     "say": "I spent ninety eight. I remember all seven."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "question",
+   "label": "HOW?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "You still eat out?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Twice a week. On purpose."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "food",
+    "piggy"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Pick your two lunch days.",
+     "show": "1. Pick your 2 lunch days."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Pack the other three.",
+     "show": "2. Pack the other 3."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Every Friday, move what you saved.",
+     "show": "3. Every Friday, move what you saved."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Don't quit lunch."
+    },
+    {
+     "text": "Pick the 2 you'll remember.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Which 2 days would you keep?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "So I can still get tacos?",
+     "show": "So I can still get tacos?"
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

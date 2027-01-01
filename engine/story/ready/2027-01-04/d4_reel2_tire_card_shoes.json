@@ -1,0 +1,184 @@
+{
+ "id": "d4_reel2_tire_card_shoes_story",
+ "category": "general",
+ "topic": "which-bill-first-what-costs-more-if-it-waits",
+ "hook_style": "fast-pick-one",
+ "hook_id": "H13",
+ "music": {
+  "mood": "bounce",
+  "seed": 401
+ },
+ "source": "Story numbers only: $110 tire + $40 card minimum = $150.",
+ "hook3": {
+  "context": "Jay has $150 and three things want it",
+  "lean": "The shoes are half off",
+  "flip": "The boring tire is the one that can cost a week of pay",
+  "duh": "People argue which one goes first",
+  "payoff": "Whatever gets worse by waiting goes first"
+ },
+ "novelty": {
+  "reveal": "Rank by what gets worse, not by price",
+  "contrast": "People pick what's on sale",
+  "clock": "The card has a due date",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$150 and a bald tire",
+  "question": "Which one goes first?",
+  "fake": "A sale looks like saving",
+  "rehook": "So how do I pick?"
+ },
+ "arc": {
+  "s70": "I have $150. Tire, card or shoes?",
+  "s90": "The bald tire can cost you a week of work.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$150. TIRE, CARD OR SHOES?",
+  "gold": "$150.",
+  "name": "",
+  "who": "JAY",
+  "mood": "think"
+ },
+ "caption": "I have $150. Tire, card or shoes?\n\n1. Write down everything that wants this money.\n2. Next to each one, write what happens if it waits two weeks.\n3. The one that gets worse goes first. If the card is due, pay at least the minimum on time.\n\nJay's tire was $110. The other $40 covered the card minimum.\n\nWhich one would you pick? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #carrepair\n#ArdalanKarbasyoun",
+ "caption_fb": "I have $150. Tire, card or shoes?\n\n1. Write down everything that wants this money.\n2. Next to each one, write what happens if it waits two weeks.\n3. The one that gets worse goes first. If the card is due, pay at least the minimum on time.\n\nJay's tire was $110. The other $40 covered the card minimum.\n\nWhich one would you pick? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #carrepair\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "PICK ONE",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I have $150. Tire, card or shoes?",
+     "hl": [
+      "$150."
+     ],
+     "who": "JAY",
+     "mood": "think",
+     "item": "question",
+     "bg": "bad"
+    },
+    {
+     "text": "The shoes are half off!",
+     "hl": [
+      "half",
+      "off!"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "bag",
+     "bg": "good"
+    },
+    {
+     "text": "The bald tire can cost you a week of work.",
+     "hl": [
+      "week",
+      "of",
+      "work."
+     ],
+     "who": "MAYA",
+     "mood": "shock",
+     "item": "car",
+     "bg": "night"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I have a hundred fifty dollars. Tire, card or shoes?"
+    },
+    {
+     "spk": "JAY",
+     "say": "The shoes are half off!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "That bald tire can cost you a week of work."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "card",
+   "label": "WHICH ONE WAITS?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "So how do I pick?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "One question. What gets worse if it waits?"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "car",
+    "card",
+    "bag"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. The tire, one ten. No car, no paycheck.",
+     "show": "1. Tire, $110: no car, no paycheck."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. The card minimum, forty. On time.",
+     "show": "2. Card minimum, $40: on time."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. The shoes can wait.",
+     "show": "3. The shoes can wait."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "What gets worse if it waits?"
+    },
+    {
+     "text": "That one goes first.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Tire, card or shoes?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Ugh. Goodbye, shoes.",
+     "show": "Ugh. Goodbye, shoes."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

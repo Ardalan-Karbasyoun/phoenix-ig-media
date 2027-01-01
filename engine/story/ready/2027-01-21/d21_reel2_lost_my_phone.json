@@ -1,0 +1,181 @@
+{
+ "id": "d21_reel2_lost_my_phone_story",
+ "category": "protection",
+ "topic": "someone-else-knows-your-bills",
+ "hook_style": "fast-what-if",
+ "hook_id": "H06",
+ "music": {
+  "mood": "warm",
+  "seed": 421
+ },
+ "source": "Story numbers only: $640 in bills inside one phone.",
+ "hook3": {
+  "context": "I lost my phone. And $640 in bills.",
+  "lean": "Every bill was in there.",
+  "flip": "Mine are on my fridge.",
+  "duh": "Nearly everyone's bills live in a phone",
+  "payoff": "One page. One person knows."
+ },
+ "novelty": {
+  "reveal": "One sheet of paper fixes it",
+  "contrast": "People think apps are the backup",
+  "clock": "A phone can go missing any day",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$640 due and no list",
+  "question": "Who else knows?",
+  "fake": "The old way wins",
+  "rehook": "On paper? Like a pirate?"
+ },
+ "arc": {
+  "s70": "I lost my phone. And $640 in bills.",
+  "s90": "Mine are on my fridge.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "LOST MY PHONE. $640 DUE.",
+  "gold": "$640",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ },
+ "caption": "I lost my phone, and $640 of bills went with it.\n\n1. Write each bill, the company and the due date on one page.\n2. Leave passwords and account numbers off it.\n3. Tell one person you trust where the page is.\n\nPhones break, people travel, life happens. The bills still come.\n\nDoes anyone else know your bills? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #getorganized\n#ArdalanKarbasyoun",
+ "caption_fb": "I lost my phone, and $640 of bills went with it.\n\n1. Write each bill, the company and the due date on one page.\n2. Leave passwords and account numbers off it.\n3. Tell one person you trust where the page is.\n\nPhones break, people travel, life happens. The bills still come.\n\nDoes anyone else know your bills? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #getorganized\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "WHAT IF",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I lost my phone. And $640 in bills.",
+     "hl": [
+      "$640"
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "phone",
+     "bg": "bad"
+    },
+    {
+     "text": "Every bill was in there.",
+     "hl": [
+      "Every"
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "bill",
+     "bg": "night"
+    },
+    {
+     "text": "Mine are on my fridge.",
+     "hl": [
+      "fridge."
+     ],
+     "who": "ROSE",
+     "mood": "happy",
+     "item": "house",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I lost my phone. And six forty in bills."
+    },
+    {
+     "spk": "JAY",
+     "say": "Every bill was in there."
+    },
+    {
+     "spk": "ROSE",
+     "say": "Mine are on my fridge, honey."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "ROSE"
+   ],
+   "mood": "think",
+   "item": "house",
+   "label": "PAPER?!",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "On paper? Like a pirate?"
+    },
+    {
+     "spk": "ROSE",
+     "say": "A pirate who pays on time."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "ROSE",
+   "items": [
+    "bill",
+    "calendar",
+    "house"
+   ],
+   "lines": [
+    {
+     "spk": "ROSE",
+     "say": "One. Write each bill and its due date.",
+     "show": "1. Write each bill and its due date."
+    },
+    {
+     "spk": "ROSE",
+     "say": "Two. No passwords on the page.",
+     "show": "2. No passwords on the page."
+    },
+    {
+     "spk": "ROSE",
+     "say": "Three. Tell one person where it is.",
+     "show": "3. Tell one person where it is."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "ROSE"
+   ],
+   "moral": [
+    {
+     "text": "If you can't get in, who can?"
+    },
+    {
+     "text": "One page. One person knows.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Who knows where your bills are?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Can I use your fridge?",
+     "show": "Can I use your fridge?"
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

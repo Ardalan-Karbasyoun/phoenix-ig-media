@@ -1,0 +1,183 @@
+{
+ "id": "d20_reel2_nobody_paid_me_back_story",
+ "category": "general",
+ "topic": "asking-friends-to-pay-back",
+ "hook_style": "fast-confession",
+ "hook_id": "H11",
+ "music": {
+  "mood": "bounce",
+  "seed": 415
+ },
+ "source": "Story numbers only: $84 dinner for friends.",
+ "hook3": {
+  "context": "I paid $84 for dinner. 0 friends paid me back.",
+  "lean": "Did you ask them?",
+  "flip": "No! I sent a sad emoji!",
+  "duh": "Everyone has been owed dinner money",
+  "payoff": "Send the number tonight."
+ },
+ "novelty": {
+  "reveal": "Most people just forgot",
+  "contrast": "People think asking is rude",
+  "clock": "The same night",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$84 and silence",
+  "question": "Will she get it back?",
+  "fake": "The problem is she never asked",
+  "rehook": "I owe you twenty one, don't I?"
+ },
+ "arc": {
+  "s70": "I paid $84 for dinner. 0 friends paid me back.",
+  "s90": "No! I sent a sad emoji!",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "NOBODY PAID ME BACK",
+  "gold": "PAID",
+  "name": "",
+  "who": "MAYA",
+  "mood": "sad"
+ },
+ "caption": "I paid $84 for dinner. Nobody paid me back. I never asked.\n\n1. Ask the same night, while everyone remembers.\n2. Send the exact amount and how to pay it. \"Hey, your part was $21.\"\n3. Next time, ask for separate checks before you order.\n\nSend this to the friend who always covers dinner.\n\nWould you ask? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #splitthebill\n#ArdalanKarbasyoun",
+ "caption_fb": "I paid $84 for dinner. Nobody paid me back. I never asked.\n\n1. Ask the same night, while everyone remembers.\n2. Send the exact amount and how to pay it. \"Hey, your part was $21.\"\n3. Next time, ask for separate checks before you order.\n\nSend this to the friend who always covers dinner.\n\nWould you ask? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #splitthebill\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MAYA",
+   "tag": "AWKWARD",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I paid $84 for dinner. 0 friends paid me back.",
+     "hl": [
+      "$84",
+      "0"
+     ],
+     "who": "MAYA",
+     "mood": "sad",
+     "item": "food",
+     "bg": "bad"
+    },
+    {
+     "text": "Did you ask them?",
+     "hl": [
+      "ask"
+     ],
+     "who": "JAY",
+     "mood": "think",
+     "item": "phone",
+     "bg": "night"
+    },
+    {
+     "text": "No! I sent a sad emoji!",
+     "hl": [
+      "sad",
+      "emoji!"
+     ],
+     "who": "MAYA",
+     "mood": "shock",
+     "item": "phone",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "I paid eighty four for dinner. Nobody paid me back."
+    },
+    {
+     "spk": "JAY",
+     "say": "Did you ask them?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "No! I sent a sad emoji!"
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "phone",
+   "label": "WAIT",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I owe you twenty one, don't I?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Since last Thursday, Jay."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "JAY",
+   "items": [
+    "phone",
+    "bill",
+    "calendar"
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "One. Ask the same night.",
+     "show": "1. Ask the same night."
+    },
+    {
+     "spk": "JAY",
+     "say": "Two. Send the exact number.",
+     "show": "2. Send the exact number."
+    },
+    {
+     "spk": "JAY",
+     "say": "Three. Next time, split it at the table.",
+     "show": "3. Next time, split it at the table."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Friends forget. They can't read minds."
+    },
+    {
+     "text": "Send the number tonight.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Would you ask? Yes or no.",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Fine. Sending it now.",
+     "show": "Fine. Sending it now."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "id": "d12_reel2_cart_at_11pm_story",
+ "category": "saving",
+ "topic": "late-night-online-cart-wait-a-day",
+ "hook_style": "fast-confession",
+ "hook_id": "H01",
+ "music": {
+  "mood": "bounce",
+  "seed": 412
+ },
+ "source": "Story numbers only.",
+ "hook3": {
+  "context": "I have $73 in my cart. It's 11 PM.",
+  "lean": "A lamp shaped like a goose.",
+  "flip": "Ask me again at breakfast.",
+  "duh": "Everyone has a silly cart",
+  "payoff": "Breakfast kept the $73."
+ },
+ "novelty": {
+  "reveal": "Time does the work, not willpower",
+  "contrast": "People try to be stricter",
+  "clock": "Tonight",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$73 for a goose lamp",
+  "question": "Will Jay buy it?",
+  "fake": "She doesn't say no",
+  "rehook": "Why breakfast?"
+ },
+ "arc": {
+  "s70": "I have $73 in my cart. It's 11 PM.",
+  "s90": "Ask me again at breakfast.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$73 CART AT 11 PM",
+  "gold": "$73",
+  "name": "",
+  "who": "JAY",
+  "mood": "happy"
+ },
+ "caption": "I had $73 in my cart at 11 PM. By breakfast I wanted $0 of it.\n\n1. Leave it in the cart overnight.\n2. In the morning, look at the price before the picture.\n3. Still want it? Name the thing you'd skip to pay for it.\n\nSend this to the friend who shops at midnight.\n\nWhat's in your cart right now?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #onlineshopping\n#ArdalanKarbasyoun",
+ "caption_fb": "I had $73 in my cart at 11 PM. By breakfast I wanted $0 of it.\n\n1. Leave it in the cart overnight.\n2. In the morning, look at the price before the picture.\n3. Still want it? Name the thing you'd skip to pay for it.\n\nSend this to the friend who shops at midnight.\n\nWhat's in your cart right now?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #onlineshopping\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "11 PM",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I have $73 in my cart. It's 11 PM.",
+     "hl": [
+      "$73"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "phone",
+     "bg": "night"
+    },
+    {
+     "text": "A lamp shaped like a goose.",
+     "hl": [
+      "goose."
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "bag",
+     "bg": "good"
+    },
+    {
+     "text": "Ask me again at breakfast.",
+     "hl": [
+      "breakfast."
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "calendar",
+     "bg": "bad"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Eleven P M. Seventy three dollars in my cart."
+    },
+    {
+     "spk": "JAY",
+     "say": "It's a lamp shaped like a goose."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Ask me again at breakfast."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "calendar",
+   "label": "WHY WAIT?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Why breakfast?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Because breakfast you has a budget."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "phone",
+    "calendar",
+    "bag"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Leave it in the cart.",
+     "show": "1. Leave it in the cart."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Sleep. Then look at the price again.",
+     "show": "2. Sleep. Look at the price again."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Still want it? Pick what you'd skip for it.",
+     "show": "3. Still want it? Pick what you'd skip."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "11 PM wanted the goose."
+    },
+    {
+     "text": "Breakfast kept the $73.",
+     "hl": true
+    }
+   ],
+   "cta_top": "What's in your cart right now?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I still think about that goose.",
+     "show": "I still think about that goose."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

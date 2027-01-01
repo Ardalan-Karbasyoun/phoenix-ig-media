@@ -1,0 +1,183 @@
+{
+ "id": "d23_reel2_ninety_which_goes_story",
+ "category": "saving",
+ "topic": "cut-one-thing-not-everything",
+ "hook_style": "fast-pick-one",
+ "hook_id": "H13",
+ "music": {
+  "mood": "lift",
+  "seed": 406
+ },
+ "source": "Story numbers only: gym $45, TV $60, delivery $90 a month.",
+ "hook3": {
+  "context": "Maya needs $90 a month",
+  "lean": "Jay says cut everything",
+  "flip": "She tried it and quit in nine days",
+  "duh": "Everyone defends a different one",
+  "payoff": "Cut only the one you won't miss"
+ },
+ "novelty": {
+  "reveal": "Cutting one thing can stick better than cutting all",
+  "contrast": "People cut everything at once",
+  "clock": "This month's bills",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$90 short every month",
+  "question": "Which one goes?",
+  "fake": "The tough plan failed",
+  "rehook": "So which one goes?"
+ },
+ "arc": {
+  "s70": "I need $90 a month. Gym, TV or delivery?",
+  "s90": "I did that once. It lasted 9 days.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$90. WHICH ONE GOES?",
+  "gold": "$90.",
+  "name": "",
+  "who": "MAYA",
+  "mood": "think"
+ },
+ "caption": "I need $90 a month. Gym, TV or delivery?\n\n1. Write what each one really costs in a month.\n2. Cut one that covers what you need by itself. Not all three.\n3. Move that money on payday, or it disappears into something else.\n\nSend this to the friend who pays for all three.\n\nWhich one goes? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #cutcosts\n#ArdalanKarbasyoun",
+ "caption_fb": "I need $90 a month. Gym, TV or delivery?\n\n1. Write what each one really costs in a month.\n2. Cut one that covers what you need by itself. Not all three.\n3. Move that money on payday, or it disappears into something else.\n\nSend this to the friend who pays for all three.\n\nWhich one goes? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #cutcosts\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MAYA",
+   "tag": "WHICH ONE GOES?",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I need $90 a month. Gym, TV or delivery?",
+     "hl": [
+      "$90"
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "question",
+     "bg": "bad"
+    },
+    {
+     "text": "Cut all 3!",
+     "hl": [
+      "all",
+      "3!"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "tv",
+     "bg": "night"
+    },
+    {
+     "text": "I did that once. It lasted 9 days.",
+     "hl": [
+      "9",
+      "days."
+     ],
+     "who": "MAYA",
+     "mood": "sad",
+     "item": "calendar",
+     "bg": "bad"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "I need ninety a month. Gym, TV or delivery?"
+    },
+    {
+     "spk": "JAY",
+     "say": "Easy. Cut all three!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "I did that once. It lasted nine days."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "food",
+   "label": "SO WHICH ONE?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "So which one goes?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "The one that covers ninety by itself."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "phone",
+    "food",
+    "piggy"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Gym, forty five. TV, sixty. Delivery, ninety.",
+     "show": "1. Gym $45, TV $60, delivery $90."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Cut one. Only one.",
+     "show": "2. Cut one. Only one."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Move the ninety on payday.",
+     "show": "3. Move the $90 on payday."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Cutting everything lasted 9 days."
+    },
+    {
+     "text": "Delivery goes. The rest stays.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Gym, TV or delivery?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Who's bringing my noodles?",
+     "show": "Who's bringing my noodles?"
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

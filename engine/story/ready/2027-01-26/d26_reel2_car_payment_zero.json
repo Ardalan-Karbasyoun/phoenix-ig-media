@@ -1,0 +1,183 @@
+{
+ "id": "d26_reel2_car_payment_zero_story",
+ "category": "growth",
+ "topic": "after-the-car-is-paid-off",
+ "hook_style": "fast-number",
+ "hook_id": "H09",
+ "music": {
+  "mood": "lift",
+  "seed": 426
+ },
+ "source": "Story numbers only: $320 payment; $160 kept, $160 freed.",
+ "hook3": {
+  "context": "My $320 car payment is $0 now!",
+  "lean": "New car time!",
+  "flip": "No. I'm still paying. Me.",
+  "duh": "People wonder what to do when a loan ends",
+  "payoff": "Keep half before it disappears."
+ },
+ "novelty": {
+  "reveal": "You already know how to live without it",
+  "contrast": "People upgrade right away",
+  "clock": "The last payment",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$320 free every month",
+  "question": "What does she do with it?",
+  "fake": "She keeps paying",
+  "rehook": "You send yourself a car payment?"
+ },
+ "arc": {
+  "s70": "My $320 car payment is $0 now!",
+  "s90": "No. I'm still paying. Me.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "CAR PAYMENT: $0",
+  "gold": "$0",
+  "name": "",
+  "who": "MAYA",
+  "mood": "happy"
+ },
+ "caption": "My $320 car payment just ended. I'm still making half of it, to myself.\n\n1. Know the month your next loan ends.\n2. On that same date, move half the old payment to savings. Here that's $160.\n3. Let the other half take some pressure off the month.\n\nThe car still needs tires one day.\n\nWhich bill ends next for you? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #carpayment\n#ArdalanKarbasyoun",
+ "caption_fb": "My $320 car payment just ended. I'm still making half of it, to myself.\n\n1. Know the month your next loan ends.\n2. On that same date, move half the old payment to savings. Here that's $160.\n3. Let the other half take some pressure off the month.\n\nThe car still needs tires one day.\n\nWhich bill ends next for you? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #carpayment\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "MAYA",
+   "tag": "LAST PAYMENT",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "My $320 car payment is $0 now!",
+     "hl": [
+      "$320",
+      "$0"
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "car",
+     "bg": "good"
+    },
+    {
+     "text": "New car time!",
+     "hl": [
+      "New",
+      "car"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "car",
+     "bg": "night"
+    },
+    {
+     "text": "No. I'm still paying. Me.",
+     "hl": [
+      "Me."
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "piggy",
+     "bg": "bad"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "My three twenty car payment is zero now!"
+    },
+    {
+     "spk": "JAY",
+     "say": "New car time!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "No. I'm still making the payment. To me."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "piggy",
+   "label": "TO YOURSELF?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "You send yourself a car payment?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Half of it. I'm a nice bank."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "calendar",
+    "piggy",
+    "car"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Keep the same date.",
+     "show": "1. Keep the same date."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Half goes to savings. One sixty.",
+     "show": "2. Half to savings: $160."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Half makes the month easier.",
+     "show": "3. Half makes the month easier."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "You already live without that $320."
+    },
+    {
+     "text": "Keep half before it disappears.",
+     "hl": true
+    }
+   ],
+   "cta_top": "What bill ends next for you?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Can I get a loan from you?",
+     "show": "Can I get a loan from you?"
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

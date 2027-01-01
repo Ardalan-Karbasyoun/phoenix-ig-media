@@ -1,0 +1,185 @@
+{
+ "id": "d22_reel2_refund_spent_3_times_story",
+ "category": "growth",
+ "topic": "plan-a-tax-refund-before-it-comes",
+ "hook_style": "fast-confession",
+ "hook_id": "H01",
+ "music": {
+  "mood": "rise",
+  "seed": 422
+ },
+ "source": "Story numbers only: $500 + $500 + $300 = $1,300.",
+ "hook3": {
+  "context": "My refund is $1,300. I spent it 3 times.",
+  "lean": "It's not even here yet!",
+  "flip": "A TV, a trip and a grill.",
+  "duh": "Everybody spends it in their head",
+  "payoff": "Or it spends itself."
+ },
+ "novelty": {
+  "reveal": "Split it before it arrives",
+  "contrast": "People decide after it lands",
+  "clock": "Tax season",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$1,300 with three owners",
+  "question": "Where should it go?",
+  "fake": "It isn't even here",
+  "rehook": "That's thirty nine hundred dollars, Jay."
+ },
+ "arc": {
+  "s70": "My refund is $1,300. I spent it 3 times.",
+  "s90": "A TV, a trip and a grill.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$1,300. SPENT 3 TIMES.",
+  "gold": "$1,300.",
+  "name": "",
+  "who": "JAY",
+  "mood": "happy"
+ },
+ "caption": "My refund is $1,300, and I've spent it three times already.\n\n1. Don't spend it until it's really in the account. The amount and the date can change.\n2. Write three jobs for it now: something you owe, a cushion, something fun.\n3. Put a number on each one. Jay and Maya did $500, $500 and $300.\n\nWhat's the first thing you'd do with it? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #taxrefund\n#ArdalanKarbasyoun",
+ "caption_fb": "My refund is $1,300, and I've spent it three times already.\n\n1. Don't spend it until it's really in the account. The amount and the date can change.\n2. Write three jobs for it now: something you owe, a cushion, something fun.\n3. Put a number on each one. Jay and Maya did $500, $500 and $300.\n\nWhat's the first thing you'd do with it? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #taxrefund\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "TAX REFUND",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "My refund is $1,300. I spent it 3 times.",
+     "hl": [
+      "$1,300.",
+      "3"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "envelope",
+     "bg": "bad"
+    },
+    {
+     "text": "It's not even here yet!",
+     "hl": [
+      "not",
+      "here"
+     ],
+     "who": "MAYA",
+     "mood": "shock",
+     "item": "calendar",
+     "bg": "night"
+    },
+    {
+     "text": "A TV, a trip and a grill.",
+     "hl": [
+      "TV,",
+      "trip",
+      "grill."
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "tv",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "My refund is thirteen hundred. I've spent it three times."
+    },
+    {
+     "spk": "MAYA",
+     "say": "It's not even here yet!"
+    },
+    {
+     "spk": "JAY",
+     "say": "A TV, a trip, and a grill."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "tv",
+   "label": "3 TIMES?!",
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "That's thirty nine hundred dollars, Jay."
+    },
+    {
+     "spk": "JAY",
+     "say": "It's a very good refund."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "bill",
+    "piggy",
+    "gift"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Five hundred for what you owe.",
+     "show": "1. $500 for what you owe."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Five hundred for the next surprise.",
+     "show": "2. $500 for the next surprise."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Three hundred for fun. Really.",
+     "show": "3. $300 for fun. Really."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Split it before it lands."
+    },
+    {
+     "text": "Or it spends itself.",
+     "hl": true
+    }
+   ],
+   "cta_top": "First thing you'd do with it?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Small grill. Got it.",
+     "show": "Small grill. Got it."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

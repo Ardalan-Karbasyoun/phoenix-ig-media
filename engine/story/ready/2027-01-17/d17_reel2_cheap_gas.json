@@ -1,0 +1,181 @@
+{
+ "id": "d17_reel2_cheap_gas_story",
+ "category": "general",
+ "topic": "driving-far-for-cheap-gas",
+ "hook_style": "fast-wrong-way",
+ "hook_id": "H04",
+ "music": {
+  "mood": "bounce",
+  "seed": 417
+ },
+ "source": "Story arithmetic: 15 gallons x $0.10 = $1.50 saved; 20 extra miles at 25 miles a gallon = 0.8 gallon x $3 = $2.40.",
+ "hook3": {
+  "context": "I saved $1.50 on gas!",
+  "lean": "How far did you drive?",
+  "flip": "20 extra miles. That's $2.40 of gas.",
+  "duh": "Everybody knows this person",
+  "payoff": "Count the drive."
+ },
+ "novelty": {
+  "reveal": "A deal has a cost to reach it",
+  "contrast": "People only see the sign",
+  "clock": "The next fill up",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$1.50 saved",
+  "question": "Did he save anything?",
+  "fake": "The saver lost money",
+  "rehook": "So I paid to save money?"
+ },
+ "arc": {
+  "s70": "I saved $1.50 on gas!",
+  "s90": "20 extra miles. That's $2.40 of gas.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "SAVED $1.50. SPENT $2.40.",
+  "gold": "$2.40.",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ },
+ "caption": "I saved $1.50 on gas. I burned $2.40 to get there.\n\n1. Write what you'd really save: 15 gallons x 10 cents is $1.50.\n2. Write what it costs to go: 20 extra miles at 25 miles a gallon and $3 gas is $2.40.\n3. Go only if the first number wins. On your way anyway? Then it's a real deal.\n\nSend this to the friend who drives across town for gas.\n\nHow many miles would you drive?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #gasprices\n#ArdalanKarbasyoun",
+ "caption_fb": "I saved $1.50 on gas. I burned $2.40 to get there.\n\n1. Write what you'd really save: 15 gallons x 10 cents is $1.50.\n2. Write what it costs to go: 20 extra miles at 25 miles a gallon and $3 gas is $2.40.\n3. Go only if the first number wins. On your way anyway? Then it's a real deal.\n\nSend this to the friend who drives across town for gas.\n\nHow many miles would you drive?\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #gasprices\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "JAY'S MONEY MISTAKES",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I saved $1.50 on gas!",
+     "hl": [
+      "$1.50"
+     ],
+     "who": "JAY",
+     "mood": "happy",
+     "item": "car",
+     "bg": "good"
+    },
+    {
+     "text": "How far did you drive?",
+     "hl": [
+      "far"
+     ],
+     "who": "MAYA",
+     "mood": "think",
+     "item": "question",
+     "bg": "night"
+    },
+    {
+     "text": "20 extra miles. That's $2.40 of gas.",
+     "hl": [
+      "$2.40"
+     ],
+     "who": "MAYA",
+     "mood": "shock",
+     "item": "car",
+     "bg": "bad"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I saved a dollar fifty on gas!"
+    },
+    {
+     "spk": "MAYA",
+     "say": "How far did you drive?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Twenty extra miles? That's two forty of gas."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "car",
+   "label": "SO I PAID?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "So I paid to save money?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Ninety cents. And your whole lunch break."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "car",
+    "question",
+    "bill"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. What do I save?",
+     "show": "1. What do I save? $1.50"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. What does it cost to get it?",
+     "show": "2. What does it cost to get? $2.40"
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Only go if one beats two.",
+     "show": "3. Only go if 1 beats 2."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "A deal has a price too."
+    },
+    {
+     "text": "Count the drive.",
+     "hl": true
+    }
+   ],
+   "cta_top": "How far would you drive?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "But the sign was so big!",
+     "show": "But the sign was so big!"
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

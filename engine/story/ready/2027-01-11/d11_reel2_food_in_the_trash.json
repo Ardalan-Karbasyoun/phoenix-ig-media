@@ -1,0 +1,182 @@
+{
+ "id": "d11_reel2_food_in_the_trash_story",
+ "category": "saving",
+ "topic": "wasted-groceries",
+ "hook_style": "fast-confession",
+ "hook_id": "H02",
+ "music": {
+  "mood": "drive",
+  "seed": 411
+ },
+ "source": "Story numbers only: $38 a week x 4 = $152.",
+ "hook3": {
+  "context": "I threw out $38 of food last week.",
+  "lean": "And I ordered pizza.",
+  "flip": "I shop my fridge first.",
+  "duh": "Most people have thrown out food and ordered in",
+  "payoff": "Shop your fridge first."
+ },
+ "novelty": {
+  "reveal": "The cheapest store is your fridge",
+  "contrast": "People think they need a cheaper store",
+  "clock": "This week's trash",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$38 a week gone",
+  "question": "How do you stop it?",
+  "fake": "She doesn't buy less, she looks first",
+  "rehook": "You shop your own fridge?"
+ },
+ "arc": {
+  "s70": "I threw out $38 of food last week.",
+  "s90": "I shop my fridge first.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$38 IN THE TRASH",
+  "gold": "$38",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ },
+ "caption": "I threw out $38 of food last week. Then I ordered pizza.\n\n1. Look in the fridge and freezer before you write a list.\n2. Plan two meals around what's already there.\n3. Buy only what's missing. $38 a week is $152 in four weeks.\n\nWhat do you throw out most? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #groceries\n#ArdalanKarbasyoun",
+ "caption_fb": "I threw out $38 of food last week. Then I ordered pizza.\n\n1. Look in the fridge and freezer before you write a list.\n2. Plan two meals around what's already there.\n3. Buy only what's missing. $38 a week is $152 in four weeks.\n\nWhat do you throw out most? One word.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #groceries\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "JAY'S MONEY MISTAKES",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I threw out $38 of food last week.",
+     "hl": [
+      "$38"
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "food",
+     "bg": "bad"
+    },
+    {
+     "text": "And I ordered pizza.",
+     "hl": [
+      "pizza."
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "phone",
+     "bg": "night"
+    },
+    {
+     "text": "I shop my fridge first.",
+     "hl": [
+      "fridge",
+      "first."
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "bag",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I threw out thirty eight dollars of food last week."
+    },
+    {
+     "spk": "JAY",
+     "say": "And I ordered pizza."
+    },
+    {
+     "spk": "MAYA",
+     "say": "I shop my fridge first."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "bag",
+   "label": "SHOP WHERE?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "You shop your own fridge?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "It's free. And it's open all night."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "food",
+    "calendar",
+    "bag"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Look in the fridge before you make a list.",
+     "show": "1. Look in the fridge before the list."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Plan two meals from what's there.",
+     "show": "2. Plan 2 meals from what's there."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Buy only what's missing.",
+     "show": "3. Buy only what's missing."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "$38 a week is $152 in 4 weeks."
+    },
+    {
+     "text": "Shop your fridge first.",
+     "hl": true
+    }
+   ],
+   "cta_top": "What do you throw out most?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Hello, old carrots.",
+     "show": "Hello, old carrots."
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

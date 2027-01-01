@@ -1,0 +1,182 @@
+{
+ "id": "d24_reel2_avoided_my_bank_app_story",
+ "category": "general",
+ "topic": "checking-your-balance-weekly",
+ "hook_style": "fast-confession",
+ "hook_id": "H04",
+ "music": {
+  "mood": "warm",
+  "seed": 424
+ },
+ "source": "Story numbers only: one $35 fee.",
+ "hook3": {
+  "context": "I didn't open my bank app for 3 weeks.",
+  "lean": "I went below zero. $35 fee.",
+  "flip": "It scares me too. So I make tea.",
+  "duh": "Lots of people avoid looking",
+  "payoff": "Looking takes 2 minutes."
+ },
+ "novelty": {
+  "reveal": "Two minutes is enough",
+  "contrast": "People think they need a big money day",
+  "clock": "It's Sunday",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$35 gone by not looking",
+  "question": "How do you make yourself look?",
+  "fake": "The brave one is scared too",
+  "rehook": "Tea fixes the bank?"
+ },
+ "arc": {
+  "s70": "I didn't open my bank app for 3 weeks.",
+  "s90": "It scares me too. So I make tea.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "3 WEEKS. 1 FEE. $35.",
+  "gold": "$35.",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ },
+ "caption": "I didn't open my bank app for 3 weeks. I went below zero and got a $35 fee.\n\n1. Pick one day and time each week. Put it next to something nice, like coffee or tea.\n2. Look at two things: the balance, and what's due before next week.\n3. Fix one thing and close it.\n\nGot a fee? Call and ask if they'll take it back. They can say no, but it's worth a call.\n\nWhen did you last look? Comment today, this week or help.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #moneyanxiety\n#ArdalanKarbasyoun",
+ "caption_fb": "I didn't open my bank app for 3 weeks. I went below zero and got a $35 fee.\n\n1. Pick one day and time each week. Put it next to something nice, like coffee or tea.\n2. Look at two things: the balance, and what's due before next week.\n3. Fix one thing and close it.\n\nGot a fee? Call and ask if they'll take it back. They can say no, but it's worth a call.\n\nWhen did you last look? Comment today, this week or help.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #moneyanxiety\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "3 WEEKS",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I didn't open my bank app for 3 weeks.",
+     "hl": [
+      "3",
+      "weeks."
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "phone",
+     "bg": "night"
+    },
+    {
+     "text": "I went below zero. $35 fee.",
+     "hl": [
+      "$35"
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "bill",
+     "bg": "bad"
+    },
+    {
+     "text": "It scares me too. So I make tea.",
+     "hl": [
+      "tea."
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "coffee",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I didn't open my bank app for three weeks."
+    },
+    {
+     "spk": "JAY",
+     "say": "I went below zero. Thirty five dollar fee."
+    },
+    {
+     "spk": "MAYA",
+     "say": "It scares me too. So I make tea."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "coffee",
+   "label": "TEA?!",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Tea fixes the bank?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "No. But I only look for two minutes."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "coffee",
+    "phone",
+    "calendar"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Same day every week. Mine's Sunday.",
+     "show": "1. Same day every week: Sunday."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Check the balance and what's due.",
+     "show": "2. Check the balance and what's due."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Fix one thing. Close it.",
+     "show": "3. Fix one thing. Close it."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "Not looking had a price: $35."
+    },
+    {
+     "text": "Looking takes 2 minutes.",
+     "hl": true
+    }
+   ],
+   "cta_top": "When did you last look?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "What kind of tea?",
+     "show": "What kind of tea?"
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}

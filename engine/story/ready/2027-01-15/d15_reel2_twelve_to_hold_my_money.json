@@ -1,0 +1,182 @@
+{
+ "id": "d15_reel2_twelve_to_hold_my_money_story",
+ "category": "saving",
+ "topic": "monthly-bank-account-fee",
+ "hook_style": "fast-nobody-told",
+ "hook_id": "H03",
+ "music": {
+  "mood": "rise",
+  "seed": 420
+ },
+ "source": "Story numbers only: $12 x 12 = $144.",
+ "hook3": {
+  "context": "I pay $12 a month to keep my own money.",
+  "lean": "It's been 3 years.",
+  "flip": "I asked. Mine is $0.",
+  "duh": "Viewers go check their own statement",
+  "payoff": "Ask one question."
+ },
+ "novelty": {
+  "reveal": "Some fees can go away if you ask",
+  "contrast": "People think fees are fixed",
+  "clock": "The next statement",
+  "proof": "story only"
+ },
+ "loop": {
+  "stakes": "$144 a year",
+  "question": "How did Maya get to zero?",
+  "fake": "She didn't switch, she asked",
+  "rehook": "You just asked?"
+ },
+ "arc": {
+  "s70": "I pay $12 a month to keep my own money.",
+  "s90": "I asked. Mine is $0.",
+  "peaks": [
+   3,
+   6,
+   10,
+   15,
+   20,
+   25
+  ]
+ },
+ "cover": {
+  "text": "$12 TO KEEP MY MONEY?",
+  "gold": "$12",
+  "name": "",
+  "who": "JAY",
+  "mood": "shock"
+ },
+ "caption": "I pay $12 a month to keep my own money. That's $144 a year.\n\n1. Open last month's statement and look for a monthly or service fee.\n2. Call and ask what makes it go away. It may be a minimum balance or a direct deposit.\n3. Doesn't fit you? Ask about an account without a monthly fee, there or somewhere else.\n\nDid you find one? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow for more, and I'll save you a free seat at our next money class. Comments acting up? DM me CLASS.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #bankfees\n#ArdalanKarbasyoun",
+ "caption_fb": "I pay $12 a month to keep my own money. That's $144 a year.\n\n1. Open last month's statement and look for a monthly or service fee.\n2. Call and ask what makes it go away. It may be a minimum balance or a direct deposit.\n3. Doesn't fit you? Ask about an account without a monthly fee, there or somewhere else.\n\nDid you find one? Comment yes or no.\n\nNo product talk, just the habit.\nSave this for later.\n\nComment CLASS and follow the page, and I'll save you a free seat at our next money class.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#moneytips #personalfinance #moneyhabits #familymoney #budgeting #atlanta #duluthga #lawrencevillega #bufordga #bankfees\n#ArdalanKarbasyoun",
+ "scenes": [
+  {
+   "type": "hook",
+   "who": "JAY",
+   "tag": "LOOK AT THIS",
+   "tag_color": "gold",
+   "beats": [
+    {
+     "text": "I pay $12 a month to keep my own money.",
+     "hl": [
+      "$12"
+     ],
+     "who": "JAY",
+     "mood": "shock",
+     "item": "bill",
+     "bg": "bad"
+    },
+    {
+     "text": "It's been 3 years.",
+     "hl": [
+      "3",
+      "years."
+     ],
+     "who": "JAY",
+     "mood": "sad",
+     "item": "calendar",
+     "bg": "night"
+    },
+    {
+     "text": "I asked. Mine is $0.",
+     "hl": [
+      "$0."
+     ],
+     "who": "MAYA",
+     "mood": "happy",
+     "item": "phone",
+     "bg": "good"
+    }
+   ],
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "I pay twelve dollars a month to keep my own money."
+    },
+    {
+     "spk": "JAY",
+     "say": "It's been three years."
+    },
+    {
+     "spk": "MAYA",
+     "say": "I asked about mine. It's zero now."
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "mood": "think",
+   "item": "phone",
+   "label": "THAT'S IT?",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "You just asked?"
+    },
+    {
+     "spk": "MAYA",
+     "say": "One call. I was in my pajamas."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "who": "MAYA",
+   "items": [
+    "bill",
+    "phone",
+    "question"
+   ],
+   "lines": [
+    {
+     "spk": "MAYA",
+     "say": "One. Find the fee on your statement.",
+     "show": "1. Find the fee on your statement."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Two. Ask what makes it go away.",
+     "show": "2. Ask what makes it go away."
+    },
+    {
+     "spk": "MAYA",
+     "say": "Three. Can't? Ask about a no fee account.",
+     "show": "3. Can't? Ask about a no fee account."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "who": [
+    "JAY",
+    "MAYA"
+   ],
+   "moral": [
+    {
+     "text": "$12 a month is $144 a year."
+    },
+    {
+     "text": "Ask one question.",
+     "hl": true
+    }
+   ],
+   "cta_top": "Did you find a fee?",
+   "cta": "COMMENT CLASS",
+   "lines": [
+    {
+     "spk": "JAY",
+     "say": "Do I have to wear pajamas?",
+     "show": "Do I have to wear pajamas?"
+    },
+    {
+     "spk": "N",
+     "say": "Comment CLASS for a free seat at our next money class, and follow."
+    }
+   ]
+  }
+ ]
+}
