@@ -1,0 +1,457 @@
+{
+ "id": "story_p2_while_i_slept",
+ "topic": "strange charges on a hotel bill and reading every line before you pay",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 2,
+  "ending": "tomorrow",
+  "cliff": "Who sang $400 of karaoke, and why is the clerk shaking?",
+  "next": "Ben the clerk did, on their bill"
+ },
+ "cover": {
+  "text": "$900 WHILE I SLEPT?!",
+  "gold": "$900",
+  "art": "whil_jshout"
+ },
+ "caption": "“You're on the hotel camera! In a robe!”\n\nMaya made Jay eat crackers for dinner to save money. Then she snuck off to a $300 spa. But she never touched the steak or the karaoke. So who did?\n\nTraveling on a budget with someone?\n1. Agree on one number for the whole trip before you leave.\n2. Each of you gets a small amount to spend with no questions.\n3. Went over? Say it that day. It only gets harder.\n\nWho was singing? Comment your guess. Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #HotelBill #TravelTips #MoneyTips #BudgetTravel #FriendDrama #ReadTheBill #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“You're on the hotel camera! In a robe!”\n\nMaya made Jay eat crackers for dinner to save money. Then she snuck off to a $300 spa. But she never touched the steak or the karaoke. So who did?\n\nTraveling on a budget with someone?\n1. Agree on one number for the whole trip before you leave.\n2. Each of you gets a small amount to spend with no questions.\n3. Went over? Say it that day. It only gets harder.\n\nWho was singing? Comment your guess. Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #HotelBill #TravelTips #MoneyTips #BudgetTravel #FriendDrama #ReadTheBill #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "whil_jshout": {
+   "prompt": "extreme close-up face of screaming furious {JAY}, mouth wide open showing teeth, angry frowning eyebrows, hotel front desk lobby at night, warm lamps behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_cam": {
+   "prompt": "security camera view from above, dark skinned Black African American woman with hair in a high bun, wearing a long thick white bathrobe closed up to the neck, sneaking along a hotel hallway, full body",
+   "seed": 1206,
+   "neg": "white woman, blonde, bare chest, cleavage, two people, text",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_mfear": {
+   "prompt": "extreme close-up face of nervous dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, wide eyes looking sideways, tight lips, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_spa": {
+   "prompt": "dim spa room with candles, folded white towels and a massage table, no people",
+   "seed": 1203,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_jsad": {
+   "prompt": "extreme close-up face of guilty sad {JAY}, lips closed, eyes looking down, hotel front desk lobby at night, warm lamps behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_crack": {
+   "prompt": "small paper plate with a few plain crackers on a hotel bed, sad lamp light, close-up, no people",
+   "seed": 1207,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_mshy": {
+   "prompt": "extreme close-up face of dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, big embarrassed toothy smile, raised eyebrows, sorry look, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_steak": {
+   "prompt": "big juicy grilled steak on a white plate, silver tray, dark room, close-up, no people",
+   "seed": 1204,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_mic": {
+   "prompt": "one microphone on a stand on a small karaoke stage, purple and pink lights, no people",
+   "seed": 1205,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_mplead": {
+   "prompt": "extreme close-up face of pleading worried dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, raised eyebrows, mouth slightly open, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_jcold": {
+   "prompt": "extreme close-up face of stern suspicious {JAY}, hard stare, lips closed, hotel front desk lobby at night, warm lamps behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_screen": {
+   "prompt": "old computer monitor glowing blue on a dark hotel front desk, blank screen, no people",
+   "seed": 1208,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_bfear": {
+   "prompt": "extreme close-up face of nervous {BEN}, wide eyes looking sideways, tight lips, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9511,
+   "neg": "two people, second face, woman, beard, hat, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   }
+  },
+  "whil_mcold": {
+   "prompt": "extreme close-up face of stern suspicious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, hard stare, lips closed, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "You said you were asleep, Maya! You're on camera!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_jshout",
+     0.0
+    ],
+    [
+     "whil_cam",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“YOU SAID YOU|WERE *ASLEEP!*”",
+     0.0
+    ],
+    [
+     "“YOU'RE *ON CAMERA!*”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Okay! I went to the spa! Three hundred dollars!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_mfear",
+     0.0
+    ],
+    [
+     "whil_spa",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“OKAY! I WENT|TO *THE SPA!*”",
+     0.0
+    ],
+    [
+     "“*$300!*”",
+     0.606
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "You made me eat crackers for dinner!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_jsad",
+     0.0
+    ],
+    [
+     "whil_crack",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“YOU MADE ME EAT|*CRACKERS* FOR DINNER!”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "I know! I felt terrible! It was a great massage!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_mshy",
+     0.0
+    ],
+    [
+     "whil_spa",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“I KNOW! I FELT *TERRIBLE!*”",
+     0.0
+    ],
+    [
+     "“IT WAS A *GREAT* MASSAGE!”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "And the steak? And the karaoke?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_steak",
+     0.0
+    ],
+    [
+     "whil_mic",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“AND *THE STEAK?*”",
+     0.0
+    ],
+    [
+     "“AND *THE KARAOKE?*”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "That wasn't me! Only the spa!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_mplead",
+     0.0
+    ],
+    [
+     "whil_mic",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“THAT *WASN'T ME!*”",
+     0.0
+    ],
+    [
+     "“*ONLY* THE SPA!”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Sure. Ben, play the rest of the video.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_jcold",
+     0.0
+    ],
+    [
+     "whil_screen",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“SURE. BEN, *PLAY*”",
+     0.0
+    ],
+    [
+     "“*THE REST* OF THE VIDEO.”",
+     0.36
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "That's really not necessary, sir.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_bfear",
+     0.0
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S REALLY *NOT*|NECESSARY, SIR.”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Why is he shaking?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_mcold",
+     0.0
+    ],
+    [
+     "whil_bfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“WHY IS HE|*SHAKING?*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Ben. Who is that singing?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_jcold",
+     0.0
+    ],
+    [
+     "whil_mic",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“BEN. *WHO IS*|*THAT SINGING?*”",
+     0.0
+    ]
+   ],
+   "quiet": 0.4
+  },
+  {
+   "spk": "N",
+   "say": "Part three comes tomorrow. Follow so you don't miss it.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "whil_bfear",
+     0.0
+    ],
+    [
+     "whil_jcold",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 3* COMES|TOMORROW",
+     0.0
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.384
+    ]
+   ]
+  }
+ ]
+}

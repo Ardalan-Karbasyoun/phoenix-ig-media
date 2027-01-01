@@ -1,0 +1,386 @@
+{
+ "id": "story_p2_towed_my_car",
+ "topic": "a borrowed car used for delivery work, a tow bill and hidden takeout spending",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 2,
+  "ending": "tomorrow",
+  "cliff": "How did Maya know the customer is a woman?",
+  "next": "Maya is the customer who never tips"
+ },
+ "cover": {
+  "text": "YOU GOT MY CAR TOWED!",
+  "gold": "TOWED!",
+  "art": "towe_mshout"
+ },
+ "caption": "“There's something in my trunk, Jay! Open it!”\n\nSix bags of hot food. Jay has been delivering dinners in Maya's car at night. And the worst customer in Atlanta got him towed: $30 of noodles, never one tip.\n\nWant to borrow a car for work?\n1. Ask first, and say exactly what it's for.\n2. Have the owner call their insurance company. A personal policy may not cover deliveries.\n3. Agree who pays for gas, tickets and tows before the first trip.\n\nWho's the customer? Comment your guess. Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #TowedCar #TakeoutHabit #FoodDelivery #MoneyTips #FriendDrama #SpendingHabits #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“There's something in my trunk, Jay! Open it!”\n\nSix bags of hot food. Jay has been delivering dinners in Maya's car at night. And the worst customer in Atlanta got him towed: $30 of noodles, never one tip.\n\nWant to borrow a car for work?\n1. Ask first, and say exactly what it's for.\n2. Have the owner call their insurance company. A personal policy may not cover deliveries.\n3. Agree who pays for gas, tickets and tows before the first trip.\n\nWho's the customer? Comment your guess. Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #TowedCar #TakeoutHabit #FoodDelivery #MoneyTips #FriendDrama #SpendingHabits #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "towe_mshout": {
+   "prompt": "extreme close-up face of screaming furious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, mouth wide open showing teeth, angry frowning eyebrows, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_trunk": {
+   "prompt": "rear view of a modern small silver sedan car parked at night, trunk closed, red tail lights, wet ground, no people",
+   "seed": 1303,
+   "neg": "person, hand, logo, license plate",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "towe_bags": {
+   "prompt": "open car trunk full of plain brown paper takeout bags with steam, night, close-up, no people",
+   "seed": 1304,
+   "neg": "person, hand, logo, writing",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "towe_mshock": {
+   "prompt": "extreme close-up face of shocked dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, wide eyes, mouth open, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_jplead": {
+   "prompt": "extreme close-up face of pleading worried {JAY}, raised eyebrows, mouth slightly open, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_ccold": {
+   "prompt": "extreme close-up face of stern suspicious {MARCUS}, hard stare, lips closed, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 7131,
+   "neg": "woman, two people, second face, glasses, logo, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_bldg": {
+   "prompt": "brick apartment building entrance at night, one warm light over the door, wet street, no people",
+   "seed": 1306,
+   "neg": "person, hand, sign, number",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "towe_jshout": {
+   "prompt": "extreme close-up face of screaming furious {JAY}, mouth wide open showing teeth, angry frowning eyebrows, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_noodle": {
+   "prompt": "open white takeout box of noodles with chopsticks, steam, dark background, close-up, no people",
+   "seed": 1305,
+   "neg": "person, hand, writing",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "towe_mfear": {
+   "prompt": "extreme close-up face of nervous dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, wide eyes looking sideways, tight lips, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_jcold": {
+   "prompt": "extreme close-up face of stern suspicious {JAY}, hard stare, lips closed, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "My car got towed! What's in the trunk, Jay?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_mshout",
+     0.0
+    ],
+    [
+     "towe_trunk",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“MY CAR GOT *TOWED!*”",
+     0.0
+    ],
+    [
+     "“WHAT'S *IN THE TRUNK,*|JAY?!”",
+     0.427
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "It's food?! Six bags of hot food?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_bags",
+     0.0
+    ],
+    [
+     "towe_mshock",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“IT'S *FOOD?!*”",
+     0.0
+    ],
+    [
+     "“*SIX BAGS* OF HOT FOOD?!”",
+     0.274
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I deliver dinners! Every night! In your car!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_jplead",
+     0.0
+    ],
+    [
+     "towe_bags",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I *DELIVER* DINNERS!”",
+     0.0
+    ],
+    [
+     "“EVERY NIGHT!|*IN YOUR CAR!*”",
+     0.36
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Without telling me?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_mshout",
+     0.0
+    ]
+   ],
+   "text": [
+    [
+     "“*WITHOUT* TELLING ME?!”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "So whose dinner got you towed?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_ccold",
+     0.0
+    ],
+    [
+     "towe_bldg",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“SO *WHOSE DINNER*|GOT YOU TOWED?”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "The worst customer in Atlanta!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_jshout",
+     0.0
+    ],
+    [
+     "towe_bldg",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THE *WORST* CUSTOMER|IN ATLANTA!”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Thirty dollars of noodles, every single night! Never one tip!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_noodle",
+     0.0
+    ],
+    [
+     "towe_jshout",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“*$30* OF NOODLES,|EVERY NIGHT!”",
+     0.0
+    ],
+    [
+     "“*NEVER* ONE TIP!”",
+     0.64
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Maybe she's had a hard month.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_mfear",
+     0.0
+    ]
+   ],
+   "text": [
+    [
+     "“MAYBE *SHE'S* HAD|A HARD MONTH.”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Maya. I never said it was a she.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_jcold",
+     0.0
+    ],
+    [
+     "towe_mshock",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“MAYA. I NEVER SAID|IT WAS *A SHE.*”",
+     0.0
+    ]
+   ],
+   "quiet": 0.35
+  },
+  {
+   "spk": "N",
+   "say": "Part three comes tomorrow. Follow so you don't miss it.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "towe_mfear",
+     0.0
+    ],
+    [
+     "towe_jcold",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 3* COMES|TOMORROW",
+     0.0
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.384
+    ]
+   ]
+  }
+ ]
+}

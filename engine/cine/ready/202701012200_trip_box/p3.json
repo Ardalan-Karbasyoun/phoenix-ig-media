@@ -1,0 +1,522 @@
+{
+ "id": "story_p3_trip_box",
+ "topic": "a shared trip fund nobody checked and friends who never paid in",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H06",
+ "series": {
+  "part": 3,
+  "ending": "tomorrow",
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "WHERE'S OUR $2,400?!",
+  "gold": "$2,400?!",
+  "art": "trip_jshout"
+ },
+ "caption": "“Page two, Maya. Zero dollars!”\n\nJay never paid. Maya never paid. Sam never paid. Every one of them had an excuse. The whole $600 is Ben's, and he told them months ago.\n\nOne rule for any shared money:\n1. Everyone can see the balance, any day.\n2. Somebody reads the total out loud once a month.\n3. If one person keeps saying “something's off”, stop and count.\n\nShould Ben go alone? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #TripFund #FriendDrama #SavingMoney #MoneyTips #BeachTrip #GroupTrip #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Page two, Maya. Zero dollars!”\n\nJay never paid. Maya never paid. Sam never paid. Every one of them had an excuse. The whole $600 is Ben's, and he told them months ago.\n\nOne rule for any shared money:\n1. Everyone can see the balance, any day.\n2. Somebody reads the total out loud once a month.\n3. If one person keeps saying “something's off”, stop and count.\n\nShould Ben go alone? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #TripFund #FriendDrama #SavingMoney #MoneyTips #BeachTrip #GroupTrip #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "trip_jshout": {
+   "prompt": "extreme close-up face of screaming furious {JAY}, mouth wide open showing teeth, angry frowning eyebrows, bowling alley at night, purple neon lights behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "trip_mshock": {
+   "prompt": "extreme close-up face of shocked dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, wide eyes, mouth open, bowling alley at night, purple neon lights behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "trip_mplead": {
+   "prompt": "extreme close-up face of pleading worried dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, raised eyebrows, mouth slightly open, bowling alley at night, purple neon lights behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "trip_list2": {
+   "prompt": "handwritten second page on notebook paper, added by hand, no people",
+   "seed": 1405,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "trip_bcold": {
+   "prompt": "extreme close-up face of stern suspicious {BEN}, hard stare, lips closed, bowling alley at night, purple neon lights behind",
+   "seed": 9511,
+   "neg": "two people, second face, woman, beard, hat, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   }
+  },
+  "trip_sshock": {
+   "prompt": "extreme close-up face of shocked {SAM}, brown hair, black glasses, wide eyes, mouth open, bowling alley at night, purple neon lights behind",
+   "seed": 9121,
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair, open shirt, bare chest, chest hair, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "trip_sshy": {
+   "prompt": "extreme close-up face of {SAM}, brown hair, black glasses, big embarrassed toothy smile, raised eyebrows, sorry look, bowling alley at night, purple neon lights behind",
+   "seed": 9121,
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair, open shirt, bare chest, chest hair",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "trip_snack": {
+   "prompt": "half empty bowl of potato chips on a bowling alley table, neon light, close-up, no people",
+   "seed": 1407,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "trip_box": {
+   "prompt": "top view of an open empty metal tin box with one small white paper envelope lying inside, dark table, purple neon light, close-up, no people",
+   "seed": 1452,
+   "neg": "person, hand, writing, money, cash, banknotes, dollar bills, drawer, coins",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "trip_bsad": {
+   "prompt": "extreme close-up face of guilty sad {BEN}, lips closed, eyes looking down, bowling alley at night, purple neon lights behind",
+   "seed": 9511,
+   "neg": "two people, second face, woman, beard, hat, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   }
+  },
+  "trip_lanes": {
+   "prompt": "empty bowling lanes with glowing pins at the end, purple neon lights, low angle, no people",
+   "seed": 1401,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "trip_list": {
+   "prompt": "handwritten list of names on notebook paper, added by hand, no people",
+   "seed": 1404,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "trip_jsad": {
+   "prompt": "extreme close-up face of guilty sad {JAY}, lips closed, eyes looking down, bowling alley at night, purple neon lights behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "trip_beach": {
+   "prompt": "sunny empty beach with two blue beach chairs and palm trees, bright sky, no people",
+   "seed": 1403,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "trip_bgrin": {
+   "prompt": "extreme close-up face of {BEN}, happy cheeky grin, raised eyebrows, bowling alley at night, purple neon lights behind",
+   "seed": 9511,
+   "neg": "two people, second face, woman, beard, hat",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   }
+  },
+  "trip_chair": {
+   "prompt": "one single blue beach chair on an empty sunny beach facing the sea, no people",
+   "seed": 1408,
+   "neg": "person, hand, two chairs",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "trip_mshy": {
+   "prompt": "extreme close-up face of dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, big embarrassed toothy smile, raised eyebrows, sorry look, bowling alley at night, purple neon lights behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "trip_jshy": {
+   "prompt": "extreme close-up face of {JAY}, big embarrassed toothy smile, raised eyebrows, sorry look, bowling alley at night, purple neon lights behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "Page two! You never paid for the trip either!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_jshout",
+     0.0
+    ],
+    [
+     "trip_mshock",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*PAGE TWO!* YOU NEVER”",
+     0.0
+    ],
+    [
+     "“*PAID FOR THE TRIP* EITHER!”",
+     0.427
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "I kept the list! I thought that was my part!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_mplead",
+     0.0
+    ],
+    [
+     "trip_list2",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“I KEPT *THE LIST!*”",
+     0.0
+    ],
+    [
+     "“I THOUGHT THAT WAS|*MY PART!*”",
+     0.384
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "And Sam. Zero.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_bcold",
+     0.0
+    ],
+    [
+     "trip_sshock",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“AND SAM. *ZERO.*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "I brought the snacks!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_sshy",
+     0.0
+    ],
+    [
+     "trip_snack",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“I BROUGHT|*THE SNACKS!*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "So all six hundred is mine.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_bcold",
+     0.0
+    ],
+    [
+     "trip_box",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“SO ALL *$600*|IS *MINE.*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "You paid every month? Why didn't you say something?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_sshock",
+     0.0
+    ],
+    [
+     "trip_bcold",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“YOU PAID *EVERY MONTH?*”",
+     0.0
+    ],
+    [
+     "“WHY DIDN'T YOU|*SAY SOMETHING?*”",
+     0.427
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "I did. You all said, relax, Ben.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_bsad",
+     0.0
+    ],
+    [
+     "trip_lanes",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“I DID.”",
+     0.0
+    ],
+    [
+     "“YOU ALL SAID,|*RELAX, BEN.*”",
+     0.274
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Sharing a fund? Everyone sees the balance, every month.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "trip_list",
+     0.0
+    ],
+    [
+     "trip_box",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "SHARING A FUND?",
+     0.0
+    ],
+    [
+     "*EVERYONE SEES*|THE BALANCE",
+     0.411
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "So the trip is off?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_jsad",
+     0.0
+    ],
+    [
+     "trip_beach",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“SO THE TRIP|IS *OFF?*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "For you. I'll send a picture.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_bgrin",
+     0.0
+    ],
+    [
+     "trip_chair",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“*FOR YOU.*”",
+     0.0
+    ],
+    [
+     "“I'LL SEND *A PICTURE.*”",
+     0.32
+    ]
+   ],
+   "quiet": 0.35
+  },
+  {
+   "spk": "N",
+   "say": "Should Ben go alone? Comment yes or no, and follow for tomorrow's story.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "trip_mshy",
+     0.0
+    ],
+    [
+     "trip_chair",
+     0.33
+    ],
+    [
+     "trip_jshy",
+     0.66
+    ]
+   ],
+   "text": [
+    [
+     "SHOULD BEN|*GO ALONE?*",
+     0.0
+    ],
+    [
+     "*COMMENT* YES OR NO",
+     0.32
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.64
+    ]
+   ]
+  }
+ ]
+}

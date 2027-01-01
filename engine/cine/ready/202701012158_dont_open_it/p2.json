@@ -1,0 +1,468 @@
+{
+ "id": "story_p2_dont_open_it",
+ "topic": "an unpaid storage unit sold at auction because the letters went to an old address",
+ "category": "general",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 2,
+  "ending": "tomorrow",
+  "cliff": "How does Jay know about the red stamp on her letters?",
+  "next": "The letters came to his place and he threw them out"
+ },
+ "cover": {
+  "text": "DON'T OPEN THAT DOOR!",
+  "gold": "DOOR!",
+  "art": "dont_mshout"
+ },
+ "caption": "“I bought a storage unit, and it's full of my face?!”\n\nMaya had a secret T-shirt business. 200 shirts with Jay's face. She sold 2. Then the unit got sold, and she says nobody ever warned her.\n\nWant to sell something you made?\n1. Make ten first, not two hundred.\n2. Sell those ten to people who aren't your friends.\n3. Write down what it costs to store what's left.\n\nHow does Jay know about the red stamp? Comment your guess. Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #StorageUnit #SideBusiness #MoneyTips #FriendDrama #MovingTips #SmallBusiness #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“I bought a storage unit, and it's full of my face?!”\n\nMaya had a secret T-shirt business. 200 shirts with Jay's face. She sold 2. Then the unit got sold, and she says nobody ever warned her.\n\nWant to sell something you made?\n1. Make ten first, not two hundred.\n2. Sell those ten to people who aren't your friends.\n3. Write down what it costs to store what's left.\n\nHow does Jay know about the red stamp? Comment your guess. Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #StorageUnit #SideBusiness #MoneyTips #FriendDrama #MovingTips #SmallBusiness #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "dont_jshout": {
+   "prompt": "extreme close-up face of screaming furious {JAY}, mouth wide open showing teeth, angry frowning eyebrows, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_shirt": {
+   "prompt": "blank plain white t-shirt on a wooden hanger, flat front view, large in frame, stacks of cardboard boxes behind, no people",
+   "seed": 1114,
+   "neg": "person, man, hand, print, writing, logo",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ],
+    "words": "top"
+   }
+  },
+  "dont_mfear": {
+   "prompt": "extreme close-up face of nervous dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, wide eyes looking sideways, tight lips, row of metal storage unit doors, golden evening light",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_boxes": {
+   "prompt": "pile of folded plain white t-shirts spilling out of an open cardboard box, warm light, close-up, no people",
+   "seed": 1105,
+   "neg": "person, hand, writing",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "dont_jshock": {
+   "prompt": "extreme close-up face of shocked {JAY}, wide eyes, mouth open, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_mshy": {
+   "prompt": "extreme close-up face of dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, big embarrassed toothy smile, raised eyebrows, sorry look, row of metal storage unit doors, golden evening light",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_jcold": {
+   "prompt": "extreme close-up face of stern suspicious {JAY}, hard stare, lips closed, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_msad": {
+   "prompt": "extreme close-up face of guilty sad dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, lips closed, eyes looking down, row of metal storage unit doors, golden evening light",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_mshout": {
+   "prompt": "extreme close-up face of screaming furious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, mouth wide open showing teeth, angry frowning eyebrows, row of metal storage unit doors, golden evening light",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_door": {
+   "prompt": "one wide closed bright orange corrugated steel roller shutter garage door filling the frame, horizontal ribs, concrete floor, storage facility, golden light, no people",
+   "seed": 1151,
+   "neg": "person, wood, hinges, door handle, vertical planks, writing, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "dont_mail": {
+   "prompt": "pile of plain white envelopes in a blue recycling bin with pizza boxes, close-up, no people",
+   "seed": 1106,
+   "neg": "person, hand, writing, stamp, logo",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "dont_jfear": {
+   "prompt": "extreme close-up face of nervous {JAY}, wide eyes looking sideways, tight lips, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_mcold": {
+   "prompt": "extreme close-up face of stern suspicious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, hard stare, lips closed, row of metal storage unit doors, golden evening light",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "My storage unit is full of my face?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jshout",
+     0.0
+    ],
+    [
+     "dont_shirt",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“MY *STORAGE UNIT*”",
+     0.0
+    ],
+    [
+     "“IS FULL OF|*MY FACE?!*”",
+     0.36
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "They're T shirts! Two hundred T shirts!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mfear",
+     0.0
+    ],
+    [
+     "dont_boxes",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“THEY'RE *T-SHIRTS!*”",
+     0.0
+    ],
+    [
+     "“*200* T-SHIRTS!”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "You put me on a T shirt?! Why?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jshock",
+     0.0
+    ],
+    [
+     "dont_shirt",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“YOU PUT ME ON|*A T-SHIRT?! WHY?!*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "It was a business! Everybody likes your face!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mshy",
+     0.0
+    ],
+    [
+     "dont_shirt",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“IT WAS *A BUSINESS!*”",
+     0.0
+    ],
+    [
+     "“EVERYBODY LIKES|*YOUR FACE!*”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "How many did you sell?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jcold",
+     0.0
+    ],
+    [
+     "dont_boxes",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“HOW MANY DID|YOU *SELL?*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Two.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_msad",
+     0.0
+    ]
+   ],
+   "text": [
+    [
+     "“*TWO.*”",
+     0.0
+    ]
+   ],
+   "quiet": 0.02
+  },
+  {
+   "spk": "MAYA",
+   "say": "Then they sold my unit! Without one warning!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mshout",
+     0.0
+    ],
+    [
+     "dont_door",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THEN THEY *SOLD* MY UNIT!”",
+     0.0
+    ],
+    [
+     "“WITHOUT *ONE WARNING!*”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "They usually send letters first.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jcold",
+     0.0
+    ],
+    [
+     "dont_mail",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THEY USUALLY SEND|*LETTERS* FIRST.”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "I never got a letter! Not one!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mshout",
+     0.0
+    ],
+    [
+     "dont_msad",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“I *NEVER* GOT A LETTER!”",
+     0.0
+    ],
+    [
+     "“*NOT ONE!*”",
+     0.686
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "You mean the ones with the red stamp?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jfear",
+     0.0
+    ],
+    [
+     "dont_mail",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“THE ONES WITH|THE *RED STAMP?*”",
+     0.0
+    ]
+   ],
+   "quiet": 0.5
+  },
+  {
+   "spk": "MAYA",
+   "say": "Jay. How do you know about a red stamp?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mcold",
+     0.0
+    ],
+    [
+     "dont_jfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“JAY. HOW DO *YOU* KNOW”",
+     0.0
+    ],
+    [
+     "“ABOUT A *RED STAMP?*”",
+     0.533
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Part three comes tomorrow. Follow so you don't miss it.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "dont_mcold",
+     0.0
+    ],
+    [
+     "dont_jfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 3* COMES|TOMORROW",
+     0.0
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.384
+    ]
+   ]
+  }
+ ]
+}

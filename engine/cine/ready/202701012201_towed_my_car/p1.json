@@ -1,0 +1,452 @@
+{
+ "id": "story_p1_towed_my_car",
+ "topic": "a borrowed car used for delivery work, a tow bill and hidden takeout spending",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 1,
+  "ending": "tomorrow",
+  "cliff": "What is Jay hiding in the trunk of her car?",
+  "next": "Six bags of hot food: he delivers in her car"
+ },
+ "cover": {
+  "text": "YOU GOT MY CAR TOWED!",
+  "gold": "TOWED!",
+  "art": "towe_mshout"
+ },
+ "loop": {
+  "stakes": "$300 to get her car back",
+  "question": "Where does he go every night?",
+  "fake": "Jay looks like he's doing something shady",
+  "rehook": "What's in the trunk?"
+ },
+ "novelty": {
+  "reveal": "A personal car policy may not cover deliveries",
+  "contrast": "People lend a car without asking what for",
+  "clock": "it is happening now in the story",
+  "proof": "story only, general advice"
+ },
+ "drama": {
+  "secret": "Jay delivers food in her car every night, and Maya is his worst customer",
+  "first_line": "You got my car towed, Jay! Three hundred dollars!",
+  "flip_1": "The secret is dinner deliveries",
+  "flip_2": "Maya's own order got her car towed",
+  "cliff_1": "Don't open the trunk!",
+  "cliff_2": "Maya said 'she' before he did",
+  "cost": "They split the $300 tow",
+  "last_line": "Depends. Is there a tip?"
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“You got my car towed, Jay! Three hundred dollars!”\n\nHe said he needed it for the dentist. At midnight. The man at the tow yard says he's seen that car most nights for a month.\n\nCar towed?\n1. Call first and ask for the full price, what to bring and how you can pay.\n2. Ask what each extra day costs.\n3. Get a receipt, and take pictures of the car before you drive off.\n\nWhat's in the trunk? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #TowedCar #TakeoutHabit #FoodDelivery #MoneyTips #FriendDrama #SpendingHabits #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“You got my car towed, Jay! Three hundred dollars!”\n\nHe said he needed it for the dentist. At midnight. The man at the tow yard says he's seen that car most nights for a month.\n\nCar towed?\n1. Call first and ask for the full price, what to bring and how you can pay.\n2. Ask what each extra day costs.\n3. Get a receipt, and take pictures of the car before you drive off.\n\nWhat's in the trunk? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #TowedCar #TakeoutHabit #FoodDelivery #MoneyTips #FriendDrama #SpendingHabits #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "towe_mshout": {
+   "prompt": "extreme close-up face of screaming furious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, mouth wide open showing teeth, angry frowning eyebrows, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_tow": {
+   "prompt": "big heavy tow truck parked at night, tall crane boom with a hook at the back, flashing orange lights on the roof, wet ground, low angle, no people",
+   "seed": 1312,
+   "neg": "person, hand, sign, license plate",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "towe_jplead": {
+   "prompt": "extreme close-up face of pleading worried {JAY}, raised eyebrows, mouth slightly open, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_yard": {
+   "prompt": "tow yard at night, rows of parked cars behind a chain link fence, floodlight, wet ground, no people",
+   "seed": 1301,
+   "neg": "person, hand, sign, license plate",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "towe_mcold": {
+   "prompt": "extreme close-up face of stern suspicious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, hard stare, lips closed, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_ccold": {
+   "prompt": "extreme close-up face of stern suspicious {MARCUS}, hard stare, lips closed, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 7131,
+   "neg": "woman, two people, second face, glasses, logo, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_mshock": {
+   "prompt": "extreme close-up face of shocked dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, wide eyes, mouth open, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_jfear": {
+   "prompt": "extreme close-up face of nervous {JAY}, wide eyes looking sideways, tight lips, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_bldg": {
+   "prompt": "brick apartment building entrance at night, one warm light over the door, wet street, no people",
+   "seed": 1306,
+   "neg": "person, hand, sign, number",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "towe_jshy": {
+   "prompt": "extreme close-up face of {JAY}, big embarrassed toothy smile, raised eyebrows, sorry look, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "towe_trunk": {
+   "prompt": "rear view of a modern small silver sedan car parked at night, trunk closed, red tail lights, wet ground, no people",
+   "seed": 1303,
+   "neg": "person, hand, logo, license plate",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "towe_jshout": {
+   "prompt": "extreme close-up face of screaming furious {JAY}, mouth wide open showing teeth, angry frowning eyebrows, tow yard at night, rows of parked cars, bright floodlight behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "You got my car towed, Jay! Three hundred dollars!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_mshout",
+     0.0
+    ],
+    [
+     "towe_tow",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“YOU GOT *MY CAR TOWED,*|JAY!”",
+     0.0
+    ],
+    [
+     "“*$300!*”",
+     0.606
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I parked for five minutes! Five!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_jplead",
+     0.0
+    ],
+    [
+     "towe_yard",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I PARKED FOR|*FIVE MINUTES!*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "You said you had the dentist! At midnight?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_mcold",
+     0.0
+    ],
+    [
+     "towe_yard",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“YOU SAID YOU HAD|*THE DENTIST!*”",
+     0.0
+    ],
+    [
+     "“AT *MIDNIGHT?!*”",
+     0.72
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Ma'am, I see this car most nights.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_ccold",
+     0.0
+    ],
+    [
+     "towe_tow",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“MA'AM, I SEE THIS CAR|*MOST NIGHTS.*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Most nights?! For how long?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_mshock",
+     0.0
+    ],
+    [
+     "towe_jfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*MOST NIGHTS?!*”",
+     0.0
+    ],
+    [
+     "“FOR *HOW LONG?!*”",
+     0.384
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "About a month. He runs in. He runs out.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_ccold",
+     0.0
+    ],
+    [
+     "towe_bldg",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“ABOUT *A MONTH.*”",
+     0.0
+    ],
+    [
+     "“HE RUNS IN.|*HE RUNS OUT.*”",
+     0.32
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Jay. What are you doing in my car every night?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_mshout",
+     0.0
+    ],
+    [
+     "towe_jfear",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“JAY. WHAT ARE *YOU DOING*”",
+     0.0
+    ],
+    [
+     "“IN *MY CAR* EVERY NIGHT?!”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Let's just pay him and go home.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_jshy",
+     0.0
+    ]
+   ],
+   "text": [
+    [
+     "“LET'S JUST *PAY HIM*|AND GO HOME.”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "MARCUS",
+   "say": "Then tell her what's in the trunk.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_ccold",
+     0.0
+    ],
+    [
+     "towe_trunk",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THEN TELL HER WHAT'S|*IN THE TRUNK.*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Don't open the trunk!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "towe_jshout",
+     0.0
+    ],
+    [
+     "towe_trunk",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*DON'T OPEN|THE TRUNK!*”",
+     0.0
+    ]
+   ],
+   "quiet": 0.05
+  },
+  {
+   "spk": "N",
+   "say": "Part two comes tomorrow. Follow so you don't miss it.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "towe_mcold",
+     0.0
+    ],
+    [
+     "towe_jfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* COMES|TOMORROW",
+     0.0
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.384
+    ]
+   ]
+  }
+ ]
+}

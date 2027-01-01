@@ -1,0 +1,452 @@
+{
+ "id": "story_p1_trip_box",
+ "topic": "a shared trip fund nobody checked and friends who never paid in",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H06",
+ "series": {
+  "part": 1,
+  "ending": "tomorrow",
+  "cliff": "Why doesn't Jay want her to read the list?",
+  "next": "Jay never paid a dollar"
+ },
+ "cover": {
+  "text": "WHERE'S OUR $2,400?!",
+  "gold": "$2,400?!",
+  "art": "trip_jshout"
+ },
+ "loop": {
+  "stakes": "Trip tomorrow, $1,800 missing",
+  "question": "Who took it?",
+  "fake": "Maya has the only key",
+  "rehook": "There's a page two"
+ },
+ "novelty": {
+  "reveal": "Nobody stole it: nobody paid",
+  "contrast": "People look for a thief before they look at a list",
+  "clock": "it is happening now in the story",
+  "proof": "story only, arithmetic 4 x 50 x 12 = 2,400"
+ },
+ "drama": {
+  "secret": "Jay, Maya and Sam each never paid and each hid it",
+  "first_line": "Maya! Where's our twenty four hundred dollars?!",
+  "flip_1": "Jay, who accused her, never paid",
+  "flip_2": "Maya and Sam didn't either: all $600 is Ben's",
+  "cliff_1": "Jay: don't read the list",
+  "cliff_2": "Maya hides page two",
+  "cost": "Three of them lose the trip",
+  "last_line": "For you. I'll send a picture."
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“Maya! Where's our twenty four hundred dollars?!”\n\nFour friends. $50 a month each, for a whole year. The beach trip is tomorrow, and there's $600 in the box. Maya has the only key. She also has a list.\n\nSaving for a trip with friends?\n1. Write down who pays, how much and on what day.\n2. Put the running total where everyone can see it.\n3. Don't book anything until the money is really there.\n\nWho took the money? Comment JAY, MAYA, SAM or BEN. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #TripFund #FriendDrama #SavingMoney #MoneyTips #BeachTrip #GroupTrip #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Maya! Where's our twenty four hundred dollars?!”\n\nFour friends. $50 a month each, for a whole year. The beach trip is tomorrow, and there's $600 in the box. Maya has the only key. She also has a list.\n\nSaving for a trip with friends?\n1. Write down who pays, how much and on what day.\n2. Put the running total where everyone can see it.\n3. Don't book anything until the money is really there.\n\nWho took the money? Comment JAY, MAYA, SAM or BEN. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #TripFund #FriendDrama #SavingMoney #MoneyTips #BeachTrip #GroupTrip #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "trip_jshout": {
+   "prompt": "extreme close-up face of screaming furious {JAY}, mouth wide open showing teeth, angry frowning eyebrows, bowling alley at night, purple neon lights behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "trip_box": {
+   "prompt": "top view of an open empty metal tin box with one small white paper envelope lying inside, dark table, purple neon light, close-up, no people",
+   "seed": 1452,
+   "neg": "person, hand, writing, money, cash, banknotes, dollar bills, drawer, coins",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "trip_mshock": {
+   "prompt": "extreme close-up face of shocked dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, wide eyes, mouth open, bowling alley at night, purple neon lights behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "trip_sshout": {
+   "prompt": "extreme close-up face of screaming furious {SAM}, brown hair, black glasses, mouth wide open showing teeth, angry frowning eyebrows, bowling alley at night, purple neon lights behind",
+   "seed": 9121,
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair, open shirt, bare chest, chest hair, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "trip_beach": {
+   "prompt": "sunny empty beach with two blue beach chairs and palm trees, bright sky, no people",
+   "seed": 1403,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "trip_lanes": {
+   "prompt": "empty bowling lanes with glowing pins at the end, purple neon lights, low angle, no people",
+   "seed": 1401,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "trip_bcold": {
+   "prompt": "extreme close-up face of stern suspicious {BEN}, hard stare, lips closed, bowling alley at night, purple neon lights behind",
+   "seed": 9511,
+   "neg": "two people, second face, woman, beard, hat, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   }
+  },
+  "trip_key": {
+   "prompt": "one small silver key on a dark table, purple neon light, macro photo, no people",
+   "seed": 1406,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "trip_mshout": {
+   "prompt": "extreme close-up face of screaming furious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, mouth wide open showing teeth, angry frowning eyebrows, bowling alley at night, purple neon lights behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "trip_mcold": {
+   "prompt": "extreme close-up face of stern suspicious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, hard stare, lips closed, bowling alley at night, purple neon lights behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "trip_listc": {
+   "prompt": "handwritten first page of a list on notebook paper, names not readable, added by hand, no people",
+   "seed": 1406,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "trip_jfear": {
+   "prompt": "extreme close-up face of nervous {JAY}, wide eyes looking sideways, tight lips, bowling alley at night, purple neon lights behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "Maya! Where's our twenty four hundred dollars?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_jshout",
+     0.0
+    ],
+    [
+     "trip_box",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“MAYA! WHERE'S OUR|*$2,400?!*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "In the box! I never touched it!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_mshock",
+     0.0
+    ],
+    [
+     "trip_box",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*IN THE BOX!*”",
+     0.0
+    ],
+    [
+     "“I *NEVER* TOUCHED IT!”",
+     0.411
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "There's only six hundred in here!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_jshout",
+     0.0
+    ],
+    [
+     "trip_box",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“THERE'S ONLY *$600*|IN HERE!”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "That's our beach trip! We leave tomorrow!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_sshout",
+     0.0
+    ],
+    [
+     "trip_beach",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S OUR *BEACH TRIP!*”",
+     0.0
+    ],
+    [
+     "“WE LEAVE *TOMORROW!*”",
+     0.549
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Four friends. Fifty dollars a month each. For a year.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "trip_lanes",
+     0.0
+    ],
+    [
+     "trip_beach",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*FOUR* FRIENDS",
+     0.0
+    ],
+    [
+     "*$50* A MONTH EACH|FOR *A YEAR*",
+     0.192
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Maya. You have the only key.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_bcold",
+     0.0
+    ],
+    [
+     "trip_key",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“MAYA. YOU HAVE|THE *ONLY KEY.*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "You think I stole it?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_mshout",
+     0.0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU THINK|I *STOLE* IT?!”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Eighteen hundred dollars is gone! Who else?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_jshout",
+     0.0
+    ],
+    [
+     "trip_mshock",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*$1,800* IS GONE!”",
+     0.0
+    ],
+    [
+     "“*WHO ELSE?!*”",
+     0.64
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Fine. I wrote down every payment. Let's read the names.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_mcold",
+     0.0
+    ],
+    [
+     "trip_listc",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“FINE. I WROTE DOWN|*EVERY PAYMENT.*”",
+     0.0
+    ],
+    [
+     "“LET'S *READ THE NAMES.*”",
+     0.576
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Wait. Don't read the list.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "trip_jfear",
+     0.0
+    ],
+    [
+     "trip_listc",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“WAIT. *DON'T READ*|*THE LIST.*”",
+     0.0
+    ]
+   ],
+   "quiet": 0.25
+  },
+  {
+   "spk": "N",
+   "say": "Part two comes tomorrow. Follow so you don't miss it.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "trip_jfear",
+     0.0
+    ],
+    [
+     "trip_mcold",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* COMES|TOMORROW",
+     0.0
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.384
+    ]
+   ]
+  }
+ ]
+}

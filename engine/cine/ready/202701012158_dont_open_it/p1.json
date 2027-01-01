@@ -1,0 +1,431 @@
+{
+ "id": "story_p1_dont_open_it",
+ "topic": "an unpaid storage unit sold at auction because the letters went to an old address",
+ "category": "general",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 1,
+  "ending": "tomorrow",
+  "cliff": "Why is Jay's face in Maya's storage unit?",
+  "next": "She printed 200 T-shirts with his face on them"
+ },
+ "cover": {
+  "text": "DON'T OPEN THAT DOOR!",
+  "gold": "DOOR!",
+  "art": "dont_mshout"
+ },
+ "loop": {
+  "stakes": "Maya will pay anything to keep Jay out",
+  "question": "What's behind the door?",
+  "fake": "It looks like she's hiding something bad",
+  "rehook": "Why is his face in there?"
+ },
+ "novelty": {
+  "reveal": "Units get sold when the letters go to an old address",
+  "contrast": "People think a warning always reaches them",
+  "clock": "it is happening now in the story",
+  "proof": "story only, general advice"
+ },
+ "drama": {
+  "secret": "Maya secretly printed 200 T-shirts with Jay's face, and Jay threw out her letters without telling her",
+  "first_line": "Six hundred dollars, Jay! Just don't open that door!",
+  "flip_1": "It's Maya's own failed business, made of Jay",
+  "flip_2": "Jay, the one who was wronged, caused the sale",
+  "cliff_1": "His own face is inside",
+  "cliff_2": "Jay knows about the red stamp",
+  "cost": "Jay is out $300",
+  "last_line": "Me. One for me. One for my dog."
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“Six hundred dollars, Jay! Just don't open that door!”\n\nJay paid $300 for a storage unit at an auction. Maya wants that door to stay shut so badly she's up to $800. Then the door goes up.\n\nRenting a storage unit?\n1. Add the monthly cost up for a whole year, then look at what's inside.\n2. Put the bill on your calendar, not in your memory.\n3. Can't pay this month? Call before it's late and ask what happens next.\n\nWhat is Maya hiding in there? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #StorageUnit #SideBusiness #MoneyTips #FriendDrama #MovingTips #SmallBusiness #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Six hundred dollars, Jay! Just don't open that door!”\n\nJay paid $300 for a storage unit at an auction. Maya wants that door to stay shut so badly she's up to $800. Then the door goes up.\n\nRenting a storage unit?\n1. Add the monthly cost up for a whole year, then look at what's inside.\n2. Put the bill on your calendar, not in your memory.\n3. Can't pay this month? Call before it's late and ask what happens next.\n\nWhat is Maya hiding in there? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #StorageUnit #SideBusiness #MoneyTips #FriendDrama #MovingTips #SmallBusiness #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "dont_mshout": {
+   "prompt": "extreme close-up face of screaming furious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, mouth wide open showing teeth, angry frowning eyebrows, row of metal storage unit doors, golden evening light",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_door": {
+   "prompt": "one wide closed bright orange corrugated steel roller shutter garage door filling the frame, horizontal ribs, concrete floor, storage facility, golden light, no people",
+   "seed": 1151,
+   "neg": "person, wood, hinges, door handle, vertical planks, writing, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "dont_jshock": {
+   "prompt": "extreme close-up face of shocked {JAY}, wide eyes, mouth open, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_open": {
+   "prompt": "open storage unit filled with tall stacks of brown cardboard boxes, beam of warm light, low angle, no people",
+   "seed": 1103,
+   "neg": "person, hand, writing, label",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "dont_jgrin": {
+   "prompt": "extreme close-up face of {JAY}, happy cheeky grin, raised eyebrows, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_mfear": {
+   "prompt": "extreme close-up face of nervous dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, wide eyes looking sideways, tight lips, row of metal storage unit doors, golden evening light",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_jcold": {
+   "prompt": "extreme close-up face of stern suspicious {JAY}, hard stare, lips closed, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_mshock": {
+   "prompt": "extreme close-up face of shocked dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, wide eyes, mouth open, row of metal storage unit doors, golden evening light",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_spider": {
+   "prompt": "dark empty storage unit corner with spider webs in a beam of light, no people",
+   "seed": 1102,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "dont_jshout": {
+   "prompt": "extreme close-up face of screaming furious {JAY}, mouth wide open showing teeth, angry frowning eyebrows, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_shirt": {
+   "prompt": "blank plain white t-shirt on a wooden hanger, flat front view, large in frame, stacks of cardboard boxes behind, no people",
+   "seed": 1114,
+   "neg": "person, man, hand, print, writing, logo",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ],
+    "words": "top"
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "Six hundred dollars, Jay! Just don't open that door!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mshout",
+     0.0
+    ],
+    [
+     "dont_door",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*$600,* JAY!”",
+     0.0
+    ],
+    [
+     "“JUST DON'T|*OPEN THAT DOOR!*”",
+     0.455
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Six hundred?! I only paid three hundred for it!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jshock",
+     0.0
+    ],
+    [
+     "dont_door",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“*$600?!*”",
+     0.0
+    ],
+    [
+     "“I ONLY PAID *$300!*”",
+     0.336
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "He bought it at an auction. Nobody knows whose it was.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "dont_open",
+     0.0
+    ],
+    [
+     "dont_jgrin",
+     0.42
+    ]
+   ],
+   "text": [
+    [
+     "SOLD AT *AUCTION*",
+     0.0
+    ],
+    [
+     "NOBODY KNOWS|*WHOSE* IT WAS",
+     0.36
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Then double your money! Walk away!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mfear",
+     0.0
+    ],
+    [
+     "dont_door",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“*DOUBLE* YOUR MONEY!”",
+     0.0
+    ],
+    [
+     "“*WALK AWAY!*”",
+     0.576
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Why are you sweating, Maya? What's in there?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jcold",
+     0.0
+    ],
+    [
+     "dont_mfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“WHY ARE YOU|*SWEATING,* MAYA?”",
+     0.0
+    ],
+    [
+     "“*WHAT'S* IN THERE?”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Nothing! Spiders! Eight hundred!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mshock",
+     0.0
+    ],
+    [
+     "dont_spider",
+     0.21
+    ],
+    [
+     "dont_mshout",
+     0.42
+    ]
+   ],
+   "text": [
+    [
+     "“NOTHING! *SPIDERS!*”",
+     0.0
+    ],
+    [
+     "“*$800!*”",
+     0.349
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Nobody pays eight hundred dollars for spiders!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jshout",
+     0.0
+    ],
+    [
+     "dont_door",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“NOBODY PAYS *$800*|FOR SPIDERS!”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Jay! No! Don't lift it!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mshout",
+     0.0
+    ],
+    [
+     "dont_door",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“JAY! NO!|*DON'T LIFT IT!*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Maya. Why is my face in there?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jshock",
+     0.0
+    ],
+    [
+     "dont_shirt",
+     0.4
+    ]
+   ],
+   "text": [
+    [
+     "“MAYA. *WHY IS*|*MY FACE* IN THERE?!”",
+     0.0
+    ]
+   ],
+   "quiet": 0.35
+  },
+  {
+   "spk": "N",
+   "say": "Part two comes tomorrow. Follow so you don't miss it.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "dont_jshock",
+     0.0
+    ],
+    [
+     "dont_mfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* COMES|TOMORROW",
+     0.0
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.384
+    ]
+   ]
+  }
+ ]
+}

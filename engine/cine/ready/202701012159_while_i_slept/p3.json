@@ -1,0 +1,501 @@
+{
+ "id": "story_p3_while_i_slept",
+ "topic": "strange charges on a hotel bill and reading every line before you pay",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 3,
+  "ending": "tomorrow",
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "$900 WHILE I SLEPT?!",
+  "gold": "$900",
+  "art": "whil_jshout"
+ },
+ "caption": "“The hotel clerk is singing on our bill!”\n\nIt was Ben's birthday. Nobody came. So he put a $200 steak and $400 of karaoke on a room that was asleep. Jay and Maya almost paid it.\n\nFound a charge that isn't yours?\n1. Point at the line and ask who signed for it.\n2. Ask for a corrected bill, on paper, before you leave.\n3. Already home? Call the hotel first, then your card company. Keep the bill.\n\nWould you tell his boss? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #HotelBill #TravelTips #MoneyTips #BudgetTravel #FriendDrama #ReadTheBill #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“The hotel clerk is singing on our bill!”\n\nIt was Ben's birthday. Nobody came. So he put a $200 steak and $400 of karaoke on a room that was asleep. Jay and Maya almost paid it.\n\nFound a charge that isn't yours?\n1. Point at the line and ask who signed for it.\n2. Ask for a corrected bill, on paper, before you leave.\n3. Already home? Call the hotel first, then your card company. Keep the bill.\n\nWould you tell his boss? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #HotelBill #TravelTips #MoneyTips #BudgetTravel #FriendDrama #ReadTheBill #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "whil_mshout": {
+   "prompt": "extreme close-up face of screaming furious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, mouth wide open showing teeth, angry frowning eyebrows, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_bfear": {
+   "prompt": "extreme close-up face of nervous {BEN}, wide eyes looking sideways, tight lips, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9511,
+   "neg": "two people, second face, woman, beard, hat, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   }
+  },
+  "whil_mic": {
+   "prompt": "one microphone on a stand on a small karaoke stage, purple and pink lights, no people",
+   "seed": 1205,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_bsad": {
+   "prompt": "extreme close-up face of guilty sad {BEN}, lips closed, eyes looking down, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9511,
+   "neg": "two people, second face, woman, beard, hat, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   }
+  },
+  "whil_jshout": {
+   "prompt": "extreme close-up face of screaming furious {JAY}, mouth wide open showing teeth, angry frowning eyebrows, hotel front desk lobby at night, warm lamps behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_steak": {
+   "prompt": "big juicy grilled steak on a white plate, silver tray, dark room, close-up, no people",
+   "seed": 1204,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_bplead": {
+   "prompt": "extreme close-up face of pleading worried {BEN}, raised eyebrows, mouth slightly open, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9511,
+   "neg": "two people, second face, woman, beard, hat, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   }
+  },
+  "whil_jcold": {
+   "prompt": "extreme close-up face of stern suspicious {JAY}, hard stare, lips closed, hotel front desk lobby at night, warm lamps behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_mshock": {
+   "prompt": "extreme close-up face of shocked dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, wide eyes, mouth open, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_bill": {
+   "prompt": "hotel bill printed on white paper lying on a dark wooden desk, words added by hand, no people",
+   "seed": 1202,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_lobby": {
+   "prompt": "elegant small hotel lobby at night, front desk with warm lamps, low angle, no people",
+   "seed": 1201,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_crack": {
+   "prompt": "small paper plate with a few plain crackers on a hotel bed, sad lamp light, close-up, no people",
+   "seed": 1207,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_bshy": {
+   "prompt": "extreme close-up face of {BEN}, big embarrassed toothy smile, raised eyebrows, sorry look, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9511,
+   "neg": "two people, second face, woman, beard, hat",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   }
+  },
+  "whil_mcold": {
+   "prompt": "extreme close-up face of stern suspicious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, hard stare, lips closed, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_mshy": {
+   "prompt": "extreme close-up face of dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, big embarrassed toothy smile, raised eyebrows, sorry look, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "It's him! The hotel clerk sang on our bill!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_mshout",
+     0.0
+    ],
+    [
+     "whil_bfear",
+     0.3
+    ],
+    [
+     "whil_mic",
+     0.65
+    ]
+   ],
+   "text": [
+    [
+     "“*IT'S HIM!*”",
+     0.0
+    ],
+    [
+     "“THE CLERK SANG|*ON OUR BILL!*”",
+     0.24
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Okay! It was my birthday! Nobody came!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_bsad",
+     0.0
+    ],
+    [
+     "whil_mic",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“OKAY! IT WAS|*MY BIRTHDAY!*”",
+     0.0
+    ],
+    [
+     "“*NOBODY* CAME!”",
+     0.686
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "So we bought you a two hundred dollar steak?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_jshout",
+     0.0
+    ],
+    [
+     "whil_steak",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“SO WE BOUGHT YOU|A *$200 STEAK?!*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "You were asleep! I thought you'd just pay it!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_bplead",
+     0.0
+    ],
+    [
+     "whil_jcold",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“YOU WERE *ASLEEP!*”",
+     0.0
+    ],
+    [
+     "“I THOUGHT YOU'D|*JUST PAY IT!*”",
+     0.32
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "That's six hundred dollars! We almost paid it!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_mshock",
+     0.0
+    ],
+    [
+     "whil_bill",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S *$600!*”",
+     0.0
+    ],
+    [
+     "“WE *ALMOST* PAID IT!”",
+     0.508
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Read every line of a hotel bill before you pay.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "whil_lobby",
+     0.0
+    ],
+    [
+     "whil_bill",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "READ *EVERY LINE*",
+     0.0
+    ],
+    [
+     "OF A HOTEL BILL|*BEFORE YOU PAY*",
+     0.288
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "I'll pay the six hundred. All of it.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_bsad",
+     0.0
+    ],
+    [
+     "whil_bill",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“I'LL PAY THE *$600.*”",
+     0.0
+    ],
+    [
+     "“*ALL OF IT.*”",
+     0.657
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "And you, Maya? Three hundred. You're eating crackers.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_jcold",
+     0.0
+    ],
+    [
+     "whil_crack",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“AND YOU, MAYA? *$300.*”",
+     0.0
+    ],
+    [
+     "“YOU'RE EATING *CRACKERS.*”",
+     0.657
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Can I ask one thing? Was I any good?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_bshy",
+     0.0
+    ],
+    [
+     "whil_mic",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“CAN I ASK ONE THING?”",
+     0.0
+    ],
+    [
+     "“WAS I *ANY GOOD?*”",
+     0.533
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Ben. Even the empty room walked out.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_mcold",
+     0.0
+    ],
+    [
+     "whil_bsad",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“BEN. EVEN THE|*EMPTY ROOM*”",
+     0.0
+    ],
+    [
+     "“*WALKED OUT.*”",
+     0.686
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Would you tell his boss? Comment yes or no, and follow for tomorrow's story.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "whil_bplead",
+     0.0
+    ],
+    [
+     "whil_jcold",
+     0.33
+    ],
+    [
+     "whil_mshy",
+     0.66
+    ]
+   ],
+   "text": [
+    [
+     "WOULD YOU TELL|*HIS BOSS?*",
+     0.0
+    ],
+    [
+     "*COMMENT* YES OR NO",
+     0.369
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.665
+    ]
+   ]
+  }
+ ]
+}

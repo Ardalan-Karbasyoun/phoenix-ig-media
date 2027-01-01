@@ -1,0 +1,479 @@
+{
+ "id": "story_p1_while_i_slept",
+ "topic": "strange charges on a hotel bill and reading every line before you pay",
+ "category": "saving",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 1,
+  "ending": "tomorrow",
+  "cliff": "Maya lied about being asleep: what did she do?",
+  "next": "She snuck out to the spa for $300"
+ },
+ "cover": {
+  "text": "$900 WHILE I SLEPT?!",
+  "gold": "$900",
+  "art": "whil_jshout"
+ },
+ "loop": {
+  "stakes": "A $900 bill for one budget night",
+  "question": "Who spent it?",
+  "fake": "Maya is caught, so she must have spent it all",
+  "rehook": "Then who was singing?"
+ },
+ "novelty": {
+  "reveal": "Someone else can put charges on your room",
+  "contrast": "People think the bill must be right if it's signed",
+  "clock": "it is happening now in the story",
+  "proof": "story only, general advice"
+ },
+ "drama": {
+  "secret": "Maya snuck out to the spa, and the clerk used their room for his own party",
+  "first_line": "You spent nine hundred dollars while I slept, Maya?!",
+  "flip_1": "Maya lied, but only about $300",
+  "flip_2": "The clerk who read out the bill spent the other $600",
+  "cliff_1": "Maya is on the camera in a robe",
+  "cliff_2": "The clerk is shaking: who is singing?",
+  "cost": "Ben pays the $600, Maya covers her $300",
+  "last_line": "Ben. Even the empty room walked out."
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“You spent nine hundred dollars while I slept, Maya?!”\n\nOne night. One hotel. A $300 spa, a $200 steak and $400 of karaoke on their room. Maya swears she never left the bed. Then the clerk turns the screen around.\n\nBefore you leave a hotel:\n1. Ask for the full bill with every line on it.\n2. Check each line against what you really did.\n3. Something's wrong? Say it at the desk, before you pay.\n\nWho spent the $900? Comment MAYA or JAY. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #HotelBill #TravelTips #MoneyTips #BudgetTravel #FriendDrama #ReadTheBill #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“You spent nine hundred dollars while I slept, Maya?!”\n\nOne night. One hotel. A $300 spa, a $200 steak and $400 of karaoke on their room. Maya swears she never left the bed. Then the clerk turns the screen around.\n\nBefore you leave a hotel:\n1. Ask for the full bill with every line on it.\n2. Check each line against what you really did.\n3. Something's wrong? Say it at the desk, before you pay.\n\nWho spent the $900? Comment MAYA or JAY. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #HotelBill #TravelTips #MoneyTips #BudgetTravel #FriendDrama #ReadTheBill #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "whil_jshout": {
+   "prompt": "extreme close-up face of screaming furious {JAY}, mouth wide open showing teeth, angry frowning eyebrows, hotel front desk lobby at night, warm lamps behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_bill": {
+   "prompt": "hotel bill printed on white paper lying on a dark wooden desk, words added by hand, no people",
+   "seed": 1202,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_mshock": {
+   "prompt": "extreme close-up face of shocked dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, wide eyes, mouth open, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_lobby": {
+   "prompt": "elegant small hotel lobby at night, front desk with warm lamps, low angle, no people",
+   "seed": 1201,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_spa": {
+   "prompt": "dim spa room with candles, folded white towels and a massage table, no people",
+   "seed": 1203,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_steak": {
+   "prompt": "big juicy grilled steak on a white plate, silver tray, dark room, close-up, no people",
+   "seed": 1204,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_mic": {
+   "prompt": "one microphone on a stand on a small karaoke stage, purple and pink lights, no people",
+   "seed": 1205,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_jshock": {
+   "prompt": "extreme close-up face of shocked {JAY}, wide eyes, mouth open, hotel front desk lobby at night, warm lamps behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_mfear": {
+   "prompt": "extreme close-up face of nervous dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, wide eyes looking sideways, tight lips, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_bcold": {
+   "prompt": "extreme close-up face of stern suspicious {BEN}, hard stare, lips closed, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9511,
+   "neg": "two people, second face, woman, beard, hat, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "words": "top"
+   }
+  },
+  "whil_screen": {
+   "prompt": "old computer monitor glowing blue on a dark hotel front desk, blank screen, no people",
+   "seed": 1208,
+   "neg": "person, hand, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "whil_mshout": {
+   "prompt": "extreme close-up face of screaming furious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, mouth wide open showing teeth, angry frowning eyebrows, hotel front desk lobby at night, warm lamps behind",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_jcold": {
+   "prompt": "extreme close-up face of stern suspicious {JAY}, hard stare, lips closed, hotel front desk lobby at night, warm lamps behind",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "whil_cam": {
+   "prompt": "security camera view from above, dark skinned Black African American woman with hair in a high bun, wearing a long thick white bathrobe closed up to the neck, sneaking along a hotel hallway, full body",
+   "seed": 1206,
+   "neg": "white woman, blonde, bare chest, cleavage, two people, text",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "JAY",
+   "say": "You spent nine hundred dollars while I slept, Maya?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_jshout",
+     0.0
+    ],
+    [
+     "whil_bill",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“YOU SPENT *$900*”",
+     0.0
+    ],
+    [
+     "“WHILE I *SLEPT,* MAYA?!”",
+     0.556
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "I was asleep too! I never left the room!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_mshock",
+     0.0
+    ],
+    [
+     "whil_lobby",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I WAS *ASLEEP* TOO!”",
+     0.0
+    ],
+    [
+     "“I *NEVER* LEFT THE ROOM!”",
+     0.427
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "Spa, three hundred. Steak, two hundred. Karaoke, four hundred.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_spa",
+     0.0
+    ],
+    [
+     "whil_steak",
+     0.36
+    ],
+    [
+     "whil_mic",
+     0.68
+    ]
+   ],
+   "text": [
+    [
+     "“SPA, *$300.*”",
+     0.0
+    ],
+    [
+     "“STEAK, *$200.*”",
+     0.32
+    ],
+    [
+     "“KARAOKE, *$400.*”",
+     0.64
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Karaoke?! Who sings for four hundred dollars?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_jshock",
+     0.0
+    ],
+    [
+     "whil_mic",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“KARAOKE?! *WHO SINGS*”",
+     0.0
+    ],
+    [
+     "“FOR *$400?!*”",
+     0.384
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Not me! I swear! It's a mistake!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_mfear",
+     0.0
+    ],
+    [
+     "whil_lobby",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“*NOT ME!* I SWEAR!”",
+     0.0
+    ],
+    [
+     "“IT'S A *MISTAKE!*”",
+     0.549
+    ]
+   ]
+  },
+  {
+   "spk": "BEN",
+   "say": "It's all on room twelve, ma'am.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_bcold",
+     0.0
+    ],
+    [
+     "whil_bill",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“IT'S ALL ON|*ROOM 12,* MA'AM.”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "That's our room! Show me the camera!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_jshout",
+     0.0
+    ],
+    [
+     "whil_screen",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THAT'S *OUR* ROOM!”",
+     0.0
+    ],
+    [
+     "“SHOW ME *THE CAMERA!*”",
+     0.411
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "No! Jay! Let's just pay it!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_mshout",
+     0.0
+    ],
+    [
+     "whil_jcold",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“NO! JAY!”",
+     0.0
+    ],
+    [
+     "“LET'S JUST *PAY IT!*”",
+     0.32
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Maya. That's you. In a robe.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "whil_cam",
+     0.0
+    ],
+    [
+     "whil_jcold",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“MAYA. *THAT'S YOU.*”",
+     0.0
+    ],
+    [
+     "“*IN A ROBE.*”",
+     0.48
+    ]
+   ],
+   "quiet": 0.05
+  },
+  {
+   "spk": "N",
+   "say": "Part two comes tomorrow. Follow so you don't miss it.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "whil_mshock",
+     0.0
+    ],
+    [
+     "whil_jcold",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* COMES|TOMORROW",
+     0.0
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.384
+    ]
+   ]
+  }
+ ]
+}

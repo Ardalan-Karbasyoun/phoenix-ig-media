@@ -1,0 +1,512 @@
+{
+ "id": "story_p3_dont_open_it",
+ "topic": "an unpaid storage unit sold at auction because the letters went to an old address",
+ "category": "general",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H11",
+ "series": {
+  "part": 3,
+  "ending": "tomorrow",
+  "cliff": "",
+  "next": ""
+ },
+ "cover": {
+  "text": "DON'T OPEN THAT DOOR!",
+  "gold": "DOOR!",
+  "art": "dont_mshout"
+ },
+ "caption": "“You had my letters, Jay!”\n\nThree letters came to Maya's old address. That's Jay's place. He thought they were junk mail. She owed $240, and he paid $300 for his own face.\n\nMoved in the last year?\n1. List every company that bills you, even the small ones.\n2. Change your address with each one. Mail forwarding doesn't last forever.\n3. Got mail for someone who moved out? Don't toss it. Send them a picture of the envelope.\n\nWould you wear Jay's face? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #StorageUnit #SideBusiness #MoneyTips #FriendDrama #MovingTips #SmallBusiness #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“You had my letters, Jay!”\n\nThree letters came to Maya's old address. That's Jay's place. He thought they were junk mail. She owed $240, and he paid $300 for his own face.\n\nMoved in the last year?\n1. List every company that bills you, even the small ones.\n2. Change your address with each one. Mail forwarding doesn't last forever.\n3. Got mail for someone who moved out? Don't toss it. Send them a picture of the envelope.\n\nWould you wear Jay's face? Comment yes or no, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #StorageUnit #SideBusiness #MoneyTips #FriendDrama #MovingTips #SmallBusiness #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "dont_mshout": {
+   "prompt": "extreme close-up face of screaming furious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, mouth wide open showing teeth, angry frowning eyebrows, row of metal storage unit doors, golden evening light",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_jfear": {
+   "prompt": "extreme close-up face of nervous {JAY}, wide eyes looking sideways, tight lips, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_mail": {
+   "prompt": "pile of plain white envelopes in a blue recycling bin with pizza boxes, close-up, no people",
+   "seed": 1106,
+   "neg": "person, hand, writing, stamp, logo",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "dont_jplead": {
+   "prompt": "extreme close-up face of pleading worried {JAY}, raised eyebrows, mouth slightly open, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_jsad": {
+   "prompt": "extreme close-up face of guilty sad {JAY}, lips closed, eyes looking down, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_msad": {
+   "prompt": "extreme close-up face of guilty sad dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, lips closed, eyes looking down, row of metal storage unit doors, golden evening light",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_jshout": {
+   "prompt": "extreme close-up face of screaming furious {JAY}, mouth wide open showing teeth, angry frowning eyebrows, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard, smile",
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_shirt": {
+   "prompt": "blank plain white t-shirt on a wooden hanger, flat front view, large in frame, stacks of cardboard boxes behind, no people",
+   "seed": 1114,
+   "neg": "person, man, hand, print, writing, logo",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ],
+    "words": "top"
+   }
+  },
+  "dont_door": {
+   "prompt": "one wide closed bright orange corrugated steel roller shutter garage door filling the frame, horizontal ribs, concrete floor, storage facility, golden light, no people",
+   "seed": 1151,
+   "neg": "person, wood, hinges, door handle, vertical planks, writing, sign",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "dont_boxes": {
+   "prompt": "pile of folded plain white t-shirts spilling out of an open cardboard box, warm light, close-up, no people",
+   "seed": 1105,
+   "neg": "person, hand, writing",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "dont_mcold": {
+   "prompt": "extreme close-up face of stern suspicious dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, hard stare, lips closed, row of metal storage unit doors, golden evening light",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage, smile",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_sshy": {
+   "prompt": "extreme close-up face of {SAM}, brown hair, black glasses, big embarrassed toothy smile, raised eyebrows, sorry look, row of metal storage unit doors, golden evening light",
+   "seed": 9121,
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair, open shirt, bare chest, chest hair",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_dog": {
+   "prompt": "happy brown dog dressed in a human white cotton t-shirt with short sleeves covering its chest and back, sitting, front view, golden light, no people",
+   "seed": 1127,
+   "neg": "person, hand, writing, two dogs",
+   "look": {
+    "fx": "dust",
+    "focus": [
+     0.5,
+     0.42
+    ],
+    "words": "top"
+   }
+  },
+  "dont_jshy": {
+   "prompt": "extreme close-up face of {JAY}, big embarrassed toothy smile, raised eyebrows, sorry look, row of metal storage unit doors, golden evening light",
+   "seed": 8101,
+   "neg": "two people, second face, woman, beard",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dont_mshy": {
+   "prompt": "extreme close-up face of dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, big embarrassed toothy smile, raised eyebrows, sorry look, row of metal storage unit doors, golden evening light",
+   "seed": 9501,
+   "neg": "man, two people, second face, low neckline, white woman, bare chest, cleavage",
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "They sold my storage unit because of you, Jay!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mshout",
+     0.0
+    ],
+    [
+     "dont_jfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THEY SOLD *MY UNIT*”",
+     0.0
+    ],
+    [
+     "“*BECAUSE OF YOU,* JAY!”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "You had my letters!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mail",
+     0.0
+    ]
+   ],
+   "text": [
+    [
+     "“YOU HAD *MY LETTERS!*”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "You used to live with me! I thought it was junk mail!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jplead",
+     0.0
+    ],
+    [
+     "dont_mail",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“YOU USED TO *LIVE* WITH ME!”",
+     0.0
+    ],
+    [
+     "“I THOUGHT IT WAS|*JUNK MAIL!*”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Three letters, Jay! Where are they?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mshout",
+     0.0
+    ],
+    [
+     "dont_jsad",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“*THREE* LETTERS, JAY!”",
+     0.0
+    ],
+    [
+     "“*WHERE* ARE THEY?!”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "In the recycling. Under the pizza boxes.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jplead",
+     0.0
+    ],
+    [
+     "dont_mail",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“IN THE *RECYCLING.*”",
+     0.0
+    ],
+    [
+     "“UNDER THE *PIZZA BOXES.*”",
+     0.411
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "I owed two hundred forty dollars! I would've paid it!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mshout",
+     0.0
+    ],
+    [
+     "dont_msad",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“I OWED *$240!*”",
+     0.0
+    ],
+    [
+     "“I WOULD'VE *PAID IT!*”",
+     0.556
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "And I paid three hundred dollars for my own face!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jshout",
+     0.0
+    ],
+    [
+     "dont_shirt",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“AND I PAID *$300*”",
+     0.0
+    ],
+    [
+     "“FOR *MY OWN FACE!*”",
+     0.594
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Moved? Give every company your new address.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "dont_mail",
+     0.0
+    ],
+    [
+     "dont_door",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*MOVED?* GIVE EVERY|COMPANY",
+     0.0
+    ],
+    [
+     "YOUR *NEW ADDRESS*",
+     0.549
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Keep the shirts. I'm out three hundred dollars.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_jsad",
+     0.0
+    ],
+    [
+     "dont_boxes",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“KEEP THE *SHIRTS.*”",
+     0.0
+    ],
+    [
+     "“I'M OUT *$300.*”",
+     0.339
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Wait. Who bought the two shirts?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_mcold",
+     0.0
+    ],
+    [
+     "dont_shirt",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“WAIT. *WHO BOUGHT*|THE TWO SHIRTS?”",
+     0.0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Me. One for me. One for my dog.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "dont_sshy",
+     0.0
+    ],
+    [
+     "dont_dog",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“ME. ONE FOR ME.”",
+     0.0
+    ],
+    [
+     "“ONE FOR *MY DOG.*”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "Would you wear Jay's face? Comment yes or no, and follow for tomorrow's story.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "dont_shirt",
+     0.0
+    ],
+    [
+     "dont_jshy",
+     0.33
+    ],
+    [
+     "dont_mshy",
+     0.66
+    ]
+   ],
+   "text": [
+    [
+     "WOULD YOU WEAR|*JAY'S FACE?*",
+     0.0
+    ],
+    [
+     "*COMMENT* YES OR NO",
+     0.369
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.665
+    ]
+   ]
+  }
+ ]
+}
