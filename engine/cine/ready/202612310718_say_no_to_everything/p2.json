@@ -7,15 +7,16 @@
  "series": {
   "part": 2,
   "cliff": "What is Maya hiding, and why did Ben have her phone?",
-  "next": "She called in sick and was at a water park"
+  "next": "She called in sick and was at a water park",
+  "ending": "tomorrow"
  },
  "cover": {
   "text": "YOU MAKE MORE THAN ME?!",
   "gold": "MORE",
   "art": "mshout"
  },
- "caption": "“Here's your text. No thanks. Leave me alone.”\n\nSomeone turned down Maya's raise from her own phone. $3 more an hour, 40 hours a week, for 8 weeks. That's $960 before taxes.\n\nThree small habits that protect your pay:\n1. Put a lock on your phone, and don't let anyone answer work messages for you.\n2. See a raise as a yearly number. $3 an hour, full time, is about $6,240 a year before taxes.\n3. Big news about your job? Ask for it in person, then get it in writing.\n\nWhat is Maya hiding? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayRaise #WorkStory #MoneyTips #Coworkers #Paycheck #AskForARaise #Atlanta\n#ArdalanKarbasyoun",
- "caption_fb": "“Here's your text. No thanks. Leave me alone.”\n\nSomeone turned down Maya's raise from her own phone. $3 more an hour, 40 hours a week, for 8 weeks. That's $960 before taxes.\n\nThree small habits that protect your pay:\n1. Put a lock on your phone, and don't let anyone answer work messages for you.\n2. See a raise as a yearly number. $3 an hour, full time, is about $6,240 a year before taxes.\n3. Big news about your job? Ask for it in person, then get it in writing.\n\nWhat is Maya hiding? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayRaise #WorkStory #MoneyTips #Coworkers #Paycheck #AskForARaise #Atlanta\n#ArdalanKarbasyoun",
+ "caption": "“Here's your text. No thanks. Leave me alone.”\n\nSomeone turned down Maya's raise from her own phone. $3 more an hour, 40 hours a week, for 8 weeks. That's $960 before taxes.\n\nThree small habits that protect your pay:\n1. Put a lock on your phone, and don't let anyone answer work messages for you.\n2. See a raise as a yearly number. $3 an hour, full time, is about $6,240 a year before taxes.\n3. Big news about your job? Ask for it in person, then get it in writing.\n\nWhat is Maya hiding? Comment your guess. Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayRaise #WorkStory #MoneyTips #Coworkers #Paycheck #AskForARaise #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Here's your text. No thanks. Leave me alone.”\n\nSomeone turned down Maya's raise from her own phone. $3 more an hour, 40 hours a week, for 8 weeks. That's $960 before taxes.\n\nThree small habits that protect your pay:\n1. Put a lock on your phone, and don't let anyone answer work messages for you.\n2. See a raise as a yearly number. $3 an hour, full time, is about $6,240 a year before taxes.\n3. Big news about your job? Ask for it in person, then get it in writing.\n\nWhat is Maya hiding? Comment your guess. Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayRaise #WorkStory #MoneyTips #Coworkers #Paycheck #AskForARaise #Atlanta\n#ArdalanKarbasyoun",
  "art": {
   "mshout": {
    "prompt": "extreme close-up face of screaming with rage, angry frown, bared teeth, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, mouth wide open, busy diner kitchen, warm lamps behind",
@@ -346,7 +347,7 @@
   },
   {
    "spk": "N",
-   "say": "What is Maya hiding? Part three is on our page right now.",
+   "say": "What is Maya hiding? Part three comes tomorrow. Follow so you don't miss it.",
    "gap": 0.2,
    "shots": [
     [
@@ -368,8 +369,12 @@
      0
     ],
     [
-     "*PART 3* IS ON|OUR PAGE NOW",
-     0.42
+     "*PART 3* COMES|TOMORROW",
+     0.3
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.62
     ]
    ]
   }
