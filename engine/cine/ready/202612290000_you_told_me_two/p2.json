@@ -7,15 +7,16 @@
  "series": {
   "part": 2,
   "cliff": "Can one unopened box save the rent?",
-  "next": "Mostly: the return gives $120 back, his paycheck covers the last $30"
+  "next": "Mostly: the return gives $120 back, his paycheck covers the last $30",
+  "ending": "tomorrow"
  },
  "cover": {
   "text": "7 PLANS? YOU SAID 2!",
   "gold": "7",
   "art": "jpanic"
  },
- "caption": "All seven pay later plans took their payment before breakfast. $250 gone, $1,050 left, and the $1,200 rent is due today.\n\nAutopay doesn't check what else is due. If a week looks tight:\n1. Ask the plan company to move the date before the payment comes out. Some say no.\n2. Ask if moving it costs a fee.\n3. Paying from your bank account? If the money isn't there, your bank may charge an overdraft fee too.\n\nCan one unopened box save the rent? Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
- "caption_fb": "All seven pay later plans took their payment before breakfast. $250 gone, $1,050 left, and the $1,200 rent is due today.\n\nAutopay doesn't check what else is due. If a week looks tight:\n1. Ask the plan company to move the date before the payment comes out. Some say no.\n2. Ask if moving it costs a fee.\n3. Paying from your bank account? If the money isn't there, your bank may charge an overdraft fee too.\n\nCan one unopened box save the rent? Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption": "All seven pay later plans took their payment before breakfast. $250 gone, $1,050 left, and the $1,200 rent is due today.\n\nAutopay doesn't check what else is due. If a week looks tight:\n1. Ask the plan company to move the date before the payment comes out. Some say no.\n2. Ask if moving it costs a fee.\n3. Paying from your bank account? If the money isn't there, your bank may charge an overdraft fee too.\n\nCan one unopened box save the rent? Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "All seven pay later plans took their payment before breakfast. $250 gone, $1,050 left, and the $1,200 rent is due today.\n\nAutopay doesn't check what else is due. If a week looks tight:\n1. Ask the plan company to move the date before the payment comes out. Some say no.\n2. Ask if moving it costs a fee.\n3. Paying from your bank account? If the money isn't there, your bank may charge an overdraft fee too.\n\nCan one unopened box save the rent? Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
  "art": {
   "jguilty": {
    "seed": 2102,
@@ -360,7 +361,7 @@
   },
   {
    "spk": "N",
-   "say": "Can one box save the rent? Part three is on our page right now.",
+   "say": "Can one box save the rent? Part three comes tomorrow.",
    "gap": 0.25,
    "shots": [
     [
@@ -378,8 +379,8 @@
      0
     ],
     [
-     "*PART 3* IS ON|OUR PAGE NOW",
-     0.45
+     "*PART 3* COMES|TOMORROW",
+     0.5
     ]
    ]
   }

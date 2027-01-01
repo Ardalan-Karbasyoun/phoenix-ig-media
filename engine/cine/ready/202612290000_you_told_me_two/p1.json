@@ -7,7 +7,8 @@
  "series": {
   "part": 1,
   "cliff": "Who gets paid first, the apps or the rent?",
-  "next": "The apps: all seven took their money before breakfast"
+  "next": "The apps: all seven took their money before breakfast",
+  "ending": "tomorrow"
  },
  "cover": {
   "text": "7 PLANS? YOU SAID 2!",
@@ -28,8 +29,8 @@
  },
  "sticky": "8/9",
  "jury": "yes/yes/yes",
- "caption": "“Seven payment plans?! You told me two!” “They're tiny!”\n\nTiny, until Maya makes Jay add them up. $250 comes out tomorrow. Rent is $1,200, also tomorrow. He has $1,300.\n\nUse pay later? Do this tonight:\n1. Search your email and your phone for every plan.\n2. Write down the amount and the date of the next payment.\n3. Add them up, and put the total next to your rent and your other bills.\n\nWho gets paid first, the apps or the rent? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
- "caption_fb": "“Seven payment plans?! You told me two!” “They're tiny!”\n\nTiny, until Maya makes Jay add them up. $250 comes out tomorrow. Rent is $1,200, also tomorrow. He has $1,300.\n\nUse pay later? Do this tonight:\n1. Search your email and your phone for every plan.\n2. Write down the amount and the date of the next payment.\n3. Add them up, and put the total next to your rent and your other bills.\n\nWho gets paid first, the apps or the rent? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption": "“Seven payment plans?! You told me two!” “They're tiny!”\n\nTiny, until Maya makes Jay add them up. $250 comes out tomorrow. Rent is $1,200, also tomorrow. He has $1,300.\n\nUse pay later? Do this tonight:\n1. Search your email and your phone for every plan.\n2. Write down the amount and the date of the next payment.\n3. Add them up, and put the total next to your rent and your other bills.\n\nWho gets paid first, the apps or the rent? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Seven payment plans?! You told me two!” “They're tiny!”\n\nTiny, until Maya makes Jay add them up. $250 comes out tomorrow. Rent is $1,200, also tomorrow. He has $1,300.\n\nUse pay later? Do this tonight:\n1. Search your email and your phone for every plan.\n2. Write down the amount and the date of the next payment.\n3. Add them up, and put the total next to your rent and your other bills.\n\nWho gets paid first, the apps or the rent? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PayLater #BuyNowPayLater #RentDue #MoneyTips #BudgetTips #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
  "art": {
   "mshock": {
    "seed": 2201,
@@ -332,7 +333,7 @@
   },
   {
    "spk": "N",
-   "say": "Part two is on our page right now. Comment your guess.",
+   "say": "Part two comes tomorrow. Comment your guess.",
    "gap": 0.2,
    "shots": [
     [
@@ -341,17 +342,17 @@
     ],
     [
      "mshock",
-     0.55
+     0.5
     ]
    ],
    "text": [
     [
-     "*PART 2* IS ON|OUR PAGE NOW",
+     "*PART 2* COMES|TOMORROW",
      0
     ],
     [
      "COMMENT|*YOUR GUESS*",
-     0.62
+     0.5
     ]
    ]
   }
