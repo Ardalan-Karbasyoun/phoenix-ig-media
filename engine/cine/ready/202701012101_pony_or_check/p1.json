@@ -1,0 +1,401 @@
+{
+ "id": "story_p1_pony_or_check",
+ "topic": "a contest prize one friend hid and signed for, and the choice on the form",
+ "category": "general",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 1,
+  "cliff": "Who signed Maya's name?",
+  "next": "Jay signed it, and the prize is a pony",
+  "ending": "tomorrow"
+ },
+ "cover": {
+  "text": "YOU WON $5,000?!",
+  "gold": "$5,000?!",
+  "art": "mshout"
+ },
+ "loop": {
+  "stakes": "Jay hid a $5,000 prize that is half Maya's",
+  "question": "What is he hiding, and where is the money?",
+  "fake": "Jay looks like he kept her cash, but there is no cash and Maya is the winner",
+  "rehook": "So who signed your name?"
+ },
+ "novelty": {
+  "reveal": "A prize that isn't cash still counts as income",
+  "contrast": "People think a $5,000 prize is $5,000 in the hand",
+  "clock": "She just found out, and the prize is eating the furniture",
+  "proof": "IRS Publication 525; FTC Fake Prize, Sweepstakes, and Lottery Scams, modified Dec 9, 2025"
+ },
+ "drama": {
+  "secret": "Jay signed Maya's name, and he is hiding a pony in his living room because he picked it over a $3,000 check",
+  "first_line": "Jay! You won five thousand dollars?!",
+  "flip_1": "Nobody has any money: Maya won, and the prize is a live pony",
+  "flip_2": "The pony was never meant to be won: Sam put her on the form because nobody ever picks her, and now he begs to get her back",
+  "cliff_1": "Maya is the real winner and somebody signed her name",
+  "cliff_2": "Sam says there was another box on the form and Jay denies it",
+  "cost": "Jay loses the pony he loves, his couch and his $200",
+  "last_line": "She ate the check."
+ },
+ "sticky": "8/9",
+ "jury": "yes/yes/yes",
+ "caption": "“Jay! You won five thousand dollars?!”\n\nJay and Maya filled out a contest form together. His picture is on the winner board. He hid it from her, and he spent $200 keeping his secret quiet.\n\nDid you win something? Three checks first:\n1. Real prizes are free. If you have to pay to get your prize, it's a scam (FTC).\n2. Agree on the split before you enter, in one text message you both keep.\n3. Don't sign another person's name without their permission, not even to help.\n\nWhat is Jay hiding? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PrizeWinner #Contest #MoneyTips #ReadTheFinePrint #FunnyStory #Roommates #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Jay! You won five thousand dollars?!”\n\nJay and Maya filled out a contest form together. His picture is on the winner board. He hid it from her, and he spent $200 keeping his secret quiet.\n\nDid you win something? Three checks first:\n1. Real prizes are free. If you have to pay to get your prize, it's a scam (FTC).\n2. Agree on the split before you enter, in one text message you both keep.\n3. Don't sign another person's name without their permission, not even to help.\n\nWhat is Jay hiding? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PrizeWinner #Contest #MoneyTips #ReadTheFinePrint #FunnyStory #Roommates #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshout": {
+   "prompt": "extreme close-up face of screaming with anger, angry frown, mouth wide open, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, county fair at night, blurred colorful ride lights behind",
+   "seed": 9652,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two buns, man, two people, second face, white woman, low neckline"
+  },
+  "jfear": {
+   "prompt": "extreme close-up face of scared, wide eyes, tight lips, young white man with short messy dark hair, bare head, blue eyes, wearing a plain royal blue crewneck sweatshirt, county fair at night, blurred colorful ride lights behind",
+   "seed": 9615,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "hood, hoodie, grey clothes, two people, second face, woman, beard, hood up, hat"
+  },
+  "jshout": {
+   "prompt": "extreme close-up face of panicked, mouth open mid shout, young white man with short messy dark hair, bare head, blue eyes, wearing a plain royal blue crewneck sweatshirt, county fair at night, blurred colorful ride lights behind",
+   "seed": 9615,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "hood, hoodie, grey clothes, two people, second face, woman, beard, hood up, hat"
+  },
+  "jwin": {
+   "prompt": "extreme close-up face of proud, huge happy grin, young white man with short messy dark hair, bare head, blue eyes, wearing a plain royal blue crewneck sweatshirt, county fair at night, blurred colorful ride lights behind",
+   "seed": 9615,
+   "look": {
+    "fx": "leak",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "hood, hoodie, grey clothes, two people, second face, woman, beard, hood up, hat"
+  },
+  "scold": {
+   "prompt": "extreme close-up face of stern, suspicious, lips closed, hard stare, middle aged man with thick black rectangular glasses, brown hair and a teal button up shirt, small apartment living room, warm lamp behind",
+   "seed": 9121,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair, round glasses, gold glasses"
+  },
+  "fair": {
+   "prompt": "empty county fair at night, glowing ferris wheel, colorful lights, low angle, no people",
+   "seed": 9631,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, sign"
+  },
+  "poster": {
+   "prompt": "one blank white paper poster pinned on a wooden board, colorful fair lights at night, close-up, no people",
+   "seed": 9632,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  },
+  "door": {
+   "prompt": "closed apartment door in a dark hallway, warm light glowing under the door, low angle, no people",
+   "seed": 9633,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, number, sign"
+  },
+  "mfair": {
+   "prompt": "extreme close-up face of shocked, wide eyes, raised eyebrows, mouth open, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, county fair at night, blurred colorful ride lights behind",
+   "seed": 9652,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two buns, man, two people, second face, white woman, low neckline"
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "Jay! You won five thousand dollars?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshout",
+     0
+    ],
+    [
+     "jfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“JAY! YOU WON|*$5,000?!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Shh! I had to hide it! Who told you?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jshout",
+     0
+    ],
+    [
+     "poster",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I HAD TO|*HIDE IT!*”",
+     0
+    ],
+    [
+     "“WHO *TOLD YOU?*”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "The winner board! We filled out that form together! Half is mine!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jwin",
+     0
+    ],
+    [
+     "poster",
+     0.33
+    ],
+    [
+     "mshout",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“THE *WINNER BOARD!*”",
+     0
+    ],
+    [
+     "“WE FILLED OUT|THAT FORM *TOGETHER!*”",
+     0.3
+    ],
+    [
+     "“*HALF* IS MINE!”",
+     0.74
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Maya, trust me. You don't want half.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jfear",
+     0
+    ],
+    [
+     "fair",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“YOU *DON'T*|WANT HALF.”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Twenty five hundred dollars? Oh, I want it!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mshout",
+     0
+    ],
+    [
+     "poster",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*$2,500?*”",
+     0
+    ],
+    [
+     "“OH, I *WANT IT!*”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "I already paid two hundred just to keep it quiet!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jshout",
+     0
+    ],
+    [
+     "door",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“I PAID *$200*”",
+     0
+    ],
+    [
+     "“JUST TO KEEP IT|*QUIET!*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Keep what quiet?! Who are you hiding?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mfair",
+     0
+    ],
+    [
+     "jfear",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“KEEP *WHAT*|QUIET?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Miss, I run this contest. Jay only picked it up.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "fair",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“I RUN THIS|CONTEST.”",
+     0
+    ],
+    [
+     "“JAY ONLY|*PICKED IT UP.*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "You won, Maya. So who signed your name?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "mshout",
+     0.3
+    ],
+    [
+     "jfear",
+     0.68
+    ]
+   ],
+   "text": [
+    [
+     "“*YOU WON, MAYA.*”",
+     0
+    ],
+    [
+     "“SO *WHO SIGNED*|YOUR NAME?”",
+     0.38
+    ]
+   ],
+   "quiet": 0.38
+  },
+  {
+   "spk": "N",
+   "say": "Part two comes tomorrow. Follow so you don't miss it.",
+   "gap": 0.3,
+   "shots": [
+    [
+     "door",
+     0
+    ],
+    [
+     "jfear",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "*PART 2* COMES|TOMORROW",
+     0
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.5
+    ]
+   ]
+  }
+ ]
+}

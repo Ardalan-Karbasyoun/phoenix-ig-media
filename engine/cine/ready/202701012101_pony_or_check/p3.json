@@ -1,0 +1,450 @@
+{
+ "id": "story_p3_pony_or_check",
+ "topic": "a contest prize one friend hid and signed for, and the choice on the form",
+ "category": "general",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 3,
+  "cliff": "",
+  "next": "",
+  "ending": "tomorrow"
+ },
+ "cover": {
+  "text": "YOU WON $5,000?!",
+  "gold": "$5,000?!",
+  "art": "mshout"
+ },
+ "caption": "“Pony, or a check for three thousand.”\n\nJay picked the pony. Maya never got to choose, because he signed for her. Now she picks again. (Yes, Sam wrote her a new check.)\n\nIf you ever win something:\n1. A prize counts as income on your federal taxes, also when it's a thing and not cash. Then its fair market value counts.\n2. Put part of a cash prize aside until you know what you owe. A tax professional can tell you.\n3. You can say no. If you refuse the prize, its value isn't part of your income (IRS Publication 525).\n\nPony or check? Comment one word, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PrizeWinner #Contest #MoneyTips #ReadTheFinePrint #FunnyStory #Roommates #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Pony, or a check for three thousand.”\n\nJay picked the pony. Maya never got to choose, because he signed for her. Now she picks again. (Yes, Sam wrote her a new check.)\n\nIf you ever win something:\n1. A prize counts as income on your federal taxes, also when it's a thing and not cash. Then its fair market value counts.\n2. Put part of a cash prize aside until you know what you owe. A tax professional can tell you.\n3. You can say no. If you refuse the prize, its value isn't part of your income (IRS Publication 525).\n\nPony or check? Comment one word, and follow for tomorrow's story.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PrizeWinner #Contest #MoneyTips #ReadTheFinePrint #FunnyStory #Roommates #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshout": {
+   "prompt": "extreme close-up face of screaming with anger, angry frown, mouth wide open, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, county fair at night, blurred colorful ride lights behind",
+   "seed": 9652,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two buns, man, two people, second face, white woman, low neckline"
+  },
+  "jwin": {
+   "prompt": "extreme close-up face of proud, huge happy grin, young white man with short messy dark hair, bare head, blue eyes, wearing a plain royal blue crewneck sweatshirt, county fair at night, blurred colorful ride lights behind",
+   "seed": 9615,
+   "look": {
+    "fx": "leak",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "hood, hoodie, grey clothes, two people, second face, woman, beard, hood up, hat"
+  },
+  "scold": {
+   "prompt": "extreme close-up face of stern, suspicious, lips closed, hard stare, middle aged man with thick black rectangular glasses, brown hair and a teal button up shirt, small apartment living room, warm lamp behind",
+   "seed": 9121,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair, round glasses, gold glasses"
+  },
+  "mhome": {
+   "prompt": "extreme close-up face of screaming with anger, angry frown, mouth wide open, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, small apartment living room, warm lamp behind",
+   "seed": 9652,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two buns, man, two people, second face, white woman, low neckline"
+  },
+  "mstun": {
+   "prompt": "extreme close-up face of shocked, wide eyes, raised eyebrows, mouth open, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, small apartment living room, warm lamp behind",
+   "seed": 9652,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two buns, man, two people, second face, white woman, low neckline"
+  },
+  "msly": {
+   "prompt": "extreme close-up face of calm sly smile, one eyebrow raised, lips closed, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, small apartment living room, warm lamp behind",
+   "seed": 9652,
+   "look": {
+    "fx": "leak",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two buns, man, two people, second face, white woman, low neckline"
+  },
+  "jplead": {
+   "prompt": "extreme close-up face of pleading, worried eyebrows, mouth open, young white man with shaggy messy dark brown hair, blue eyes, wearing a plain blue crewneck sweatshirt, small apartment living room, warm lamp behind",
+   "seed": 9663,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "hood, hoodie, grey clothes, two people, second face, woman, beard, hood up, hat, two heads, stubble, short hair"
+  },
+  "spanic": {
+   "prompt": "extreme close-up face of desperate, pleading, mouth open, middle aged man with glasses and a teal button up shirt, brown hair, black glasses, small apartment living room, warm lamp behind",
+   "seed": 9121,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair"
+  },
+  "pony": {
+   "prompt": "one small brown pony standing inside a small apartment living room beside a sofa, warm lamp, full body, funny, no people",
+   "seed": 9641,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  },
+  "ponyface": {
+   "prompt": "extreme close-up of one cute brown pony looking straight into the camera inside a living room, big dark eyes, messy mane, no people",
+   "seed": 9642,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, bridle"
+  },
+  "ponycheck": {
+   "prompt": "made by hand from ponyface: a paper check in the mouth of the pony",
+   "seed": 9642,
+   "look": {
+    "fx": "dust shake",
+    "words": "top"
+   }
+  },
+  "couch": {
+   "prompt": "destroyed grey sofa with torn cushions and white stuffing all over the floor of a small living room, no people",
+   "seed": 9643,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  },
+  "form": {
+   "prompt": "one blank white sheet of paper and a pen lying on a wooden table, warm lamp, close-up from above, no people",
+   "seed": 9644,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "I won a pony! Jay, what's the other box?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mhome",
+     0
+    ],
+    [
+     "ponyface",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“I WON|*A PONY!*”",
+     0
+    ],
+    [
+     "“WHAT'S THE|*OTHER BOX?!*”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "On the prize form. Pony, or a check for three thousand.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "form",
+     0
+    ],
+    [
+     "scold",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“*PONY*, OR...”",
+     0
+    ],
+    [
+     "“A CHECK FOR|*$3,000.*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "A check?! And you signed my name for a pony?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mhome",
+     0
+    ],
+    [
+     "jplead",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“A *CHECK?!*”",
+     0
+    ],
+    [
+     "“YOU *SIGNED MY NAME*|FOR A PONY?!”",
+     0.3
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "She looked at me, Maya!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "ponyface",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“SHE *LOOKED*|AT ME, MAYA!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Nine years, nobody ever picked the pony! She's mine! I want her back!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "spanic",
+     0
+    ],
+    [
+     "pony",
+     0.35
+    ],
+    [
+     "spanic",
+     0.65
+    ]
+   ],
+   "text": [
+    [
+     "“9 YEARS, *NOBODY*|PICKED THE PONY!”",
+     0
+    ],
+    [
+     "“SHE'S MINE!|I WANT HER *BACK!*”",
+     0.55
+    ]
+   ],
+   "quiet": 0.02
+  },
+  {
+   "spk": "MAYA",
+   "say": "Then Jay's signature doesn't count. I pick the check.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mstun",
+     0
+    ],
+    [
+     "form",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“JAY'S SIGNATURE|*DOESN'T COUNT.*”",
+     0
+    ],
+    [
+     "“I PICK|*THE CHECK.*”",
+     0.5
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Some goes aside for taxes. A prize counts as income.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "msly",
+     0
+    ],
+    [
+     "form",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“SOME GOES ASIDE|*FOR TAXES.*”",
+     0
+    ],
+    [
+     "“A PRIZE COUNTS|AS *INCOME.*”",
+     0.48
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "But half is mine!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jplead",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“BUT *HALF* IS MINE!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "Sure. Half the couch she ate.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "couch",
+     0
+    ],
+    [
+     "msly",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“SURE. HALF THE COUCH|*SHE ATE.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Here. Three thousand.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“HERE. *$3,000.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "Maya? She ate the check.",
+   "gap": 0.25,
+   "shots": [
+    [
+     "ponycheck",
+     0
+    ],
+    [
+     "mstun",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "“SHE ATE *THE CHECK.*”",
+     0
+    ]
+   ],
+   "quiet": 0.02
+  },
+  {
+   "spk": "N",
+   "say": "Pony or check? Comment one word, and follow for tomorrow's story.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "ponyface",
+     0
+    ],
+    [
+     "jwin",
+     0.3
+    ],
+    [
+     "msly",
+     0.6
+    ]
+   ],
+   "text": [
+    [
+     "*PONY* OR *CHECK?*",
+     0
+    ],
+    [
+     "*COMMENT*|ONE WORD",
+     0.25
+    ],
+    [
+     "*FOLLOW* FOR|TOMORROW'S STORY",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

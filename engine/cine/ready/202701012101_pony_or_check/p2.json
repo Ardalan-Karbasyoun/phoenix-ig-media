@@ -1,0 +1,410 @@
+{
+ "id": "story_p2_pony_or_check",
+ "topic": "a contest prize one friend hid and signed for, and the choice on the form",
+ "category": "general",
+ "hook_style": "cine-dialogue",
+ "hook_id": "H01",
+ "series": {
+  "part": 2,
+  "cliff": "What is the other box on the form?",
+  "next": "A $3,000 check Jay didn't pick",
+  "ending": "tomorrow"
+ },
+ "cover": {
+  "text": "YOU WON $5,000?!",
+  "gold": "$5,000?!",
+  "art": "mshout"
+ },
+ "caption": "“There is no money. Read the poster.”\n\nMaya won a prize “worth $5,000”. It isn't cash, it's in Jay's living room, and it ate his couch.\n\nBefore you say yes to a prize:\n1. Look for the word “worth”. It often means a thing, not money.\n2. Ask what it costs to keep: food, space, insurance, repairs.\n3. Read every page before you sign, and never let someone rush you.\n\nWhat's the other box? Comment your guess. Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PrizeWinner #Contest #MoneyTips #ReadTheFinePrint #FunnyStory #Roommates #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“There is no money. Read the poster.”\n\nMaya won a prize “worth $5,000”. It isn't cash, it's in Jay's living room, and it ate his couch.\n\nBefore you say yes to a prize:\n1. Look for the word “worth”. It often means a thing, not money.\n2. Ask what it costs to keep: food, space, insurance, repairs.\n3. Read every page before you sign, and never let someone rush you.\n\nWhat's the other box? Comment your guess. Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #PrizeWinner #Contest #MoneyTips #ReadTheFinePrint #FunnyStory #Roommates #Atlanta\n#ArdalanKarbasyoun",
+ "art": {
+  "mshout": {
+   "prompt": "extreme close-up face of screaming with anger, angry frown, mouth wide open, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, county fair at night, blurred colorful ride lights behind",
+   "seed": 9652,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two buns, man, two people, second face, white woman, low neckline"
+  },
+  "scold": {
+   "prompt": "extreme close-up face of stern, suspicious, lips closed, hard stare, middle aged man with thick black rectangular glasses, brown hair and a teal button up shirt, small apartment living room, warm lamp behind",
+   "seed": 9121,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two people, second face, woman, beard, mustache, moustache, wire glasses, grey hair, round glasses, gold glasses"
+  },
+  "fair": {
+   "prompt": "empty county fair at night, glowing ferris wheel, colorful lights, low angle, no people",
+   "seed": 9631,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, sign"
+  },
+  "poster": {
+   "prompt": "one blank white paper poster pinned on a wooden board, colorful fair lights at night, close-up, no people",
+   "seed": 9632,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  },
+  "door": {
+   "prompt": "closed apartment door in a dark hallway, warm light glowing under the door, low angle, no people",
+   "seed": 9633,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, number, sign"
+  },
+  "mhome": {
+   "prompt": "extreme close-up face of screaming with anger, angry frown, mouth wide open, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, small apartment living room, warm lamp behind",
+   "seed": 9652,
+   "look": {
+    "fx": "shake dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two buns, man, two people, second face, white woman, low neckline"
+  },
+  "mstun": {
+   "prompt": "extreme close-up face of shocked, wide eyes, raised eyebrows, mouth open, dark skinned Black African American woman with hair in a high bun wearing a crew neck white t-shirt under an orange cardigan, small apartment living room, warm lamp behind",
+   "seed": 9652,
+   "look": {
+    "fx": "redpulse",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "two buns, man, two people, second face, white woman, low neckline"
+  },
+  "jplead": {
+   "prompt": "extreme close-up face of pleading, worried eyebrows, mouth open, young white man with shaggy messy dark brown hair, blue eyes, wearing a plain blue crewneck sweatshirt, small apartment living room, warm lamp behind",
+   "seed": 9663,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "hood, hoodie, grey clothes, two people, second face, woman, beard, hood up, hat, two heads, stubble, short hair"
+  },
+  "jsad": {
+   "prompt": "extreme close-up face of heartbroken, sad frown, teary eyes, lips closed, young white man with shaggy messy dark brown hair, blue eyes, wearing a plain blue crewneck sweatshirt, small apartment living room, warm lamp behind",
+   "seed": 9663,
+   "look": {
+    "fx": "dust",
+    "face": true,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "neg": "hood, hoodie, grey clothes, two people, second face, woman, beard, hood up, hat, two heads, stubble, short hair"
+  },
+  "pony": {
+   "prompt": "one small brown pony standing inside a small apartment living room beside a sofa, warm lamp, full body, funny, no people",
+   "seed": 9641,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  },
+  "ponyface": {
+   "prompt": "extreme close-up of one cute brown pony looking straight into the camera inside a living room, big dark eyes, messy mane, no people",
+   "seed": 9642,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand, bridle"
+  },
+  "couch": {
+   "prompt": "destroyed grey sofa with torn cushions and white stuffing all over the floor of a small living room, no people",
+   "seed": 9643,
+   "look": {
+    "fx": "dust"
+   },
+   "neg": "person, hand"
+  }
+ },
+ "lines": [
+  {
+   "spk": "MAYA",
+   "say": "I won five thousand dollars?! You signed my name?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mhome",
+     0
+    ],
+    [
+     "door",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“I WON *$5,000?!*”",
+     0
+    ],
+    [
+     "“*YOU* SIGNED|MY NAME?!”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "You were at work! They said pick it up today!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jplead",
+     0
+    ],
+    [
+     "fair",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THEY SAID|*PICK IT UP TODAY!*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "So where's my money?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mhome",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“WHERE'S|*MY MONEY?*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "There is no money. Read the poster. Worth five thousand.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jsad",
+     0
+    ],
+    [
+     "poster",
+     0.45
+    ]
+   ],
+   "text": [
+    [
+     "“THERE IS *NO MONEY.*”",
+     0
+    ],
+    [
+     "“*WORTH* $5,000.”",
+     0.6
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "What's worth five thousand? Open that door!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mstun",
+     0
+    ],
+    [
+     "door",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“*WHAT'S*|WORTH $5,000?”",
+     0
+    ],
+    [
+     "“OPEN|*THAT DOOR!*”",
+     0.55
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "There's a pony in your living room!",
+   "gap": 0.25,
+   "shots": [
+    [
+     "pony",
+     0
+    ],
+    [
+     "mstun",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“THERE'S *A PONY*|IN YOUR LIVING ROOM!”",
+     0
+    ]
+   ],
+   "quiet": 0.02
+  },
+  {
+   "spk": "JAY",
+   "say": "She ate my couch! And two hundred dollars of carrots to stay quiet!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "couch",
+     0
+    ],
+    [
+     "jsad",
+     0.4
+    ],
+    [
+     "ponyface",
+     0.72
+    ]
+   ],
+   "text": [
+    [
+     "“SHE ATE|*MY COUCH!*”",
+     0
+    ],
+    [
+     "“AND *$200*|OF CARROTS!”",
+     0.35
+    ]
+   ]
+  },
+  {
+   "spk": "SAM",
+   "say": "Jay! Did you tell her about the other box?",
+   "gap": 0.1,
+   "shots": [
+    [
+     "scold",
+     0
+    ],
+    [
+     "jplead",
+     0.55
+    ]
+   ],
+   "text": [
+    [
+     "“DID YOU TELL HER”",
+     0
+    ],
+    [
+     "“ABOUT THE|*OTHER BOX?*”",
+     0.45
+    ]
+   ]
+  },
+  {
+   "spk": "MAYA",
+   "say": "What other box?!",
+   "gap": 0.1,
+   "shots": [
+    [
+     "mhome",
+     0
+    ]
+   ],
+   "text": [
+    [
+     "“*WHAT* OTHER BOX?!”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "JAY",
+   "say": "There's no box. Don't listen to him.",
+   "gap": 0.1,
+   "shots": [
+    [
+     "jplead",
+     0
+    ],
+    [
+     "ponyface",
+     0.5
+    ]
+   ],
+   "text": [
+    [
+     "“THERE'S *NO BOX.*”",
+     0
+    ]
+   ]
+  },
+  {
+   "spk": "N",
+   "say": "What's the other box? Part three comes tomorrow. Follow so you don't miss it.",
+   "gap": 0.2,
+   "shots": [
+    [
+     "door",
+     0
+    ],
+    [
+     "jsad",
+     0.33
+    ],
+    [
+     "mstun",
+     0.66
+    ]
+   ],
+   "text": [
+    [
+     "WHAT'S THE|*OTHER BOX?*",
+     0
+    ],
+    [
+     "*PART 3* COMES|TOMORROW",
+     0.3
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.62
+    ]
+   ]
+  }
+ ]
+}
