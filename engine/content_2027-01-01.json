@@ -1,0 +1,7 @@
+{
+ "stories": [
+  {"id":"d1_story1_question","category":"growth","tag":"QUICK PICK","tag_color":"orange","text":"What's one money habit you want to start in 2027?","hl":["one money habit"],"size":58,"sub":"Reply with one word."},
+  {"id":"d1_story2_tip","category":"general","tag":"NEW YEAR TIP","tag_color":"green","text":"Write down your 3 biggest bills and their due dates. Put each date in your phone today.","hl":["due dates"],"size":50,"sub":"One small step to start the year."},
+  {"id":"d1_story3_cta","category":"general","tag":"WHEN YOU'RE READY","tag_color":"orange","text":"New year, simple money habits. Start with one small step.","hl":["simple money habits"],"size":54,"sub":"Free seat at our next money class.","cta":"Comment CLASS on today's Reel","logo":true}
+ ]
+}
