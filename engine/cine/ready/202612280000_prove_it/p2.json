@@ -7,15 +7,16 @@
  "series": {
   "part": 2,
   "cliff": "Is the hole in the video from move-in day?",
-  "next": "Yes, right behind him"
+  "next": "Yes, right behind him",
+  "ending": "tomorrow"
  },
  "cover": {
   "text": "SHE KEPT MY $1,200",
   "gold": "$1,200",
   "art": "jshout"
  },
- "caption": "No pictures. No proof. And a list that says Jay did $1,200 in damage.\n\nGot a damage list you don't agree with?\n1. Look for the move-in list. Many Georgia landlords have to give you one before they take a deposit.\n2. Don't agree with an item? Write down which one and why, then sign and date your note. In Georgia, signing the list without that can count as agreeing.\n3. Keep a copy of the list and of your note.\n\nThen Maya remembers something: a video Jay sent her the day he got the keys. Is the hole in it? Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
- "caption_fb": "No pictures. No proof. And a list that says Jay did $1,200 in damage.\n\nGot a damage list you don't agree with?\n1. Look for the move-in list. Many Georgia landlords have to give you one before they take a deposit.\n2. Don't agree with an item? Write down which one and why, then sign and date your note. In Georgia, signing the list without that can count as agreeing.\n3. Keep a copy of the list and of your note.\n\nThen Maya remembers something: a video Jay sent her the day he got the keys. Is the hole in it? Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption": "No pictures. No proof. And a list that says Jay did $1,200 in damage.\n\nGot a damage list you don't agree with?\n1. Look for the move-in list. Many Georgia landlords have to give you one before they take a deposit.\n2. Don't agree with an item? Write down which one and why, then sign and date your note. In Georgia, signing the list without that can count as agreeing.\n3. Keep a copy of the list and of your note.\n\nThen Maya remembers something: a video Jay sent her the day he got the keys. Is the hole in it? Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "No pictures. No proof. And a list that says Jay did $1,200 in damage.\n\nGot a damage list you don't agree with?\n1. Look for the move-in list. Many Georgia landlords have to give you one before they take a deposit.\n2. Don't agree with an item? Write down which one and why, then sign and date your note. In Georgia, signing the list without that can count as agreeing.\n3. Keep a copy of the list and of your note.\n\nThen Maya remembers something: a video Jay sent her the day he got the keys. Is the hole in it? Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
  "art": {
   "ladycold": {
    "seed": 1102,
@@ -339,7 +340,7 @@
   },
   {
    "spk": "N",
-   "say": "Is the hole in it? Part three is on our page right now.",
+   "say": "Is the hole in it? Part three comes tomorrow. Follow so you don't miss it.",
    "gap": 0.3,
    "shots": [
     [
@@ -348,7 +349,7 @@
     ],
     [
      "hole",
-     0.35
+     0.5
     ]
    ],
    "text": [
@@ -357,8 +358,12 @@
      0
     ],
     [
-     "*PART 3* IS ON|OUR PAGE NOW",
-     0.35
+     "*PART 3* COMES|TOMORROW",
+     0.3
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.62
     ]
    ],
    "quiet": 0

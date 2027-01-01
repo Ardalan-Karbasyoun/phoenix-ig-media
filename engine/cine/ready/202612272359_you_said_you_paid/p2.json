@@ -7,15 +7,16 @@
  "series": {
   "part": 2,
   "cliff": "What else did nobody pay?",
-  "next": "The $74 gas bill, due tomorrow"
+  "next": "The $74 gas bill, due tomorrow",
+  "ending": "tomorrow"
  },
  "cover": {
   "text": "YOU SAID YOU PAID IT!",
   "gold": "PAID IT!",
   "art": "lilycover"
  },
- "caption": "$220 to get the lights back on. The bill was only $168.\n\n$168 bill + $12 late fee + $40 to reconnect = $220. That's $52 extra for a mix up. Marcus asked one question and it became $208.\n\nBehind on a bill?\n1. Call the number printed on your bill.\n2. Ask for the full total, with every fee.\n3. Ask: “Can you drop the late fee?” They can say no. Ask anyway.\n4. Can't pay it all? Ask about a payment plan before the shutoff date.\n\nThen Lily found another envelope. What else did nobody pay? Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
- "caption_fb": "$220 to get the lights back on. The bill was only $168.\n\n$168 bill + $12 late fee + $40 to reconnect = $220. That's $52 extra for a mix up. Marcus asked one question and it became $208.\n\nBehind on a bill?\n1. Call the number printed on your bill.\n2. Ask for the full total, with every fee.\n3. Ask: “Can you drop the late fee?” They can say no. Ask anyway.\n4. Can't pay it all? Ask about a payment plan before the shutoff date.\n\nThen Lily found another envelope. What else did nobody pay? Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption": "$220 to get the lights back on. The bill was only $168.\n\n$168 bill + $12 late fee + $40 to reconnect = $220. That's $52 extra for a mix up. Marcus asked one question and it became $208.\n\nBehind on a bill?\n1. Call the number printed on your bill.\n2. Ask for the full total, with every fee.\n3. Ask: “Can you drop the late fee?” They can say no. Ask anyway.\n4. Can't pay it all? Ask about a payment plan before the shutoff date.\n\nThen Lily found another envelope. What else did nobody pay? Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "$220 to get the lights back on. The bill was only $168.\n\n$168 bill + $12 late fee + $40 to reconnect = $220. That's $52 extra for a mix up. Marcus asked one question and it became $208.\n\nBehind on a bill?\n1. Call the number printed on your bill.\n2. Ask for the full total, with every fee.\n3. Ask: “Can you drop the late fee?” They can say no. Ask anyway.\n4. Can't pay it all? Ask about a payment plan before the shutoff date.\n\nThen Lily found another envelope. What else did nobody pay? Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
  "art": {
   "lilymad": {
    "seed": 601,
@@ -341,18 +342,26 @@
   },
   {
    "spk": "N",
-   "say": "Part three is on our page right now.",
+   "say": "Part three comes tomorrow. Follow so you don't miss it.",
    "gap": 0.22,
    "shots": [
     [
      "lilyenvelope",
      0
+    ],
+    [
+     "marcusshock",
+     0.5
     ]
    ],
    "text": [
     [
-     "*PART 3* IS ON|OUR PAGE NOW",
+     "*PART 3* COMES|TOMORROW",
      0
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.5
     ]
    ]
   }

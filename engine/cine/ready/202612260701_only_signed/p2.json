@@ -7,15 +7,16 @@
  "series": {
   "part": 2,
   "cliff": "What is the way out that Andre will hate?",
-  "next": "Selling the car to pay off the loan"
+  "next": "Selling the car to pay off the loan",
+  "ending": "tomorrow"
  },
  "cover": {
   "text": "BUT IT'S NOT MY CAR!",
   "gold": "NOT MY CAR!",
   "art": "rshock"
  },
- "caption": "“Andre! Open this door!” His hours were cut 6 weeks ago, and he was too ashamed to tell her.\n\nAlready co-signed for someone?\n1. Ask the lender to agree, in writing, to tell you if a payment is missed. Or ask for the monthly statements.\n2. Check in with the person before the due date, not after.\n3. Money getting tight? Call the lender early and ask what they can do.\n\nRose has $900 saved. She can pay the $780, but next month it's $390 again. Would you pay it? Part 3 is on our page now.\n\nRose's story is made up. The lender tips come from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
- "caption_fb": "“Andre! Open this door!” His hours were cut 6 weeks ago, and he was too ashamed to tell her.\n\nAlready co-signed for someone?\n1. Ask the lender to agree, in writing, to tell you if a payment is missed. Or ask for the monthly statements.\n2. Check in with the person before the due date, not after.\n3. Money getting tight? Call the lender early and ask what they can do.\n\nRose has $900 saved. She can pay the $780, but next month it's $390 again. Would you pay it? Part 3 is on our page now.\n\nRose's story is made up. The lender tips come from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption": "“Andre! Open this door!” His hours were cut 6 weeks ago, and he was too ashamed to tell her.\n\nAlready co-signed for someone?\n1. Ask the lender to agree, in writing, to tell you if a payment is missed. Or ask for the monthly statements.\n2. Check in with the person before the due date, not after.\n3. Money getting tight? Call the lender early and ask what they can do.\n\nRose has $900 saved. She can pay the $780, but next month it's $390 again. Would you pay it? Part 3 goes up tomorrow at 12:30.\n\nRose's story is made up. The lender tips come from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Andre! Open this door!” His hours were cut 6 weeks ago, and he was too ashamed to tell her.\n\nAlready co-signed for someone?\n1. Ask the lender to agree, in writing, to tell you if a payment is missed. Or ask for the monthly statements.\n2. Check in with the person before the due date, not after.\n3. Money getting tight? Call the lender early and ask what they can do.\n\nRose has $900 saved. She can pay the $780, but next month it's $390 again. Would you pay it? Part 3 goes up tomorrow at 12:30.\n\nRose's story is made up. The lender tips come from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
  "art": {
   "rshock": {
    "prompt": "solo extreme close-up of the shocked face of an elderly Black woman with dark brown skin, big curly grey hair and round glasses wearing a red cardigan over a high collar white shirt, wide eyes, open mouth, cold blue light on one side, warm dark kitchen behind",
@@ -353,18 +354,26 @@
   },
   {
    "spk": "N",
-   "say": "Part three is on our page right now.",
+   "say": "Part three comes tomorrow. Follow so you don't miss it.",
    "gap": 0.2,
    "shots": [
     [
      "acar",
      0
+    ],
+    [
+     "apeek",
+     0.5
     ]
    ],
    "text": [
     [
-     "*PART 3* IS ON|OUR PAGE NOW",
+     "*PART 3* COMES|TOMORROW",
      0
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.5
     ]
    ]
   }

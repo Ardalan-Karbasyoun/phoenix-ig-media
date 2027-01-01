@@ -7,7 +7,8 @@
  "series": {
   "part": 1,
   "cliff": "The bill plus two fees: how much to turn the lights back on?",
-  "next": "$220: $168 + $12 late fee + $40 to reconnect"
+  "next": "$220: $168 + $12 late fee + $40 to reconnect",
+  "ending": "tomorrow"
  },
  "cover": {
   "text": "YOU SAID YOU PAID IT!",
@@ -26,8 +27,8 @@
   "clock": "Bills come every month and the list takes one evening",
   "proof": "story only"
  },
- "caption": "“You said you paid the power bill!” “No! You said you paid it!”\n\nOne dark house on a street full of lights. The bill was $168, and the warning letters sat unopened in a drawer. Marcus and Lily both knew about the bill, and each one thought the other had it.\n\nTry this at home tonight:\n1. Ask out loud: who has the power bill?\n2. Listen for one name. “We've got it” is not a name.\n3. No clear answer? Look up that bill together right now.\n\nNow they have to pay the bill plus two fees. Guess the total in the comments. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
- "caption_fb": "“You said you paid the power bill!” “No! You said you paid it!”\n\nOne dark house on a street full of lights. The bill was $168, and the warning letters sat unopened in a drawer. Marcus and Lily both knew about the bill, and each one thought the other had it.\n\nTry this at home tonight:\n1. Ask out loud: who has the power bill?\n2. Listen for one name. “We've got it” is not a name.\n3. No clear answer? Look up that bill together right now.\n\nNow they have to pay the bill plus two fees. Guess the total in the comments. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption": "“You said you paid the power bill!” “No! You said you paid it!”\n\nOne dark house on a street full of lights. The bill was $168, and the warning letters sat unopened in a drawer. Marcus and Lily both knew about the bill, and each one thought the other had it.\n\nTry this at home tonight:\n1. Ask out loud: who has the power bill?\n2. Listen for one name. “We've got it” is not a name.\n3. No clear answer? Look up that bill together right now.\n\nNow they have to pay the bill plus two fees. Guess the total in the comments. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“You said you paid the power bill!” “No! You said you paid it!”\n\nOne dark house on a street full of lights. The bill was $168, and the warning letters sat unopened in a drawer. Marcus and Lily both knew about the bill, and each one thought the other had it.\n\nTry this at home tonight:\n1. Ask out loud: who has the power bill?\n2. Listen for one name. “We've got it” is not a name.\n3. No clear answer? Look up that bill together right now.\n\nNow they have to pay the bill plus two fees. Guess the total in the comments. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #CouplesAndMoney #BillPay #MoneyTips #Budgeting #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
  "art": {
   "lilymad": {
    "seed": 601,
@@ -344,7 +345,7 @@
   },
   {
    "spk": "N",
-   "say": "Part two is on our page right now. Guess the total.",
+   "say": "Part two comes tomorrow. Guess the total.",
    "gap": 0.22,
    "shots": [
     [
@@ -353,17 +354,17 @@
     ],
     [
      "marcusshock",
-     0.6
+     0.5
     ]
    ],
    "text": [
     [
-     "*PART 2* IS ON|OUR PAGE NOW",
+     "*PART 2* COMES|TOMORROW",
      0
     ],
     [
      "GUESS|*THE TOTAL*",
-     0.6
+     0.5
     ]
    ]
   }

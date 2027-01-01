@@ -7,7 +7,8 @@
  "series": {
   "part": 1,
   "cliff": "What is Andre hiding?",
-  "next": "His hours were cut six weeks ago and he was ashamed to say so"
+  "next": "His hours were cut six weeks ago and he was ashamed to say so",
+  "ending": "tomorrow"
  },
  "cover": {
   "text": "BUT IT'S NOT MY CAR!",
@@ -27,8 +28,8 @@
   "proof": "FTC, Cosigning a Loan FAQs (modified Dec 2025); CFPB on payoff amounts (reviewed Sep 2023); all amounts are story only"
  },
  "sticky": "8/9",
- "caption": "“Seven eighty?! I don't even own a car!” “Mom. Your name's on this loan.”\n\nRose signed to help her nephew Andre get a car. He missed 2 payments of $390, and now the lender wants $780 from her.\n\nBefore you co-sign for anyone:\n1. Ask yourself: could I pay this alone, every month?\n2. Read the notice they give co-signers. In many states the lender can come to you without asking the borrower first.\n3. Keep your own copy of the papers.\n\nWhat is Andre hiding? Comment your guess. Part 2 is on our page now.\n\nRose's story is made up. The lender tips come from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
- "caption_fb": "“Seven eighty?! I don't even own a car!” “Mom. Your name's on this loan.”\n\nRose signed to help her nephew Andre get a car. He missed 2 payments of $390, and now the lender wants $780 from her.\n\nBefore you co-sign for anyone:\n1. Ask yourself: could I pay this alone, every month?\n2. Read the notice they give co-signers. In many states the lender can come to you without asking the borrower first.\n3. Keep your own copy of the papers.\n\nWhat is Andre hiding? Comment your guess. Part 2 is on our page now.\n\nRose's story is made up. The lender tips come from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption": "“Seven eighty?! I don't even own a car!” “Mom. Your name's on this loan.”\n\nRose signed to help her nephew Andre get a car. He missed 2 payments of $390, and now the lender wants $780 from her.\n\nBefore you co-sign for anyone:\n1. Ask yourself: could I pay this alone, every month?\n2. Read the notice they give co-signers. In many states the lender can come to you without asking the borrower first.\n3. Keep your own copy of the papers.\n\nWhat is Andre hiding? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nRose's story is made up. The lender tips come from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Seven eighty?! I don't even own a car!” “Mom. Your name's on this loan.”\n\nRose signed to help her nephew Andre get a car. He missed 2 payments of $390, and now the lender wants $780 from her.\n\nBefore you co-sign for anyone:\n1. Ask yourself: could I pay this alone, every month?\n2. Read the notice they give co-signers. In many states the lender can come to you without asking the borrower first.\n3. Keep your own copy of the papers.\n\nWhat is Andre hiding? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nRose's story is made up. The lender tips come from the FTC.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #Cosigner #CarLoan #MoneyTips #FamilyMoney #AtlantaMoney #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
  "art": {
   "rshock": {
    "prompt": "solo extreme close-up of the shocked face of an elderly Black woman with dark brown skin, big curly grey hair and round glasses wearing a red cardigan over a high collar white shirt, wide eyes, open mouth, cold blue light on one side, warm dark kitchen behind",
@@ -317,7 +318,7 @@
   },
   {
    "spk": "N",
-   "say": "Part two is on our page right now. Comment your guess.",
+   "say": "Part two comes tomorrow. Comment your guess.",
    "gap": 0.2,
    "shots": [
     [
@@ -331,12 +332,12 @@
    ],
    "text": [
     [
-     "*PART 2* IS ON|OUR PAGE NOW",
+     "*PART 2* COMES|TOMORROW",
      0
     ],
     [
      "COMMENT|*YOUR GUESS*",
-     0.6
+     0.5
     ]
    ]
   }

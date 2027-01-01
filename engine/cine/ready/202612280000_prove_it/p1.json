@@ -7,7 +7,8 @@
  "series": {
   "part": 1,
   "cliff": "Can Jay prove the hole was already there?",
-  "next": "Not at first: he has no pictures"
+  "next": "Not at first: he has no pictures",
+  "ending": "tomorrow"
  },
  "cover": {
   "text": "SHE KEPT MY $1,200",
@@ -27,8 +28,8 @@
   "proof": "O.C.G.A. 44-7-33 and 44-7-34; UGA Extension Circular 1217 (revised 2023)"
  },
  "sticky": "8/9",
- "caption": "“You're keeping my whole deposit?!” “There's a hole in the wall.” “It was there when I moved in!” “Prove it.”\n\nJay's landlord wants $450 for the hole, $600 for the carpet and $150 for cleaning. That's his whole $1,200 deposit, and he needs it for his new place.\n\nIf you rent, do this tonight:\n1. Walk through every room with your phone on video.\n2. Get close to anything already broken, stained or scratched.\n3. Send the video to yourself, so it isn't only on one phone.\n\nMoved in long ago? It still shows how the place looks today.\n\nCan he prove it? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
- "caption_fb": "“You're keeping my whole deposit?!” “There's a hole in the wall.” “It was there when I moved in!” “Prove it.”\n\nJay's landlord wants $450 for the hole, $600 for the carpet and $150 for cleaning. That's his whole $1,200 deposit, and he needs it for his new place.\n\nIf you rent, do this tonight:\n1. Walk through every room with your phone on video.\n2. Get close to anything already broken, stained or scratched.\n3. Send the video to yourself, so it isn't only on one phone.\n\nMoved in long ago? It still shows how the place looks today.\n\nCan he prove it? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption": "“You're keeping my whole deposit?!” “There's a hole in the wall.” “It was there when I moved in!” “Prove it.”\n\nJay's landlord wants $450 for the hole, $600 for the carpet and $150 for cleaning. That's his whole $1,200 deposit, and he needs it for his new place.\n\nIf you rent, do this tonight:\n1. Walk through every room with your phone on video.\n2. Get close to anything already broken, stained or scratched.\n3. Send the video to yourself, so it isn't only on one phone.\n\nMoved in long ago? It still shows how the place looks today.\n\nCan he prove it? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“You're keeping my whole deposit?!” “There's a hole in the wall.” “It was there when I moved in!” “Prove it.”\n\nJay's landlord wants $450 for the hole, $600 for the carpet and $150 for cleaning. That's his whole $1,200 deposit, and he needs it for his new place.\n\nIf you rent, do this tonight:\n1. Walk through every room with your phone on video.\n2. Get close to anything already broken, stained or scratched.\n3. Send the video to yourself, so it isn't only on one phone.\n\nMoved in long ago? It still shows how the place looks today.\n\nCan he prove it? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #SecurityDeposit #RentersTips #MovingOut #MoneyTips #AtlantaRenters #AtlantaFamilies #Atlanta\n#ArdalanKarbasyoun",
  "art": {
   "jshout": {
    "seed": 1201,
@@ -336,7 +337,7 @@
   },
   {
    "spk": "N",
-   "say": "Part two is on our page right now. Can he prove it?",
+   "say": "Part two comes tomorrow. Can he prove it?",
    "gap": 0.25,
    "shots": [
     [
@@ -345,17 +346,17 @@
     ],
     [
      "hole",
-     0.6
+     0.5
     ]
    ],
    "text": [
     [
-     "*PART 2* IS ON|OUR PAGE NOW",
+     "*PART 2* COMES|TOMORROW",
      0
     ],
     [
      "CAN HE|*PROVE IT?*",
-     0.6
+     0.5
     ]
    ]
   }
