@@ -7,15 +7,16 @@
  "series": {
   "part": 2,
   "cliff": "What is in the garage, and where did the tax money go?",
-  "next": "300 bottles of Andre's own hot sauce: she was his only customer"
+  "next": "300 bottles of Andre's own hot sauce: she was his only customer",
+  "ending": "tomorrow"
  },
  "cover": {
   "text": "YOU'RE STEALING WITH MY FACE!",
   "gold": "MY FACE!",
   "art": "rshout"
  },
- "caption": "“She could lose her house, kid!”\n\nRose's house is paid off. Her property taxes aren't. She owes $3,000, and she told nobody.\n\nBehind on property taxes in Georgia?\n1. A paid off house still gets a tax bill every year. Left unpaid long enough, the county can sell the house for it.\n2. Call your county tax commissioner early and ask what you owe and how you can pay it.\n3. Tell one person you trust. It's easier to fix with two.\n\nWhat's in the garage? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
- "caption_fb": "“She could lose her house, kid!”\n\nRose's house is paid off. Her property taxes aren't. She owes $3,000, and she told nobody.\n\nBehind on property taxes in Georgia?\n1. A paid off house still gets a tax bill every year. Left unpaid long enough, the county can sell the house for it.\n2. Call your county tax commissioner early and ask what you owe and how you can pay it.\n3. Tell one person you trust. It's easier to fix with two.\n\nWhat's in the garage? Comment your guess. Part 3 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
+ "caption": "“She could lose her house, kid!”\n\nRose's house is paid off. Her property taxes aren't. She owes $3,000, and she told nobody.\n\nBehind on property taxes in Georgia?\n1. A paid off house still gets a tax bill every year. Left unpaid long enough, the county can sell the house for it.\n2. Call your county tax commissioner early and ask what you owe and how you can pay it.\n3. Tell one person you trust. It's easier to fix with two.\n\nWhat's in the garage? Comment your guess. Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“She could lose her house, kid!”\n\nRose's house is paid off. Her property taxes aren't. She owes $3,000, and she told nobody.\n\nBehind on property taxes in Georgia?\n1. A paid off house still gets a tax bill every year. Left unpaid long enough, the county can sell the house for it.\n2. Call your county tax commissioner early and ask what you owe and how you can pay it.\n3. Tell one person you trust. It's easier to fix with two.\n\nWhat's in the garage? Comment your guess. Part 3 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
  "art": {
   "rshout": {
    "prompt": "extreme close-up face of furious {ROSE}, mouth open mid shout, front porch at night, warm porch light behind",
@@ -354,7 +355,7 @@
   },
   {
    "spk": "N",
-   "say": "He opens it. Part three is on our page right now.",
+   "say": "He opens it. Part three comes tomorrow. Follow so you don't miss it.",
    "gap": 0.3,
    "shots": [
     [
@@ -376,8 +377,12 @@
      0
     ],
     [
-     "*PART 3* IS ON|OUR PAGE NOW",
-     0.35
+     "*PART 3* COMES|TOMORROW",
+     0.24
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.6
     ]
    ],
    "quiet": 0.02

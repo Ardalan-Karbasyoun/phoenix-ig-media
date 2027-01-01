@@ -7,7 +7,8 @@
  "series": {
   "part": 1,
   "cliff": "Rose is the one lying: what is she hiding from Andre?",
-  "next": "She owes $3,000 in property taxes and could lose the house"
+  "next": "She owes $3,000 in property taxes and could lose the house",
+  "ending": "tomorrow"
  },
  "cover": {
   "text": "YOU'RE STEALING WITH MY FACE!",
@@ -38,8 +39,8 @@
  },
  "sticky": "8/9",
  "jury": "yes/yes/yes",
- "caption": "“Auntie! Why are you begging online?!”\n\nSomeone put Rose's face on a fundraiser. “Help Rose save her house.” It already has $3,000, and she never asked for a dollar. The money goes to Sam, the neighbor who can't stand her.\n\nSee a fundraiser for someone you know?\n1. Call that person before you give. Ask if it's real.\n2. Check who started it and who gets the money.\n3. Something's off? Report it to the site first.\n\nSo who's lying, Rose or Sam? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
- "caption_fb": "“Auntie! Why are you begging online?!”\n\nSomeone put Rose's face on a fundraiser. “Help Rose save her house.” It already has $3,000, and she never asked for a dollar. The money goes to Sam, the neighbor who can't stand her.\n\nSee a fundraiser for someone you know?\n1. Call that person before you give. Ask if it's real.\n2. Check who started it and who gets the money.\n3. Something's off? Report it to the site first.\n\nSo who's lying, Rose or Sam? Comment your guess. Part 2 is on our page now.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
+ "caption": "“Auntie! Why are you begging online?!”\n\nSomeone put Rose's face on a fundraiser. “Help Rose save her house.” It already has $3,000, and she never asked for a dollar. The money goes to Sam, the neighbor who can't stand her.\n\nSee a fundraiser for someone you know?\n1. Call that person before you give. Ask if it's real.\n2. Check who started it and who gets the money.\n3. Something's off? Report it to the site first.\n\nSo who's lying, Rose or Sam? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
+ "caption_fb": "“Auntie! Why are you begging online?!”\n\nSomeone put Rose's face on a fundraiser. “Help Rose save her house.” It already has $3,000, and she never asked for a dollar. The money goes to Sam, the neighbor who can't stand her.\n\nSee a fundraiser for someone you know?\n1. Call that person before you give. Ask if it's real.\n2. Check who started it and who gets the money.\n3. Something's off? Report it to the site first.\n\nSo who's lying, Rose or Sam? Comment your guess. Part 2 goes up tomorrow at 12:30.\n\nNo product talk, just the habit. Save this for later.\n\nMade-up story with AI pictures and voices.\n\nArdalan Karbasyoun, Phoenix Financial Partners · Atlanta, GA\nEducational only. Not financial advice.\n\n#MoneyStory #FamilyMoney #FamilySecrets #MoneyTips #PropertyTaxes #SmallBusiness #GeorgiaHomeowners #Atlanta\n#ArdalanKarbasyoun",
  "art": {
   "rshout": {
    "prompt": "extreme close-up face of furious {ROSE}, mouth open mid shout, front porch at night, warm porch light behind",
@@ -353,7 +354,7 @@
   },
   {
    "spk": "N",
-   "say": "Part two is on our page right now.",
+   "say": "Part two comes tomorrow. Follow so you don't miss it.",
    "gap": 0.3,
    "shots": [
     [
@@ -367,8 +368,12 @@
    ],
    "text": [
     [
-     "*PART 2* IS ON|OUR PAGE NOW",
+     "*PART 2* COMES|TOMORROW",
      0
+    ],
+    [
+     "*FOLLOW* SO YOU|DON'T MISS IT",
+     0.5
     ]
    ]
   }

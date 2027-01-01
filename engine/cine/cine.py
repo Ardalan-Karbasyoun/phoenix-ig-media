@@ -46,7 +46,7 @@ def tiktok(spec):
     import tiktok_version as T
     part = int(spec["series"]["part"])
     nxt = part + 1 if part < 3 else 0
-    spec["caption"] = re.sub(r" ?Part [23] is on our page now\.", "", spec["caption"])  # T.caption adds its own pointer
+    spec["caption"] = re.sub(r" ?Part [23] (?:is on our page now|goes up tomorrow at 12:30)\.", "", spec["caption"])  # T.caption adds its own pointer
     spec["last_max"] = 5.2  # this ending is a longer sentence
     follow = "FOLLOW US ON|*INSTAGRAM*|" + T.HANDLE
     last = spec["lines"][-1]
@@ -59,7 +59,10 @@ def tiktok(spec):
         last["text"] = [[follow, 0]]
     spec["id"] += "_tiktok"
     spec["tiktok"] = True
-    print("CAPTION_TIKTOK:\n" + T.caption(spec["caption"], nxt) + "\nEND CAPTION")
+    cap = T.caption(spec["caption"], nxt)
+    if spec["series"].get("ending") == "tomorrow":  # one part a day: the next part is not on the page yet
+        cap = re.sub(r"Part ([23]) is on our page now\.", r"Part \1 goes up tomorrow at 12:30.", cap)
+    print("CAPTION_TIKTOK:\n" + cap + "\nEND CAPTION")
     return spec
 
 
