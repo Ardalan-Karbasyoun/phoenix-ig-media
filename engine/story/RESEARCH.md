@@ -446,3 +446,9 @@ TRIAL OFF 2026-12-30 (8:13 PM): graph.facebook.com refused by cloud proxy (403);
 8:13 PM run 2026-12-30: D none (only test account), F no comments IG/FB, P all posts Dec 29 to 30 published, none failed. Dec 31 PROVE IT: 12 of 12 posts scheduled in GoHighLevel (FB 3 reels, TikTok 3 reels, Stories 3 IG + 3 FB). Instagram Reels go direct (12:10, 12:20, 12:30 PM).
 IG DIRECT 2026-12-31: 3 of 3 live, AI label ON
 TRIAL OFF 2026-12-31 (6:13 PM): graph.facebook.com refused earlier (proxy 403); T1 paused, nothing pending, T2 skipped. D none (only test account), F no comments IG/FB, P Dec 29 to 31 all published, none failed; Dec 31 8 PM Stories scheduled IG and FB.
+SHELF 2027-01-01: used wrong_chris (for Jan 1, old endings, all 3 parts on one day, no money number Reel that day), 8 left, Instagram direct, Facebook 3 of 3 scheduled, TikTok 3 of 3 scheduled. Stories 3 of 3 on Instagram and Facebook scheduled.
+REVIEW 2027-01-01 Reels: 0 items (shelf story already reviewed by the studio).
+REVIEW 2027-01-01 Stories: 3 items, approved round 1: 2, round 2: 1, round 3: 0, Opus wrote: 0 (tip sub line changed to "One small step to start the year.", "fewer surprises" read as a promised result)
+Second check 2027-01-01: 1 fixed, Stories only.
+TRIAL OFF 2026-12-31 (8:13 PM): T1 paused, nothing pending (graph.facebook.com refused by proxy earlier; not retried).
+8:13 PM run 2026-12-31: D none (only test account), F no comments IG/FB, P Dec 29 to 31 all published, none failed. Rules doc read; no new call times offered (family dinner from 6 PM Dec 31, nothing Jan 1). Rule 28 present in GROWTH.md but the Jan 4 block starts Monday: shelf has 0 stories with "tomorrow" endings, so Jan 4 story part uses the old way unless the studio adds one; money number Reel for Jan 4 gets built in the Jan 3 8:13 PM run.
