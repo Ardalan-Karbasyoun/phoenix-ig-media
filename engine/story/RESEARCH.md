@@ -470,3 +470,7 @@ Second check 2027-01-01: 1 fixed, Stories only.
 TRIAL OFF 2026-12-31 (8:13 PM): T1 paused, nothing pending (graph.facebook.com refused by proxy earlier; not retried).
 8:13 PM run 2026-12-31: D none (only test account), F no comments IG/FB, P Dec 29 to 31 all published, none failed. Rules doc read; no new call times offered (family dinner from 6 PM Dec 31, nothing Jan 1). Rule 28 present in GROWTH.md but the Jan 4 block starts Monday: shelf has 0 stories with "tomorrow" endings, so Jan 4 story part uses the old way unless the studio adds one; money number Reel for Jan 4 gets built in the Jan 3 8:13 PM run.
 IG DIRECT 2027-01-01: 3 of 3 live, AI label ON
+
+SHELF 2027-01-01: used two_rings (for Jan 2), 12 left, Instagram direct, Facebook 3 of 3 scheduled, TikTok 3 of 3 scheduled. Stories 3 of 3 on Instagram and Facebook scheduled. Note: Jan 1 morning local clone was stale, used a fresh clone.
+REVIEW 2027-01-01 Reels: 3 items (Stories), approved round 1: 2, round 2: 1, Opus wrote: 0
+Second check 2027-01-01: 1 fixed (ten seconds claim removed), Stories only (shelf story reviewed by studio)
