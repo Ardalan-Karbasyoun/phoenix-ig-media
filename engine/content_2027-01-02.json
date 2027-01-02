@@ -1,0 +1,7 @@
+{
+ "stories": [
+  {"id":"d2_story1_question","category":"general","tag":"QUICK PICK","tag_color":"orange","text":"What's the one paper you always keep after a big purchase?","hl":["one paper"],"size":56,"sub":"Reply with one word."},
+  {"id":"d2_story2_tip","category":"general","tag":"SMALL HABIT","tag_color":"green","text":"After a big purchase, take a photo of the receipt and save it in one folder on your phone. It only takes a moment.","hl":["one folder"],"size":48,"sub":"Future you will be glad."},
+  {"id":"d2_story3_cta","category":"general","tag":"WHEN YOU'RE READY","tag_color":"orange","text":"Good money habits are small and simple. Start with one.","hl":["small and simple"],"size":54,"sub":"Free seat at our next money class.","cta":"Comment CLASS on today's Reel","logo":true}
+ ]
+}
