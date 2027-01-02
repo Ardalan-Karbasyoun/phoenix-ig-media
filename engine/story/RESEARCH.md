@@ -49,6 +49,7 @@ BASELINE (big model only, all cartoon Reels Dec 1 to Dec 19, 2026, recorded Dec 
 Read-only browsing from the @phoenix_financial_partners login. Notes are in our own words; never copy scripts.
 
 ## STORY STUDIO LOG (newest first)
+- STUDIO [2027-01-02 12:55 AM ET]: none made, SHELF: 12 ready, 8 of them DRAMA stories (rule 26), 33 days of parts from Jan 4. Only stop_the_wedding has old endings and it stays as it is, because it posts before Jan 4. No Instagram check in the night run.
 - STUDIO [2027-01-01 5:10 PM ET, thread "Build January Reels ahead"]: added 4 stories, SHELF: 13 ready, 9 of them DRAMA stories (rule 26), 33 days of parts from Jan 4 (through Feb 5). Review rounds 1 (script, all 4) + 1 (viewer, all 4). Jay and Maya lead all four, every part says the next comes tomorrow. Sticky 8/9, Jury [S/S/C]: yes/yes/yes, dont_open_it and trip_box after fixes.
   dont_open_it: Jay buys a storage unit at auction, Maya begs him not to open it; 200 T-shirts with his face; the warning letters went to Jay and he recycled them. Guessed swipe 11 / 13 / 17 s.
   while_i_slept: $900 on the hotel bill overnight; Maya is on camera in a robe; the clerk sang karaoke on their room. 14 / 12 / 17 s.
